@@ -1,0 +1,10 @@
+.page-box.data-v-5de365a7 {
+    background: #eff2f9;
+    height: 100vh;
+    padding: 30rpx 0;
+    width: 100%;
+}
+
+.cell-box.data-v-5de365a7 {
+    margin-bottom: 20rpx;
+}

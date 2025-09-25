@@ -1,0 +1,36 @@
+<view class="data-v-36169a38">
+    <image class="badage data-v-36169a38" src="{{badage}}"></image>
+    <view class="plan-title data-v-36169a38">
+        <view class="plan-center data-v-36169a38">
+            <image class="tag-img data-v-36169a38" src="{{plan1}}" wx:if="{{item.bdz050=='1'}}"></image>
+            <image class="tag-img data-v-36169a38" src="{{plan2}}" wx:if="{{item.bdz050=='2'}}"></image>
+            <image class="tag-img data-v-36169a38" src="{{plan3}}" wx:if="{{item.bdz050=='3'}}"></image>
+            <view class="plan-item-ti data-v-36169a38">{{item.appraiseType+'证书'}}</view>
+        </view>
+    </view>
+    <view class="data-v-36169a38" wx:if="{{from==0}}">
+        <view class="plan-desc data-v-36169a38">
+            <view class="plan-left data-v-36169a38" style="font-weight:bold;">职业资格：</view>
+            <view class="plan-right data-v-36169a38" style="font-weight:bold;z-index:999;">{{item.bdz020+'-'+certificate}}</view>
+        </view>
+        <view class="plan-desc data-v-36169a38" wx:for="{{itemObj1}}" wx:for-index="label" wx:for-item="key" wx:key="*this">
+            <view class="plan-left data-v-36169a38">{{key+'：'}}</view>
+            <view class="plan-right data-v-36169a38">{{item[label]||'--'}}</view>
+        </view>
+    </view>
+    <view class="data-v-36169a38" wx:if="{{from==1}}">
+        <view class="plan-desc data-v-36169a38">
+            <view class="plan-right data-v-36169a38" style="font-weight:bold;">{{item.bdz020+'('+certificate+')'}}</view>
+        </view>
+        <view class="plan-desc data-v-36169a38" wx:for="{{itemObj2}}" wx:for-index="label" wx:for-item="key" wx:key="*this">
+            <view class="plan-left data-v-36169a38">{{key+'：'}}</view>
+            <view class="plan-right data-v-36169a38">{{item[label]||'--'}}</view>
+        </view>
+    </view>
+    <view class="card-btn data-v-36169a38">
+        <view bindtap="__e" class="data-v-36169a38" data-event-opts="{{[ [ 'tap',[ [ 'downloadPdf',['$event'] ] ] ] ]}}" style="color:#0B9D79;">
+            <u-icon bind:__l="__l" class="data-v-36169a38" name="download" style="margin-right:15rpx;" vueId="8cbbaabc-1"></u-icon>下载证书</view>
+        <view bindtap="__e" class="data-v-36169a38" data-event-opts="{{[ [ 'tap',[ [ 'previewPdf',['$event'] ] ] ] ]}}">
+            <u-icon bind:__l="__l" class="data-v-36169a38" name="eye-fill" style="margin-right:15rpx;" vueId="8cbbaabc-2"></u-icon>预览证书</view>
+    </view>
+</view>

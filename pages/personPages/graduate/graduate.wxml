@@ -1,0 +1,26 @@
+<view class="page-box data-v-2ddf2bc6">
+    <view class="job-fair data-v-2ddf2bc6">
+        <view class="fair-nav data-v-2ddf2bc6">
+            <u-tabs activeColor="#ffffff" barHeight="5" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'3rpx' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" class="data-v-2ddf2bc6" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['clickTab'] ] ] ]}}" gutter="24" height="42" inactiveColor="#ffffff" list="{{fairNav}}" vueId="e3f26400-1"></u-tabs>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="fair-list data-v-2ddf2bc6" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 70rpx);">
+            <yt-none bind:__l="__l" class="data-v-2ddf2bc6" isShow="{{showNone}}" tip="暂无相关招聘会信息" vueId="e3f26400-2"></yt-none>
+            <view bindtap="__e" class="fair-item data-v-2ddf2bc6" data-event-opts="{{[ [ 'tap',[ [ 'fnJobFairDetal',['$0','$1'],[ [ ['fairList','',index,'acb330'] ],[ ['fairList','',index,'acb481'] ] ] ] ] ] ]}}" wx:for="{{fairList}}" wx:key="index">
+                <view class="fair-img data-v-2ddf2bc6">
+                    <u-image bind:__l="__l" borderRadius="6" class="data-v-2ddf2bc6" height="100%" mode="scaleToFill" src="{{item.imgUrl}}" vueId="{{'e3f26400-3-'+index}}" width="100%"></u-image>
+                    <view class="fair-status data-v-2ddf2bc6">
+                        <u-image bind:__l="__l" class="data-v-2ddf2bc6" height="40rpx" mode="scaleToFill" src="{{baseImgUrl+'/static/images/fair_ing.png'}}" vueId="{{'e3f26400-4-'+index}}" width="94rpx" wx:if="{{item.showPic=='1'}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-2ddf2bc6" height="40rpx" mode="scaleToFill" src="{{baseImgUrl+'/static/images/fair_end.png'}}" vueId="{{'e3f26400-5-'+index}}" width="94rpx" wx:if="{{item.showPic=='2'}}"></u-image>
+                    </view>
+                </view>
+                <view class="fair-info data-v-2ddf2bc6">
+                    <view class="fair-title data-v-2ddf2bc6">{{item.acb331}}</view>
+                    <view class="fair-time data-v-2ddf2bc6">
+                        <text class="data-v-2ddf2bc6">{{item.acb481=='1'?'现场招聘':item.acb481=='2'?'网络招聘':'未知招聘类型'}}</text>
+                        <text class="data-v-2ddf2bc6">{{item.jobfair_date}}</text>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

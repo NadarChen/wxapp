@@ -1,0 +1,63 @@
+<view class="pay-welfare data-v-864ebc8e">
+    <view class="step-box data-v-864ebc8e">
+        <view class="step-title data-v-864ebc8e">薪酬福利</view>
+        <view class="step-form data-v-864ebc8e">
+            <view class="job-box data-v-864ebc8e">
+                <view class="info-box data-v-864ebc8e">
+                    <view class="tit data-v-864ebc8e">薪酬福利</view>
+                    <view class="input-box data-v-864ebc8e">
+                        <view class="tags-group data-v-864ebc8e">
+                            <view class="tags-item data-v-864ebc8e" wx:for="{{acb214}}" wx:key="index">
+                                <text class="data-v-864ebc8e">{{item}}</text>
+                                <u-icon bind:__l="__l" bind:click="__e" class="data-v-864ebc8e" color="#aaaaaa" data-event-opts="{{[ [ '^click',[ [ 'delTag',['$0'],[ [ ['acb214','',index] ] ] ] ] ] ]}}" name="close-circle-fill" size="20" vueId="{{'4387d326-1-'+index}}"></u-icon>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                <view class="icon-box data-v-864ebc8e">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-864ebc8e" color="#145EFF" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" name="plus-circle-fill" size="36" vueId="4387d326-2"></u-icon>
+                </view>
+            </view>
+            <view class="job-box data-v-864ebc8e">
+                <view class="info-box data-v-864ebc8e">
+                    <view class="tit data-v-864ebc8e">
+                        <text class="data-v-864ebc8e" style="color:red;">*</text>月薪下限（元）</view>
+                    <view class="input-box data-v-864ebc8e">
+                        <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-864ebc8e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['validateNum'] ] ],[ '^input',[ [ '__set_model',[ '','acb21h','$event',[] ] ] ] ] ]}}" placeholder="月薪下限（元）" type="number" value="{{acb21h}}" vueId="4387d326-3"></u-input>
+                    </view>
+                </view>
+            </view>
+            <view class="job-box data-v-864ebc8e">
+                <view class="info-box data-v-864ebc8e">
+                    <view class="tit data-v-864ebc8e">
+                        <text class="data-v-864ebc8e" style="color:red;">*</text>月薪上限（元）</view>
+                    <view class="input-box data-v-864ebc8e">
+                        <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-864ebc8e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['acb21jValidate'] ] ],[ '^input',[ [ '__set_model',[ '','acb21j','$event',[] ] ] ] ] ]}}" placeholder="月薪上限（元）" type="number" value="{{acb21j}}" vueId="4387d326-4"></u-input>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <u-modal bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-864ebc8e" confirmText="保存" data-event-opts="{{[ [ '^confirm',[ ['addTag'] ] ],[ '^input',[ [ '__set_model',[ '','acb214Show','$event',[] ] ] ] ] ]}}" title="薪酬福利标签" value="{{acb214Show}}" vueId="4387d326-5" vueSlots="{{['default']}}">
+        <view class="modal-content data-v-864ebc8e">
+            <view class="job-box data-v-864ebc8e">
+                <view class="info-box data-v-864ebc8e">
+                    <view class="tit data-v-864ebc8e">薪酬福利</view>
+                    <view class="input-box data-v-864ebc8e">
+                        <u-checkbox-group bind:__l="__l" bind:change="__e" class="data-v-864ebc8e" data-event-opts="{{[ [ '^change',[ ['checkboxGroupACB214'] ] ] ]}}" vueId="{{'4387d326-6'+','+'4387d326-5'}}" vueSlots="{{['default']}}">
+                            <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-864ebc8e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['acb214List','',index] ] ] ] ] ] ]}}" name="{{item.name}}" value="{{item.checked}}" vueId="{{'4387d326-7-'+index+','+'4387d326-6'}}" vueSlots="{{['default']}}" wx:for="{{acb214List}}" wx:key="index">{{item.name+''}}</u-checkbox>
+                        </u-checkbox-group>
+                    </view>
+                </view>
+            </view>
+            <view class="job-box data-v-864ebc8e">
+                <view class="info-box data-v-864ebc8e">
+                    <view class="tit data-v-864ebc8e">自定义</view>
+                    <view class="input-box data-v-864ebc8e">
+                        <u-input bind:__l="__l" bind:input="__e" border="{{true}}" class="data-v-864ebc8e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','customTag','$event',[] ] ] ] ] ]}}" height="200" placeholder="{{textareaPlace}}" type="textarea" value="{{customTag}}" vueId="{{'4387d326-8'+','+'4387d326-5'}}"></u-input>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </u-modal>
+</view>

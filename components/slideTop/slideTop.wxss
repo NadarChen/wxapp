@@ -1,0 +1,368 @@
+.data-v-00c06a84.u-empty {
+    height: 50%;
+}
+
+.second-active.data-v-00c06a84 {
+    color: #333;
+    font-weight: 600;
+}
+
+.slide-top-comp.data-v-00c06a84 {
+    background-color: #fff;
+    border-radius: 24rpx;
+    left: 0;
+    min-height: 100%;
+    padding: 32rpx 0;
+    position: fixed;
+    width: 100%;
+    z-index: 99;
+}
+
+.slide-top-comp .slide-tit-box.data-v-00c06a84 {
+    padding: 0 32rpx;
+}
+
+.slide-top-comp .slide-tit.data-v-00c06a84 {
+    grid-column-gap: 3%;
+    border-bottom: 1px solid #eee;
+    display: grid;
+    grid-template-columns: 30% 65%;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 20rpx;
+    padding-top: 49rpx;
+    position: relative;
+}
+
+.slide-top-comp .slide-tit .line-top.data-v-00c06a84 {
+    background: #d7d7d9;
+    border-radius: 4rpx;
+    height: 8rpx;
+    left: 50%;
+    position: absolute;
+    top: 0;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 68rpx;
+}
+
+.slide-top-comp .slide-tit .cancel-it.data-v-00c06a84 {
+    background: #145eff;
+    border-radius: 8rpx;
+    color: #fff;
+    padding: 8rpx 16rpx;
+    position: absolute;
+    right: 40rpx;
+    text-align: center;
+    top: -12rpx;
+}
+
+.slide-top-comp .slide-tit .line.data-v-00c06a84 {
+    background: #145eff;
+    border-radius: 2.5rpx;
+    bottom: 0;
+    height: 5rpx;
+    left: 150rpx;
+    position: absolute;
+    width: 39rpx;
+}
+
+.slide-top-comp .slide-tit .slide-tit-cont.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.slide-top-comp .slide-tit .slide-tit-cont ._span.data-v-00c06a84:last-child {
+    color: #999;
+    font-size: 24rpx;
+    font-weight: 400;
+    margin-left: 12rpx;
+}
+
+.slide-top-comp .slide-tit-notab.data-v-00c06a84 {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20rpx;
+    padding-top: 49rpx;
+    position: relative;
+}
+
+.slide-top-comp .slide-tit-notab .line-top.data-v-00c06a84 {
+    background: #d7d7d9;
+    border-radius: 4rpx;
+    height: 8rpx;
+    left: 50%;
+    position: absolute;
+    top: 0;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 68rpx;
+}
+
+.slide-top-comp .slide-tit-notab .cancel-it.data-v-00c06a84 {
+    background: #145eff;
+    border-radius: 8rpx;
+    color: #fff;
+    padding: 8rpx 16rpx;
+    position: absolute;
+    right: 40rpx;
+    text-align: center;
+    top: -12rpx;
+}
+
+.slide-top-comp .slide-tit-notab .line.data-v-00c06a84 {
+    background: #145eff;
+    border-radius: 2.5rpx;
+    bottom: 0;
+    height: 5rpx;
+    left: 150rpx;
+    position: absolute;
+    width: 39rpx;
+}
+
+.slide-top-comp .slide-tit-notab .slide-tit-cont.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.slide-top-comp .slide-tit-notab .slide-tit-cont ._span.data-v-00c06a84:last-child {
+    color: #999;
+    font-size: 24rpx;
+    font-weight: 400;
+    margin-left: 12rpx;
+}
+
+.slide-top-comp .search-list.data-v-00c06a84 {
+    padding-bottom: 29rpx;
+    padding-top: 18rpx;
+}
+
+.slide-top-comp .search-second-list ._ul.data-v-00c06a84 {
+    border-bottom: 1px solid #eee;
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 24rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 32rpx;
+}
+
+.index_page .nav.data-v-00c06a84 {
+    background-color: #eee;
+    font-size: 28rpx;
+    height: 86vh;
+    overflow-y: auto;
+}
+
+.index_page .nav .item_nav.data-v-00c06a84 {
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    word-wrap: break-word;
+    display: -webkit-flex;
+    display: flex;
+    display: -webkit-box;
+    font-size: 30rpx;
+    height: 74rpx;
+    margin-bottom: 16px;
+    overflow: hidden!important;
+    padding: 0 24rpx;
+    position: relative;
+    text-align: center;
+    text-overflow: ellipsis!important;
+    white-space: normal;
+}
+
+.index_page .nav .item_nav .item_icon.data-v-00c06a84 {
+    background-color: #145eff;
+    border-radius: 0.5rpx;
+    height: 40rpx;
+    left: 0rpx;
+    position: absolute;
+    width: 5rpx;
+}
+
+.index_page .nav .nav_active.data-v-00c06a84 {
+    color: #3474ff;
+}
+
+.index_page .content .item_cont.data-v-00c06a84 {
+    padding-top: 32rpx;
+}
+
+.job-list.data-v-00c06a84 {
+    background: #f8f8f8;
+}
+
+.job-list .job-item.data-v-00c06a84 {
+    background: #fff;
+    margin-bottom: 12rpx;
+    padding: 32rpx;
+}
+
+.job-list .job-item .job-info .job-top.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 8rpx;
+}
+
+.job-list .job-item .job-info .job-top .job-name.data-v-00c06a84 {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 500;
+    max-width: 400rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.job-list .job-item .job-info .job-top .job-money.data-v-00c06a84 {
+    color: #f92b2a;
+    font-size: 30rpx;
+    font-weight: 500;
+}
+
+.job-list .job-item .job-info .job-request.data-v-00c06a84 {
+    color: #999;
+    font-size: 26rpx;
+    font-weight: 400;
+    margin-bottom: 12rpx;
+}
+
+.job-list .job-item .job-info .job-request .decr-list.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.job-list .job-item .job-info .job-request text.data-v-00c06a84 {
+    margin-right: 32rpx;
+}
+
+.job-list .job-item .job-info .job-request text.data-v-00c06a84:last-child {
+    display: inline-block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.job-list .job-item .job-info .job-decr.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #666;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 24rpx;
+    font-weight: 400;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 24rpx;
+}
+
+.job-list .job-item .job-info .job-decr .decr-list .decr-img.data-v-00c06a84 {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.job-list .job-item .job-info .job-decr .decr-list text.data-v-00c06a84 {
+    background: #e7efff;
+    border-radius: 6rpx;
+    color: #2847df;
+    margin-right: 8rpx;
+    padding: 0 12rpx;
+}
+
+.job-list .job-item .job-info .job-decr .decr-list text.data-v-00c06a84:last-child {
+    margin-right: 0;
+}
+
+.job-list .job-item .job-info .job-decr .decr-num text.data-v-00c06a84 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    padding-left: 8rpx;
+}
+
+.job-list .job-item .job-info .job-decr .decr-num text .blue-text.data-v-00c06a84 {
+    color: #145eff;
+    padding: 0;
+}
+
+.job-list .job-item .job-info .job-tags.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+}
+
+.job-list .job-item .job-info .job-tags .tag-item.data-v-00c06a84 {
+    background: #e7efff;
+    border-radius: 6rpx;
+    color: #145eff;
+    display: inline-block;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    height: 42rpx;
+    line-height: 42rpx;
+    margin-bottom: 12rpx;
+    margin-right: 8rpx;
+    padding: 0 18rpx;
+}
+
+.job-list .job-item .company-item.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.job-list .job-item .company-item .company-address.data-v-00c06a84 {
+    color: #999;
+    font-size: 22rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.job-list .job-item .company-item .company-lt.data-v-00c06a84 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+}
+
+.job-list .job-item .company-item .company-lt .company-icon.data-v-00c06a84 {
+    border-radius: 50%;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.job-list .job-item .company-item .company-lt .info-decr.data-v-00c06a84 {
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 24rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    padding-left: 8rpx;
+}
+
+.job-list .job-item .company-item .company-lt .info-decr .company-name.data-v-00c06a84 {
+    margin-right: 8rpx;
+}

@@ -1,0 +1,20 @@
+<view class="{{['data-v-45711464',true?'pageCon':'',showSign?'pageConShow':'']}}">
+    <view class="wrapper data-v-45711464">
+        <view class="handBtn data-v-45711464">
+            <image bindtap="__e" class="{{['data-v-45711464',selectColor==='black'?'color_select':'','black-select']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectColorEvent',['black','#1A1A1A'] ] ] ] ]}}" src="{{selectColor==='black'?imgIcon+'color_black_selected.png':imgIcon+'color_black.png'}}"></image>
+            <image bindtap="__e" class="{{['data-v-45711464',selectColor==='red'?'color_select':'','black-select']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectColorEvent',['red','#ca262a'] ] ] ] ]}}" src="{{selectColor==='red'?imgIcon+'color_red_selected.png':imgIcon+'color_red.png'}}"></image>
+            <button bindtap="__e" class="delBtn data-v-45711464" data-event-opts="{{[ [ 'tap',[ [ 'retDraw',['$event'] ] ] ] ]}}">重写</button>
+            <button bindtap="__e" class="previewBtn data-v-45711464" data-event-opts="{{[ [ 'tap',[ [ 'previewCanvasImg',['$event'] ] ] ] ]}}">预览</button>
+            <button bindtap="__e" class="saveBtn data-v-45711464" data-event-opts="{{[ [ 'tap',[ [ 'saveCanvasAsImg',['$event'] ] ] ] ]}}" hidden="{{!false}}">保存</button>
+            <button bindtap="__e" class="subBtn data-v-45711464" data-event-opts="{{[ [ 'tap',[ [ 'subCanvas',['$event'] ] ] ] ]}}">完成</button>
+            <button bindtap="__e" class="closeBtn data-v-45711464" data-event-opts="{{[ [ 'tap',[ [ '$emit',['close'] ] ] ] ]}}" hidden="{{!!hideClose}}">关闭</button>
+        </view>
+        <view class="handCenter data-v-45711464">
+            <canvas bindtouchend="__e" bindtouchmove="__e" bindtouchstart="__e" canvasId="handWriting" class="handWriting data-v-45711464" data-event-opts="{{[ [ 'touchstart',[ [ 'uploadScaleStart',['$event'] ] ] ],[ 'touchmove',[ [ 'uploadScaleMove',['$event'] ] ] ],[ 'touchend',[ [ 'uploadScaleEnd',['$event'] ] ] ] ]}}" disableScroll="{{true}}"></canvas>
+        </view>
+        <view class="handRight data-v-45711464">
+            <view class="handTitle data-v-45711464">手写板</view>
+        </view>
+        <canvas canvasId="handleNone" class="data-v-45711464" id="handleNone" style="display:none;" type="2d"></canvas>
+    </view>
+</view>

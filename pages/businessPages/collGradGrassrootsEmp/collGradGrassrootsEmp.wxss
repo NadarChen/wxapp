@@ -1,0 +1,37 @@
+.form-box {
+    padding: 0 48rpx;
+}
+
+.upload-box {
+    padding: 0 24rpx;
+}
+
+.common-title {
+    box-sizing: border-box;
+    color: #333;
+    font-family: PingFangSC-Medium,PingFang SC;
+    font-size: 32rpx;
+    font-weight: 500;
+    height: 90rpx;
+    line-height: 90rpx;
+    padding-left: 24rpx;
+    position: relative;
+}
+
+.common-title::after {
+    background: #004cfa;
+    content: "";
+    height: 32rpx;
+    left: 0;
+    position: absolute;
+    top: 29rpx;
+    width: 6rpx;
+}
+
+.opera-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    padding: 48rpx 0;
+}

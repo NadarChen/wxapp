@@ -1,0 +1,58 @@
+<view class="page-box data-v-0c2a03c0">
+    <back-index bind:__l="__l" class="data-v-0c2a03c0" vueId="7916f546-1"></back-index>
+    <view class="fixed-box-outer data-v-0c2a03c0">
+        <view class="filter data-v-0c2a03c0">
+            <view class="filter-search data-v-0c2a03c0">
+                <view class="filter-box data-v-0c2a03c0">
+                    <view class="filter-word data-v-0c2a03c0">
+                        <u-input bind:__l="__l" bind:input="__e" class="data-v-0c2a03c0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入需要搜索的单位名称或者岗位名称" value="{{keyword}}" vueId="7916f546-2"></u-input>
+                    </view>
+                    <view bindtap="__e" class="filter-btn data-v-0c2a03c0" data-event-opts="{{[ [ 'tap',[ ['handleSearchJob'] ] ] ]}}">搜索</view>
+                </view>
+            </view>
+            <u-dropdown bind:__l="__l" bind:open="__e" class="data-v-0c2a03c0 vue-ref" data-event-opts="{{[ [ '^open',[ ['changeDrop'] ] ] ]}}" data-ref="uDropdown" titleSize="26" vueId="7916f546-3" vueSlots="{{['default']}}">
+                <u-dropdown-item bind:__l="__l" class="data-v-0c2a03c0" title="{{bdb32fAreaname!=''?bdb32fAreaname:'工作地区'}}" vueId="{{'7916f546-4'+','+'7916f546-3'}}"></u-dropdown-item>
+            </u-dropdown>
+        </view>
+    </view>
+    <view class="search-result data-v-0c2a03c0">
+        <scroll-view bindscrolltolower="__e" class="job-list data-v-0c2a03c0" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 382rpx);">
+            <yt-none bind:__l="__l" class="data-v-0c2a03c0" isShow="{{showNone}}" tip="暂无相关岗位信息" vueId="7916f546-5"></yt-none>
+            <view class="job-item data-v-0c2a03c0" wx:for="{{jobList}}" wx:key="index">
+                <view bindtap="__e" class="job-info data-v-0c2a03c0" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0','$1'],[ [ ['jobList','',index,'adb320'] ],[ ['jobList','',index,'aab001'] ] ] ] ] ] ]}}">
+                    <view class="job-top data-v-0c2a03c0">
+                        <view class="job-name data-v-0c2a03c0">{{item.bdb323}}</view>
+                        <view class="job-money data-v-0c2a03c0">{{item.slary}}</view>
+                    </view>
+                    <view class="job-decr data-v-0c2a03c0">
+                        <view class="decr-list data-v-0c2a03c0">
+                            <text class="data-v-0c2a03c0">{{'招聘人数：'+(item.bdb325?item.bdb325:'--')}}</text>
+                        </view>
+                    </view>
+                    <view class="job-tags data-v-0c2a03c0">
+                        <view class="tag-item data-v-0c2a03c0" wx:for="{{item.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{item1}}</view>
+                    </view>
+                    <view class="job-decr data-v-0c2a03c0">
+                        <view class="decr-list data-v-0c2a03c0">
+                            <text class="data-v-0c2a03c0">{{'工作地点：'+(item.bdb322||'工作地面议')}}</text>
+                        </view>
+                    </view>
+                </view>
+                <view bindtap="__e" class="company-item data-v-0c2a03c0" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['jobList','',index,'aab001'] ] ] ] ] ] ]}}">
+                    <view class="company-lt data-v-0c2a03c0">
+                        <u-image bind:__l="__l" class="company-icon data-v-0c2a03c0" height="68rpx" slot="icon" src="{{item.companyLogo}}" vueId="{{'7916f546-6-'+index}}" width="68rpx"></u-image>
+                        <view class="info-decr data-v-0c2a03c0">
+                            <view class="company-name data-v-0c2a03c0">{{item.aab004}}</view>
+                        </view>
+                    </view>
+                    <view class="company-rt data-v-0c2a03c0">
+                        <u-icon bind:__l="__l" class="data-v-0c2a03c0" color="#CCCCCC" name="arrow-right" size="20" vueId="{{'7916f546-7-'+index}}"></u-icon>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <yt-address bind:__l="__l" bind:change="__e" class="data-v-0c2a03c0 vue-ref" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ] ]}}" data-ref="address" maskClose="{{false}}" shaixuan="{{true}}" showButton="{{true}}" vueId="7916f546-8"></yt-address>
+    <type-of-work bind:__l="__l" bind:change="__e" class="data-v-0c2a03c0 vue-ref" data-event-opts="{{[ [ '^change',[ ['confirmTypeOfWork'] ] ] ]}}" data-ref="typeOfWork" maskClose="{{false}}" showButton="{{true}}" showTypeOfWork="{{showTypeOfWork}}" vueId="7916f546-9"></type-of-work>
+    <tab-bar-index barType="0" bind:__l="__l" class="data-v-0c2a03c0 vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="7916f546-10"></tab-bar-index>
+</view>

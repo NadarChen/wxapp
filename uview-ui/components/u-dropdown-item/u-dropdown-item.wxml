@@ -1,0 +1,12 @@
+<view catchtap="__e" catchtouchmove="__e" class="u-dropdown-item data-v-43403030" data-event-opts="{{[ [ 'touchmove',[ [ 'e0',['$event'] ] ] ],[ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}" wx:if="{{active}}">
+    <scroll-view class="data-v-43403030" scrollY="true" style="{{'height:'+$root.g0+';'}}" wx:if="{{!$slots.default&&!$slots[$default]}}">
+        <view class="u-dropdown-item__options data-v-43403030">
+            <u-cell-group bind:__l="__l" class="data-v-43403030" vueId="24c656d6-1" vueSlots="{{['default']}}">
+                <u-cell-item arrow="{{false}}" bind:__l="__l" bind:click="__e" class="data-v-43403030" data-event-opts="{{[ [ '^click',[ [ 'cellClick',['$0'],[ [ ['options','',index,'value'] ] ] ] ] ] ]}}" title="{{item.$orig.label}}" titleStyle="{{item.a0}}" vueId="{{'24c656d6-2-'+index+','+'24c656d6-1'}}" vueSlots="{{['default']}}" wx:for="{{$root.l0}}" wx:key="index">
+                    <u-icon bind:__l="__l" class="data-v-43403030" color="{{activeColor}}" name="checkbox-mark" size="32" vueId="{{'24c656d6-3-'+index+','+'24c656d6-2-'+index}}" wx:if="{{value===item.$orig.value}}"></u-icon>
+                </u-cell-item>
+            </u-cell-group>
+        </view>
+    </scroll-view>
+    <slot wx:else></slot>
+</view>

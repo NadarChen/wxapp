@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "职业指导师咨询详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select"
+    }
+}

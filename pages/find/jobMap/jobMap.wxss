@@ -1,0 +1,247 @@
+.back-ggfw.data-v-66ce4df2 {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 8rpx;
+    box-shadow: 0rpx 4rpx 12rpx 0rpx rgba(89,110,144,.15);
+    display: -webkit-flex;
+    display: flex;
+    height: 86rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: fixed;
+    right: 32rpx;
+    top: 56vh;
+    width: 86rpx;
+    z-index: 999;
+}
+
+.back-ggfw image.data-v-66ce4df2 {
+    height: 38rpx;
+    width: 38rpx;
+}
+
+.slide-box.data-v-66ce4df2 {
+    background-color: #fff;
+    border-radius: 24rpx;
+    min-height: 100%;
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+.slide-box .line-top.data-v-66ce4df2 {
+    background: #d7d7d9;
+    border-radius: 4rpx;
+    height: 8rpx;
+    left: 38%;
+    margin-top: 10rpx;
+    position: absolute;
+    top: 0;
+    width: 200rpx;
+}
+
+.slide-box .slide-box-top.data-v-66ce4df2 {
+    padding-top: 20rpx;
+}
+
+.slide-box .slide-box-input.data-v-66ce4df2 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    margin-left: 20rpx;
+    margin-top: 20rpx;
+}
+
+.slide-box .slide-box-input text.data-v-66ce4df2 {
+    background: #f0f2f9;
+    border-radius: 12rpx;
+    margin-left: 120rpx;
+    padding: 10rpx;
+}
+
+.slide-box .swiper-item.data-v-66ce4df2 {
+    background-color: #f0f2f9;
+    min-height: 100%;
+}
+
+.slide-box .job-list.data-v-66ce4df2 {
+    height: 60vh;
+}
+
+.slide-box .job-list .jobfair-item.data-v-66ce4df2 {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-top.data-v-66ce4df2 {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 16rpx;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-top .jobfair-name.data-v-66ce4df2 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-top .jobfair-time.data-v-66ce4df2 {
+    color: #a5a5a5;
+    font-size: 26rpx;
+    margin-top: 10rpx;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-bottom.data-v-66ce4df2 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-bottom .jobfair-add.data-v-66ce4df2 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    max-width: 480rpx;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-bottom .jobfair-add text.data-v-66ce4df2 {
+    padding-left: 8rpx;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-bottom .jobfair-seat.data-v-66ce4df2 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    max-width: 210rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.slide-box .job-list .jobfair-item .jobfair-bottom .jobfair-seat text.data-v-66ce4df2 {
+    color: #2847df;
+}
+
+.slide-box .job-list .job-item.data-v-66ce4df2 {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.slide-box .job-list .job-item .job-top.data-v-66ce4df2 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 16rpx;
+}
+
+.slide-box .job-list .job-item .job-top .job-name.data-v-66ce4df2 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.slide-box .job-list .job-item .job-top .job-money.data-v-66ce4df2 {
+    color: #f92b2a;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+}
+
+.slide-box .job-list .job-item .job-bottom.data-v-66ce4df2 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.slide-box .job-list .job-item .job-bottom .job-company.data-v-66ce4df2 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    max-width: 480rpx;
+}
+
+.slide-box .job-list .job-item .job-bottom .job-company text.data-v-66ce4df2 {
+    padding-left: 8rpx;
+}
+
+.slide-box .job-list .job-item .job-bottom .job-seat.data-v-66ce4df2 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    max-width: 210rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.slide-box .job-list .job-item .job-bottom .job-seat text.data-v-66ce4df2 {
+    color: #2847df;
+}
+
+.slide-box .job-list .company-item.data-v-66ce4df2 {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.slide-box .job-list .company-item .company-top.data-v-66ce4df2 {
+    margin-bottom: 16rpx;
+}
+
+.slide-box .job-list .company-item .company-top .company-name.data-v-66ce4df2 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.slide-box .job-list .company-item .company-bottom.data-v-66ce4df2 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.slide-box .job-list .company-item .company-bottom .company-addr.data-v-66ce4df2 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    max-width: 480rpx;
+}
+
+.slide-box .job-list .company-item .company-bottom .company-addr text.data-v-66ce4df2 {
+    padding-left: 8rpx;
+}
+
+.slide-box .job-list .company-item .company-bottom .job-seat.data-v-66ce4df2 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+}
+
+.slide-box .job-list .company-item .company-bottom .job-seat text.data-v-66ce4df2 {
+    color: #2847df;
+}

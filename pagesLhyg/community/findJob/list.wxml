@@ -1,0 +1,47 @@
+<view class="page-box data-v-d9403784">
+    <view class="search-box data-v-d9403784">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-d9403784" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入岗位名称" value="{{keyword}}" vueId="4ec5b6f0-1"></u-search>
+    </view>
+    <u-dropdown bind:__l="__l" bind:close="__e" bind:open="__e" class="data-v-d9403784 vue-ref" data-event-opts="{{[ [ '^open',[ ['openDropdown'] ] ],[ '^close',[ ['init'] ] ] ]}}" data-ref="uDropdown" vueId="4ec5b6f0-2" vueSlots="{{['default']}}">
+        <u-dropdown-item bind:__l="__l" class="data-v-d9403784" title="{{acb215Title||'工作地区'}}" vueId="{{'4ec5b6f0-3'+','+'4ec5b6f0-2'}}"></u-dropdown-item>
+        <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-d9403784" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb2a1','$event',[] ],['filterArr'] ] ] ] ]}}" height="600" options="{{options2}}" title="{{filterArr.acb2a1?$root.m0:'行业类型'}}" value="{{filterArr.acb2a1}}" vueId="{{'4ec5b6f0-4'+','+'4ec5b6f0-2'}}"></u-dropdown-item>
+        <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-d9403784" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb2a4','$event',[] ],['filterArr'] ] ] ] ]}}" options="{{options3}}" title="{{filterArr.acb2a4?$root.m1:'结算方式'}}" value="{{filterArr.acb2a4}}" vueId="{{'4ec5b6f0-5'+','+'4ec5b6f0-2'}}"></u-dropdown-item>
+    </u-dropdown>
+    <scroll-view bindscrolltolower="__e" class="data-v-d9403784" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-d9403784" isShow="{{noData}}" tip="暂无招工数据" vueId="4ec5b6f0-6"></yt-none>
+        <view class="list-box data-v-d9403784">
+            <view bindtap="__e" class="list-item data-v-d9403784" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-d9403784">
+                    <text class="data-v-d9403784">{{item.acb213||'--'}}</text>
+                    <u-tag bind:__l="__l" class="tag data-v-d9403784" mode="light" text="抢单中" vueId="{{'4ec5b6f0-7-'+index}}"></u-tag>
+                </view>
+                <view class="item-info data-v-d9403784">
+                    <view class="label data-v-d9403784">薪资：</view>
+                    <view class="value data-v-d9403784">
+                        <text class="title-salary data-v-d9403784">{{item.acb2a3?item.acb2a3+'元':'暂无'}}</text>{{'-'+(item.acb2a4Desc||'暂无')+''}}</view>
+                </view>
+                <view class="item-info data-v-d9403784">
+                    <view class="label data-v-d9403784">招工人数：</view>
+                    <view class="value data-v-d9403784">{{''+(item.acb21g||'--')+'人'}}</view>
+                </view>
+                <view class="item-info data-v-d9403784" wx:if="{{item.aab004}}">
+                    <view class="label data-v-d9403784">用工机构：</view>
+                    <view class="value data-v-d9403784">{{''+item.aab004+''}}</view>
+                </view>
+                <view class="item-info data-v-d9403784" wx:if="{{item.aac003}}">
+                    <view class="label data-v-d9403784">用工个人：</view>
+                    <view class="value data-v-d9403784">{{''+item.aac003+''}}</view>
+                </view>
+                <view class="item-info data-v-d9403784">
+                    <view class="label data-v-d9403784">用工地址：</view>
+                    <view class="value data-v-d9403784">{{''+(item.acb303||'暂无')+''}}</view>
+                </view>
+                <view class="btns-box data-v-d9403784">
+                    <view catchtap="__e" class="btn data-v-d9403784" data-event-opts="{{[ [ 'tap',[ [ 'applicationJob',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">抢单</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <yt-address bind:__l="__l" bind:change="__e" class="data-v-d9403784 vue-ref" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ] ]}}" data-ref="address" maskClose="{{false}}" shaixuan="{{true}}" showButton="{{true}}" vueId="4ec5b6f0-8"></yt-address>
+    <tab-bar-xfl-index bind:__l="__l" class="data-v-d9403784 vue-ref" current_menu="{{0}}" data-ref="indexTabbar" vueId="4ec5b6f0-9"></tab-bar-xfl-index>
+</view>

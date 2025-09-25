@@ -1,0 +1,18 @@
+<view class="page-box data-v-1aabf3d4">
+    <view class="page-bg data-v-1aabf3d4">
+        <view class="data-v-1aabf3d4">
+            <view class="fb-txt1 data-v-1aabf3d4">我的证书信息如下：</view>
+            <view class="fb-txt2 data-v-1aabf3d4">{{'共查询到 '+$root.g0+' 条证书信息'}}</view>
+        </view>
+        <image class="fb-img data-v-1aabf3d4" src="{{certificatequery}}"></image>
+    </view>
+    <view class="fb-box data-v-1aabf3d4" wx:if="{{$root.g1>0}}">
+        <scroll-view class="data-v-1aabf3d4" lowerThreshold="10" scrollY="true" style="flex:1;overflow-y:auto;">
+            <view class="card-box data-v-1aabf3d4" wx:for="{{list}}" wx:key="index">
+                <custom-certificate bind:__l="__l" class="data-v-1aabf3d4" from="{{1}}" item="{{item}}" vueId="{{'62973db0-1-'+index}}"></custom-certificate>
+            </view>
+        </scroll-view>
+    </view>
+    <view class="empty-box data-v-1aabf3d4" wx:else>
+        <image class="data-v-1aabf3d4" src="{{empty}}"></image>暂无数据</view>
+</view>

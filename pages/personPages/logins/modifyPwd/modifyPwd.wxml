@@ -1,0 +1,18 @@
+<view class="page-box data-v-14b14f2b">
+    <u-form bind:__l="__l" class="data-v-14b14f2b vue-ref" data-ref="uForm" model="{{form}}" vueId="fd0dd18a-1" vueSlots="{{['default']}}">
+        <view class="form-box data-v-14b14f2b">
+            <u-form-item bind:__l="__l" class="data-v-14b14f2b" label="旧密码" labelWidth="{{labelWidth}}" prop="old_password" required="{{true}}" vueId="{{'fd0dd18a-2'+','+'fd0dd18a-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-14b14f2b" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','old_password','$event',[] ],['form'] ] ] ] ]}}" inputAlign="{{inputAlign}}" value="{{form.old_password}}" vueId="{{'fd0dd18a-3'+','+'fd0dd18a-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-14b14f2b" label="新密码" labelWidth="{{labelWidth}}" prop="password" required="{{true}}" vueId="{{'fd0dd18a-4'+','+'fd0dd18a-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-14b14f2b" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','password','$event',[] ],['form'] ] ] ] ]}}" inputAlign="{{inputAlign}}" type="password" value="{{form.password}}" vueId="{{'fd0dd18a-5'+','+'fd0dd18a-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-14b14f2b" label="确认密码" labelWidth="{{labelWidth}}" prop="passwordConfirm" required="{{true}}" vueId="{{'fd0dd18a-6'+','+'fd0dd18a-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-14b14f2b" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','passwordConfirm','$event',[] ],['form'] ] ] ] ]}}" inputAlign="{{inputAlign}}" type="password" value="{{form.passwordConfirm}}" vueId="{{'fd0dd18a-7'+','+'fd0dd18a-6'}}"></u-input>
+            </u-form-item>
+        </view>
+    </u-form>
+    <view class="opera-btn data-v-14b14f2b">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-14b14f2b" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="fd0dd18a-8" vueSlots="{{['default']}}">提 交</u-button>
+    </view>
+</view>

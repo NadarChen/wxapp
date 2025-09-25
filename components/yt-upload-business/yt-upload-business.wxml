@@ -1,0 +1,21 @@
+<view class="uplaod data-v-70bacef8">
+    <view class="none-data data-v-70bacef8" hidden="{{!showNone}}">------无可上传材料------</view>
+    <view class="data-v-70bacef8" wx:for="{{$root.l0}}" wx:key="index">
+        <view bindtap="__e" class="data-v-70bacef8" data-event-opts="{{[ [ 'tap',[ [ 'handleShowUpload',['$0'],[ [ ['fileParam','',index] ] ] ] ] ] ]}}" wx:if="{{item.g0==0}}">
+            <mini-cell bind:__l="__l" class="data-v-70bacef8" className="cell-li" required="{{item.$orig.aae536=='1'}}" title="{{item.$orig.bae481}}" value="未上传!" vueId="{{'2cb0f902-1-'+index}}"></mini-cell>
+        </view>
+        <view bindtap="__e" class="data-v-70bacef8" data-event-opts="{{[ [ 'tap',[ [ 'handleShowUpload',['$0'],[ [ ['fileParam','',index] ] ] ] ] ] ]}}" wx:else>
+            <mini-cell bind:__l="__l" class="data-v-70bacef8" className="cell-li" required="{{item.$orig.aae536=='1'}}" title="{{item.$orig.bae481}}" value="已上传" vueId="{{'2cb0f902-2-'+index}}"></mini-cell>
+        </view>
+    </view>
+    <view class="upload-box data-v-70bacef8" wx:if="{{showUpload}}">
+        <view class="common-title data-v-70bacef8">
+            <view class="file-title data-v-70bacef8">{{uploadObj.bae481}}</view>
+            <label bindtap="__e" class="close-btn _span data-v-70bacef8" data-event-opts="{{[ [ 'tap',[ [ 'handleClose',['$event'] ] ] ] ]}}">返回</label>
+        </view>
+        <view class="data-v-70bacef8" style="color:#ff0000;">提示：文件可上传类型['png', 'jpg', 'webp', 'gif']，限制大小3Mb，最多可上传9份</view>
+        <view class="upload-list data-v-70bacef8">
+            <u-upload action="{{uploadUrl}}" bind:__l="__l" bind:onChooseComplete="__e" bind:onRemove="__e" bind:onUploaded="__e" class="data-v-70bacef8 vue-ref" data-event-opts="{{[ [ '^onChooseComplete',[ ['chaooseChange'] ] ],[ '^onRemove',[ ['removeChange'] ] ],[ '^onUploaded',[ ['onUpload'] ] ] ]}}" data-ref="uUpload" fileList="{{fileList}}" formData="{{formDataUpload}}" header="{{headers}}" limitType="{{limitType}}" maxCount="{{maxCount}}" maxSize="{{maxSize}}" vueId="2cb0f902-3"></u-upload>
+        </view>
+    </view>
+</view>

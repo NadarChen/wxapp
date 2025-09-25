@@ -1,0 +1,15 @@
+<view class="rich-text-modal data-v-42f9b3be" wx:if="{{show}}">
+    <view bindtap="__e" class="mask data-v-42f9b3be" data-event-opts="{{[ [ 'tap',[ [ 'maskClick',['$event'] ] ] ] ]}}" wx:if="{{!maskClosable}}"></view>
+    <view class="content data-v-42f9b3be">
+        <view class="header data-v-42f9b3be">
+            <view class="title data-v-42f9b3be">{{title}}</view>
+            <view bindtap="__e" class="close-btn data-v-42f9b3be" data-event-opts="{{[ [ 'tap',[ [ 'close',['$event'] ] ] ] ]}}" wx:if="{{!maskClosable}}">×</view>
+        </view>
+        <scroll-view class="body data-v-42f9b3be" scrollY="{{true}}">
+            <rich-text class="data-v-42f9b3be" nodes="{{content}}"></rich-text>
+        </scroll-view>
+        <view class="footer data-v-42f9b3be">
+            <button bindtap="__e" class="confirm-btn data-v-42f9b3be" data-event-opts="{{[ [ 'tap',[ [ 'close',['$event'] ] ] ] ]}}" wx:if="{{!maskClosable}}">确定</button>
+        </view>
+    </view>
+</view>

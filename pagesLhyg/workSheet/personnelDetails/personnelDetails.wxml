@@ -1,0 +1,67 @@
+<view class="page-box data-v-c280eda2">
+    <view class="person-item data-v-c280eda2">
+        <view class="person-info data-v-c280eda2">
+            <view class="person-top data-v-c280eda2">
+                <u-image bind:__l="__l" class="data-v-c280eda2" height="98" shape="circle" src="{{femalePic}}" style="display:inline-block;" vueId="39321db7-1" width="98" wx:if="{{personList.aac004==2}}"></u-image>
+                <u-image bind:__l="__l" class="data-v-c280eda2" height="98" shape="circle" src="{{malePic}}" style="display:inline-block;" vueId="39321db7-2" width="98" wx:if="{{personList.aac004==1}}"></u-image>
+                <view class="info_base data-v-c280eda2">
+                    <view class="person_base data-v-c280eda2">
+                        <text class="base_name data-v-c280eda2">{{personList.aac003}}</text>
+                        <view class="ic ic-female _i data-v-c280eda2" style="margin-top:4rpx;" wx:if="{{personList.aac004=='2'}}"></view>
+                        <view class="ic ic-male _i data-v-c280eda2" style="margin-top:4rpx;" wx:if="{{personList.aac004=='1'}}"></view>
+                        <text class="base_age data-v-c280eda2">{{(personList.age||'--')+'岁'}}</text>
+                    </view>
+                    <view class="person-skill data-v-c280eda2">
+                        <text class="data-v-c280eda2">{{'服务类型：'+(personList.acc3c3_desc?personList.acc3c3_desc:'暂无')}}</text>
+                    </view>
+                </view>
+                <view class="rateStyle data-v-c280eda2">
+                    <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-c280eda2" readonly="{{true}}" value="{{personList.star}}" vueId="39321db7-3"></u-rate>
+                    <view class="data-v-c280eda2">综合评分</view>
+                </view>
+            </view>
+        </view>
+        <view class="botom-info data-v-c280eda2">
+            <view class="data-v-c280eda2">
+                <view class="ic ic-seat-gary _i data-v-c280eda2"></view>{{'联系地址：'+(personList.aae006||'暂无')}}</view>
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-c280eda2" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" size="mini" style="margin-right:10rpx;" type="primary" vueId="39321db7-4" vueSlots="{{['default']}}">邀请</u-button>
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-c280eda2" data-event-opts="{{[ [ '^click',[ [ 'callHei',['$0'],['personList.aae005'] ] ] ] ]}}" size="mini" type="primary" vueId="39321db7-5" vueSlots="{{['default']}}">联系他？</u-button>
+        </view>
+    </view>
+    <view class="tags-box data-v-c280eda2">
+        <view class="tags-title data-v-c280eda2">获得标签</view>
+        <view class="tags-list data-v-c280eda2">
+            <view class="tags-li data-v-c280eda2">{{'技术水平高('+tagsObj.acb2fa+')'}}</view>
+            <view class="tags-li data-v-c280eda2">{{'态度好('+tagsObj.acb2fb+')'}}</view>
+            <view class="tags-li data-v-c280eda2">{{'准时('+tagsObj.acb2f9+')'}}</view>
+        </view>
+    </view>
+    <view class="gredit-bottom data-v-c280eda2">
+        <view class="gredit-title data-v-c280eda2">{{'获得评价（'+pinjia.zong+')'}}</view>
+        <view class="nav-list data-v-c280eda2">
+            <view bindtap="__e" class="{{['data-v-c280eda2',true?'nav-li':'',nav_cur==0?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[0] ] ] ] ]}}">全部</view>
+            <view bindtap="__e" class="{{['data-v-c280eda2',true?'nav-li':'',nav_cur==1?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[1] ] ] ] ]}}">{{'好评'+pinjia.hao}}</view>
+            <view bindtap="__e" class="{{['data-v-c280eda2',true?'nav-li':'',nav_cur==2?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[2] ] ] ] ]}}">{{'中评'+pinjia.zhong}}</view>
+            <view bindtap="__e" class="{{['data-v-c280eda2',true?'nav-li':'',nav_cur==3?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[3] ] ] ] ]}}">{{'差评'+pinjia.cha}}</view>
+        </view>
+        <yt-none bind:__l="__l" class="data-v-c280eda2" isShow="{{showNoneList}}" tip="暂无评价信息" vueId="39321db7-6"></yt-none>
+        <view class="gredit-li data-v-c280eda2" wx:for="{{tabList}}" wx:key="index">
+            <u-image bind:__l="__l" class="data-v-c280eda2" height="98" shape="circle" src="{{pic}}" style="display:inline-block;" vueId="{{'39321db7-7-'+index}}" width="98"></u-image>
+            <view class="gredit-li-r data-v-c280eda2">
+                <view class="base-top data-v-c280eda2">
+                    <view class="base-name data-v-c280eda2">{{item.acb2f3}}</view>
+                    <view class="base-time data-v-c280eda2">{{item.acb2a5}}</view>
+                </view>
+                <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-c280eda2" readonly="{{true}}" value="{{item.acb2f6}}" vueId="{{'39321db7-8-'+index}}"></u-rate>
+                <view class="base-gredit data-v-c280eda2">{{item.acb2f7}}</view>
+                <view class="gredit-tags data-v-c280eda2">
+                    <view class="tags data-v-c280eda2" wx:if="{{item.acb2f8=='1'}}">到岗</view>
+                    <view class="tags data-v-c280eda2" wx:if="{{item.acb2fa=='1'}}">技术水平高</view>
+                    <view class="tags data-v-c280eda2" wx:if="{{item.acb2fb=='1'}}">态度好</view>
+                    <view class="tags data-v-c280eda2" wx:if="{{item.acb2f9=='1'}}">准时</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <yt-work-order bind:__l="__l" class="data-v-c280eda2 vue-ref" data-ref="ytWorkOrder" invitees="{{personList}}" vueId="39321db7-9"></yt-work-order>
+</view>

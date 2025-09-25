@@ -1,0 +1,51 @@
+<view class="page-box data-v-36fa5c97">
+    <view class="job data-v-36fa5c97" wx:if="{{!showNone}}">
+        <view class="job-box data-v-36fa5c97">
+            <scroll-view class="data-v-36fa5c97" scrollY="{{true}}" style="height:100%;">
+                <view class="job-list data-v-36fa5c97">
+                    <view class="job-item data-v-36fa5c97" wx:for="{{jobList}}" wx:key="index">
+                        <view class="job-lt data-v-36fa5c97">
+                            <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-36fa5c97" data-event-opts="{{[ [ '^change',[ ['checkboxChange'] ] ],[ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['jobList','',index] ] ] ] ] ] ]}}" shape="circle" value="{{item.checked}}" vueId="{{'af5c9162-1-'+index}}"></u-checkbox>
+                        </view>
+                        <view class="job-rt data-v-36fa5c97">
+                            <view class="job-top data-v-36fa5c97">
+                                <view class="job-title data-v-36fa5c97">
+                                    <view class="job-name data-v-36fa5c97">{{item.aca112}}</view>
+                                    <view class="job-money data-v-36fa5c97">{{item.slary}}</view>
+                                </view>
+                                <view class="job-decr data-v-36fa5c97">
+                                    <text class="data-v-36fa5c97">{{item.acb215_dsc?item.acb215_dsc:'工作区域不限'}}</text>
+                                    <text class="data-v-36fa5c97">{{item.acc217_dsc?item.acc217_dsc:'经验不限'}}</text>
+                                    <text class="data-v-36fa5c97">{{item.aac011_dsc?item.aac011_dsc:'学历不限'}}</text>
+                                    <text class="data-v-36fa5c97">{{item.ycb213_dsc?item.ycb213_dsc:'工作方式不限'}}</text>
+                                </view>
+                                <view class="job-tags data-v-36fa5c97">
+                                    <view class="tag-item data-v-36fa5c97" wx:for="{{item.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{item1}}</view>
+                                </view>
+                            </view>
+                            <view class="job-time data-v-36fa5c97">{{item.time+'发布'}}</view>
+                        </view>
+                    </view>
+                </view>
+                <view class="job-add data-v-36fa5c97"></view>
+            </scroll-view>
+        </view>
+        <view class="job-bottom data-v-36fa5c97">
+            <view class="bottom-lt data-v-36fa5c97">
+                <view class="bottom-blt data-v-36fa5c97">
+                    <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-36fa5c97" data-event-opts="{{[ [ '^change',[ ['checkedAll'] ] ],[ '^input',[ [ '__set_model',[ '','allChecked','$event',[] ] ] ] ] ]}}" labelColor="#333333" labelSize="36" shape="circle" value="{{allChecked}}" vueId="af5c9162-2" vueSlots="{{['default']}}">全选</u-checkbox>
+                </view>
+                <view class="bottom-brt data-v-36fa5c97">已选择<text class="blue-text data-v-36fa5c97">9</text>个岗位</view>
+            </view>
+            <view class="bottom-rt data-v-36fa5c97">预 约</view>
+        </view>
+    </view>
+    <view class="no-data data-v-36fa5c97" wx:if="{{showNone}}">
+        <image class="no-data-img data-v-36fa5c97" height="294rpx" mode="widthFix" src="{{baseImg+'/static/images/ic_noData.png'}}" width="486rpx"></image>
+        <view class="no-data-tip data-v-36fa5c97">
+            <view class="tip-decr data-v-36fa5c97">您当前未发布通过审核的有效职位，无法预约招聘会</view>
+            <view class="tip-text data-v-36fa5c97">您也可以选择“发布职位”后再预约</view>
+        </view>
+        <view class="no-data-btn data-v-36fa5c97">发布职位</view>
+    </view>
+</view>

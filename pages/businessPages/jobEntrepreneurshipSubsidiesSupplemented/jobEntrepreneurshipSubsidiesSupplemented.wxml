@@ -1,0 +1,35 @@
+<view class="jobEntrepreneurshipSubsidiesSupplemented data-v-6ce0693b">
+    <yt-business-top bind:__l="__l" class="data-v-6ce0693b" current="{{current}}" topInfo1="申领信息" vueId="2f2d3f2b-1"></yt-business-top>
+    <view class="form-box data-v-6ce0693b" hidden="{{!(current==0)}}">
+        <scroll-view bindscrolltolower="__e" class="job-list data-v-6ce0693b" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 210rpx);">
+            <yt-none bind:__l="__l" class="data-v-6ce0693b" isShow="{{showNone}}" tip="暂无相关申领信息" vueId="2f2d3f2b-2"></yt-none>
+            <view bindtap="__e" class="job-item data-v-6ce0693b" data-event-opts="{{[ [ 'tap',[ [ 'changeItem',['$0'],[ [ ['jobList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="job-name data-v-6ce0693b">{{'增补原因：'+item.$orig.aae189}}</view>
+                <view class="job-desc data-v-6ce0693b">{{'毕业年度：'+item.$orig.aac047}}</view>
+                <view class="job-desc data-v-6ce0693b">{{'符合条件类别：'+item.g0[0].label+''}}</view>
+                <view class="job-desc data-v-6ce0693b">{{'增补期限：'+item.$orig.bdc583}}</view>
+            </view>
+        </scroll-view>
+    </view>
+    <view class="upload-box data-v-6ce0693b" hidden="{{!(current==1)}}">
+        <view class="common-title data-v-6ce0693b">材料上传</view>
+        <yt-upload-business bind:__l="__l" class="data-v-6ce0693b vue-ref" data-ref="ytUploadBusiness" defaultFile="{{defaultFile}}" isReturn="{{2}}" paramsUpload="{{paramsUpload}}" vueId="2f2d3f2b-3"></yt-upload-business>
+    </view>
+    <view class="data-v-6ce0693b" hidden="{{!(current==2)}}">
+        <yt-business-finished bind:__l="__l" class="data-v-6ce0693b" finishParams="{{finishParams}}" vueId="2f2d3f2b-4"></yt-business-finished>
+    </view>
+    <view class="opera-box data-v-6ce0693b">
+        <view class="opera-btn data-v-6ce0693b" hidden="{{!(!schoolShow&&current==0)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-6ce0693b" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" type="primary" vueId="2f2d3f2b-5" vueSlots="{{['default']}}">上一步</u-button>
+        </view>
+        <view class="opera-btn data-v-6ce0693b" hidden="{{!(!schoolShow&&current==1)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-6ce0693b" data-event-opts="{{[ [ '^click',[ [ 'handleOpera',['pre'] ] ] ] ]}}" type="primary" vueId="2f2d3f2b-6" vueSlots="{{['default']}}">上一步</u-button>
+        </view>
+        <view class="opera-btn data-v-6ce0693b" hidden="{{!(!schoolShow&&current==0)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-6ce0693b" data-event-opts="{{[ [ '^click',[ [ 'handleOpera',['next'] ] ] ] ]}}" disabled="{{disabledNext}}" type="primary" vueId="2f2d3f2b-7" vueSlots="{{['default']}}">下一步</u-button>
+        </view>
+        <view class="opera-btn data-v-6ce0693b" hidden="{{!(!schoolShow&&current==1)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-6ce0693b" data-event-opts="{{[ [ '^click',[ ['handleSubmitZb'] ] ] ]}}" disabled="{{disabledSave}}" type="primary" vueId="2f2d3f2b-8" vueSlots="{{['default']}}">提交增补材料</u-button>
+        </view>
+    </view>
+</view>

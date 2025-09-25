@@ -1,0 +1,6 @@
+<view catchtouchmove="__e" class="mini-popup-wrapper data-v-251cf3f8" data-event-opts="{{[ [ 'touchmove',[ [ 'touchmove',['$event'] ] ] ] ]}}" hidden="{{!isShowPopup}}">
+    <view class="{{['mini-popup-content','data-v-251cf3f8',isShowPopup?'':'out']}}">
+        <slot></slot>
+    </view>
+    <view catchtap="__e" class="{{['mini-popup-mask','data-v-251cf3f8',isShowPopup?'':'out']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickMask',['$event'] ] ] ] ]}}"></view>
+</view>

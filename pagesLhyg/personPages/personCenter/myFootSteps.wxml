@@ -1,0 +1,12 @@
+<view class="data-v-0a0ee3b7" id="message-list-page">
+    <scroll-view bindscrolltolower="__e" class="data-v-0a0ee3b7" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 20rpx);">
+        <yt-none bind:__l="__l" class="data-v-0a0ee3b7" isShow="{{footerStepsListSize}}" tip="暂无足迹信息" vueId="37ce142f-1"></yt-none>
+        <view class="message-list data-v-0a0ee3b7" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="message-list-tit data-v-0a0ee3b7">{{(item.$orig.acz01v?item.$orig.acz01v:'未知被浏览主体名称')+''}}<text class="data-v-0a0ee3b7">{{'('+(item.$orig.acz01t?item.g0:'未知被浏览主体类型')+')'}}</text>
+            </view>
+            <view class="message-list-desc data-v-0a0ee3b7">{{'足迹类型：'+(item.$orig.acz01s?item.g1:'未知足迹类型')+''}}</view>
+            <view class="message-list-desc data-v-0a0ee3b7">{{'浏览时间：'+item.$orig.aae163}}</view>
+        </view>
+        <u-loadmore bind:__l="__l" class="data-v-0a0ee3b7" status="{{status}}" vueId="37ce142f-2" wx:if="{{$root.g2>0}}"></u-loadmore>
+    </scroll-view>
+</view>

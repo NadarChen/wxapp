@@ -1,0 +1,10 @@
+{
+    "component": true,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-navbar": "/uview-ui/components/u-navbar/u-navbar",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-tag": "/uview-ui/components/u-tag/u-tag"
+    }
+}

@@ -1,0 +1,109 @@
+<u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="14" class="data-v-94af01f8" data-event-opts="{{[ [ '^close',[ ['close'] ] ],[ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" height="60%" mode="bottom" value="{{show}}" vueId="01303afc-1" vueSlots="{{['default']}}" zIndex="99">
+    <view class="page-box data-v-94af01f8">
+        <view class="modal-box data-v-94af01f8">
+            <scroll-view class="data-v-94af01f8" scrollY="true" style="height:100%;">
+                <view class="jobName-box data-v-94af01f8">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">选择模板</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','acb227','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择模板" type="text" value="{{acb227}}" vueId="{{'01303afc-2'+','+'01303afc-1'}}"></u-input>
+                            <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-94af01f8" data-event-opts="{{[ [ '^confirm',[ ['confirmAcb227'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb227','$event',[] ],['showObj'] ] ] ] ]}}" list="{{templateDict}}" value="{{showObj.acb227}}" vueId="{{'01303afc-3'+','+'01303afc-1'}}"></u-select>
+                        </view>
+                    </view>
+                    <view class="icon-box data-v-94af01f8">
+                        <u-icon bind:__l="__l" class="data-v-94af01f8" color="#AAAAAA" name="arrow-right" vueId="{{'01303afc-4'+','+'01303afc-1'}}"></u-icon>
+                    </view>
+                </view>
+                <view class="jobName-box data-v-94af01f8" wx:if="{{type=='0'}}">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>面试职位</view>
+                        <view class="input-box data-v-94af01f8" wx:if="{{!resume.acb210}}">
+                            <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','acb213','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择面试职位" type="text" value="{{acb213}}" vueId="{{'01303afc-5'+','+'01303afc-1'}}"></u-input>
+                            <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-94af01f8" data-event-opts="{{[ [ '^confirm',[ ['confirmAcb213'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb213','$event',[] ],['showObj'] ] ] ] ]}}" list="{{cb21List}}" value="{{showObj.acb213}}" vueId="{{'01303afc-6'+','+'01303afc-1'}}"></u-select>
+                        </view>
+                        <view class="input-box data-v-94af01f8" wx:else>
+                            <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb213','$event',[] ],['resume'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{resume.acb213}}" vueId="{{'01303afc-7'+','+'01303afc-1'}}"></u-input>
+                        </view>
+                    </view>
+                    <view class="icon-box data-v-94af01f8">
+                        <u-icon bind:__l="__l" class="data-v-94af01f8" color="#AAAAAA" name="arrow-right" vueId="{{'01303afc-8'+','+'01303afc-1'}}"></u-icon>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>{{(type=='0'?'被邀请人':'被拒绝人')+''}}</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ resume.perInf?resume.perInf.aac003:resume,'aac003','$event',[] ] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{resume.perInf?resume.perInf.aac003:resume.aac003}}" vueId="{{'01303afc-9'+','+'01303afc-1'}}"></u-input>
+                        </view>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8" wx:if="{{type=='0'}}">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>面试方式</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-radio-group bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-94af01f8" data-event-opts="{{[ [ '^change',[ ['invitedTypeChange'] ] ],[ '^input',[ [ '__set_model',[ '','acc315','$event',[] ] ] ] ] ]}}" value="{{acc315}}" vueId="{{'01303afc-10'+','+'01303afc-1'}}" vueSlots="{{['default']}}">
+                                <u-radio bind:__l="__l" class="data-v-94af01f8" name="{{item.name}}" vueId="{{'01303afc-11-'+index+','+'01303afc-10'}}" vueSlots="{{['default']}}" wx:for="{{invitedType}}" wx:key="index">{{''+item.name+''}}</u-radio>
+                            </u-radio-group>
+                        </view>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8" wx:if="{{type=='0'&&showObj.acb222}}">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>面试时间</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e2'] ] ],[ '^input',[ [ '__set_model',[ '','acb222','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择面试时间" type="text" value="{{acb222}}" vueId="{{'01303afc-12'+','+'01303afc-1'}}"></u-input>
+                            <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-94af01f8" data-event-opts="{{[ [ '^confirm',[ ['confirmTime'] ] ],[ '^input',[ [ '__set_model',[ '','showTime','$event',[] ] ] ] ] ]}}" mode="time" params="{{params}}" value="{{showTime}}" vueId="{{'01303afc-13'+','+'01303afc-1'}}"></u-picker>
+                        </view>
+                    </view>
+                    <view class="icon-box data-v-94af01f8">
+                        <u-icon bind:__l="__l" class="data-v-94af01f8" color="#AAAAAA" name="arrow-right" vueId="{{'01303afc-14'+','+'01303afc-1'}}"></u-icon>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8" wx:if="{{type=='0'&&!is_online}}">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>面试地址</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb223','$event',[] ] ] ] ] ]}}" type="text" value="{{acb223}}" vueId="{{'01303afc-15'+','+'01303afc-1'}}"></u-input>
+                        </view>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8" wx:if="{{type=='0'}}">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>联系人</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb224','$event',[] ] ] ] ] ]}}" type="text" value="{{acb224}}" vueId="{{'01303afc-16'+','+'01303afc-1'}}"></u-input>
+                        </view>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8" wx:if="{{type=='0'}}">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>联系电话</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['isTelTest'] ] ],[ '^input',[ [ '__set_model',[ '','acb225','$event',[] ] ] ] ] ]}}" type="text" value="{{acb225}}" vueId="{{'01303afc-17'+','+'01303afc-1'}}"></u-input>
+                        </view>
+                    </view>
+                </view>
+                <view class="companyName-box data-v-94af01f8">
+                    <view class="info-box data-v-94af01f8">
+                        <view class="tit data-v-94af01f8">
+                            <text class="data-v-94af01f8" style="color:red;">*</text>{{(type=='0'?'邀请说明':'拒绝说明')+''}}</view>
+                        <view class="input-box data-v-94af01f8">
+                            <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-94af01f8" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb221','$event',[] ] ] ] ] ]}}" maxlength="160" placeholder="请输入内容" placeholderStyle="font-size: 24rpx;" type="textarea" value="{{acb221}}" vueId="{{'01303afc-18'+','+'01303afc-1'}}"></u-input>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+        <view class="modal-fixed data-v-94af01f8">
+            <view bindtap="__e" class="modal-btn data-v-94af01f8" data-event-opts="{{[ [ 'tap',[ [ 'close',['$event'] ] ] ] ]}}">取消</view>
+            <view bindtap="__e" class="modal-btn active data-v-94af01f8" data-event-opts="{{[ [ 'tap',[ [ 'confirm',['$event'] ] ] ] ]}}">确 定</view>
+        </view>
+    </view>
+</u-popup>

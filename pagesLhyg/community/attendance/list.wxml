@@ -1,0 +1,30 @@
+<view class="page-box data-v-8d270442">
+    <view class="search-box data-v-8d270442">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-8d270442" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入姓名" value="{{keyword}}" vueId="7423bf07-1"></u-search>
+    </view>
+    <view bindtap="__e" class="btn-add data-v-8d270442" data-event-opts="{{[ [ 'tap',[ [ 'toAdd',['$event'] ] ] ] ]}}" wx:if="{{type!='1'}}">新增</view>
+    <u-dropdown bind:__l="__l" bind:open="__e" class="data-v-8d270442 vue-ref" data-event-opts="{{[ [ '^open',[ ['openDropdown'] ] ] ]}}" data-ref="uDropdown" vueId="7423bf07-2" vueSlots="{{['default']}}">
+        <u-dropdown-item bind:__l="__l" class="data-v-8d270442" title="{{searchTitle||'日期'}}" vueId="{{'7423bf07-3'+','+'7423bf07-2'}}"></u-dropdown-item>
+    </u-dropdown>
+    <scroll-view bindscrolltolower="__e" class="data-v-8d270442" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-8d270442" isShow="{{noData}}" tip="暂无考勤数据" vueId="7423bf07-4"></yt-none>
+        <view class="list-box data-v-8d270442">
+            <view class="list-item data-v-8d270442" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="item-title data-v-8d270442">{{''+(item.$orig.aac003||'--')+''}}</view>
+                <view class="item-info data-v-8d270442">
+                    <view class="label data-v-8d270442">所在岗位：</view>
+                    <view class="value data-v-8d270442">{{''+(item.$orig.acb213||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-8d270442">
+                    <view class="label data-v-8d270442">企业名称：</view>
+                    <view class="value data-v-8d270442">{{''+(item.$orig.aab004||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-8d270442">
+                    <view class="label data-v-8d270442">考勤日期：</view>
+                    <view class="value data-v-8d270442">{{''+item.g0+''}}</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-8d270442" data-event-opts="{{[ [ '^change',[ ['calendarChange'] ] ],[ '^input',[ [ '__set_model',[ '','searchShow','$event',[] ] ] ] ] ]}}" value="{{searchShow}}" vueId="7423bf07-5"></u-calendar>
+</view>

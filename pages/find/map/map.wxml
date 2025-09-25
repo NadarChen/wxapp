@@ -1,0 +1,113 @@
+<view class="page-box data-v-c5ec1168">
+    <view class="map-fixed data-v-c5ec1168" style="{{'height:'+mapHeight+';'}}">
+        <map bindcallouttap="__e" bindlabeltap="__e" bindmarkertap="__e" bindregionchange="__e" circles="{{circles}}" class="data-v-c5ec1168" data-event-opts="{{[ [ 'markertap',[ [ 'markertap',['$event'] ] ] ],[ 'labeltap',[ [ 'labeltap',['$event'] ] ] ],[ 'regionchange',[ [ 'regionchange',['$event'] ] ] ],[ 'callouttap',[ [ 'callouttap',['$event'] ] ] ] ]}}" id="map" includePoints="{{includePoints}}" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" scale="{{scale}}" style="width:100%;height:100%;"></map>
+        <view class="map-search data-v-c5ec1168" wx:if="{{!searchMap}}">
+            <view class="search-box data-v-c5ec1168">
+                <view class="search-pre data-v-c5ec1168">
+                    <view bindtap="__e" class="ic ic-left-black _i data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'clearSearch',['$event'] ] ] ] ]}}"></view>
+                </view>
+                <view class="search-center data-v-c5ec1168">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-c5ec1168" data-event-opts="{{[ [ '^blur',[ ['fnQuery'] ] ],[ '^input',[ [ '__set_model',[ '','voiceText','$event',[] ] ] ] ] ]}}" placeholder="请输入关键字查询" value="{{voiceText}}" vueId="0435733a-1"></u-input>
+                </view>
+                <view class="search-next data-v-c5ec1168">
+                    <view bindtap="__e" class="ic ic-clear-black _i data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'clearSearch',['$event'] ] ] ] ]}}"></view>
+                </view>
+            </view>
+        </view>
+        <view class="search-type data-v-c5ec1168" wx:if="{{!searchMap}}">
+            <view class="type-list data-v-c5ec1168">
+                <view bindtap="__e" class="{{['data-v-c5ec1168',true?'type-item':'',item.checked?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickType',['$0',index],[ [ ['navList','',index] ] ] ] ] ] ]}}" wx:for="{{navList}}" wx:key="index">{{item.name}}</view>
+            </view>
+            <view class="job-decr data-v-c5ec1168">{{tips}}</view>
+        </view>
+    </view>
+    <view class="data-v-c5ec1168" id="list-box" wx:if="{{!searchMap}}">
+        <view class="dist-tabs-title data-v-c5ec1168">
+            <view class="dist-tab-desc data-v-c5ec1168">距我</view>
+            <u-tabs bind:__l="__l" bind:change="__e" bold="{{true}}" class="dist-tabs data-v-c5ec1168" current="{{distCurrent}}" data-event-opts="{{[ [ '^change',[ ['distChange'] ] ] ]}}" isScroll="{{false}}" list="{{distanceNav}}" vueId="0435733a-2"></u-tabs>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="job-list data-v-c5ec1168" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:53vh;" wx:if="{{!searchMap}}">
+            <yt-none bind:__l="__l" class="data-v-c5ec1168" isShow="{{showNone}}" tip="暂无相关信息" vueId="0435733a-3"></yt-none>
+            <view class="job-item data-v-c5ec1168" wx:if="{{currentTabType=='0'}}" wx:for="{{jobList}}" wx:key="index">
+                <view bindtap="__e" class="job-top data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobDetail',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}">
+                    <view class="job-name data-v-c5ec1168" style="color:#2847DF;">{{''+item.acb213+''}}</view>
+                    <view class="job-money data-v-c5ec1168">{{item.slary}}</view>
+                </view>
+                <view class="job-bottom data-v-c5ec1168">
+                    <view class="job-company data-v-c5ec1168">
+                        <view class="ic ic-company _i data-v-c5ec1168"></view>
+                        <text class="data-v-c5ec1168">{{item.aab004}}</text>
+                    </view>
+                    <view catchtap="__e" class="job-seat data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['jobList','',index] ] ] ] ] ] ]}}">
+                        <u-icon bind:__l="__l" class="data-v-c5ec1168" name="map-fill" vueId="{{'0435733a-4-'+index}}"></u-icon>距您<text class="data-v-c5ec1168">{{item.seat?item.seat:'--'}}</text>公里</view>
+                </view>
+            </view>
+            <view class="jobfair-item data-v-c5ec1168" wx:if="{{currentTabType=='1'}}" wx:for="{{jobfairList}}" wx:key="index">
+                <view class="jobfair-top data-v-c5ec1168">
+                    <view bindtap="__e" class="jobfair-name data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobFairList',['$0'],[ [ ['jobfairList','',index] ] ] ] ] ] ]}}">{{''+item.acb331+''}}</view>
+                    <view class="jobfair-time data-v-c5ec1168">
+                        <u-icon bind:__l="__l" class="data-v-c5ec1168" name="clock" style="color:#2847DF;" vueId="{{'0435733a-5-'+index}}"></u-icon>{{''+item.acb333+'至'+item.acb334+''}}</view>
+                </view>
+                <view class="jobfair-bottom data-v-c5ec1168">
+                    <view class="jobfair-add data-v-c5ec1168">
+                        <u-icon bind:__l="__l" class="data-v-c5ec1168" name="map" style="color:#2847DF;" vueId="{{'0435733a-6-'+index}}"></u-icon>{{''+item.acb303+''}}</view>
+                    <view bindtap="__e" class="jobfair-seat data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['jobfairList','',index] ] ] ] ] ] ]}}">
+                        <u-icon bind:__l="__l" class="data-v-c5ec1168" name="map-fill" vueId="{{'0435733a-7-'+index}}"></u-icon>距你<text class="data-v-c5ec1168">{{item.seat?item.seat:'--'}}</text>公里</view>
+                </view>
+            </view>
+            <view class="company-item data-v-c5ec1168" wx:if="{{currentTabType=='2'}}" wx:for="{{serviceOrgList}}" wx:key="index">
+                <view class="company-top data-v-c5ec1168">
+                    <view class="company-name data-v-c5ec1168">{{item.outletsName}}</view>
+                </view>
+                <view class="data-v-c5ec1168" wx:if="{{item.phone}}">
+                    <u-icon bind:__l="__l" class="data-v-c5ec1168" name="phone" style="color:#2847DF;" vueId="{{'0435733a-8-'+index}}"></u-icon>
+                    <text class="data-v-c5ec1168" style="color:#a5a5a5;">{{item.phone}}</text>
+                </view>
+                <view class="data-v-c5ec1168">
+                    <u-icon bind:__l="__l" class="data-v-c5ec1168" name="clock" style="color:#2847DF;" vueId="{{'0435733a-9-'+index}}"></u-icon>
+                    <text class="data-v-c5ec1168" style="color:#a5a5a5;">{{item.outletsDes}}</text>
+                </view>
+                <view class="company-bottom data-v-c5ec1168">
+                    <view class="company-addr data-v-c5ec1168">
+                        <u-icon bind:__l="__l" class="data-v-c5ec1168" name="map" style="color:#2847DF;" vueId="{{'0435733a-10-'+index}}"></u-icon>
+                        <text class="data-v-c5ec1168">{{item.outletsAddress}}</text>
+                    </view>
+                    <view bindtap="__e" class="job-seat data-v-c5ec1168" data-event-opts="{{[ [ 'tap',[ [ 'fnShowServicePoint',['$0'],[ [ ['serviceOrgList','',index] ] ] ] ] ] ]}}">距您<text class="data-v-c5ec1168">{{item.seat}}</text>公里</view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <view class="job-search data-v-c5ec1168" wx:if="{{searchMap}}">
+        <view class="search-box data-v-c5ec1168">
+            <view class="search-pre data-v-c5ec1168">
+                <view class="ic ic-search-black _i data-v-c5ec1168"></view>
+            </view>
+            <view class="search-center data-v-c5ec1168">
+                <u-input bind:__l="__l" bind:focus="__e" bind:input="__e" class="data-v-c5ec1168" data-event-opts="{{[ [ '^focus',[ ['inputFocus'] ] ],[ '^input',[ [ '__set_model',[ '','voiceText','$event',[] ] ] ] ] ]}}" placeholder="请输入您需要查询的岗位" value="{{voiceText}}" vueId="0435733a-11"></u-input>
+            </view>
+            <view class="search-next data-v-c5ec1168"></view>
+        </view>
+        <view class="nav data-v-c5ec1168">
+            <view class="nav-list data-v-c5ec1168">
+                <view bindtap="__e" class="{{['data-v-c5ec1168',true?'nav-item':'',item.checked?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickType',['$0',index,1],[ [ ['navList','',index] ] ] ] ] ] ]}}" wx:for="{{navList}}" wx:key="index">
+                    <u-image bind:__l="__l" class="data-v-c5ec1168" height="102" src="{{item.imgUrl}}" style="display:inline-block;" vueId="{{'0435733a-12-'+index}}" width="100"></u-image>
+                    <view class="nav-text data-v-c5ec1168">{{item.name}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="job-decr data-v-c5ec1168">{{tips}}</view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="24" class="data-v-c5ec1168" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','isVoiceShow','$event',[] ] ] ] ] ]}}" height="560rpx" mode="bottom" value="{{isVoiceShow}}" vueId="0435733a-13" vueSlots="{{['default']}}">
+        <view class="voice-box data-v-c5ec1168">
+            <view class="voice-title data-v-c5ec1168" wx:if="{{!isVoice}}">请长按语音，说出你想找的工作是…</view>
+            <view class="voice-decr data-v-c5ec1168">
+                <text class="decr-label data-v-c5ec1168">你可以试试这样说：</text>
+                <text class="decr-span data-v-c5ec1168">平面设计师 / 销售助理 / 销售经理 / 物流专员 / 开发工程师</text>
+                <text class="decr-result data-v-c5ec1168">{{voiceText}}</text>
+            </view>
+            <view class="voice-btn data-v-c5ec1168">
+                <u-image bind:__l="__l" catch:touchend="__e" catch:touchstart="__e" class="data-v-c5ec1168" data-event-opts="{{[ [ '^touchstart',[ ['btnDown'] ] ],[ '^touchend',[ ['btnUp'] ] ] ]}}" height="180rpx" src="{{baseImgUrl+'/static/images/ic_voice_btn.png'}}" vueId="{{'0435733a-14'+','+'0435733a-13'}}" width="180rpx"></u-image>
+            </view>
+        </view>
+    </u-popup>
+</view>

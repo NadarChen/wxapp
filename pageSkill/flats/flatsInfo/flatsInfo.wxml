@@ -1,0 +1,16 @@
+<view class="page-box data-v-4ea078a1">
+    <u-cell-group bind:__l="__l" class="data-v-4ea078a1" vueId="f521c6f6-1" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-4ea078a1" title="机构名称" value="{{info.bdf008||'--'}}" vueId="{{'f521c6f6-2'+','+'f521c6f6-1'}}"></u-cell-item>
+    </u-cell-group>
+    <view class="cell-box _div data-v-4ea078a1"></view>
+    <u-cell-group bind:__l="__l" class="data-v-4ea078a1" vueId="f521c6f6-3" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-4ea078a1" title="统一社会信用代码" value="{{info.bdf011||'--'}}" vueId="{{'f521c6f6-4'+','+'f521c6f6-3'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-4ea078a1" title="备案号" value="{{info.bdf004||'--'}}" vueId="{{'f521c6f6-5'+','+'f521c6f6-3'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-4ea078a1" title="备案起止日期" value="{{info.bdf033+'--'+info.bdf033end||'--'}}" vueId="{{'f521c6f6-6'+','+'f521c6f6-3'}}"></u-cell-item>
+    </u-cell-group>
+    <view class="cell-box _div data-v-4ea078a1"></view>
+    <u-cell-group bind:__l="__l" class="data-v-4ea078a1" vueId="f521c6f6-7" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-4ea078a1" title="联系人" value="{{info.bdf016||'--'}}" vueId="{{'f521c6f6-8'+','+'f521c6f6-7'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-4ea078a1" title="联系方式" value="{{info.bdf017||'--'}}" vueId="{{'f521c6f6-9'+','+'f521c6f6-7'}}"></u-cell-item>
+    </u-cell-group>
+</view>

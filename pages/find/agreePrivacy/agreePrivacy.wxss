@@ -1,0 +1,56 @@
+.underline.data-v-c9c09edc {
+    text-decoration: underline;
+}
+
+.strong.data-v-c9c09edc {
+    font-weight: 600;
+}
+
+.agree .agree-item.data-v-c9c09edc {
+    padding: 20rpx 32rpx;
+}
+
+.agree .agree-item .agree-head.data-v-c9c09edc {
+    color: #000;
+    font-size: 42rpx;
+    font-weight: 600;
+    margin-bottom: 40rpx;
+    text-align: center;
+}
+
+.agree .agree-item .agree-title.data-v-c9c09edc {
+    color: #333;
+    font-size: 34rpx;
+    font-weight: 600;
+    margin-bottom: 24rpx;
+    text-align: justify;
+}
+
+.agree .agree-item .agree-list.data-v-c9c09edc {
+    color: #333;
+    font-size: 32rpx;
+}
+
+.agree .agree-item .agree-box.data-v-c9c09edc {
+    margin-bottom: 24rpx;
+}
+
+.agree .agree-item .agree-box .agree-box-child .agree-title-child.data-v-c9c09edc {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 600;
+    margin-bottom: 24rpx;
+    text-align: justify;
+}
+
+.agree .agree-item .agree-box .agree-decr.data-v-c9c09edc {
+    color: #333;
+    font-size: 32rpx;
+    line-height: 48rpx;
+    margin-bottom: 16rpx;
+    text-align: justify;
+}
+
+.agree .agree-item .agree-box .agree-decr.text-rt.data-v-c9c09edc {
+    text-align: right;
+}

@@ -1,0 +1,45 @@
+.search-item.data-v-7f83c284 {
+    border-bottom: 1px solid #eee;
+    padding: 32rpx;
+}
+
+.header-search.data-v-7f83c284 {
+    height: 80rpx;
+    position: unset!important;
+    top: 0;
+    width: 100%;
+    z-index: 10000000;
+}
+
+.searchWrap.data-v-7f83c284 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    left: 0;
+    margin: 0 auto;
+    padding-bottom: 16rpx;
+    padding-top: 20rpx;
+    position: fixed;
+    width: 100%;
+}
+
+.search-bar.data-v-7f83c284 {
+    width: 90%;
+}
+
+.uicon-search.data-v-7f83c284 {
+    font-size: 14px!important;
+}
+
+.bk-school-tip.data-v-7f83c284 {
+    margin-top: 24rpx;
+    padding: 0 32rpx;
+}
+
+.bklist.data-v-7f83c284 {
+    margin-top: 64rpx;
+}

@@ -1,0 +1,50 @@
+<view class="lhyg-page data-v-4a2dfc4a">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-4a2dfc4a" count="cate_count" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabsList}}" name="cate_name" vueId="08dbe408-1"></u-tabs>
+    <view class="gd-box data-v-4a2dfc4a">
+        <scroll-view bindscrolltolower="__e" class="data-v-4a2dfc4a" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleSearchP',[true] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:83vh;">
+            <yt-none bind:__l="__l" class="data-v-4a2dfc4a" isShow="{{ygListShow}}" tip="暂无投递人员信息" vueId="08dbe408-2"></yt-none>
+            <view bindtap="__e" class="yg-li data-v-4a2dfc4a" data-event-opts="{{[ [ 'tap',[ [ 'handleRyDetails',['$0',index],[ [ ['ygList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="out-content data-v-4a2dfc4a">
+                    <view class="yg-li-l-icon data-v-4a2dfc4a">
+                        <image mode class="data-v-4a2dfc4a" src="{{femalePic}}" wx:if="{{item.$orig.aac004==2}}"></image>
+                        <image mode class="data-v-4a2dfc4a" src="{{malePic}}" wx:if="{{item.$orig.aac004==1}}"></image>
+                    </view>
+                    <view class="yg-li-r-info data-v-4a2dfc4a">
+                        <view class="yg-li-r-info-title data-v-4a2dfc4a">{{''+(item.$orig.aac003?item.$orig.aac003:'--')+''}}<view class="ic ic-female _i data-v-4a2dfc4a" style="margin-left:4rpx;" wx:if="{{item.$orig.aac004==2}}"></view>
+                            <view class="ic ic-male _i data-v-4a2dfc4a" style="margin-left:4rpx;" wx:if="{{item.$orig.aac004==1}}"></view>
+                            <label class="ddState _span data-v-4a2dfc4a" wx:if="{{current==0}}">{{item.f0}}</label>
+                        </view>
+                        <view class="yg-li-r-info-label data-v-4a2dfc4a">
+                            <label class="_span data-v-4a2dfc4a">{{'服务：'+(item.$orig.serviceNum?item.$orig.serviceNum:'0')+'次'}}</label>
+                            <label class="_span data-v-4a2dfc4a">{{'好评率：'+(item.$orig.acb2f6?item.$orig.acb2f6:'0%')}}</label>
+                        </view>
+                    </view>
+                </view>
+                <view class="time-box data-v-4a2dfc4a">工单名称：<text class="data-v-4a2dfc4a">{{item.$orig.acb213?item.$orig.acb213:'--'}}</text>
+                </view>
+                <view class="time-box data-v-4a2dfc4a">投递时间：<text class="data-v-4a2dfc4a">{{item.$orig.aae036?item.$orig.aae036:'--'}}</text>
+                </view>
+                <view class=" time-box wjReason data-v-4a2dfc4a" wx:if="{{item.$orig.acc3a1==2}}">拒绝原因：<text class="data-v-4a2dfc4a">{{item.$orig.acc3b3}}</text>
+                </view>
+                <view class="opera-box data-v-4a2dfc4a">
+                    <view catchtap="__e" class="opera-btn opera-btn-change data-v-4a2dfc4a" data-event-opts="{{[ [ 'tap',[ [ 'handleChange',['$0'],[ [ ['ygList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3a1==0}}">在线接单</view>
+                    <view catchtap="__e" class="opera-btn opera-btn-refause data-v-4a2dfc4a" data-event-opts="{{[ [ 'tap',[ [ 'handleRefuse',['$0'],[ [ ['ygList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3a1==0}}">工单婉拒</view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <u-popup bind:__l="__l" class="data-v-4a2dfc4a vue-ref" data-ref="popup" mode="center" vueId="08dbe408-3" vueSlots="{{['default']}}" width="80%">
+        <view class="bg-style data-v-4a2dfc4a">
+            <view class="img-style data-v-4a2dfc4a">
+                <u-image bind:__l="__l" class="data-v-4a2dfc4a" height="202rpx" src="{{imgIcon}}" vueId="{{'08dbe408-4'+','+'08dbe408-3'}}" width="292rpx"></u-image>
+            </view>
+            <view class="popup-invitation data-v-4a2dfc4a">
+                <view class="popup-invitation-title data-v-4a2dfc4a">工单婉拒</view>
+                <textarea bindinput="__e" class="data-v-4a2dfc4a" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','refuse','$event',[] ] ] ] ] ]}}" placeholder="请填写工单婉拒原因…" value="{{refuse}}"></textarea>
+                <view bindtap="__e" class="popup-btn data-v-4a2dfc4a" data-event-opts="{{[ [ 'tap',[ [ 'handleSureRefuse',['$event'] ] ] ] ]}}">发送婉拒通知</view>
+            </view>
+        </view>
+    </u-popup>
+    <employment-agreement bind:__l="__l" bind:closePop="__e" bind:fnApplyPop="__e" class="data-v-4a2dfc4a" data-event-opts="{{[ [ '^closePop',[ ['e0'] ] ],[ '^fnApplyPop',[ ['fnApplyPop'] ] ] ]}}" info="{{info}}" showPop="{{showPop}}" vueId="08dbe408-5"></employment-agreement>
+    <tab-bar-xfl-dw-index bind:__l="__l" class="data-v-4a2dfc4a vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="08dbe408-6"></tab-bar-xfl-dw-index>
+</view>

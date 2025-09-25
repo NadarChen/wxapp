@@ -1,0 +1,15 @@
+<view class="page-box data-v-3d3e719d">
+    <view class="title data-v-3d3e719d">请选择取消原因</view>
+    <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-3d3e719d" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','chooseReason','$event',[] ] ] ] ] ]}}" value="{{chooseReason}}" vueId="6a904309-1" vueSlots="{{['default']}}">
+        <label class="radio-group-cell data-v-3d3e719d" wx:for="{{chooseList}}" wx:key="index">
+            <view class="data-v-3d3e719d">{{item}}</view>
+            <u-radio bind:__l="__l" class="data-v-3d3e719d" label="{{item}}" name="{{item}}" vueId="{{'6a904309-2-'+index+','+'6a904309-1'}}"></u-radio>
+        </label>
+    </u-radio-group>
+    <view class="cancel-reason data-v-3d3e719d" hidden="{{!showTextArea}}">
+        <u-input bind:__l="__l" bind:input="__e" border="{{true}}" class="data-v-3d3e719d" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','reason','$event',[] ] ] ] ] ]}}" placeholder="请输入原因" type="textarea" value="{{reason}}" vueId="6a904309-3"></u-input>
+    </view>
+    <view class="cancel-box data-v-3d3e719d">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-3d3e719d" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" type="primary" vueId="6a904309-4" vueSlots="{{['default']}}">确定取消</u-button>
+    </view>
+</view>

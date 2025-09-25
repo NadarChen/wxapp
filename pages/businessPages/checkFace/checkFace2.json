@@ -1,0 +1,13 @@
+{
+    "navigationBarTitleText": "刷脸认证",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "yt-date-picker": "/components/yt-date-picker/yt-date-picker",
+        "yt-address-business": "/components/yt-address-business/yt-address-business"
+    }
+}

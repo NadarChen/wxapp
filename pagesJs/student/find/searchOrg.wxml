@@ -1,0 +1,18 @@
+<view class="page-box data-v-441244ca">
+    <view class="change-top data-v-441244ca">请选择下列筛选条件筛选培训机构</view>
+    <view bindtap="__e" class="change-row c-flex data-v-441244ca" data-event-opts="{{[ [ 'tap',[ [ 'searchPage',[0] ] ] ] ]}}">
+        <image class="change-row-head data-v-441244ca" mode="aspectFill" src="{{headSrc01}}"></image>
+        <view class="change-row-mid c-flex-1 data-v-441244ca">按工种寻找</view>
+        <u-icon bind:__l="__l" class="data-v-441244ca" color="#777777" name="arrow-right" vueId="3e36d57c-1"></u-icon>
+    </view>
+    <view bindtap="__e" class="change-row c-flex data-v-441244ca" data-event-opts="{{[ [ 'tap',[ [ 'searchPage',[1] ] ] ] ]}}">
+        <image class="change-row-head data-v-441244ca" mode="aspectFill" src="{{headSrc02}}"></image>
+        <view class="change-row-mid c-flex-1 data-v-441244ca">按机构寻找</view>
+        <u-icon bind:__l="__l" class="data-v-441244ca" color="#777777" name="arrow-right" vueId="3e36d57c-2"></u-icon>
+    </view>
+    <view bindtap="__e" class="change-row c-flex data-v-441244ca" data-event-opts="{{[ [ 'tap',[ [ 'searchPage',[2] ] ] ] ]}}">
+        <image class="change-row-head data-v-441244ca" mode="aspectFill" src="{{headSrc03}}"></image>
+        <view class="change-row-mid c-flex-1 data-v-441244ca">按区域寻找</view>
+        <u-icon bind:__l="__l" class="data-v-441244ca" color="#777777" name="arrow-right" vueId="3e36d57c-3"></u-icon>
+    </view>
+</view>

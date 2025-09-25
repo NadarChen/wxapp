@@ -1,0 +1,67 @@
+<view class="page-box data-v-219685dd">
+    <view class="cont-top data-v-219685dd">
+        <view class="cont-top-title data-v-219685dd">{{''+form.bdf002+''}}</view>
+        <view class="cont-top-title2 data-v-219685dd" wx:if="{{form.bdf023&&form.bdf023!=='null'&&form.bdf023!==''}}">{{''+form.bdf023+''}}</view>
+        <view class="org-tag c-flex data-v-219685dd" wx:if="{{form.bdf006Name&&form.bdf006Name!==''}}">
+            <view class="org-tag-item data-v-219685dd">{{form.bdf006Name}}</view>
+        </view>
+        <view class="statics-box data-v-219685dd">
+            <view class="statics-time c-flex data-v-219685dd">
+                <view class="statics-time-value c-flex-1 data-v-219685dd">{{'统计截止 '+currentDate}}</view>
+            </view>
+            <view class="statics-row c-flex data-v-219685dd">
+                <view class="statics-row-item c-flex-1 data-v-219685dd">
+                    <image class="statics-row-icon data-v-219685dd" mode="aspectFit" src="{{staticSrc01}}"></image>
+                    <view class="statics-row-right data-v-219685dd">
+                        <view class="statics-row-num data-v-219685dd">{{''+(numOne&&numOne!==null?numOne:0)+''}}</view>
+                        <view class="statics-row-label data-v-219685dd">总开设班级</view>
+                    </view>
+                </view>
+                <view class="statics-row-item-right c-flex-1 data-v-219685dd">
+                    <image class="statics-row-icon data-v-219685dd" mode="aspectFit" src="{{staticSrc02}}"></image>
+                    <view class="statics-row-right data-v-219685dd">
+                        <view class="statics-row-num data-v-219685dd">{{''+(numTwo&&numTwo!==null?numTwo:0)+''}}</view>
+                        <view class="statics-row-label data-v-219685dd">共招收学员</view>
+                    </view>
+                </view>
+            </view>
+            <view class="org-address data-v-219685dd">
+                <view class="org-address-title c-flex data-v-219685dd">
+                    <view class="c-flex-1 data-v-219685dd">机构地址</view>
+                    <view class="data-v-219685dd" wx:if="{{form.distance!==null&&form.distance!==''&&form.distance!=='null'}}">{{'距离您:'+form.distance+'km'}}</view>
+                </view>
+                <view class="org-address-details data-v-219685dd">{{''+(form.details&&form.details!==null&&form.details!==''?form.details:'暂无')+''}}</view>
+            </view>
+        </view>
+        <view class="tel-box c-flex data-v-219685dd">
+            <view class="tel-box-label data-v-219685dd">联系电话</view>
+            <view class="tel-box-value data-v-219685dd">{{''+(form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'?form.bdf019:'暂无')+''}}</view>
+            <view bindtap="__e" class="tel-box-button data-v-219685dd" data-event-opts="{{[ [ 'tap',[ [ 'telPage',['$event'] ] ] ] ]}}" wx:if="{{form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'}}">拨打电话</view>
+        </view>
+    </view>
+    <view class="cont2 data-v-219685dd">
+        <view class="tab-box c-flex data-v-219685dd">
+            <view bindtap="__e" class="{{['tab-item','data-v-219685dd',tabIndex===index?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{item}}</view>
+        </view>
+        <view class="class-box data-v-219685dd">
+            <view class="cont-null data-v-219685dd" wx:if="{{$root.g0===0}}">
+                <image class="cont-null-icon data-v-219685dd" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-219685dd">暂无内容</view>
+            </view>
+            <view bindtap="__e" class="class-row c-flex data-v-219685dd" data-event-opts="{{[ [ 'tap',[ [ 'lookDetails',['$0'],[ [ ['classList','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g1>0}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="class-left data-v-219685dd">
+                    <image class="class-pic data-v-219685dd" mode="aspectFill" src="{{classBgSrc}}"></image>
+                    <view class="class-status data-v-219685dd" wx:if="{{item.$orig.status&&item.$orig.status!==''&&item.$orig.status!==null}}">{{''+(item.m0===1?'报名中':item.m1===2?'报名截止':'')+''}}</view>
+                    <view class="class-personNum data-v-219685dd">
+                        <text class="data-v-219685dd">{{(item.$orig.count&&item.$orig.count!==''&&item.$orig.count!==null?item.$orig.count:0)+'人报名'}}</text>
+                    </view>
+                </view>
+                <view class="class-right c-flex-1 data-v-219685dd">
+                    <view class="class-title data-v-219685dd">{{item.$orig.bdf037}}</view>
+                    <view class="cont-item-tag data-v-219685dd">{{''+(item.$orig.bcb013&&item.$orig.bcb013!==null&&item.$orig.bcb013!==''?item.$orig.bcb013:'')+''}}<text class="data-v-219685dd">{{item.$orig.bcb015&&item.$orig.bcb015!==null&&item.$orig.bcb015!==''?'|':''}}</text>{{item.$orig.bcb015Name+''}}</view>
+                    <view class="class-status data-v-219685dd">{{''+item.$orig.bdf031+'开班'}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

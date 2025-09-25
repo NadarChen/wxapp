@@ -1,0 +1,50 @@
+<view class="page-box data-v-39b75a16">
+    <view class="job-fair data-v-39b75a16">
+        <back-index bind:__l="__l" class="data-v-39b75a16" vueId="05972ca0-1"></back-index>
+        <view class="search-condition data-v-39b75a16">
+            <view class="fair-nav data-v-39b75a16">
+                <u-tabs activeColor="#ffffff" barHeight="5" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'3rpx' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" class="data-v-39b75a16" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['clickTab'] ] ] ]}}" gutter="24" height="42" inactiveColor="#ffffff" list="{{fairNav}}" vueId="05972ca0-2"></u-tabs>
+            </view>
+            <view class="search-box data-v-39b75a16">
+                <u-icon bind:__l="__l" class="search-icon data-v-39b75a16" color="#979797" name="search" size="30" vueId="05972ca0-3"></u-icon>
+                <input bindinput="__e" class="search-input data-v-39b75a16" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入招聘会名称" placeholderClass="placeholder-class" type="text" value="{{keyword}}"></input>
+                <text bindtap="__e" class="search-text data-v-39b75a16" data-event-opts="{{[ [ 'tap',[ ['fnSearch'] ] ] ]}}">查询</text>
+            </view>
+            <view class="search-state-special data-v-39b75a16" style="background:#fff;">
+                <u-dropdown bind:__l="__l" bind:open="__e" class="data-v-39b75a16 vue-ref" data-event-opts="{{[ [ '^open',[ ['changeAab301'] ] ] ]}}" data-ref="dropdown" vueId="05972ca0-4" vueSlots="{{['default']}}">
+                    <u-dropdown-item bind:__l="__l" class="data-v-39b75a16" title="{{aab301Areaname!=''?aab301Areaname:'筛选地区'}}" vueId="{{'05972ca0-5'+','+'05972ca0-4'}}"></u-dropdown-item>
+                    <u-dropdown-item bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-39b75a16" data-event-opts="{{[ [ '^change',[ ['changeState'] ] ],[ '^input',[ [ '__set_model',[ '','jobfairstate','$event',[] ] ] ] ] ]}}" options="{{options1}}" title="{{jobfairstate===''?'状态':options1[$root.m0+1].label}}" value="{{jobfairstate}}" vueId="{{'05972ca0-6'+','+'05972ca0-4'}}"></u-dropdown-item>
+                    <u-dropdown-item bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-39b75a16" data-event-opts="{{[ [ '^change',[ ['changeSpecial'] ] ],[ '^input',[ [ '__set_model',[ '','specialValue','$event',[] ] ] ] ] ]}}" options="{{options2}}" title="{{specialValue===''?'专场类别':specialValue==='-1'?'全部':options2[$root.m1].label}}" value="{{specialValue}}" vueId="{{'05972ca0-7'+','+'05972ca0-4'}}"></u-dropdown-item>
+                    <u-dropdown-item bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-39b75a16" data-event-opts="{{[ [ '^change',[ ['changeAttention'] ] ],[ '^input',[ [ '__set_model',[ '','attentionValue','$event',[] ] ] ] ] ]}}" disabled="{{current==1}}" options="{{options3}}" title="{{attentionValue===''?'收藏':attentionValue==='-1'?'全部':options3[$root.m2].label}}" value="{{attentionValue}}" vueId="{{'05972ca0-8'+','+'05972ca0-4'}}" wx:if="{{userInfo.aac001}}"></u-dropdown-item>
+                    <u-dropdown-item bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-39b75a16" data-event-opts="{{[ [ '^change',[ ['changeSign'] ] ],[ '^input',[ [ '__set_model',[ '','isSign','$event',[] ] ] ] ] ]}}" disabled="{{current==2}}" options="{{options4}}" title="{{isSign===''?'签到':isSign==='-1'?'全部':options4[$root.m3].label}}" value="{{isSign}}" vueId="{{'05972ca0-9'+','+'05972ca0-4'}}" wx:if="{{userInfo.aac001}}"></u-dropdown-item>
+                </u-dropdown>
+            </view>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="fair-list data-v-39b75a16" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 70rpx);">
+            <yt-none bind:__l="__l" class="data-v-39b75a16" isShow="{{showNone}}" tip="暂无相关招聘会信息" vueId="05972ca0-10"></yt-none>
+            <view bindtap="__e" class="fair-item data-v-39b75a16" data-event-opts="{{[ [ 'tap',[ [ 'fnJobFairDetal',['$0','$1','$2'],[ [ ['fairList','',index,'acb330'] ],[ ['fairList','',index,'acb481'] ],[ ['fairList','',index,'aae100'] ] ] ] ] ] ]}}" wx:for="{{fairList}}" wx:key="index">
+                <view class="fair-img data-v-39b75a16">
+                    <u-image bind:__l="__l" borderRadius="6" class="data-v-39b75a16" height="100%" mode="scaleToFill" src="{{item.imgUrl}}" vueId="{{'05972ca0-11-'+index}}" width="100%"></u-image>
+                    <view class="fair-status data-v-39b75a16">
+                        <u-image bind:__l="__l" class="data-v-39b75a16" height="40rpx" mode="scaleToFill" src="{{baseImgSrc+'/static/images/fair_not_start.png'}}" vueId="{{'05972ca0-12-'+index}}" width="94rpx" wx:if="{{item.jobfairstate=='0'}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-39b75a16" height="40rpx" mode="scaleToFill" src="{{baseImgSrc+'/static/images/fair_ing.png'}}" vueId="{{'05972ca0-13-'+index}}" width="94rpx" wx:if="{{item.jobfairstate=='1'}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-39b75a16" height="40rpx" mode="scaleToFill" src="{{baseImgSrc+'/static/images/fair_end.png'}}" vueId="{{'05972ca0-14-'+index}}" width="94rpx" wx:if="{{item.jobfairstate=='2'}}"></u-image>
+                    </view>
+                </view>
+                <view class="fair-info data-v-39b75a16">
+                    <view class="fair_title_box data-v-39b75a16">
+                        <view class="fair-title data-v-39b75a16">{{item.acb331}}</view>
+                        <view catchtap="__e" class="saveBtn data-v-39b75a16" data-event-opts="{{[ [ 'tap',[ [ 'saveOnlineJobFairs',['$0'],[ [ ['fairList','',index] ] ] ] ] ] ]}}" wx:if="{{userInfo.aac001}}">
+                            <u-icon bind:__l="__l" class="data-v-39b75a16" color="{{item.attention=='1'?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="{{'05972ca0-15-'+index}}"></u-icon>
+                        </view>
+                    </view>
+                    <view class="fair-time data-v-39b75a16">
+                        <text class="data-v-39b75a16">{{item.acb481=='1'?'现场招聘':item.acb481=='2'?'网络招聘':'未知招聘类型'}}</text>
+                        <text class="data-v-39b75a16">{{item.jobfair_date}}</text>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <yt-address bind:__l="__l" bind:change="__e" class="data-v-39b75a16 vue-ref" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ] ]}}" data-ref="address" maskClose="{{false}}" shaixuan="{{true}}" showButton="{{true}}" vueId="05972ca0-16"></yt-address>
+</view>

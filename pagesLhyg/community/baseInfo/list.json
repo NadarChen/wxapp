@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "基地信息管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-modal": "/uview-ui/components/u-modal/u-modal",
+        "u-checkbox-group": "/uview-ui/components/u-checkbox-group/u-checkbox-group",
+        "u-checkbox": "/uview-ui/components/u-checkbox/u-checkbox"
+    }
+}

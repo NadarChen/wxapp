@@ -1,0 +1,102 @@
+.page-box.data-v-43ab178f {
+    padding-bottom: 22rpx;
+}
+
+.title.data-v-43ab178f {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    letter-spacing: 1.94rpx;
+    padding: 22rpx 20rpx;
+}
+
+.person-item.data-v-43ab178f {
+    background: #fff;
+    border-radius: 6rpx;
+    box-shadow: 0rpx 2rpx 4rpx 0rpx #ebebf0;
+    height: 260rpx;
+    margin-bottom: 24rpx;
+    padding: 22rpx 20rpx;
+}
+
+.person-item.data-v-43ab178f:last-child {
+    margin-bottom: 0rpx;
+}
+
+.person-info.data-v-43ab178f {
+    border-bottom: 1rpx dashed #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    gap: 4rpx;
+    padding-bottom: 20rpx;
+}
+
+.person-top .info_base.data-v-43ab178f,.person-top.data-v-43ab178f {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.person-top .info_base.data-v-43ab178f {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    width: 55%;
+}
+
+.person-top .info_base .person_base.data-v-43ab178f {
+    display: -webkit-flex;
+    display: flex;
+    gap: 12rpx;
+}
+
+.person-top .info_base .person_base .base_name.data-v-43ab178f {
+    color: #333;
+    font-size: 30rpx;
+    font-weight: 600;
+}
+
+.person-top .info_base .person-skill.data-v-43ab178f,.person-top .info_base .person_base .base_age.data-v-43ab178f {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+}
+
+.person-top .info_base .person-skill.data-v-43ab178f {
+    padding-top: 20rpx;
+}
+
+.person-top .rateStyle view.data-v-43ab178f {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    padding-top: 30rpx;
+    text-align: right;
+}
+
+.botom-info.data-v-43ab178f {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.botom-info text.data-v-43ab178f {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+    padding-top: 40rpx;
+}
+
+.botom-info view.data-v-43ab178f {
+    padding-top: 30rpx;
+}
+
+.botom-info view u-button.data-v-43ab178f:last-child {
+    margin-left: 20rpx;
+}

@@ -1,0 +1,171 @@
+.break-txt {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.icon-box {
+    float: right;
+}
+
+.resume-box {
+    display: block!important;
+}
+
+.page-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+}
+
+.page-box .header-box {
+    background: #fff;
+    height: 80rpx;
+    left: 0;
+    padding: 10rpx 32rpx 10rpx 0;
+    position: -webkit-sticky;
+    position: sticky;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.page-box .header-box .left-box {
+    float: left;
+    width: 500rpx;
+}
+
+.page-box .header-box .right-box {
+    float: right;
+    height: 50rpx;
+    line-height: 50rpx;
+    margin-left: 0rpx;
+    width: 176rpx;
+}
+
+.page-box .header-box .right-box .refresh-box {
+    float: left;
+}
+
+.page-box .header-box .right-box .refresh-box>text {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    padding: 0 4rpx;
+}
+
+.page-box .header-box .right-box .more-box {
+    float: right;
+}
+
+.page-box .content-box {
+    background: #fff;
+    -webkit-flex: 1;
+    flex: 1;
+    padding: 0 32rpx;
+}
+
+.page-box .content-box .personInfo {
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    height: auto;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-top: 10rpx;
+    width: 100%;
+}
+
+.page-box .content-box .personInfo .info-box {
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.page-box .content-box .personInfo .info-box .personName {
+    color: #333;
+    font-family: PingFangSC-Semibold;
+    font-size: 32rpx;
+    font-weight: 600;
+    height: 45rpx;
+}
+
+.page-box .content-box .personInfo .info-box .otherInfo {
+    margin: 10rpx 0 8rpx;
+}
+
+.page-box .content-box .personInfo .info-box .otherInfo,.page-box .content-box .personInfo .info-box .phoneNumber {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+}
+
+.page-box .content-box .personInfo .headImg {
+    height: 150rpx;
+    margin-right: 12rpx;
+    width: 128rpx;
+}
+
+.page-box .content-box .eduIntention,.page-box .content-box .jobExpre,.page-box .content-box .jobIntention,.page-box .content-box .languageLevel,.page-box .content-box .selfDescribe,.page-box .content-box .trainExperience {
+    border-bottom: 1px solid #eee;
+    margin-top: 24rpx;
+    padding-bottom: 20rpx;
+}
+
+.page-box .content-box .eduIntention .padding-box,.page-box .content-box .jobExpre .padding-box,.page-box .content-box .jobIntention .padding-box,.page-box .content-box .languageLevel .padding-box,.page-box .content-box .selfDescribe .padding-box,.page-box .content-box .trainExperience .padding-box {
+    padding-left: 16rpx;
+}
+
+.page-box .content-box .eduIntention>view,.page-box .content-box .jobExpre>view,.page-box .content-box .jobIntention>view,.page-box .content-box .languageLevel>view,.page-box .content-box .selfDescribe>view,.page-box .content-box .trainExperience>view {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .eduIntention .tit,.page-box .content-box .jobExpre .tit,.page-box .content-box .jobIntention .tit,.page-box .content-box .languageLevel .tit,.page-box .content-box .selfDescribe .tit,.page-box .content-box .trainExperience .tit {
+    color: #333;
+    font-family: PingFangSC-Semibold;
+    font-size: 32rpx;
+    font-weight: 600;
+    height: 45rpx;
+    line-height: 45rpx;
+}
+
+.page-box .content-box .eduIntention .job,.page-box .content-box .jobExpre .job,.page-box .content-box .jobIntention .job,.page-box .content-box .languageLevel .job,.page-box .content-box .selfDescribe .job,.page-box .content-box .trainExperience .job {
+    height: 37rpx;
+    margin: 18rpx 0 8rpx;
+}
+
+.page-box .content-box .eduIntention .job .info-box,.page-box .content-box .jobExpre .job .info-box,.page-box .content-box .jobIntention .job .info-box,.page-box .content-box .languageLevel .job .info-box,.page-box .content-box .selfDescribe .job .info-box,.page-box .content-box .trainExperience .job .info-box {
+    color: #333;
+    font-family: PingFangSC-Semibold;
+    font-size: 26rpx;
+    font-weight: 600;
+}
+
+.page-box .content-box .eduIntention .ares,.page-box .content-box .jobExpre .ares,.page-box .content-box .jobIntention .ares,.page-box .content-box .languageLevel .ares,.page-box .content-box .selfDescribe .ares,.page-box .content-box .trainExperience .ares {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    height: 33rpx;
+    line-height: 33rpx;
+}
+
+.page-box .content-box .eduIntention .workExperience,.page-box .content-box .jobExpre .workExperience,.page-box .content-box .jobIntention .workExperience,.page-box .content-box .languageLevel .workExperience,.page-box .content-box .selfDescribe .workExperience,.page-box .content-box .trainExperience .workExperience {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    margin-top: 8rpx;
+}
+
+.noData {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 24rpx auto;
+    width: 100%;
+}

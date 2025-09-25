@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "找培训",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore"
+    }
+}

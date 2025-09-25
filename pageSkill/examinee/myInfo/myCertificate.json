@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "我的证书",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "custom-certificate": "/components/custom-certificate/custom-certificate"
+    }
+}

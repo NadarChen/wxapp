@@ -1,0 +1,28 @@
+<view class="page-box">
+    <back-index bind:__l="__l" vueId="6075b418-1"></back-index>
+    <view class="content-box">
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="6075b418-2" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="社区名称" labelWidth="{{labelWidth}}" prop="bcb01a" required="{{true}}" vueId="{{'6075b418-3'+','+'6075b418-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bcb01a','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.bcb01a}}" vueId="{{'6075b418-4'+','+'6075b418-3'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="可容纳务工人数" labelWidth="{{labelWidth}}" prop="bcb01b" required="{{true}}" vueId="{{'6075b418-5'+','+'6075b418-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bcb01b','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.bcb01b}}" vueId="{{'6075b418-6'+','+'6075b418-5'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="当前务工人数" labelWidth="{{labelWidth}}" prop="peopleNum" required="{{true}}" vueId="{{'6075b418-7'+','+'6075b418-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','peopleNum','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.peopleNum}}" vueId="{{'6075b418-8'+','+'6075b418-7'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="社区详细地址" labelPosition="top" prop="aac041" required="{{true}}" vueId="{{'6075b418-9'+','+'6075b418-2'}}" vueSlots="{{['default']}}">
+                <yt-address-detail bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['addressChange'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac041','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="left" isQuery="{{true}}" limitFloor="3" value="{{form.aac041}}" vueId="{{'6075b418-10'+','+'6075b418-9'}}"></yt-address-detail>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="社区介绍" labelPosition="top" prop="aae013" vueId="{{'6075b418-11'+','+'6075b418-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae013','$event',[] ],['form'] ] ] ] ]}}" type="textarea" value="{{form.aae013}}" vueId="{{'6075b418-12'+','+'6075b418-11'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="宣传图片" labelPosition="top" vueId="{{'6075b418-13'+','+'6075b418-2'}}" vueSlots="{{['default']}}">
+                <u-upload action="{{uploadUrl}}" bind:__l="__l" bind:onRemove="__e" bind:onUploaded="__e" class="vue-ref" data-event-opts="{{[ [ '^onRemove',[ ['handleRemove'] ] ],[ '^onUploaded',[ ['onUpload'] ] ] ]}}" data-ref="uUpload" fileList="{{fileList}}" header="{{headers}}" limitType="{{limitType}}" maxCount="{{maxCount}}" maxSize="{{maxSize}}" vueId="{{'6075b418-14'+','+'6075b418-13'}}"></u-upload>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="footer-box">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" type="primary" vueId="6075b418-15" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

@@ -1,0 +1,51 @@
+.u-notice-bar.data-v-475fdbf0 {
+    -webkit-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+    -webkit-justify-content: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 18rpx 24rpx;
+    width: 100%;
+}
+
+.u-notice-bar.data-v-475fdbf0,.u-swiper.data-v-475fdbf0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+}
+
+.u-swiper.data-v-475fdbf0 {
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 26rpx;
+    height: 32rpx;
+    margin-left: 12rpx;
+}
+
+.u-swiper-item.data-v-475fdbf0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    overflow: hidden;
+}
+
+.u-news-item.data-v-475fdbf0 {
+    overflow: hidden;
+}
+
+.u-right-icon.data-v-475fdbf0 {
+    margin-left: 12rpx;
+}
+
+.u-left-icon.data-v-475fdbf0,.u-right-icon.data-v-475fdbf0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+}

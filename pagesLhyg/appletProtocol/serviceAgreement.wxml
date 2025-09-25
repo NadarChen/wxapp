@@ -1,0 +1,48 @@
+<view class="app data-v-53574d73">
+    <view class="agree data-v-53574d73">
+        <view class="agree-item data-v-53574d73">
+            <view class="agree-head data-v-53574d73">服务协议</view>
+        </view>
+        <view class="agree-item data-v-53574d73">
+            <view class="agree-title data-v-53574d73">一、协议概述</view>
+            <view class="agree-box data-v-53574d73">
+                <view class="agree-decr data-v-53574d73">本协议是小程序开发者与用户之间关于小程序服务的约定。本协议将明确双方的权利和义务，保障用户的合法权益，促进小程序生态的健康发展。</view>
+            </view>
+        </view>
+        <view class="agree-item data-v-53574d73">
+            <view class="agree-title data-v-53574d73">二、服务内容</view>
+            <view class="agree-box data-v-53574d73">
+                <view class="agree-decr data-v-53574d73">开发者同意向用户提供以下服务：</view>
+                <view class="agree-decr data-v-53574d73">1.提供小程序的基本功能，包括但不限于用户注册、登录、信息发布、交流互动等。</view>
+                <view class="agree-decr data-v-53574d73">2.保障小程序的基本稳定运行，确保用户能够正常使用各项功能。</view>
+                <view class="agree-decr data-v-53574d73">3.提供用户所需的必要技术支持和维护，及时响应和处理用户反馈的问题。</view>
+                <view class="agree-decr data-v-53574d73">4.按照相关法律法规和政策要求，保护用户的个人信息和隐私。</view>
+            </view>
+        </view>
+        <view class="agree-item data-v-53574d73">
+            <view class="agree-title data-v-53574d73">三、用户行为规范</view>
+            <view class="agree-box data-v-53574d73">
+                <view class="agree-decr data-v-53574d73">1.遵守国家法律法规和相关政策，不发布违法、违规信息。</view>
+                <view class="agree-decr data-v-53574d73">2.合法、正当地使用小程序，不得进行任何侵犯他人合法权益的行为。</view>
+                <view class="agree-decr data-v-53574d73">3.尊重他人的知识产权，不盗用、复制他人的作品或信息。</view>
+                <view class="agree-decr data-v-53574d73">4.不进行任何破坏小程序稳定运行或恶意攻击小程序的行为。</view>
+                <view class="agree-decr data-v-53574d73">5.遵守开发者的相关规定和管理要求。</view>
+            </view>
+        </view>
+        <view class="agree-item data-v-53574d73">
+            <view class="agree-title data-v-53574d73">四、开发者责任与义务</view>
+            <view class="agree-box data-v-53574d73">
+                <view class="agree-decr data-v-53574d73">开发者同意承担以下责任和义务：</view>
+                <view class="agree-decr data-v-53574d73">1.保障小程序的稳定运行和安全性，采取合理的技术措施和管理手段，防止恶意攻击或数据泄露等事件发生。</view>
+                <view class="agree-decr data-v-53574d73">2.及时响应和处理用户反馈的问题和投诉，保障用户的合法权益。</view>
+                <view class="agree-decr data-v-53574d73">3.不断改进和优化小程序的功能和服务，提升用户体验和服务质量。</view>
+            </view>
+        </view>
+        <view class="agree-item data-v-53574d73">
+            <view class="agree-title data-v-53574d73">五、协议变更与终止</view>
+            <view class="agree-box data-v-53574d73">
+                <view class="agree-decr data-v-53574d73">本协议一旦发生变更或终止，开发者将在小程序内进行公告或以其他适当的方式通知用户。若用户不同意变更后的协议内容，有权选择停止使用小程序。若用户继续使用小程序，则视为接受变更后的协议内容。</view>
+            </view>
+        </view>
+    </view>
+</view>

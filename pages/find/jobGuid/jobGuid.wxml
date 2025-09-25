@@ -1,0 +1,55 @@
+<view class="page-box data-v-c348a240">
+    <view class="train-box data-v-c348a240">
+        <view class="train-title data-v-c348a240">
+            <view class="title-lt data-v-c348a240">
+                <text class="data-v-c348a240">视频指导</text>
+            </view>
+            <view class="title-rt data-v-c348a240">
+                <text bindtap="__e" class="data-v-c348a240" data-event-opts="{{[ [ 'tap',[ ['toMore'] ] ] ]}}">更多</text>
+                <u-icon bind:__l="__l" class="data-v-c348a240" color="#999999" name="arrow-right-double" size="28" vueId="2d1aae26-1"></u-icon>
+            </view>
+        </view>
+        <view class="train-video data-v-c348a240">
+            <scroll-view bindscroll="scroll" class="scroll-view data-v-c348a240" scrollX="true" style="width:100%;">
+                <view bindtap="__e" class="video-item data-v-c348a240" data-event-opts="{{[ [ 'tap',[ [ 'fnToVideoPlay',['$0'],[ [ ['videoList','',index] ] ] ] ] ] ]}}" wx:for="{{videoList}}" wx:key="index">
+                    <u-image bind:__l="__l" borderRadius="6" class="data-v-c348a240" height="136" src="{{item.imgUrl}}" vueId="{{'2d1aae26-2-'+index}}" width="240"></u-image>
+                    <view class="video-info data-v-c348a240">
+                        <view class="{{['_i','data-v-c348a240',true?'ic ic-tag':'',item.visits_form=='2'?'ic-blue-tag':'',item.visits_form=='1'?'ic-gary-tag':'']}}">{{item.visits_from=='2'?'直播指导':'录播指导'}}</view>
+                        <text class="data-v-c348a240">{{item.visits_name}}</text>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <view class="train-box plr32 data-v-c348a240">
+        <view class="train-title noPlr data-v-c348a240">
+            <view class="title-lt data-v-c348a240">
+                <text class="data-v-c348a240">职业指导师</text>
+            </view>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="teacher-list data-v-c348a240" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:58vh;">
+            <yt-none bind:__l="__l" class="data-v-c348a240" isShow="{{showNone}}" tip="暂无指导师信息" vueId="2d1aae26-3"></yt-none>
+            <view bindtap="__e" class="teacher-item data-v-c348a240" data-event-opts="{{[ [ 'tap',[ [ 'fnToDetail',['$0'],[ [ ['teacherList','',index] ] ] ] ] ] ]}}" wx:for="{{teacherList}}" wx:key="index">
+                <view class="teacher-info data-v-c348a240">
+                    <view class="teacher-lt data-v-c348a240">
+                        <view class="teacher-head data-v-c348a240">
+                            <u-image bind:__l="__l" class="data-v-c348a240" height="100%" shape="circle" src="{{item.imgUrl}}" vueId="{{'2d1aae26-4-'+index}}" width="100%"></u-image>
+                            <view class="ic ic-vip _i data-v-c348a240"></view>
+                        </view>
+                        <view class="teacher-personal data-v-c348a240">
+                            <view class="teacher-name data-v-c348a240">{{item.expert_name}}</view>
+                            <view class="teacher-org data-v-c348a240">{{item.expert_company}}</view>
+                        </view>
+                    </view>
+                    <view class="teacher-rt data-v-c348a240">
+                        <view class="teacher-btn data-v-c348a240">查看</view>
+                    </view>
+                </view>
+                <view class="teacher-decr data-v-c348a240">{{'技术领域：'+item.expert_type_dsc+''}}</view>
+            </view>
+        </scroll-view>
+    </view>
+    <view class="search-guid data-v-c348a240">
+        <u-image bind:__l="__l" class="data-v-c348a240" height="100%" src="{{baseImgSrc+'/static/images/ic_zyds_apply.png'}}" vueId="2d1aae26-5" width="100%"></u-image>
+    </view>
+</view>

@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "教学资源详情",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore",
+        "u-input": "/uview-ui/components/u-input/u-input"
+    }
+}

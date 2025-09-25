@@ -1,0 +1,26 @@
+<view class="page-box">
+    <view class="assess-item">
+        <view class="assess-left">
+            <text style="color:red;margin-right:10rpx;">*</text>
+            <text>满意度</text>
+        </view>
+        <view class="assess-right">
+            <u-rate activeColor="#FFAC00" bind:__l="__l" bind:change="__e" data-event-opts="{{[ [ '^change',[ ['aae572Change'] ] ] ]}}" disabled="{{isView}}" touchable="{{false}}" value="{{rateValue}}" vueId="3c20a1be-1"></u-rate>
+        </view>
+        <view class="assess-desc">{{'描述：'+aae572_desc+''}}</view>
+    </view>
+    <view class="assess-acg008">
+        <view class="assess-left">
+            <text style="color:red;margin-right:10rpx;">*</text>
+            <text>面试评价</text>
+        </view>
+        <view class="assess-right">
+            <u-input autoHeight="{{false}}" bind:__l="__l" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc677','$event',[] ] ] ] ] ]}}" disabled="{{isView}}" height="180" maxlength="220" placeholder="{{qlContainer}}" type="textarea" value="{{acc677}}" vueId="3c20a1be-2"></u-input>
+        </view>
+    </view>
+    <view class="assess-btn">
+        <view class="assess-confirm-btn">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['confirmAssess'] ] ] ]}}" style="width:40%;" type="primary" vueId="3c20a1be-3" vueSlots="{{['default']}}" wx:if="{{!isView}}">提交</u-button>
+        </view>
+    </view>
+</view>

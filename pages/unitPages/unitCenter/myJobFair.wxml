@@ -1,0 +1,52 @@
+<view class="page-box data-v-16f4a767">
+    <view class="job-fair data-v-16f4a767">
+        <view class="fair-fixed data-v-16f4a767">
+            <view class="fair-nav data-v-16f4a767">
+                <u-tabs activeColor="#333333" barHeight="5" barStyle="{{ { bottom:'-4rpx',background:'#2855DF',borderRadius:'3rpx' } }}" barWidth="42" bind:__l="__l" bind:change="__e" class="data-v-16f4a767" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['clickTab'] ] ] ]}}" gutter="20" height="42" list="{{fairNav}}" vueId="70be7302-1"></u-tabs>
+            </view>
+            <view class="fair-tags data-v-16f4a767">
+                <u-tabs-swiper activeItemStyle="{{ { background:'#2855DF',borderRadius:'2rpx',color:'#ffffff',fontWeight:'400' } }}" bind:__l="__l" bind:change="__e" class="data-v-16f4a767" current="{{tagCurrent}}" data-event-opts="{{[ [ '^change',[ ['clickTags'] ] ] ]}}" fontSize="28" gutter="16" height="50" inactiveBackgroundColor="#F4F5F7" inactiveColor="#666666" list="{{fairNav2}}" marginRight="12" showBar="{{false}}" vueId="70be7302-2"></u-tabs-swiper>
+            </view>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="fair-list data-v-16f4a767" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:85vh;">
+            <yt-none bind:__l="__l" class="data-v-16f4a767" isShow="{{showNone}}" tip="暂无相关招聘会信息" vueId="70be7302-3"></yt-none>
+            <view class="data-v-16f4a767">
+                <view bindtap="__e" class="fair-item data-v-16f4a767" data-event-opts="{{[ [ 'tap',[ [ 'fnJobFairDetal',['$0'],[ [ ['cb33List','',index] ] ] ] ] ] ]}}" wx:for="{{cb33List}}" wx:key="index">
+                    <view class="fair-lt data-v-16f4a767">
+                        <u-image bind:__l="__l" borderRadius="6" class="data-v-16f4a767" height="168" src="{{item.imgUrl}}" vueId="{{'70be7302-4-'+index}}" width="218"></u-image>
+                        <view class="video-info data-v-16f4a767">
+                            <view class="status1 data-v-16f4a767" wx:if="{{item.type==1}}">正在进行</view>
+                            <view class="status0 data-v-16f4a767" wx:if="{{item.type==0}}">即将开始</view>
+                            <view class="status2 data-v-16f4a767" wx:if="{{item.type==2}}">已结束</view>
+                        </view>
+                    </view>
+                    <view class="fair-rt data-v-16f4a767">
+                        <view class="fair-title data-v-16f4a767">{{item.acb331}}</view>
+                        <view class="fair-time data-v-16f4a767">
+                            <view class="ic ic-clock _i data-v-16f4a767"></view>
+                            <text class="data-v-16f4a767">{{item.acb333Desc+'-'+item.acb334Desc}}</text>
+                        </view>
+                        <view class="fair-company data-v-16f4a767">
+                            <view class="ic ic-company _i data-v-16f4a767"></view>
+                            <text class="data-v-16f4a767">{{item.acb303?item.acb303:'---'}}</text>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+        <view class="dialog-mask data-v-16f4a767" wx:if="{{showFeedBacked}}">
+            <view class="feedbacked-box data-v-16f4a767">
+                <view class="feedbacked-top data-v-16f4a767">
+                    <u-image bind:__l="__l" class="feedbacked-img data-v-16f4a767" height="452" src="{{baseImgUrl+'/static/images/ic_feedbacked_top.png'}}" vueId="70be7302-5" width="622"></u-image>
+                </view>
+                <view class="feedbacked-center data-v-16f4a767">
+                    <view class="feedbacked-title data-v-16f4a767">审核不通过原因</view>
+                    <view class="feedbacked-decr data-v-16f4a767">{{yae415}}</view>
+                </view>
+                <view class="feedbacked-bottom data-v-16f4a767">
+                    <u-button bind:__l="__l" bind:click="__e" class="feedbacked-btn data-v-16f4a767" data-event-opts="{{[ [ '^click',[ ['closeFeedBacked'] ] ] ]}}" shape="circle" type="primary" vueId="70be7302-6" vueSlots="{{['default']}}">确定</u-button>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,172 @@
+<view class="page-box data-v-6297b9bb">
+    <view class="top data-v-6297b9bb">
+        <view class="top-head c-flex data-v-6297b9bb">
+            <view class="top-head-left data-v-6297b9bb">
+                <image class="top-head-head data-v-6297b9bb" mode="aspectFill" src="{{headScr02}}" wx:if="{{form.aac004==='2'}}"></image>
+                <image class="top-head-head data-v-6297b9bb" mode="aspectFill" src="{{headScr03}}" wx:if="{{form.aac004==='1'}}"></image>
+            </view>
+            <view class="top-head-right data-v-6297b9bb">
+                <view class="top-head-name data-v-6297b9bb">{{form.aac003+''}}<image class="top-head-sex data-v-6297b9bb" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{form.aac004==='2'}}"></image>
+                    <image class="top-head-sex data-v-6297b9bb" mode="aspectFit" src="{{sexSrc03}}" wx:if="{{form.aac004==='1'}}"></image>
+                </view>
+                <view class="top-head-id data-v-6297b9bb" wx:if="{{form.aac044&&form.aac044!==null&&idShow}}">{{''+form.aac044+''}}<u-icon bind:__l="__l" bind:click="__e" class="top-head-icon data-v-6297b9bb" color="#ffffffbd" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye-fill" size="30" vueId="1f4002aa-1"></u-icon>
+                </view>
+                <view class="top-head-id data-v-6297b9bb" wx:if="{{form.aac044&&form.aac044!==null&&!idShow}}">{{''+form.aac044Plus+''}}<u-icon bind:__l="__l" bind:click="__e" class="top-head-icon data-v-6297b9bb" color="#ffffffbd" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye" size="32" vueId="1f4002aa-2"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="cont data-v-6297b9bb">
+        <view class="tab c-flex data-v-6297b9bb">
+            <view bindtap="__e" class="{{['tab-item','c-flex-1','data-v-6297b9bb',item.id==currentIndex?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0',index],[ [ ['tabList','',index] ] ] ] ] ] ]}}" data-id="{{index}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+        <view class="tab-one data-v-6297b9bb" wx:if="{{currentIndex===0}}">
+            <view class="tab-one-title data-v-6297b9bb">基础信息</view>
+            <view class="info-row c-flex data-v-6297b9bb" wx:if="{{form.aac067&&form.aac067!==null}}">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">电话号码：</view>
+                <view class="info-row-value data-v-6297b9bb" wx:if="{{telShow}}">{{form.aac067}}</view>
+                <view class="info-row-value data-v-6297b9bb" wx:if="{{!telShow}}">{{form.aac067Plus}}</view>
+                <u-icon bind:__l="__l" bind:click="__e" class="info-row-icon data-v-6297b9bb" color="#333333" data-event-opts="{{[ [ '^click',[ ['telLook'] ] ] ]}}" name="eye" size="30" vueId="1f4002aa-3" wx:if="{{!telShow}}"></u-icon>
+                <u-icon bind:__l="__l" bind:click="__e" class="info-row-icon data-v-6297b9bb" color="#333333" data-event-opts="{{[ [ '^click',[ ['telLook'] ] ] ]}}" name="eye-fill" size="32" vueId="1f4002aa-4" wx:if="{{telShow}}"></u-icon>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">民族：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.aac005Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">出生日期：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.aac006}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">年龄：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.bac153}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">毕业院校：</view>
+                <view class="info-row-value data-v-6297b9bb">{{''+(form.baf001&&form.baf001!==null&&form.baf001!==''?form.baf001:'')}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">学历：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.aac011Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">户口性质：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.aac009Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">培训人员类型：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.bdf008Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">是否农民工：</view>
+                <view class="info-row-value data-v-6297b9bb">{{$root.m0===1?'是':'否'}}</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">居住地址：</view>
+                <view class="info-row-value data-v-6297b9bb">{{form.aac046}}</view>
+            </view>
+        </view>
+        <view class="tab-two data-v-6297b9bb" wx:if="{{currentIndex===1}}">
+            <view class="attendance-title c-flex data-v-6297b9bb">
+                <view class="attendance-title-label c-flex-1 data-v-6297b9bb">考勤记录</view>
+            </view>
+            <view class="data-v-6297b9bb" wx:if="{{$root.g0}}">
+                <view class="attendance-item data-v-6297b9bb" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="attendance-item-date data-v-6297b9bb">{{''+item.$orig.bdc002+''}}<view class="attendance-item-tag data-v-6297b9bb" wx:if="{{item.$orig.statusOne===1&&item.$orig.statusTwo===1}}">全勤</view>
+                        <view class="attendance-item-tag-plus attendance-item-tag data-v-6297b9bb" wx:if="{{item.$orig.statusOne===3||item.$orig.statusTwo===3}}">缺卡</view>
+                    </view>
+                    <view class="attendance-item-row attendance-item-row-one c-flex data-v-6297b9bb" wx:if="{{item.$orig.statusOne!==3||item.$orig.statusTwo!==3}}">
+                        <view class="attendance-item-row-left data-v-6297b9bb">
+                            <view class="attendance-item-row-circle data-v-6297b9bb"></view>
+                        </view>
+                        <view class="attendance-item-row-right data-v-6297b9bb">
+                            <view class="attendance-item-title data-v-6297b9bb">{{''+(item.$orig.statusOne!==3?'上课签到':'上课未打卡')+''}}<text class="attendance-item-value data-v-6297b9bb">{{item.m1}}</text>
+                                <text class="attendance-item-tip data-v-6297b9bb" wx:if="{{item.$orig.statusOne===2}}">(迟到)</text>
+                            </view>
+                            <view class="attendance-item-address data-v-6297b9bb" wx:if="{{item.$orig.bdc004&&item.$orig.bdc004!==null&&item.$orig.bdc004!==''}}">
+                                <u-icon bind:__l="__l" class="attendance-item-address-icon data-v-6297b9bb" color="#666666" name="map" size="30" vueId="{{'1f4002aa-5-'+index}}"></u-icon>{{item.$orig.bdc004+''}}</view>
+                        </view>
+                    </view>
+                    <view class="attendance-item-row c-flex data-v-6297b9bb" wx:if="{{item.$orig.statusOne!==3||item.$orig.statusTwo!==3}}">
+                        <view class="attendance-item-row-left data-v-6297b9bb">
+                            <view class="attendance-item-row-circle data-v-6297b9bb"></view>
+                        </view>
+                        <view class="attendance-item-row-right data-v-6297b9bb">
+                            <view class="attendance-item-title data-v-6297b9bb">{{''+(item.$orig.statusTwo!==3?'下课签退':'下课未打卡')+''}}<text class="attendance-item-value data-v-6297b9bb">{{item.m2}}</text>
+                                <text class="attendance-item-tip data-v-6297b9bb" wx:if="{{item.$orig.statusTwo===2}}">(早退)</text>
+                            </view>
+                            <view class="attendance-item-address data-v-6297b9bb" wx:if="{{item.$orig.bdc009&&item.$orig.bdc009!==null&&item.$orig.bdc009!==''}}">
+                                <u-icon bind:__l="__l" class="attendance-item-address-icon data-v-6297b9bb" color="#666666" name="map" size="30" vueId="{{'1f4002aa-6-'+index}}"></u-icon>{{item.$orig.bdc009+''}}</view>
+                        </view>
+                    </view>
+                    <view class="attendance-item-null data-v-6297b9bb" wx:if="{{item.$orig.statusOne===3&&item.$orig.statusTwo===3}}">
+                        <image class="attendance-item-null-icon data-v-6297b9bb" mode="aspectFit" src="{{nullSrc01}}"></image>
+                        <view class="attendance-item-null-tip data-v-6297b9bb">没有打卡记录</view>
+                    </view>
+                </view>
+            </view>
+            <view class="attendance-item data-v-6297b9bb" wx:else>
+                <view class="attendance-item-null data-v-6297b9bb">
+                    <image class="attendance-item-null-icon data-v-6297b9bb" mode="aspectFit" src="{{nullSrc01}}"></image>
+                    <view class="attendance-item-null-tip data-v-6297b9bb">没有打卡记录</view>
+                </view>
+            </view>
+        </view>
+        <view class="tab-one data-v-6297b9bb" wx:if="{{currentIndex===2}}">
+            <view class="tab-one-title data-v-6297b9bb">结业信息</view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">培训理论成绩：</view>
+                <view class="info-row-value info-row-yellow data-v-6297b9bb">0</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">培训实操成绩：</view>
+                <view class="info-row-value info-row-yellow data-v-6297b9bb">0</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">培训是否合格：</view>
+                <view class="info-row-value info-row-green data-v-6297b9bb">/</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">是否达到结业要求：</view>
+                <view class="info-row-value data-v-6297b9bb">否</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">结业时间：</view>
+                <view class="info-row-value data-v-6297b9bb">/</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">成绩录入人：</view>
+                <view class="info-row-value data-v-6297b9bb">/</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">所属组织：</view>
+                <view class="info-row-value data-v-6297b9bb">/</view>
+            </view>
+            <view class="info-row c-flex data-v-6297b9bb">
+                <view class="info-row-label c-flex-1 data-v-6297b9bb">成绩录入时间：</view>
+                <view class="info-row-value data-v-6297b9bb">/</view>
+            </view>
+        </view>
+        <view class="tab-one data-v-6297b9bb" wx:if="{{currentIndex===3}}">
+            <view class="tab-one-title data-v-6297b9bb">证书信息</view>
+            <view class="data-v-6297b9bb" wx:if="{{$root.g1}}">
+                <view class="certificate data-v-6297b9bb" wx:for="{{form.certificateList}}" wx:key="index">
+                    <image class="certificate-bg data-v-6297b9bb" mode="aspectFit" src="{{certificateSrc01}}"></image>
+                    <view class="certificate-title c-flex data-v-6297b9bb">
+                        <image class="certificate-title-icon data-v-6297b9bb" mode="aspectFit" src="{{certificateSrc02}}"></image>
+                        <view class="certificate-title-value data-v-6297b9bb">{{item.bhz028}}</view>
+                    </view>
+                    <view class="certificate-name data-v-6297b9bb">{{item.bdz002+'（'+item.bdz004+'）'}}</view>
+                    <view class="certificate-date data-v-6297b9bb">{{'发证日期：'+item.bdf020}}</view>
+                    <view class="certificate-date data-v-6297b9bb">{{'编号：'+item.bac247}}</view>
+                </view>
+            </view>
+            <view class="attendance-item data-v-6297b9bb" style="margin-top:30rpx;" wx:else>
+                <view class="attendance-item-null data-v-6297b9bb">
+                    <image class="attendance-item-null-icon data-v-6297b9bb" mode="aspectFit" src="{{nullSrc01}}"></image>
+                    <view class="attendance-item-null-tip data-v-6297b9bb">没有证书信息</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

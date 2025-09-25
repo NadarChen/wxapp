@@ -1,0 +1,82 @@
+<view class="page-box data-v-49f27ae0">
+    <view class="box-top data-v-49f27ae0">
+        <u-image bind:__l="__l" class="data-v-49f27ae0" height="200rpx" src="{{headSrc}}" vueId="f45bdf14-1" width="200rpx"></u-image>
+        <view class="top-text1 data-v-49f27ae0">雇主认证</view>
+        <view class="top-text2 data-v-49f27ae0">认证通过后可以预约零工</view>
+    </view>
+    <view class="box-content data-v-49f27ae0">
+        <u-form bind:__l="__l" class="data-v-49f27ae0 vue-ref" data-ref="uForm" labelPosition="top" model="{{form}}" vueId="f45bdf14-2" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="姓名" prop="aac003" required="{{true}}" vueId="{{'f45bdf14-3'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aac001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aac003}}" vueId="{{'f45bdf14-4'+','+'f45bdf14-3'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="身份证号码" prop="aac002" required="{{true}}" vueId="{{'f45bdf14-5'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aac001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aac002}}" vueId="{{'f45bdf14-6'+','+'f45bdf14-5'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="手机号" prop="acb501" required="{{true}}" vueId="{{'f45bdf14-7'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aac001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb501','$event',[] ],['form'] ] ] ] ]}}" value="{{form.acb501}}" vueId="{{'f45bdf14-8'+','+'f45bdf14-7'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="单位名称" prop="aab004" required="{{true}}" vueId="{{'f45bdf14-9'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aab001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab004','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aab004}}" vueId="{{'f45bdf14-10'+','+'f45bdf14-9'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="社会信用代码" prop="aab998" required="{{true}}" vueId="{{'f45bdf14-11'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aab001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab998','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aab998}}" vueId="{{'f45bdf14-12'+','+'f45bdf14-11'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="联系人" prop="aae004" required="{{true}}" vueId="{{'f45bdf14-13'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aab001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae004','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aae004}}" vueId="{{'f45bdf14-14'+','+'f45bdf14-13'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="联系电话" prop="aae005" required="{{true}}" vueId="{{'f45bdf14-15'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aab001}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae005','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aae005}}" vueId="{{'f45bdf14-16'+','+'f45bdf14-15'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="注册地行政区划" prop="aab301" required="{{true}}" vueId="{{'f45bdf14-17'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}" wx:if="{{baseInfo.aab001}}">
+                <mini-address bind:__l="__l" bind:addressBack="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^addressBack',[ ['confirmAddress'] ] ] ]}}" defaultValue="{{form.aab301_desc}}" tabNum="{{3}}" vueId="{{'f45bdf14-18'+','+'f45bdf14-17'}}"></mini-address>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-49f27ae0" label="简介" prop="aab092" vueId="{{'f45bdf14-19'+','+'f45bdf14-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab092','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aab092}}" vueId="{{'f45bdf14-20'+','+'f45bdf14-19'}}"></u-input>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="box-content1 data-v-49f27ae0">
+        <u-form bind:__l="__l" class="data-v-49f27ae0 vue-ref" data-ref="uForm2" labelPosition="top" model="{{form2}}" vueId="f45bdf14-21" vueSlots="{{['default']}}">
+            <u-form-item prop bind:__l="__l" class="data-v-49f27ae0" label="{{item.aae533}}" required="{{item.aae536=='1'}}" vueId="{{'f45bdf14-22-'+index+','+'f45bdf14-21'}}" vueSlots="{{['default']}}" wx:for="{{fileValueList}}" wx:key="aae515">
+                <yt-upload action="{{actionUrl}}" bind:__l="__l" bind:onError="__e" bind:onRemove="__e" bind:onSuccess="__e" class="data-v-49f27ae0 vue-ref-in-for" data-event-opts="{{[ [ '^onRemove',[ [ 'imageRemove',[index] ] ] ],[ '^onSuccess',[ [ 'imageUploadSuccess',['$0',index,'$event'],[ [ ['fileValueList','aae515',item.aae515,'aae515'] ] ] ] ] ],[ '^onError',[ ['uploadError'] ] ] ]}}" data-ref="imageUpload" fileList="{{item.fileList}}" height="280" maxCount="{{1}}" previewFullImage="{{true}}" showProgress="{{false}}" type="{{item.aae535=='1'?'video':'image'}}" uploadText="上传图片" vueId="{{'f45bdf14-23-'+index+','+'f45bdf14-22-'+index}}" width="280"></yt-upload>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="bottomBox data-v-49f27ae0">
+        <view class="checkbox data-v-49f27ae0">
+            <view catchtap="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">
+                <checkbox checked="{{checkboxValue2}}" class="data-v-49f27ae0"></checkbox>我已阅读并同意<text bindtap="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ 'tap',[ [ 'toPolicyPage',[1] ] ] ] ]}}" style="color:#0453F5;">《承诺书》</text>和<text bindtap="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ 'tap',[ [ 'toPolicyPage',[2] ] ] ] ]}}" style="color:#0453F5;">《服务协议》</text>
+            </view>
+        </view>
+        <view class="bottomBtn data-v-49f27ae0">
+            <u-button bind:__l="__l" class="data-v-49f27ae0" disabled="{{true}}" type="primary" vueId="f45bdf14-24" vueSlots="{{['default']}}" wx:if="{{form.yae421=='1'}}">认证通过</u-button>
+            <block wx:else>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="f45bdf14-25" vueSlots="{{['default']}}" wx:if="{{form.yae421=='99'}}">待审核,编辑保存</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-49f27ae0" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="f45bdf14-26" vueSlots="{{['default']}}" wx:else>保存</u-button>
+            </block>
+        </view>
+    </view>
+    <view class="revie-background data-v-49f27ae0" wx:if="{{form.yae421=='99'}}">
+        <view class="review data-v-49f27ae0">
+            <view class="data-v-49f27ae0">
+                <u-icon bind:__l="__l" class="data-v-49f27ae0" color="#2979ff" name="clock-fill" size="168" vueId="f45bdf14-27"></u-icon>
+                <view class="text data-v-49f27ae0" style="color:#2979ff;">审核中</view>
+            </view>
+            <view class="data-v-49f27ae0">
+                <view class="data-v-49f27ae0">我们将在5个工作日内完成核实认证信息</view>
+                <view class="data-v-49f27ae0">请留意当前页面的改动</view>
+            </view>
+        </view>
+    </view>
+    <view class="revie-background data-v-49f27ae0" wx:if="{{form.yae421=='1'}}">
+        <view class="review data-v-49f27ae0">
+            <view class="data-v-49f27ae0">
+                <u-icon bind:__l="__l" class="data-v-49f27ae0" color="#19be6b" name="checkmark-circle-fill" size="168" vueId="f45bdf14-28"></u-icon>
+                <view class="text data-v-49f27ae0" style="color:#19be6b;">已认证</view>
+            </view>
+            <view class="data-v-49f27ae0">
+                <view class="data-v-49f27ae0">雇主身份已经通过认证</view>
+            </view>
+        </view>
+    </view>
+</view>

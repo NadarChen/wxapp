@@ -1,0 +1,28 @@
+<view class="page-box data-v-4003f35d">
+    <view class="release-box data-v-4003f35d">
+        <view class="release-tip data-v-4003f35d">为了保证您的招聘成功，请仔细填写信息</view>
+        <view class="release-step data-v-4003f35d">
+            <view class="step-list data-v-4003f35d">
+                <view class="{{['data-v-4003f35d','step-item',index<=releaseCur?'active':'']}}" wx:for="{{releaseStep}}" wx:key="index">
+                    <view class="step-num data-v-4003f35d">{{index+1}}</view>
+                    <view class="step-name data-v-4003f35d">{{item.name}}</view>
+                    <view class="{{['data-v-4003f35d','step-line',index<releaseCur?'active':'']}}" wx:if="{{index<$root.g0-1}}"></view>
+                </view>
+            </view>
+        </view>
+        <view class="step-con data-v-4003f35d" hidden="{{!(releaseCur==0)}}">
+            <base-info bind:__l="__l" bind:saveBaseInfo="__e" class="data-v-4003f35d vue-ref" companyA="{{companyA}}" data-event-opts="{{[ [ '^saveBaseInfo',[ ['saveBaseInfo'] ] ] ]}}" data-ref="baseInfo" vueId="7f0a0d6e-1"></base-info>
+        </view>
+        <view class="step-con data-v-4003f35d" hidden="{{!(releaseCur==1)}}">
+            <pay-welfare bind:__l="__l" bind:savePay="__e" class="data-v-4003f35d vue-ref" data-event-opts="{{[ [ '^savePay',[ ['savePay'] ] ] ]}}" data-ref="payWelfare" vueId="7f0a0d6e-2"></pay-welfare>
+        </view>
+        <view class="step-con data-v-4003f35d" hidden="{{!(releaseCur==2)}}">
+            <job-require bind:__l="__l" bind:saveJobRequire="__e" class="data-v-4003f35d vue-ref" data-event-opts="{{[ [ '^saveJobRequire',[ ['saveJobRequire'] ] ] ]}}" data-ref="jobRequire" vueId="7f0a0d6e-3"></job-require>
+        </view>
+        <view class="release-bottom data-v-4003f35d">
+            <view bindtap="__e" class="release-btn data-v-4003f35d" data-event-opts="{{[ [ 'tap',[ [ 'prev',['$event'] ] ] ] ]}}" wx:if="{{releaseCur>0}}">上一步</view>
+            <view bindtap="__e" class="release-btn data-v-4003f35d" data-event-opts="{{[ [ 'tap',[ [ 'next',['$event'] ] ] ] ]}}" wx:if="{{releaseCur<$root.g1-1}}">下一步</view>
+            <view bindtap="__e" class="release-btn data-v-4003f35d" data-event-opts="{{[ [ 'tap',[ [ 'release',['$event'] ] ] ] ]}}" wx:if="{{releaseCur==$root.g2-1}}">发布职位</view>
+        </view>
+    </view>
+</view>

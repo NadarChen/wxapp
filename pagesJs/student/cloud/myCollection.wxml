@@ -1,0 +1,25 @@
+<view class="page-box data-v-3d58eb88">
+    <view class="top data-v-3d58eb88">
+        <view class="top-search data-v-3d58eb88">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-3d58eb88" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','bde024','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入课程名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.bde024}}" vueId="6dc5067e-1"></u-search>
+        </view>
+    </view>
+    <view class="cont data-v-3d58eb88" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-3d58eb88" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-3d58eb88" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-3d58eb88">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item  data-v-3d58eb88" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{list}}" wx:key="index">
+            <view class="c-flex data-v-3d58eb88">
+                <view class="cont-item-left data-v-3d58eb88">
+                    <image class="cont-item-pic data-v-3d58eb88" mode="aspectFill" src="{{classBgSrc02}}"></image>
+                </view>
+                <view class="cont-item-right data-v-3d58eb88">
+                    <view class="cont-item-title data-v-3d58eb88">{{''+(item.bde024&&item.bde024!==null&&item.bde024!==''?item.bde024:'')}}</view>
+                    <view class="cont-item-tag data-v-3d58eb88">{{'培训学时：'+item.bde025+''}}</view>
+                    <view class="cont-item-tag data-v-3d58eb88">{{'所属班级：'+(item.bdf037&&item.bdf037!==null&&item.bdf037!==''?item.bdf037:'')+''}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

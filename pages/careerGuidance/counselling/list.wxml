@@ -1,0 +1,23 @@
+<view class="page-box data-v-788fdd92">
+    <view class="search-box data-v-788fdd92">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-788fdd92" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','aac003','$event',[] ] ] ] ] ]}}" placeholder="请输入导师姓名" value="{{aac003}}" vueId="cd275498-1"></u-search>
+    </view>
+    <u-dropdown bind:__l="__l" class="data-v-788fdd92 vue-ref" data-ref="uDropdown" vueId="cd275498-2" vueSlots="{{['default']}}">
+        <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-788fdd92" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aac004','$event',[] ] ] ] ] ]}}" height="600" options="{{options}}" title="{{aac004?$root.m0:'性别'}}" value="{{aac004}}" vueId="{{'cd275498-3'+','+'cd275498-2'}}"></u-dropdown-item>
+    </u-dropdown>
+    <scroll-view bindscrolltolower="__e" class="data-v-788fdd92" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-788fdd92" isShow="{{noData}}" tip="暂无咨询数据" vueId="cd275498-4"></yt-none>
+        <view class="list-box data-v-788fdd92">
+            <view class="list-item data-v-788fdd92" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="item-title data-v-788fdd92">{{''+item.$orig.aac003+''}}</view>
+                <view class="item-info data-v-788fdd92">
+                    <view class="label data-v-788fdd92">擅长指导类型：</view>
+                    <view class="value data-v-788fdd92">{{''+item.g0+''}}</view>
+                </view>
+                <view class="btns-box data-v-788fdd92">
+                    <view bindtap="__e" class="btn data-v-788fdd92" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">查看详情</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

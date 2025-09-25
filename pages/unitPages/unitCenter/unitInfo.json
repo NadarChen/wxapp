@@ -1,0 +1,13 @@
+{
+    "navigationBarTitleText": "单位详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-address-business": "/components/yt-address-business/yt-address-business",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

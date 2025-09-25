@@ -1,0 +1,13 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">自我评价</view>
+                <view class="input-box">
+                    <editor bindinput="__e" bindready="__e" data-event-opts="{{[ [ 'ready',[ [ 'acc209Ready',['$event'] ] ] ],[ 'input',[ [ 'acc209Change',['$event'] ] ] ] ]}}" id="editor" placeholder="请描述自己的优势"></editor>
+                </view>
+            </view>
+        </view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="46de78b1-1" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

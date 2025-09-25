@@ -1,0 +1,8 @@
+{
+    "navigationBarTitleText": "职业指导师指导服务",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "yt-none": "/components/yt-none/yt-none"
+    }
+}

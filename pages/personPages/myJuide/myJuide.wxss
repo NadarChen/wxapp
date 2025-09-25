@@ -1,0 +1,106 @@
+.page-box.data-v-5cec564e {
+    background: #fff;
+}
+
+.juide.data-v-5cec564e {
+    padding: 0 32rpx;
+}
+
+.juide .juide-item.data-v-5cec564e {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+    padding: 28rpx 0;
+}
+
+.juide .juide-item .juide-head.data-v-5cec564e {
+    border: 4px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,.1);
+}
+
+.juide .juide-item .juide-info.data-v-5cec564e {
+    padding-left: 20rpx;
+    width: calc(100% - 76rpx);
+}
+
+.juide .juide-item .juide-info .juide-top.data-v-5cec564e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 8rpx;
+}
+
+.juide .juide-item .juide-info .juide-top .top-lt.data-v-5cec564e {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+    line-height: 45rpx;
+}
+
+.juide .juide-item .juide-info .juide-top .top-rt.data-v-5cec564e {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    line-height: 45rpx;
+}
+
+.juide .juide-item .juide-info .juide-bottom.data-v-5cec564e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.juide .juide-item .juide-info .juide-bottom .bottom-lt.data-v-5cec564e {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 36rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 500rpx;
+}
+
+.juide .juide-item .juide-info .juide-bottom .bottom-rt .juide-badge.data-v-5cec564e {
+    background: #ff2626;
+    border-radius: 50%;
+    color: #fff;
+    font-family: PingFangSC-Medium;
+    font-size: 24rpx;
+    font-weight: 500;
+    height: 28rpx;
+    line-height: 28rpx;
+    text-align: center;
+    width: 28rpx;
+}
+
+.time.data-v-5cec564e {
+    display: inline-block;
+    float: right;
+    overflow: hidden;
+}
+
+.content.data-v-5cec564e {
+    display: inline-block;
+    max-width: 343rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 343rpx;
+}
+
+.chat-r-info-label.data-v-5cec564e {
+    margin-top: 10rpx;
+}

@@ -1,0 +1,113 @@
+<view class="page-box data-v-79216bc8">
+    <view class="page-cont data-v-79216bc8">
+        <u-form bind:__l="__l" class="data-v-79216bc8 vue-ref" data-ref="uForm" model="{{form}}" vueId="ab0b0b2c-1" vueSlots="{{['default']}}">
+            <view class="from-box data-v-79216bc8">
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item data-v-79216bc8" label="姓名" labelPosition="left" prop="aac003" required="{{true}}" vueId="{{'ab0b0b2c-2'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-79216bc8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{userInfo.userName&&userInfo.userName!==null&&userInfo.userName!==''?true:false}}" inputAlign="right" placeholder="请输入" type="text" value="{{form.aac003}}" vueId="{{'ab0b0b2c-3'+','+'ab0b0b2c-2'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item page-cont-item-plus data-v-79216bc8" label="证件类型" labelPosition="left" labelWidth="130" prop="aac043" required="{{true}}" vueId="{{'ab0b0b2c-4'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openCertificate',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',form.aac043&&form.aac043!==null&&form.aac043!==''?'row-left-plus':'']}}">{{''+(form.aac043&&form.aac043!==null&&form.aac043!==''?form.aac043Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-5'+','+'ab0b0b2c-4'}}" wx:if="{{!userInfo.userAccount||userInfo.userAccount===null||userInfo.userAccount===''||userInfo.userAccount==='null'}}"></u-icon>
+                    </view>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item data-v-79216bc8" label="证件号码" labelPosition="left" labelWidth="130" prop="aac044" required="{{true}}" vueId="{{'ab0b0b2c-6'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:click="__e" bind:input="__e" border="{{border}}" class="data-v-79216bc8" data-event-opts="{{[ [ '^blur',[ [ 'idCardChange',['$0'],['form.aac044'] ] ] ],[ '^click',[ [''] ] ],[ '^input',[ [ '__set_model',[ '$0','aac044','$event',[] ],['form'] ] ] ] ]}}" disabled="{{userInfo.userAccount&&userInfo.userAccount!==null&&userInfo.userAccount!==''?true:false}}" inputAlign="right" placeholder="请输入" type="text" value="{{form.aac044}}" vueId="{{'ab0b0b2c-7'+','+'ab0b0b2c-6'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item page-cont-item-plus data-v-79216bc8" label="性别" labelPosition="left" prop="aac004" required="{{true}}" vueId="{{'ab0b0b2c-8'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openSex',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',form.aac004&&form.aac004!==null&&form.aac004!==''?'row-left-plus':'']}}">{{''+(form.aac004&&form.aac004!==null&&form.aac004!==''?form.aac004Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-9'+','+'ab0b0b2c-8'}}" wx:if="{{!userInfo.userAccount||userInfo.userAccount===null||userInfo.userAccount===''||userInfo.userAccount==='null'}}"></u-icon>
+                    </view>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item page-cont-item-plus data-v-79216bc8" label="学历" labelPosition="left" prop="aac011" required="{{true}}" vueId="{{'ab0b0b2c-10'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openEducation',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',form.aac011&&form.aac011!==null&&form.aac011!==''?'row-left-plus':'']}}">{{''+(form.aac011&&form.aac011!==null&&form.aac011!==''?form.aac011Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-11'+','+'ab0b0b2c-10'}}"></u-icon>
+                    </view>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item  data-v-79216bc8" label="联系电话" labelPosition="left" labelWidth="130" prop="aac067" required="{{true}}" vueId="{{'ab0b0b2c-12'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-79216bc8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac067','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请输入" type="number" value="{{form.aac067}}" vueId="{{'ab0b0b2c-13'+','+'ab0b0b2c-12'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item data-v-79216bc8" label="培训人员类别" labelPosition="left" labelWidth="200" prop="bdf008" required="{{true}}" vueId="{{'ab0b0b2c-14'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openPerson',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',$root.g0?'row-left-plus':'']}}">{{''+($root.g1?form.bdf008Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-15'+','+'ab0b0b2c-14'}}"></u-icon>
+                    </view>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item data-v-79216bc8" label="培训分类" labelPosition="left" labelWidth="200" prop="bdz004" required="{{true}}" vueId="{{'ab0b0b2c-16'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openTrainType',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',$root.g2?'row-left-plus':'']}}">{{''+($root.g3?form.bdz004Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-17'+','+'ab0b0b2c-16'}}"></u-icon>
+                    </view>
+                </u-form-item>
+            </view>
+            <view class="from-box data-v-79216bc8">
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item data-v-79216bc8" label="培训地区" labelPosition="left" labelWidth="150" prop="bdc013" required="{{true}}" vueId="{{'ab0b0b2c-18'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openRegion',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',form.bdc013&&form.bdc013!==null&&form.bdc013!==''?'row-left-plus':'']}}">{{''+(form.bdc013&&form.bdc013!==null&&form.bdc013!==''?form.bdc011Name+'/'+form.bdc012Name+'/'+form.bdc013Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-19'+','+'ab0b0b2c-18'}}"></u-icon>
+                    </view>
+                </u-form-item>
+                <u-form-item bind:__l="__l" borderBottom="{{true}}" class="page-cont-item data-v-79216bc8" label="培训工种" labelPosition="left" labelWidth="200" prop="bcb013" required="{{true}}" vueId="{{'ab0b0b2c-20'+','+'ab0b0b2c-1'}}" vueSlots="{{['default']}}">
+                    <view bindtap="__e" class="c-flex row data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'openWorkType',['$event'] ] ] ] ]}}">
+                        <view class="{{['row-left','data-v-79216bc8',$root.g4?'row-left-plus':'']}}">{{''+($root.g5?form.bcb013Name:'请选择')+''}}</view>
+                        <u-icon bind:__l="__l" class="row-right data-v-79216bc8" color="#CACDD5" name="arrow-right" vueId="{{'ab0b0b2c-21'+','+'ab0b0b2c-20'}}"></u-icon>
+                    </view>
+                </u-form-item>
+            </view>
+        </u-form>
+    </view>
+    <view class="page-bottom data-v-79216bc8">
+        <view class="c-flex page-bottom-botton data-v-79216bc8">
+            <view bindtap="__e" class="page-bottom-left c-flex-1 data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'cancelPage',['$event'] ] ] ] ]}}">取消</view>
+            <view bindtap="__e" class="page-bottom-right c-flex-2 data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'submitPage',['$event'] ] ] ] ]}}">确定登记</view>
+        </view>
+    </view>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-79216bc8" data-event-opts="{{[ [ '^confirm',[ ['certificateConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','certificateShow','$event',[] ] ] ] ] ]}}" list="{{certificateList}}" value="{{certificateShow}}" vueId="ab0b0b2c-22"></u-select>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-79216bc8" data-event-opts="{{[ [ '^confirm',[ ['sexConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','sexShow','$event',[] ] ] ] ] ]}}" list="{{sexList}}" value="{{sexShow}}" vueId="ab0b0b2c-23"></u-select>
+    <u-popup bind:__l="__l" bind:input="__e" class="personPop-box data-v-79216bc8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','personTypeShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="bottom" value="{{personTypeShow}}" vueId="ab0b0b2c-24" vueSlots="{{['default']}}">
+        <view class="personPop data-v-79216bc8">
+            <view class="personPop-title c-flex data-v-79216bc8">
+                <view bindtap="__e" class="personPop-left data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'personCancel',['$event'] ] ] ] ]}}">取消</view>
+                <view class="personPop-mid c-flex-1 data-v-79216bc8"></view>
+                <view bindtap="__e" class="personPop-right data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'personConfirm',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+            <scroll-view class="personPop-cont-view data-v-79216bc8" scrollY="true">
+                <view class="personPop-cont data-v-79216bc8">
+                    <view bindtap="__e" class="{{['personPop-cont-item','data-v-79216bc8',item.check?'personPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectPerson',[index] ] ] ] ]}}" wx:for="{{personTypeList}}" wx:key="index">{{''+item.label+''}}</view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:input="__e" class="personPop-box data-v-79216bc8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','trainTypeShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="bottom" value="{{trainTypeShow}}" vueId="ab0b0b2c-25" vueSlots="{{['default']}}">
+        <view class="personPop data-v-79216bc8">
+            <view class="personPop-title c-flex data-v-79216bc8">
+                <view bindtap="__e" class="personPop-left data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'trainCancel',['$event'] ] ] ] ]}}">取消</view>
+                <view class="personPop-mid c-flex-1 data-v-79216bc8"></view>
+                <view bindtap="__e" class="personPop-right data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'trainConfirm',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+            <scroll-view class="personPop-cont-view data-v-79216bc8" scrollY="true">
+                <view class="personPop-cont data-v-79216bc8">
+                    <view bindtap="__e" class="{{['personPop-cont-item','data-v-79216bc8',item.check?'personPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectTrain',[index] ] ] ] ]}}" wx:for="{{trainTypeList}}" wx:key="index">{{''+item.label+''}}</view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:input="__e" class="personPop-box data-v-79216bc8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','workTypeShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="bottom" value="{{workTypeShow}}" vueId="ab0b0b2c-26" vueSlots="{{['default']}}">
+        <view class="personPop data-v-79216bc8">
+            <view class="personPop-title c-flex data-v-79216bc8">
+                <view bindtap="__e" class="personPop-left data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'workTypeCancel',['$event'] ] ] ] ]}}">取消</view>
+                <view class="personPop-mid c-flex-1 data-v-79216bc8"></view>
+                <view bindtap="__e" class="personPop-right data-v-79216bc8" data-event-opts="{{[ [ 'tap',[ [ 'workTypeConfirm',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+            <scroll-view class="personPop-cont-view data-v-79216bc8" scrollY="true">
+                <view class="personPop-cont data-v-79216bc8">
+                    <view bindtap="__e" class="{{['personPop-cont-item','data-v-79216bc8',item.check?'personPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectWorkType',[index] ] ] ] ]}}" wx:for="{{workTypeList}}" wx:key="index">{{''+item.bdz002+''}}</view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-79216bc8" data-event-opts="{{[ [ '^confirm',[ ['educationConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','educationShow','$event',[] ] ] ] ] ]}}" list="{{educationList}}" value="{{educationShow}}" vueId="ab0b0b2c-27"></u-select>
+    <u-picker areaCode="{{['53','5301','530102']}}" bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-79216bc8" data-event-opts="{{[ [ '^confirm',[ ['regionConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','regionShow','$event',[] ] ] ] ] ]}}" mode="region" params="{{regionParams}}" value="{{regionShow}}" vueId="ab0b0b2c-28"></u-picker>
+</view>

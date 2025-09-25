@@ -1,0 +1,14 @@
+<u-popup bind:__l="__l" bind:close="__e" bind:input="__e" class="data-v-3b700f6e" data-event-opts="{{[ [ '^close',[ ['close'] ] ],[ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" height="{{height}}" mode="{{mode}}" value="{{show}}" vueId="32925f58-1" vueSlots="{{['default']}}" width="{{width}}">
+    <view class="filter-box data-v-3b700f6e">
+        <view class="filter-item data-v-3b700f6e">
+            <view class="filter-label data-v-3b700f6e">评价类型</view>
+            <view class="filter-main data-v-3b700f6e">
+                <view bindtap="__e" class="{{['data-v-3b700f6e','filter-tag',activeObj.value==item.value?'Cfilter-tag':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'onClick',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">{{''+item.label+''}}</view>
+            </view>
+        </view>
+        <view class="btn-box data-v-3b700f6e">
+            <view bindtap="__e" class="btn1 data-v-3b700f6e" data-event-opts="{{[ [ 'tap',[ [ 'reset',['$event'] ] ] ] ]}}">重置</view>
+            <view bindtap="__e" class="btn2 data-v-3b700f6e" data-event-opts="{{[ [ 'tap',[ [ 'onConfirm',['$event'] ] ] ] ]}}">确定</view>
+        </view>
+    </view>
+</u-popup>

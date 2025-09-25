@@ -1,0 +1,13 @@
+.page-box.data-v-67733910 {
+    padding: 15rpx;
+}
+
+.pageMain.data-v-67733910 {
+    background-color: #fff;
+    height: 92vh;
+    padding: 0 30rpx;
+}
+
+.submit-box.data-v-67733910 {
+    margin-top: 200rpx;
+}

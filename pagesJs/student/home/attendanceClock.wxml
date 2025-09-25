@@ -1,0 +1,202 @@
+<view class="page-box data-v-4e157b0e">
+    <view class="statics-tab c-flex data-v-4e157b0e" wx:if="{{isPunchAudit===1}}">
+        <view bindtap="__e" class="{{['statics-tab-item','data-v-4e157b0e',staticsIndex===item.id?'statics-tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'staticsChange',['$0'],[ [ ['staticsTabList','',index,'id'] ] ] ] ] ] ]}}" wx:if="{{item.isShow}}" wx:for="{{staticsTabList}}" wx:key="index">{{item.name}}</view>
+    </view>
+    <view class="cont1 data-v-4e157b0e" wx:if="{{staticsIndex===0}}">
+        <view class="cont1-top  data-v-4e157b0e">
+            <view class="cont1-top-row c-flex data-v-4e157b0e">
+                <image class="cont1-top-row-icon data-v-4e157b0e" mode="aspectFit" src="{{staticSrc03}}"></image>
+                <view class="cont1-top-row-left data-v-4e157b0e">
+                    <view class="cont1-top-row-title data-v-4e157b0e" wx:if="{{isCourse===1}}">{{''+classList[0].bdf037+''}}</view>
+                    <view bindtap="__e" class="cont1-top-row-more c-flex data-v-4e157b0e" data-event-opts="{{[ [ 'tap',[ [ 'lookMorePage',['$event'] ] ] ] ]}}">
+                        <view class="cont1-top-row-more-value c-flex-1 data-v-4e157b0e" wx:if="{{isCourse===1}}">{{''+classList[0].curriculums[0].bde024+''}}</view>
+                        <view class="cont1-top-row-more-value c-flex-1 data-v-4e157b0e" wx:if="{{isCourse===0}}">该时间段暂无课程！</view>
+                        <u-icon bind:__l="__l" class="data-v-4e157b0e" color="#ddebfd" name="arrow-right" size="24" vueId="45b38dad-1" wx:if="{{isCourse===1}}"></u-icon>
+                    </view>
+                </view>
+            </view>
+            <view class="cont1-top-time data-v-4e157b0e">
+                <view class="cont1-top-time-address data-v-4e157b0e" wx:if="{{isCourse===1}}">{{'上课地点：\n\t\t\t\t\t'+classList[0].bvf010+''}}</view>
+            </view>
+        </view>
+        <view class="cont1-sign data-v-4e157b0e">
+            <view class="{{['cont1-sign-box','','data-v-4e157b0e',isCourse===1?'':'cont1-sign-plus']}}">
+                <view class="sign-cont data-v-4e157b0e">
+                    <view bindtap="__e" class="{{['sign','data-v-4e157b0e',item.$orig.isSelect===1?'sign-plus':item.$orig.isSelect===2?'sign-plus-sucess':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'isGetPunchCard',[2,'$0',index],[ [ ['punchCard','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}">
+                        <view class="sign-box data-v-4e157b0e">
+                            <view class="sign-box-title data-v-4e157b0e">{{''+(item.m0===1?'上午签到':item.m1===2?'上午签退':item.m2===3?'下午签到':item.m3===4?'下午签退':'')+'\n\t\t\t\t\t\t\t\t'+item.$orig.clockTime+''}}</view>
+                            <view class="data-v-4e157b0e" wx:if="{{item.m4===0}}">
+                                <view class="sign-box-title-tip-three data-v-4e157b0e" wx:if="{{item.m5}}">{{'请在 '+item.$orig.clockTime+' 前签到'}}</view>
+                                <view class="sign-box-title-tip-three data-v-4e157b0e" wx:if="{{item.m6}}">{{'请在 '+item.$orig.clockTime+' 后签退'}}</view>
+                            </view>
+                            <view class="sign-box-title-tip-two c-flex  data-v-4e157b0e" wx:if="{{item.m7===1}}">
+                                <u-icon bind:__l="__l" class="data-v-4e157b0e" color="#ffffff" name="checkmark-circle" size="24" style="margin-right:4rpx;" vueId="{{'45b38dad-2-'+index}}"></u-icon>
+                                <view class="data-v-4e157b0e">{{''+(item.$orig.actualClockTime&&item.$orig.actualClockTime!==null&&item.$orig.actualClockTime!==''?item.m8:'')+'\n\t\t\t\t\t\t\t\t\t'+(item.m9===1?'已签到':item.m10===2?'已签退':item.m11===3?'已签到':item.m12===4?'已签退':'')+''}}</view>
+                            </view>
+                            <view class="sign-box-title-tip data-v-4e157b0e" wx:if="{{item.m13===0}}">未打卡</view>
+                        </view>
+                    </view>
+                </view>
+                <view class="address c-flex data-v-4e157b0e" wx:if="{{isCourse===1}}">
+                    <u-icon bind:__l="__l" class="address-icon data-v-4e157b0e" color="#666666" name="map" size="40" vueId="45b38dad-3" wx:if="{{addressObj.bdc005!==''}}"></u-icon>
+                    <view class="address-value data-v-4e157b0e">{{'当前地址：'+(addressObj.bdc004&&addressObj.bdc004!==null&&addressObj.bdc004!==''?addressObj.bdc004:addressObj.bdc005&&addressObj.bdc005!==null&&addressObj.bdc005!==''?addressObj.bdc005+', '+addressObj.bdc006:'')+''}}<text bindtap="__e" class="data-v-4e157b0e" data-event-opts="{{[ [ 'tap',[ [ 'getCurrentLocation',['$event'] ] ] ] ]}}">{{addressObj.bdc005!==null&&addressObj.bdc005!==''?'刷新地址':'获取地址'}}</text>
+                        <u-icon bind:__l="__l" bind:click="__e" class="address-icon2 data-v-4e157b0e" color="#054AE3" data-event-opts="{{[ [ '^click',[ ['getCurrentLocation'] ] ] ]}}" name="reload" size="23" vueId="45b38dad-4"></u-icon>
+                    </view>
+                </view>
+                <view class="address-about data-v-4e157b0e" wx:if="{{isCourse===1&&getLocationTip!==''}}">{{getLocationTip+''}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="cont2 data-v-4e157b0e" wx:if="{{staticsIndex===1}}">
+        <view class="cont2-top data-v-4e157b0e">
+            <view bindtap="__e" class="cont2-top-title data-v-4e157b0e" data-event-opts="{{[ [ 'tap',[ [ 'classChangePage',['$event'] ] ] ] ]}}">{{''+($root.g0?personList[personIndex].bdf037:'')+''}}<view bindtap="__e" class="cont2-top-title-icon data-v-4e157b0e" data-event-opts="{{[ [ 'tap',[ [ 'classChangePage',['$event'] ] ] ] ]}}" wx:if="{{$root.g1>1}}">
+                    <view class="c-flex c-column data-v-4e157b0e">
+                        <u-icon bind:__l="__l" class="cont2-top-title-icon1 data-v-4e157b0e" color="#ffffff" name="arrow-up-fill" size="20" vueId="45b38dad-5"></u-icon>
+                        <u-icon bind:__l="__l" class="cont2-top-title-icon2 data-v-4e157b0e" color="#ffffff" name="arrow-down-fill" size="20" vueId="45b38dad-6"></u-icon>
+                    </view>
+                </view>
+            </view>
+            <view class="statics-box data-v-4e157b0e">
+                <view class="statics-time c-flex data-v-4e157b0e">
+                    <view class="statics-time-value c-flex-1 data-v-4e157b0e">{{'统计截止 '+currentDate}}</view>
+                </view>
+                <view class="statics-row c-flex data-v-4e157b0e">
+                    <view class="statics-row-item c-flex-1 data-v-4e157b0e">
+                        <image class="statics-row-icon data-v-4e157b0e" mode="aspectFit" src="{{staticSrc01}}"></image>
+                        <view class="statics-row-right data-v-4e157b0e">
+                            <view class="statics-row-num data-v-4e157b0e">{{''+($root.g2?personList[personIndex].one:0)+''}}</view>
+                            <view class="statics-row-label data-v-4e157b0e">出勤次数</view>
+                        </view>
+                    </view>
+                    <view class="statics-row-item-right c-flex-1 data-v-4e157b0e">
+                        <image class="statics-row-icon data-v-4e157b0e" mode="aspectFit" src="{{staticSrc02}}"></image>
+                        <view class="statics-row-right data-v-4e157b0e">
+                            <view class="statics-row-num data-v-4e157b0e">{{''+($root.g3?personList[personIndex].two:0)+''}}</view>
+                            <view class="statics-row-label data-v-4e157b0e">出勤率</view>
+                        </view>
+                    </view>
+                </view>
+                <view class="statics-bottom c-flex data-v-4e157b0e">
+                    <view class="statics-bottom-item data-v-4e157b0e">
+                        <view class="statics-bottom-num data-v-4e157b0e">{{''+($root.g4?personList[personIndex].three:0)+''}}</view>
+                        <view class="statics-bottom-label data-v-4e157b0e">迟到次数</view>
+                    </view>
+                    <view class="statics-bottom-item data-v-4e157b0e">
+                        <view class="statics-bottom-num data-v-4e157b0e">{{''+($root.g5?personList[personIndex].four:0)+''}}</view>
+                        <view class="statics-bottom-label data-v-4e157b0e">早退次数</view>
+                    </view>
+                    <view class="statics-bottom-item data-v-4e157b0e">
+                        <view class="statics-bottom-num data-v-4e157b0e">{{''+($root.g6?personList[personIndex].five:0)+''}}</view>
+                        <view class="statics-bottom-label data-v-4e157b0e">请假次数</view>
+                    </view>
+                    <view class="statics-bottom-item data-v-4e157b0e">
+                        <view class="statics-bottom-num data-v-4e157b0e">{{''+($root.g7?personList[personIndex].six:0)+''}}</view>
+                        <view class="statics-bottom-label data-v-4e157b0e">缺勤次数</view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="cont2-mid data-v-4e157b0e">
+            <view class="cont-title c-flex data-v-4e157b0e">
+                <view class="cont-title-label c-flex-1 data-v-4e157b0e">打卡详情</view>
+            </view>
+            <view class="data-v-4e157b0e" wx:if="{{$root.g8}}">
+                <view class="cont-item data-v-4e157b0e" wx:for="{{$root.l1}}" wx:key="index">
+                    <view class="cont-item-date data-v-4e157b0e">{{''+item.$orig.bdc002+''}}<view class="cont-item-tag data-v-4e157b0e" wx:if="{{item.$orig.statusOne===1&&item.$orig.statusTwo===1}}">全勤</view>
+                        <view class="cont-item-tag cont-item-tag-plus data-v-4e157b0e" wx:if="{{item.$orig.statusOne===3||item.$orig.statusTwo===3}}">缺卡</view>
+                    </view>
+                    <view class="cont-item-course data-v-4e157b0e" wx:if="{{item.$orig.bde024&&item.$orig.bde024!==null&&item.$orig.bde024!==''}}">{{''+item.$orig.bde024+'('+item.m14+' ~ '+item.m15+')'}}</view>
+                    <view class="cont-item-row cont-item-row-one c-flex data-v-4e157b0e" wx:if="{{item.$orig.statusOne!==3||item.$orig.statusTwo!==3}}">
+                        <view class="cont-item-row-left data-v-4e157b0e">
+                            <view class="cont-item-row-circle data-v-4e157b0e"></view>
+                        </view>
+                        <view class="cont-item-row-right data-v-4e157b0e">
+                            <view class="cont-item-title data-v-4e157b0e">{{''+(item.$orig.statusOne!==3?'上课签到':'上课未打卡')+''}}<text class="cont-item-value data-v-4e157b0e">{{item.$orig.bdc003&&item.$orig.bdc003!==null&&item.$orig.bdc003!==''?item.m16:''}}</text>
+                                <text class="cont-item-tip data-v-4e157b0e" wx:if="{{item.$orig.statusOne===2}}">(迟到)</text>
+                            </view>
+                            <view class="cont-item-address data-v-4e157b0e" wx:if="{{item.$orig.bdc004&&item.$orig.bdc004!==null&&item.$orig.bdc004!==''}}">
+                                <u-icon bind:__l="__l" class="cont-item-address-icon data-v-4e157b0e" color="#666666" name="map" size="30" vueId="{{'45b38dad-7-'+index}}"></u-icon>{{item.$orig.bdc004+''}}</view>
+                        </view>
+                    </view>
+                    <view class="cont-item-row c-flex data-v-4e157b0e" wx:if="{{item.$orig.statusOne!==3||item.$orig.statusTwo!==3}}">
+                        <view class="cont-item-row-left data-v-4e157b0e">
+                            <view class="cont-item-row-circle data-v-4e157b0e"></view>
+                        </view>
+                        <view class="cont-item-row-right data-v-4e157b0e">
+                            <view class="cont-item-title data-v-4e157b0e">{{''+(item.$orig.statusTwo!==3?'下课签退':'下课未打卡')+''}}<text class="cont-item-value data-v-4e157b0e">{{item.$orig.bdc008&&item.$orig.bdc008!==null&&item.$orig.bdc008!==''?item.m17:''}}</text>
+                                <text class="cont-item-tip data-v-4e157b0e" wx:if="{{item.$orig.statusTwo===2}}">(早退)</text>
+                            </view>
+                            <view class="cont-item-address data-v-4e157b0e" wx:if="{{item.$orig.bdc009&&item.$orig.bdc009!==null&&item.$orig.bdc009!==''}}">
+                                <u-icon bind:__l="__l" class="cont-item-address-icon data-v-4e157b0e" color="#666666" name="map" size="30" vueId="{{'45b38dad-8-'+index}}"></u-icon>{{item.$orig.bdc009+''}}</view>
+                        </view>
+                    </view>
+                    <view class="cont-item-null data-v-4e157b0e" wx:if="{{item.$orig.statusOne===3&&item.$orig.statusTwo===3}}">
+                        <image class="cont-item-null-icon data-v-4e157b0e" mode="aspectFit" src="{{nullSrc01}}"></image>
+                        <view class="cont-item-null-tip data-v-4e157b0e">没有打卡记录</view>
+                    </view>
+                </view>
+            </view>
+            <view class="cont-item data-v-4e157b0e" wx:else>
+                <view class="cont-item-null data-v-4e157b0e">
+                    <image class="cont-item-null-icon data-v-4e157b0e" mode="aspectFit" src="{{nullSrc01}}"></image>
+                    <view class="cont-item-null-tip data-v-4e157b0e">没有打卡记录</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="40" class="data-v-4e157b0e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','changeShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{changeShow}}" vueId="45b38dad-9" vueSlots="{{['default']}}">
+        <view class="changePopup data-v-4e157b0e">
+            <view class="coursePopup-top data-v-4e157b0e">班级切换<u-icon bind:__l="__l" bind:click="__e" class="coursePopup-top-icon data-v-4e157b0e" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['changeClose'] ] ] ]}}" name="close" size="36" vueId="{{'45b38dad-10'+','+'45b38dad-9'}}"></u-icon>
+            </view>
+            <view class="changePopup-top data-v-4e157b0e">
+                <view class="coursePopup-cont-title data-v-4e157b0e">当前班级</view>
+                <view class="changePopup-row c-flex data-v-4e157b0e">
+                    <image class="changePopup-row-icon data-v-4e157b0e" mode="aspectFit" src="{{popIconSrc01}}"></image>
+                    <view class="changePopup-row-right data-v-4e157b0e">
+                        <view class="changePopup-row-title data-v-4e157b0e">{{''+($root.g9>0?classChangeList[selectIndex].bdf037:'')+''}}</view>
+                    </view>
+                </view>
+            </view>
+            <view class="coursePopup-cont data-v-4e157b0e">
+                <scroll-view class="coursePopup-cont-view data-v-4e157b0e" scrollY="true">
+                    <view class="coursePopup-cont-title data-v-4e157b0e">其他班级</view>
+                    <view bindtap="__e" class="{{['changePopup-row','c-flex','data-v-4e157b0e',selectIndex===index?'changePopup-row-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectClassChange',[index] ] ] ] ]}}" wx:for="{{classChangeList}}" wx:key="index">
+                        <image class="changePopup-row-icon data-v-4e157b0e" mode="aspectFit" src="{{popIconSrc01}}"></image>
+                        <view class="changePopup-row-right changePopup-row-right-plus data-v-4e157b0e">
+                            <view class="changePopup-row-title data-v-4e157b0e">{{item.bdf037}}</view>
+                        </view>
+                        <image class="changePopup-row-icon2 data-v-4e157b0e" mode="aspectFit" src="{{popIconSrc02}}" wx:if="{{selectIndex===index}}"></image>
+                    </view>
+                </scroll-view>
+            </view>
+            <view class="changePopup-bottom data-v-4e157b0e">
+                <view bindtap="__e" class="changePopup-bottom-botton data-v-4e157b0e" data-event-opts="{{[ [ 'tap',[ [ 'changeClassOrder',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="40" class="data-v-4e157b0e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','courseShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{courseShow}}" vueId="45b38dad-11" vueSlots="{{['default']}}">
+        <view class="coursePopup data-v-4e157b0e">
+            <view class="coursePopup-top data-v-4e157b0e">课程详情<u-icon bind:__l="__l" bind:click="__e" class="coursePopup-top-icon data-v-4e157b0e" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['courseClose'] ] ] ]}}" name="close" size="36" vueId="{{'45b38dad-12'+','+'45b38dad-11'}}"></u-icon>
+            </view>
+            <view class="coursePopup-cont data-v-4e157b0e">
+                <scroll-view class="coursePopup-cont-view data-v-4e157b0e" scrollY="true">
+                    <view class="coursePopup-cont-title coursePopup-cont-title-plus data-v-4e157b0e">当前班级</view>
+                    <view class="coursePopup-cont-row data-v-4e157b0e">{{classList[0].bdf037+''}}</view>
+                    <view class="coursePopup-cont-title data-v-4e157b0e">打卡课程</view>
+                    <view class="coursePopup-cont-row data-v-4e157b0e" wx:for="{{classList[0].curriculums}}" wx:key="index">{{item.bde024+''}}</view>
+                </scroll-view>
+            </view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="10" class="data-v-4e157b0e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','popShow','$event',[] ] ] ] ] ]}}" mode="center" value="{{popShow}}" vueId="45b38dad-13" vueSlots="{{['default']}}">
+        <view class="pop-box data-v-4e157b0e">
+            <image class="pop-icon data-v-4e157b0e" mode="aspectFit" src="{{cheackSrc01}}" wx:if="{{isOk===0||isOk===1}}"></image>
+            <image class="pop-icon data-v-4e157b0e" mode="aspectFit" src="{{cheackSrc02}}" wx:if="{{isOk===2}}"></image>
+            <view class="pop-cont data-v-4e157b0e">
+                <view class="pop-cont-title data-v-4e157b0e">{{(isOk===0?'打卡成功!':isOk===1?'签退成功!':'打卡失败!')+''}}</view>
+                <view class="pop-cont-tip data-v-4e157b0e">{{''+(isOk===0?'您已打卡成功！':isOk===1?'您已签退成功！':'打卡失败，请重新打卡或让班主任提交【打卡异常上报】。')+''}}</view>
+                <view bindtap="__e" class="pop-cont-botton data-v-4e157b0e" data-event-opts="{{[ [ 'tap',[ [ 'popClose',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

@@ -1,0 +1,184 @@
+<view class="page-box data-v-1fe61ff7">
+    <nav-bar-index bind:__l="__l" class="data-v-1fe61ff7 vue-ref" data-ref="indexNavbar" imgHeight="340" isBack="{{false}}" isTitle="应聘简历" navBackGround="{{navBackGroundType}}" userInfo="{{$root.a0}}" vueId="46434022-1"></nav-bar-index>
+    <view class="help-nav data-v-1fe61ff7">
+        <view class="tab data-v-1fe61ff7">
+            <view bindtap="__e" class="{{['data-v-1fe61ff7',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',['$0',index],[ [ ['helpNav','',index] ] ] ] ] ] ]}}" wx:for="{{helpNav}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+    </view>
+    <view class="help-list data-v-1fe61ff7">
+        <scroll-view bindscrolltolower="__e" class="data-v-1fe61ff7" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;">
+            <yt-none bind:__l="__l" class="data-v-1fe61ff7" isShow="{{showNone}}" tip="暂无相关简历信息" vueId="46434022-2"></yt-none>
+            <block wx:if="{{current==2}}">
+                <view class="help-item data-v-1fe61ff7" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="help-top data-v-1fe61ff7">
+                        <view class="help-lt data-v-1fe61ff7">
+                            <view class="job-name data-v-1fe61ff7">{{item.$orig.acb213}}</view>
+                        </view>
+                        <view class="help-rt data-v-1fe61ff7">
+                            <view class="feedback-result data-v-1fe61ff7">
+                                <view class="active1 data-v-1fe61ff7" wx:if="{{item.$orig.acc315=='0'}}">线下面试</view>
+                                <view class="active2 data-v-1fe61ff7" wx:if="{{item.$orig.acc315=='1'}}">线上面试</view>
+                            </view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="help-center data-v-1fe61ff7" data-event-opts="{{[ [ 'tap',[ [ 'toResumeDetail',['$0'],[ [ ['callList','',index] ] ] ] ] ] ]}}">
+                        <view class="center-lt data-v-1fe61ff7">
+                            <u-avatar bind:__l="__l" class="data-v-1fe61ff7" height="100" shape="circle" src="{{item.m0}}" vueId="{{'46434022-3-'+index}}" width="100"></u-avatar>
+                        </view>
+                        <view class="center-rt data-v-1fe61ff7">
+                            <view class="help-title data-v-1fe61ff7">
+                                <view class="title-lt data-v-1fe61ff7">
+                                    <text class="data-v-1fe61ff7">{{item.$orig.aac003}}</text>
+                                    <view class="{{['_i','data-v-1fe61ff7',true?'ic ic-sex':'',item.$orig.aac004=='2'?'ic-girl':'',item.$orig.aac004=='1'?'ic-boy':'']}}"></view>
+                                </view>
+                            </view>
+                            <view class="help-decr data-v-1fe61ff7">
+                                <text class="data-v-1fe61ff7">{{(item.$orig.age?item.$orig.age:'--')+'岁'}}</text>
+                                <text class="data-v-1fe61ff7">{{item.$orig.aac011?item.g0:'学历未知'}}</text>
+                                <text class="data-v-1fe61ff7">{{item.$orig.acc217?item.g1:'经验未知'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="link-person-info data-v-1fe61ff7">
+                        <view class="link-base data-v-1fe61ff7" wx:if="{{item.$orig.acb222}}">
+                            <view class="link-base-info _p data-v-1fe61ff7">面试联系人</view>
+                            <view class="_p data-v-1fe61ff7">{{item.$orig.acb224}}</view>
+                        </view>
+                        <view class="link-base data-v-1fe61ff7" wx:if="{{item.$orig.acb222}}">
+                            <view class="link-base-info _p data-v-1fe61ff7">联系电话</view>
+                            <view class="_p data-v-1fe61ff7">{{item.$orig.acb225}}</view>
+                        </view>
+                        <view class="link-base data-v-1fe61ff7" wx:if="{{item.$orig.acb222}}">
+                            <view class="link-base-info _p data-v-1fe61ff7">面试时间</view>
+                            <view class="_p data-v-1fe61ff7">{{item.$orig.acb222}}</view>
+                        </view>
+                    </view>
+                    <view class="invite-info data-v-1fe61ff7">
+                        <view class="data-v-1fe61ff7" style="text-align:left;color:#999999;" wx:if="{{item.$orig.acb223}}">{{'面试地点：'+item.$orig.acb223+''}}</view>
+                    </view>
+                </view>
+            </block>
+            <block wx:if="{{current==0||current==1}}">
+                <view class="help-item data-v-1fe61ff7" wx:for="{{$root.l1}}" wx:key="index">
+                    <view class="help-top data-v-1fe61ff7">
+                        <view class="help-lt data-v-1fe61ff7">
+                            <view class="job-name data-v-1fe61ff7">{{item.$orig.acb213}}</view>
+                        </view>
+                        <view class="help-rt data-v-1fe61ff7">
+                            <view class="feedback-result data-v-1fe61ff7">
+                                <view class="active1 data-v-1fe61ff7" wx:if="{{item.$orig.acc04z=='0'}}">未反馈</view>
+                                <view class="active2 data-v-1fe61ff7" wx:if="{{item.$orig.acc04z=='1'}}">接受邀请</view>
+                                <view class="active1 data-v-1fe61ff7" wx:if="{{item.$orig.acc04z=='2'}}">拒绝邀请</view>
+                            </view>
+                            <view class="feedback-result data-v-1fe61ff7">
+                                <view class="active1 data-v-1fe61ff7" wx:if="{{item.$orig.acc676=='0'}}">未查看</view>
+                                <view class="active2 data-v-1fe61ff7" wx:if="{{item.$orig.acc676=='1'}}">已查看</view>
+                                <view class="active2 data-v-1fe61ff7" wx:if="{{item.$orig.acc676=='2'}}">已安排面试</view>
+                                <view class="active1 data-v-1fe61ff7" wx:if="{{item.$orig.acc676=='3'}}">不合适简历</view>
+                                <view class="active2 data-v-1fe61ff7" wx:if="{{item.$orig.acc676=='4'}}">不限</view>
+                            </view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="help-center data-v-1fe61ff7" data-event-opts="{{[ [ 'tap',[ [ 'viewResume',['$0'],[ [ ['deliverList','',index] ] ] ] ] ] ]}}">
+                        <view class="center-lt data-v-1fe61ff7">
+                            <u-avatar bind:__l="__l" class="data-v-1fe61ff7" height="100" shape="circle" src="{{item.m1}}" vueId="{{'46434022-4-'+index}}" width="100"></u-avatar>
+                        </view>
+                        <view class="center-rt data-v-1fe61ff7">
+                            <view class="help-title data-v-1fe61ff7">
+                                <view class="title-lt data-v-1fe61ff7">
+                                    <text class="data-v-1fe61ff7">{{item.$orig.aac003}}</text>
+                                    <view class="{{['_i','data-v-1fe61ff7',true?'ic ic-sex':'',item.$orig.aac004=='2'?'ic-girl':'',item.$orig.aac004=='1'?'ic-boy':'']}}"></view>
+                                </view>
+                            </view>
+                            <view class="help-decr data-v-1fe61ff7">
+                                <text class="data-v-1fe61ff7">{{(item.$orig.age?item.$orig.age:'-')+'岁'}}</text>
+                                <text class="data-v-1fe61ff7">{{item.$orig.aac011?item.g2:'学历未知'}}</text>
+                                <text class="data-v-1fe61ff7">{{item.$orig.acc217?item.g3:'经验未知'}}</text>
+                            </view>
+                            <view class="help-phone data-v-1fe61ff7">{{'电话：'+(item.$orig.aac067||'未知')}}</view>
+                        </view>
+                    </view>
+                    <view class="help-bottom data-v-1fe61ff7" style="padding-top:16rpx;border-top:1px solid #eee;">
+                        <view bindtap="__e" class="help-btn data-v-1fe61ff7" data-event-opts="{{[ [ 'tap',[ [ 'sendInvited',['$0'],[ [ ['deliverList','',index] ] ] ] ] ] ]}}">邀请面试</view>
+                        <view bindtap="__e" class="help-btn data-v-1fe61ff7" data-event-opts="{{[ [ 'tap',[ [ 'refuseInvited',['$0'],[ [ ['deliverList','',index] ] ] ] ] ] ]}}">面试回绝</view>
+                    </view>
+                </view>
+            </block>
+            <block wx:if="{{current==3}}">
+                <view class="help-item data-v-1fe61ff7" wx:for="{{$root.l2}}" wx:key="index">
+                    <view class="help-top data-v-1fe61ff7">
+                        <view class="help-lt data-v-1fe61ff7">
+                            <view class="job-name data-v-1fe61ff7">{{item.$orig.acb213?item.$orig.acb213:item.$orig.aca112}}</view>
+                        </view>
+                        <view class="help-rt data-v-1fe61ff7">
+                            <view class="job-time data-v-1fe61ff7">{{item.$orig.aae046}}</view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="help-center data-v-1fe61ff7" data-event-opts="{{[ [ 'tap',[ [ 'toResumeDetail',['$0'],[ [ ['refuseList','',index] ] ] ] ] ] ]}}">
+                        <view class="center-lt data-v-1fe61ff7">
+                            <u-image bind:__l="__l" class="data-v-1fe61ff7" height="100" shape="circle" src="{{item.m2}}" vueId="{{'46434022-5-'+index}}" width="100"></u-image>
+                        </view>
+                        <view class="center-rt data-v-1fe61ff7">
+                            <view class="help-title data-v-1fe61ff7">
+                                <view class="title-lt data-v-1fe61ff7">
+                                    <text class="data-v-1fe61ff7">{{item.$orig.aac003}}</text>
+                                    <view class="{{['_i','data-v-1fe61ff7',true?'ic ic-sex':'',item.$orig.aac004=='2'?'ic-girl':'',item.$orig.aac004=='1'?'ic-boy':'']}}"></view>
+                                </view>
+                            </view>
+                            <view class="help-decr data-v-1fe61ff7">
+                                <text class="data-v-1fe61ff7">{{(item.$orig.age?item.$orig.age:'--')+'岁'}}</text>
+                                <text class="data-v-1fe61ff7">{{item.$orig.aac011?item.g4:'学历未知'}}</text>
+                                <text class="data-v-1fe61ff7">{{item.$orig.acc217?item.g5:'经验未知'}}</text>
+                            </view>
+                            <view class="help-phone data-v-1fe61ff7">{{'电话：'+(item.$orig.aac067||'未知')}}</view>
+                        </view>
+                    </view>
+                    <view class="refuse-reason data-v-1fe61ff7">
+                        <view class="data-v-1fe61ff7" wx:if="{{item.$orig.acc302}}">{{'回绝说明：'+item.$orig.acc302}}</view>
+                    </view>
+                </view>
+            </block>
+        </scroll-view>
+    </view>
+    <tab-bar-index barType="1" bind:__l="__l" class="data-v-1fe61ff7 vue-ref" current_menu="{{0}}" data-ref="indexTabbar" vueId="46434022-6"></tab-bar-index>
+    <send-invited-modal aab001="{{$root.m3}}" bind:__l="__l" bind:confirm="__e" class="data-v-1fe61ff7 vue-ref" data-event-opts="{{[ [ '^confirm',[ ['doSendInvited'] ] ] ]}}" data-ref="modalApply" resume="{{resumeInfo}}" type="0" vueId="46434022-7"></send-invited-modal>
+    <send-invited-modal aab001="{{$root.m4}}" bind:__l="__l" bind:confirm="__e" class="data-v-1fe61ff7 vue-ref" data-event-opts="{{[ [ '^confirm',[ ['doSendRefuse'] ] ] ]}}" data-ref="modalRefuse" resume="{{resumeInfo}}" type="1" vueId="46434022-8"></send-invited-modal>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-1fe61ff7" data-event-opts="{{[ [ '^close',[ ['closeFeedBack'] ] ],[ '^input',[ [ '__set_model',[ '','showFeedBack','$event',[] ] ] ] ] ]}}" mode="center" value="{{showFeedBack}}" vueId="46434022-9" vueSlots="{{['default']}}" width="686rpx">
+        <view class="feedback-box data-v-1fe61ff7">
+            <view class="feedback-title data-v-1fe61ff7">
+                <view class="title-lt data-v-1fe61ff7">
+                    <u-image bind:__l="__l" class="data-v-1fe61ff7" height="44" src="{{baseImgUrl+'/static/images/ic_feedback_title.png'}}" vueId="{{'46434022-10'+','+'46434022-9'}}" width="44"></u-image>
+                    <text class="data-v-1fe61ff7">面试反馈</text>
+                </view>
+            </view>
+            <view class="feedback-center data-v-1fe61ff7">
+                <view class="feedback-item data-v-1fe61ff7">
+                    <u-radio-group bind:__l="__l" bind:change="__e" class="data-v-1fe61ff7" data-event-opts="{{[ [ '^change',[ ['radioGroupChange'] ] ] ]}}" vueId="{{'46434022-11'+','+'46434022-9'}}" vueSlots="{{['default']}}">
+                        <u-radio bind:__l="__l" class="data-v-1fe61ff7" disabled="{{item.disabled}}" name="{{item.code}}" vueId="{{'46434022-12-'+index+','+'46434022-11'}}" vueSlots="{{['default']}}" wx:for="{{acc312List}}" wx:key="index">{{''+item.name+''}}</u-radio>
+                    </u-radio-group>
+                </view>
+                <view class="feedback-item data-v-1fe61ff7">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-1fe61ff7" customStyle="{{feedbackTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc313','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入本次面试对招聘人员的反馈信息…" type="textarea" value="{{acc313}}" vueId="{{'46434022-13'+','+'46434022-9'}}"></u-input>
+                </view>
+            </view>
+            <view class="feedback-bottom data-v-1fe61ff7">
+                <u-button bind:__l="__l" bind:click="__e" class="feedback-btn data-v-1fe61ff7" data-event-opts="{{[ [ '^click',[ ['closeFeedBack'] ] ] ]}}" vueId="{{'46434022-14'+','+'46434022-9'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="feedback-btn data-v-1fe61ff7" data-event-opts="{{[ [ '^click',[ ['sendFeedback'] ] ] ]}}" type="primary" vueId="{{'46434022-15'+','+'46434022-9'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+    <view class="dialog-mask data-v-1fe61ff7" wx:if="{{showFeedBacked}}">
+        <view class="feedbacked-box data-v-1fe61ff7">
+            <view class="feedbacked-top data-v-1fe61ff7">
+                <u-image bind:__l="__l" class="feedbacked-img data-v-1fe61ff7" height="452" src="{{baseImgUrl+'/static/images/ic_feedbacked_top.png'}}" vueId="46434022-16" width="622"></u-image>
+            </view>
+            <view class="feedbacked-center data-v-1fe61ff7">
+                <view class="feedbacked-title data-v-1fe61ff7">招聘反馈</view>
+                <view class="feedbacked-decr data-v-1fe61ff7">{{acc313}}</view>
+            </view>
+            <view class="feedbacked-bottom data-v-1fe61ff7">
+                <u-button bind:__l="__l" bind:click="__e" class="feedbacked-btn data-v-1fe61ff7" data-event-opts="{{[ [ '^click',[ ['closeFeedBacked'] ] ] ]}}" shape="circle" type="primary" vueId="46434022-17" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,95 @@
+.businessProgress.data-v-490cb8fb {
+    padding: 24rpx 32rpx;
+}
+
+.common-title.data-v-490cb8fb {
+    box-sizing: border-box;
+    color: #333;
+    font-family: PingFangSC-Medium,PingFang SC;
+    font-size: 32rpx;
+    font-weight: 500;
+    height: 90rpx;
+    line-height: 90rpx;
+    padding-left: 24rpx;
+    position: relative;
+}
+
+.common-title.data-v-490cb8fb::after {
+    background: #004cfa;
+    content: "";
+    height: 32rpx;
+    left: 0;
+    position: absolute;
+    top: 29rpx;
+    width: 6rpx;
+}
+
+.progress-li.data-v-490cb8fb {
+    overflow: hidden;
+    padding: 24rpx 0;
+}
+
+.time-step.data-v-490cb8fb {
+    color: #333;
+    float: left;
+    text-align: right;
+    width: 150rpx;
+}
+
+.sq-time.data-v-490cb8fb,.time-step.data-v-490cb8fb {
+    font-family: PingFangSC-Regular,PingFang SC;
+    font-size: 28rpx;
+    font-weight: 400;
+}
+
+.sq-time.data-v-490cb8fb {
+    color: #999;
+    line-height: 40rpx;
+    margin-top: 12rpx;
+}
+
+.icon-step.data-v-490cb8fb {
+    float: left;
+    height: 40rpx;
+    margin: 0 10rpx;
+    position: relative;
+    width: 40rpx;
+}
+
+.icon-step image.data-v-490cb8fb {
+    height: 100%;
+    width: 100%;
+}
+
+.progress-line.data-v-490cb8fb {
+    background: #14d6e6;
+    height: 130rpx;
+    left: 20rpx;
+    position: absolute;
+    top: 50rpx;
+    width: 4rpx;
+}
+
+.info-step.data-v-490cb8fb {
+    float: right;
+    width: calc(100% - 220rpx);
+}
+
+.info-title.data-v-490cb8fb {
+    color: #333;
+    font-family: PingFangSC-Medium,PingFang SC;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.info-title-active.data-v-490cb8fb {
+    color: red;
+}
+
+.info-per-p.data-v-490cb8fb {
+    color: #999;
+    font-family: PingFangSC-Regular,PingFang SC;
+    font-size: 28rpx;
+    font-weight: 400;
+    line-height: 60rpx;
+}

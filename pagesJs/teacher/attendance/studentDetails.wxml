@@ -1,0 +1,105 @@
+<view class="page-box data-v-b3239500">
+    <view class="cont2 data-v-b3239500">
+        <view class="cont2-top data-v-b3239500">
+            <view class="top data-v-b3239500">
+                <view class="top-head c-flex data-v-b3239500">
+                    <view class="top-head-left data-v-b3239500">
+                        <image class="top-head-head data-v-b3239500" mode="aspectFill" src="{{headSrc01}}"></image>
+                    </view>
+                    <view class="top-head-right data-v-b3239500">
+                        <view class="top-head-name data-v-b3239500">{{personform.aac003+''}}</view>
+                        <view class="top-head-id data-v-b3239500" wx:if="{{personform.aac044&&personform.aac044!==null&&idShow}}">{{''+personform.aac044+''}}<u-icon bind:__l="__l" bind:click="__e" class="top-head-icon data-v-b3239500" color="#ffffffbd" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye-fill" size="30" vueId="2758fb86-1"></u-icon>
+                        </view>
+                        <view class="top-head-id data-v-b3239500" wx:if="{{personform.aac044&&personform.aac044!==null&&!idShow}}">{{''+personform.aac044Plus+''}}<u-icon bind:__l="__l" bind:click="__e" class="top-head-icon data-v-b3239500" color="#ffffffbd" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye" size="32" vueId="2758fb86-2"></u-icon>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="statics-box data-v-b3239500">
+                <view class="statics-time data-v-b3239500">{{'统计截止 '+currentDate}}</view>
+                <view class="statics-row c-flex data-v-b3239500">
+                    <view class="statics-row-item c-flex-1 data-v-b3239500">
+                        <image class="statics-row-icon data-v-b3239500" mode="aspectFit" src="{{staticSrc02}}"></image>
+                        <view class="statics-row-right data-v-b3239500">
+                            <view class="statics-row-num data-v-b3239500">{{''+personform.one+''}}</view>
+                            <view class="statics-row-label data-v-b3239500">出勤次数</view>
+                        </view>
+                    </view>
+                    <view class="statics-row-item-right c-flex-1 data-v-b3239500">
+                        <image class="statics-row-icon data-v-b3239500" mode="aspectFit" src="{{staticSrc03}}"></image>
+                        <view class="statics-row-right data-v-b3239500">
+                            <view class="statics-row-num data-v-b3239500">{{''+(personform.two!==null&&personform.two!==''?personform.two:0)+''}}</view>
+                            <view class="statics-row-label data-v-b3239500">出勤率</view>
+                        </view>
+                    </view>
+                </view>
+                <view class="statics-bottom c-flex data-v-b3239500">
+                    <view class="statics-bottom-item data-v-b3239500">
+                        <view class="statics-bottom-num data-v-b3239500">{{''+personform.three+''}}</view>
+                        <view class="statics-bottom-label data-v-b3239500">迟到次数</view>
+                    </view>
+                    <view class="statics-bottom-item data-v-b3239500">
+                        <view class="statics-bottom-num data-v-b3239500">{{''+personform.four+''}}</view>
+                        <view class="statics-bottom-label data-v-b3239500">早退次数</view>
+                    </view>
+                    <view class="statics-bottom-item data-v-b3239500">
+                        <view class="statics-bottom-num data-v-b3239500">{{''+personform.five+''}}</view>
+                        <view class="statics-bottom-label data-v-b3239500">请假次数</view>
+                    </view>
+                    <view class="statics-bottom-item data-v-b3239500">
+                        <view class="statics-bottom-num data-v-b3239500">{{''+personform.six+''}}</view>
+                        <view class="statics-bottom-label data-v-b3239500">缺勤次数</view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="cont2-mid data-v-b3239500">
+            <view class="cont-title c-flex data-v-b3239500">
+                <view class="cont-title-label c-flex-1 data-v-b3239500">打卡详情</view>
+            </view>
+            <view class="data-v-b3239500" wx:if="{{$root.g0}}">
+                <view class="cont-item data-v-b3239500" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="cont-item-date data-v-b3239500">{{''+item.$orig.bdc002+''}}<view class="cont-item-tag data-v-b3239500" wx:if="{{item.$orig.statusOne===1&&item.$orig.statusTwo===1}}">全勤</view>
+                        <view class="cont-item-tag-plus cont-item-tag data-v-b3239500" wx:if="{{item.$orig.statusOne===3||item.$orig.statusTwo===3}}">缺卡</view>
+                    </view>
+                    <view class="cont-item-row cont-item-row-one c-flex data-v-b3239500" wx:if="{{item.$orig.statusOne!==3||item.$orig.statusTwo!==3}}">
+                        <view class="cont-item-row-left data-v-b3239500">
+                            <view class="cont-item-row-circle data-v-b3239500"></view>
+                        </view>
+                        <view class="cont-item-row-right data-v-b3239500">
+                            <view class="cont-item-title data-v-b3239500">{{''+(item.$orig.statusOne!==3?'上课签到':'上课未打卡')+''}}<text class="cont-item-value data-v-b3239500">{{item.$orig.bdc003&&item.$orig.bdc003!==null&&item.$orig.bdc003!==''?item.m0:''}}</text>
+                                <text class="cont-item-tip data-v-b3239500" wx:if="{{item.$orig.statusOne===2}}">(迟到)</text>
+                                <text class="cont-item-tip data-v-b3239500" wx:if="{{item.$orig.statusOne===4}}">异常补卡</text>
+                            </view>
+                            <view class="cont-item-address data-v-b3239500" wx:if="{{item.$orig.bdc004&&item.$orig.bdc004!==null&&item.$orig.bdc004!==''}}">
+                                <u-icon bind:__l="__l" class="cont-item-address-icon data-v-b3239500" color="#666666" name="map" size="30" vueId="{{'2758fb86-3-'+index}}"></u-icon>{{item.$orig.bdc004+''}}</view>
+                        </view>
+                    </view>
+                    <view class="cont-item-row c-flex data-v-b3239500" wx:if="{{item.$orig.statusOne!==3||item.$orig.statusTwo!==3}}">
+                        <view class="cont-item-row-left data-v-b3239500">
+                            <view class="cont-item-row-circle data-v-b3239500"></view>
+                        </view>
+                        <view class="cont-item-row-right data-v-b3239500">
+                            <view class="cont-item-title data-v-b3239500">{{''+(item.$orig.statusTwo!==3?'下课签退':'下课未打卡')+''}}<text class="cont-item-value data-v-b3239500">{{item.$orig.bdc008&&item.$orig.bdc008!==null&&item.$orig.bdc008!==''?item.m1:''}}</text>
+                                <text class="cont-item-tip data-v-b3239500" wx:if="{{item.$orig.statusTwo===2}}">(早退)</text>
+                                <text class="cont-item-tip data-v-b3239500" wx:if="{{item.$orig.statusTwo===4}}">异常补卡</text>
+                            </view>
+                            <view class="cont-item-address data-v-b3239500" wx:if="{{item.$orig.bdc009&&item.$orig.bdc009!==null&&item.$orig.bdc009!==''}}">
+                                <u-icon bind:__l="__l" class="cont-item-address-icon data-v-b3239500" color="#666666" name="map" size="30" vueId="{{'2758fb86-4-'+index}}"></u-icon>{{item.$orig.bdc009+''}}</view>
+                        </view>
+                    </view>
+                    <view class="cont-item-null data-v-b3239500" wx:if="{{item.$orig.statusOne===3&&item.$orig.statusTwo===3}}">
+                        <image class="cont-item-null-icon data-v-b3239500" mode="aspectFit" src="{{nullSrc01}}"></image>
+                        <view class="cont-item-null-tip data-v-b3239500">没有打卡记录</view>
+                    </view>
+                </view>
+            </view>
+            <view class="cont-item data-v-b3239500" wx:else>
+                <view class="cont-item-null data-v-b3239500">
+                    <image class="cont-item-null-icon data-v-b3239500" mode="aspectFit" src="{{nullSrc01}}"></image>
+                    <view class="cont-item-null-tip data-v-b3239500">没有打卡记录</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

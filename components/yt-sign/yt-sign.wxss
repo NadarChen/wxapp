@@ -1,0 +1,173 @@
+.pageCon.data-v-45711464 {
+    background: #fbfbfb;
+    height: 100%;
+    left: -100%;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    transition: left .5s;
+    width: 100%;
+    z-index: 999;
+}
+
+.pageConShow.data-v-45711464 {
+    left: 0;
+}
+
+.wrapper.data-v-45711464 {
+    -webkit-align-content: center;
+    align-content: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    font-size: 28rpx;
+    height: 95vh;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin: 30rpx 0;
+    overflow: hidden;
+    width: 100%;
+}
+
+.handWriting.data-v-45711464 {
+    background: #fff;
+    height: 95vh;
+    width: 100%;
+}
+
+.handRight.data-v-45711464 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+}
+
+.handCenter.data-v-45711464 {
+    border: 4rpx dashed #e9e9e9;
+    box-sizing: border-box;
+    -webkit-flex: 5;
+    flex: 5;
+    overflow: hidden;
+}
+
+.handTitle.data-v-45711464 {
+    color: #666;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.handBtn button.data-v-45711464 {
+    font-size: 28rpx;
+}
+
+.handBtn.data-v-45711464 {
+    -webkit-align-content: space-between;
+    align-content: space-between;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 95vh;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.delBtn.data-v-45711464 {
+    color: #666;
+    left: 0rpx;
+    position: absolute;
+    top: 250rpx;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.delBtn image.data-v-45711464 {
+    left: 25rpx;
+    position: absolute;
+    top: 13rpx;
+}
+
+.subBtn.data-v-45711464 {
+    background: #008ef6;
+    color: #fff;
+    margin-bottom: 30rpx;
+}
+
+.closeBtn.data-v-45711464,.subBtn.data-v-45711464 {
+    bottom: 52rpx;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    left: -3rpx;
+    position: absolute;
+    text-align: center;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.closeBtn.data-v-45711464 {
+    background: #f8f8ff;
+    color: #666;
+    margin-bottom: 180rpx;
+}
+
+.saveBtn.data-v-45711464 {
+    top: 500rpx;
+}
+
+.previewBtn.data-v-45711464,.saveBtn.data-v-45711464 {
+    color: #666;
+    left: 0rpx;
+    position: absolute;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.previewBtn.data-v-45711464 {
+    top: 375rpx;
+}
+
+.uploadBtn.data-v-45711464 {
+    color: #666;
+    left: 0rpx;
+    position: absolute;
+    top: 625rpx;
+    -webkit-transform: rotate(90deg);
+    transform: rotate(90deg);
+}
+
+.black-select.data-v-45711464 {
+    height: 60rpx;
+    left: 25rpx;
+    position: absolute;
+    top: 30rpx;
+    width: 60rpx;
+}
+
+.black-select.color_select.data-v-45711464 {
+    height: 90rpx;
+    left: 10rpx;
+    top: 100rpx;
+    width: 90rpx;
+}
+
+.red-select.data-v-45711464 {
+    height: 60rpx;
+    left: 25rpx;
+    position: absolute;
+    top: 140rpx;
+    width: 60rpx;
+}
+
+.red-select.color_select.data-v-45711464 {
+    height: 90rpx;
+    left: 10rpx;
+    top: 120rpx;
+    width: 90rpx;
+}

@@ -1,0 +1,58 @@
+<view class="page-box data-v-636c3caa">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-636c3caa" count="cate_count" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabsList}}" name="cate_name" vueId="0a1a568a-1"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-636c3caa" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleSearchPc',[true] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:80vh;">
+        <yt-none bind:__l="__l" class="data-v-636c3caa" isShow="{{ygcListShow}}" tip="暂无签约人员信息" vueId="0a1a568a-2"></yt-none>
+        <view bindtap="__e" class="yg-li data-v-636c3caa" data-event-opts="{{[ [ 'tap',[ [ 'handleRyDetails',['$0',index],[ [ ['ygcList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="out-content data-v-636c3caa">
+                <view class="yg-li-l-icon data-v-636c3caa">
+                    <image mode class="data-v-636c3caa" src="{{femalePic}}" wx:if="{{item.$orig.aac004==2}}"></image>
+                    <image mode class="data-v-636c3caa" src="{{malePic}}" wx:if="{{item.$orig.aac004==1}}"></image>
+                </view>
+                <view class="yg-li-r-info data-v-636c3caa">
+                    <view class="yg-li-r-info-title data-v-636c3caa">{{''+item.$orig.aac003+''}}<view class="ic ic-female _i data-v-636c3caa" style="margin-left:4rpx;" wx:if="{{item.$orig.aac004==2}}"></view>
+                        <view class="ic ic-male _i data-v-636c3caa" style="margin-left:4rpx;" wx:if="{{item.$orig.aac004==1}}"></view>
+                        <label class="ddState _span data-v-636c3caa" wx:if="{{current==0}}">{{item.f0}}</label>
+                        <label class="ddState _span data-v-636c3caa" wx:if="{{current==1&&isSign=='1'&&!item.$orig.acb01d}}">待找活方签字</label>
+                    </view>
+                    <view class="yg-li-r-info-label data-v-636c3caa">
+                        <label class="_span data-v-636c3caa">{{'服务：'+(item.$orig.serviceNum?item.$orig.serviceNum:'0')+'次'}}</label>
+                        <label class="_span data-v-636c3caa">{{'好评率：'+(item.$orig.acb2f6?item.$orig.acb2f6:'0%')}}</label>
+                    </view>
+                </view>
+            </view>
+            <view class="opera-time-box data-v-636c3caa">
+                <view class="time-box data-v-636c3caa">工单名称：<text class="data-v-636c3caa">{{item.$orig.acb213?item.$orig.acb213:'--'}}</text>
+                </view>
+                <view class="time-box data-v-636c3caa">工作地址：<text class="data-v-636c3caa">{{item.$orig.acb303?item.$orig.acb303:'--'}}</text>
+                </view>
+                <view class="time-box jcReason data-v-636c3caa" wx:if="{{item.$orig.acb2b7==2}}">工单解除原因：<text class="data-v-636c3caa">{{item.$orig.acb2b8}}</text>
+                </view>
+                <view class="bottom-info data-v-636c3caa">
+                    <u-dropdown bind:__l="__l" class="data-v-636c3caa vue-ref-in-for" data-ref="uDropdown" titleSize="26" vueId="{{'0a1a568a-3-'+index}}" vueSlots="{{['default']}}">
+                        <u-dropdown-item bind:__l="__l" class="data-v-636c3caa" title="更多" vueId="{{'0a1a568a-4-'+index+','+'0a1a568a-3-'+index}}" vueSlots="{{['default']}}" wx:if="{{isSign=='1'}}">
+                            <view class="slot-content data-v-636c3caa">
+                                <view catchtap="__e" class="data-v-636c3caa" data-event-opts="{{[ [ 'tap',[ [ 'priPdf',['$0'],[ [ ['ygcList','',index] ] ] ] ] ] ]}}" wx:if="{{isSign=='1'}}">合同查看</view>
+                            </view>
+                        </u-dropdown-item>
+                    </u-dropdown>
+                    <view catchtap="__e" class="opera-btn opera-btn-change data-v-636c3caa" data-event-opts="{{[ [ 'tap',[ [ 'handleFinish',['$0',1],[ [ ['ygcList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acb2b7==0&&(isSign=='0'||isSign=='1'&&item.$orig.acb01c&&item.$orig.acb01d)}}">工单完成</view>
+                    <view catchtap="__e" class="opera-btn opera-btn-refause data-v-636c3caa" data-event-opts="{{[ [ 'tap',[ [ 'handleRefuse',['$0',2],[ [ ['ygcList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acb2b7==0&&(isSign=='0'||isSign=='1'&&item.$orig.acb01c&&item.$orig.acb01d)}}">工单解除</view>
+                    <view catchtap="__e" class="opera-btn data-v-636c3caa" data-event-opts="{{[ [ 'tap',[ [ 'handlePj',['$0',index],[ [ ['ygcList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acb2b7==1&&item.$orig.cb2fNum==0}}">用工评价</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-popup bind:__l="__l" class="data-v-636c3caa vue-ref" data-ref="popup" mode="center" vueId="0a1a568a-5" vueSlots="{{['default']}}" width="80%">
+        <view class="bg-style data-v-636c3caa">
+            <view class="img-style data-v-636c3caa">
+                <u-image bind:__l="__l" class="data-v-636c3caa" height="202rpx" src="{{imgIcon}}" vueId="{{'0a1a568a-6'+','+'0a1a568a-5'}}" width="292rpx"></u-image>
+            </view>
+            <view class="popup-invitation data-v-636c3caa">
+                <view class="popup-invitation-title data-v-636c3caa">工单解除</view>
+                <textarea bindinput="__e" class="data-v-636c3caa" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','refuse','$event',[] ] ] ] ] ]}}" placeholder="请填写工单解除原因…" value="{{refuse}}"></textarea>
+                <view bindtap="__e" class="popup-btn data-v-636c3caa" data-event-opts="{{[ [ 'tap',[ [ 'handleSureRefuse',['$event'] ] ] ] ]}}">发送解除通知</view>
+            </view>
+        </view>
+    </u-popup>
+    <tab-bar-lgindex barType="UT02" bind:__l="__l" class="data-v-636c3caa vue-ref" current_menu="{{0}}" data-ref="indexTabbar" vueId="0a1a568a-7"></tab-bar-lgindex>
+</view>

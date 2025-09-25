@@ -1,0 +1,56 @@
+.page-box {
+    background-color: #fff;
+    padding: 0 20rpx;
+    width: 100%;
+}
+
+.assess-item {
+    border-bottom: 1rpx solid #d8d8d8;
+    height: 130rpx;
+    line-height: 50rpx;
+    margin-top: 20rpx;
+}
+
+.assess-left {
+    display: inline-block;
+    float: left;
+    font-size: 32rpx;
+    margin-right: 50rpx;
+    width: 160rpx;
+}
+
+.assess-right {
+    display: inline-block;
+    width: 70%;
+}
+
+.assess-desc {
+    color: #bdbdbd;
+    line-height: 60rpx;
+    margin-left: 27rpx;
+}
+
+.ql-container {
+    border: 1px solid #d8d8d8;
+    height: 200rpx;
+    min-height: 200rpx;
+}
+
+.assess-acg008 {
+    border-bottom: 1px solid #d8d8d8;
+    height: 230rpx;
+    line-height: 50rpx;
+    margin-top: 20rpx;
+}
+
+.assess-chech-box {
+    margin-top: 30rpx;
+    width: 100%;
+}
+
+.assess-confirm-btn {
+    margin-left: 26%;
+    margin-top: 120rpx;
+    position: fixed;
+    width: 40%;
+}

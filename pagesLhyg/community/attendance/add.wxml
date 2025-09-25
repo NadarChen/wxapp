@@ -1,0 +1,23 @@
+<view class="page-box">
+    <view class="content-box">
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="1cee7f16-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="考勤人员" labelWidth="{{labelWidth}}" prop="aac001" required="{{true}}" vueId="{{'1cee7f16-2'+','+'1cee7f16-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" data-event-opts="{{[ [ '^click',[ ['openSelect'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请选择" type="select" value="{{form.aac003}}" vueId="{{'1cee7f16-3'+','+'1cee7f16-2'}}"></u-input>
+                <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['selectConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','selectShow','$event',[] ] ] ] ] ]}}" list="{{list}}" value="{{selectShow}}" vueId="{{'1cee7f16-4'+','+'1cee7f16-2'}}"></u-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="考勤日期" labelWidth="{{labelWidth}}" prop="adz223" required="{{true}}" vueId="{{'1cee7f16-5'+','+'1cee7f16-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" data-event-opts="{{[ [ '^click',[ ['openCalendar'] ] ],[ '^input',[ [ '__set_model',[ '$0','adz223','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请选择" type="select" value="{{form.adz223}}" vueId="{{'1cee7f16-6'+','+'1cee7f16-5'}}"></u-input>
+                <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['calendarChange'] ] ],[ '^input',[ [ '__set_model',[ '','calendarShow','$event',[] ] ] ] ] ]}}" value="{{calendarShow}}" vueId="{{'1cee7f16-7'+','+'1cee7f16-5'}}"></u-calendar>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="所在岗位" labelWidth="{{labelWidth}}" prop="acb213" required="{{true}}" vueId="{{'1cee7f16-8'+','+'1cee7f16-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb213','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acb213}}" vueId="{{'1cee7f16-9'+','+'1cee7f16-8'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="企业名称" labelWidth="{{labelWidth}}" prop="aab004" required="{{true}}" vueId="{{'1cee7f16-10'+','+'1cee7f16-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab004','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aab004}}" vueId="{{'1cee7f16-11'+','+'1cee7f16-10'}}"></u-input>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="footer-box">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" type="primary" vueId="1cee7f16-12" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

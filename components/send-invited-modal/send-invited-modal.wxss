@@ -1,0 +1,89 @@
+.modal-box.data-v-94af01f8 {
+    background: #fff;
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: calc(100% - 100rpx);
+    left: 0;
+    overflow: auto;
+    padding: 24rpx 24rpx 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+}
+
+.modal-box .companyName-box.data-v-94af01f8,.modal-box .jobName-box.data-v-94af01f8 {
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0 20rpx;
+}
+
+.modal-box .companyName-box .info-box.data-v-94af01f8,.modal-box .jobName-box .info-box.data-v-94af01f8 {
+    width: 640rpx;
+}
+
+.modal-box .companyName-box .info-box .tit.data-v-94af01f8,.modal-box .jobName-box .info-box .tit.data-v-94af01f8 {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    height: 37rpx;
+}
+
+.modal-box .companyName-box .icon-box.data-v-94af01f8,.modal-box .jobName-box .icon-box.data-v-94af01f8 {
+    margin-top: 36rpx;
+}
+
+.modal-box .jobTime-box .input-box.data-v-94af01f8 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.modal-box .jobTime-box .input-box .inputItem.data-v-94af01f8 {
+    width: 320rpx;
+}
+
+.modal-box .jobTime-box .input-box .center.data-v-94af01f8 {
+    height: 70rpx;
+    line-height: 70rpx;
+    width: 40rpx;
+}
+
+.modal-fixed.data-v-94af01f8 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    bottom: 0;
+    display: -webkit-flex;
+    display: flex;
+    height: 100rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    left: 0;
+    position: fixed;
+    width: 100%;
+}
+
+.modal-fixed .modal-btn.data-v-94af01f8 {
+    color: #2847df;
+    font-family: PingFangSC-Semibold;
+    font-size: 36rpx;
+    height: 100rpx;
+    line-height: 100rpx;
+    text-align: center;
+    width: 350rpx;
+}
+
+.modal-fixed .modal-btn.active.data-v-94af01f8 {
+    background-image: linear-gradient(90deg,#537eff,#2847df);
+    color: #fff;
+    font-weight: 600;
+    width: calc(100% - 350rpx);
+}

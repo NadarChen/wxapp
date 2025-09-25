@@ -1,0 +1,13 @@
+{
+    "component": true,
+    "usingComponents": {
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "mini-work-type": "/components/mini-workType/mini-workType",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-select": "/uview-ui/components/u-select/u-select",
+        "yt-address": "/components/yt-address/yt-address",
+        "u-checkbox-group": "/uview-ui/components/u-checkbox-group/u-checkbox-group",
+        "u-checkbox": "/uview-ui/components/u-checkbox/u-checkbox",
+        "u-calendar": "/uview-ui/components/u-calendar/u-calendar"
+    }
+}

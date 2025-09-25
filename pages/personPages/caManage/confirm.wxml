@@ -1,0 +1,6 @@
+<view class="page-box data-v-464844a6">
+    <view class="form-box data-v-464844a6">
+        <view class="login-des data-v-464844a6">{{loginDes}}</view>
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-464844a6" data-event-opts="{{[ [ '^click',[ ['qrResult'] ] ] ]}}" type="primary" vueId="82bf4e0e-1" vueSlots="{{['default']}}">微信扫码登录</u-button>
+    </view>
+</view>

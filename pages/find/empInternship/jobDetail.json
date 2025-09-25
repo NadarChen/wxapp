@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "就业见习岗位详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-icon": "/uview-ui/components/u-icon/u-icon"
+    }
+}

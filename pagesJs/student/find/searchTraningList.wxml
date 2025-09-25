@@ -1,0 +1,68 @@
+<view class="page-box data-v-d9d3cd0a">
+    <view class="top data-v-d9d3cd0a">
+        <view class="top-tab c-flex data-v-d9d3cd0a">
+            <view bindtap="__e" class="{{['top-tab-item','data-v-d9d3cd0a',tabIndex===item.id?'top-tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0'],[ [ ['tabList','',index] ] ] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+        <view class="top-search data-v-d9d3cd0a" wx:if="{{tabIndex===0}}">
+            <view class="top-search-left data-v-d9d3cd0a">
+                <u-icon bind:__l="__l" class="top-search-left-icon data-v-d9d3cd0a" color="#ffffff7a" name="search" size="30rpx" vueId="60a4d22a-1"></u-icon>
+                <u-input bgColor="#376EE9" bind:__l="__l" bind:input="__e" borderRadius="10rpx" class="top-search-left-input data-v-d9d3cd0a" color="#ffffff" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdz002','$event',[] ],['workTypeQueryPm'] ] ] ] ]}}" height="70" placeholder="请输入工种名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" value="{{workTypeQueryPm.bdz002}}" vueId="60a4d22a-2"></u-input>
+            </view>
+            <view bindtap="__e" class="top-search-right data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'change',['$event'] ] ] ] ]}}">查询</view>
+        </view>
+        <view class="top-search data-v-d9d3cd0a" wx:if="{{tabIndex===1}}">
+            <view class="top-search-left data-v-d9d3cd0a">
+                <u-icon bind:__l="__l" class="top-search-left-icon data-v-d9d3cd0a" color="#ffffff7a" name="search" size="30rpx" vueId="60a4d22a-3"></u-icon>
+                <u-input bgColor="#376EE9" bind:__l="__l" bind:input="__e" borderRadius="10rpx" class="top-search-left-input data-v-d9d3cd0a" color="#ffffff" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdf002','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" placeholder="请输入机构名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" value="{{queryPm.bdf002}}" vueId="60a4d22a-4"></u-input>
+            </view>
+            <view bindtap="__e" class="top-search-right data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'change',['$event'] ] ] ] ]}}">查询</view>
+        </view>
+        <view class="top-area data-v-d9d3cd0a" wx:if="{{tabIndex===2}}">
+            <view bindtap="__e" class="top-area-item data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'cityOpen',[1] ] ] ] ]}}">
+                <view class="{{['top-area-value','data-v-d9d3cd0a',cityName!==''?'top-area-value-plus':'']}}">{{''+(cityName!==''?cityName:'请选择州市')+''}}</view>
+                <u-icon bind:__l="__l" class="top-area-icon data-v-d9d3cd0a" color="#ffffffbf" name="arrow-down" size="20rpx" vueId="60a4d22a-5" wx:if="{{isAreaShow===0}}"></u-icon>
+                <u-icon bind:__l="__l" class="top-area-icon data-v-d9d3cd0a" color="#ffffffbf" name="arrow-up" size="20rpx" vueId="60a4d22a-6" wx:if="{{isAreaShow===1}}"></u-icon>
+            </view>
+            <view class="top-area-mid data-v-d9d3cd0a">~</view>
+            <view bindtap="__e" class="top-area-item data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'cityOpen',[2] ] ] ] ]}}">
+                <view class="{{['top-area-value','data-v-d9d3cd0a',countyName!==''?'top-area-value-plus':'']}}">{{''+(countyName!==''?countyName:'请选择区县')+''}}</view>
+                <u-icon bind:__l="__l" class="top-area-icon data-v-d9d3cd0a" color="#ffffffbf" name="arrow-down" size="20rpx" vueId="60a4d22a-7"></u-icon>
+            </view>
+            <view class="{{['top-area-pop','data-v-d9d3cd0a',isAreaShow===1?'top-area-pop-open ':'']}}">
+                <scroll-view class="areaPop-cont-view data-v-d9d3cd0a" scrollY="true">
+                    <view class="areaPop-cont data-v-d9d3cd0a">
+                        <view bindtap="__e" class="{{['areaPop-cont-item','data-v-d9d3cd0a',selectedAddr===item.id?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'fnSelectAddr',['$0'],[ [ ['areaList','',index] ] ] ] ] ] ]}}" wx:for="{{areaList}}" wx:key="index">{{item.name}}</view>
+                    </view>
+                </scroll-view>
+                <view bindtap="__e" class="top-area-button data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'resetPage',['$event'] ] ] ] ]}}">
+                    <text class="data-v-d9d3cd0a">重置</text>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="cont-one data-v-d9d3cd0a" style="{{'padding-top:'+paddingTopOne+'rpx'+';'}}" wx:if="{{$root.g0}}">
+        <view class="cont-one-left data-v-d9d3cd0a">
+            <view bindtap="__e" class="{{['cont-one-left-row','data-v-d9d3cd0a',workTypeSelectIndex===index?'cont-one-left-row-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'workTypeChange',[index] ] ] ] ]}}" wx:for="{{workTypeList}}" wx:key="index">{{''+item.bdz004Name+''}}</view>
+        </view>
+        <view class="cont-one-right data-v-d9d3cd0a">
+            <view class="cont-one-right-title data-v-d9d3cd0a">{{''+workTypeList[workTypeSelectIndex].bdz004Name+'('+workTypeList[workTypeSelectIndex].count+')个'}}</view>
+            <view bindtap="__e" class="cont-one-right-row data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'selectClassPage',['$0'],[ [ ['workTypeValueList','',index] ] ] ] ] ] ]}}" wx:for="{{workTypeValueList}}" wx:key="index">{{item.bdz002+''}}</view>
+        </view>
+    </view>
+    <view class="cont data-v-d9d3cd0a" style="{{'padding-top:'+paddingTop+'rpx'+';'}}" wx:if="{{tabIndex===1||tabIndex===2}}">
+        <view class="cont-null data-v-d9d3cd0a" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-d9d3cd0a" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-d9d3cd0a">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item c-flex data-v-d9d3cd0a" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{item.g1>0}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="cont-item-left data-v-d9d3cd0a">
+                <image class="cont-item-pic data-v-d9d3cd0a" mode="aspectFill" src="{{classBgSrc02}}"></image>
+            </view>
+            <view class="cont-item-right data-v-d9d3cd0a">
+                <view class="cont-item-title data-v-d9d3cd0a">{{item.$orig.bdf002}}</view>
+                <view class="cont-item-tag data-v-d9d3cd0a">{{''+item.$orig.details+''}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-d9d3cd0a" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="60a4d22a-8" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

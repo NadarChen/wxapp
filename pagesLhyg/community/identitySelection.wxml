@@ -1,0 +1,9 @@
+<view class="page-box data-v-7dc18289">
+    <view class="banner data-v-7dc18289">
+        <u-image bind:__l="__l" class="data-v-7dc18289" height="348rpx" src="{{baseImgUrl+'/static/images/human_banner.png'}}" vueId="3a6f4f9d-1" width="375rpx"></u-image>
+        <text class="title data-v-7dc18289">身份选择</text>
+    </view>
+    <view class="identity-box data-v-7dc18289">
+        <view bindtap="__e" class="identity-item data-v-7dc18289" data-event-opts="{{[ [ 'tap',[ [ 'toOtherPage',['$0',index],[ [ ['list','',index] ] ] ] ] ] ]}}" style="{{'background:'+'url('+item.bgUrl+') no-repeat center / 100% 100%'+';'}}" wx:for="{{list}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+</view>

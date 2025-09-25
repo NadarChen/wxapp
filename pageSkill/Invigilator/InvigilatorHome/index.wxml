@@ -1,0 +1,44 @@
+<view class="page-box data-v-0857d250">
+    <view class="banner data-v-0857d250"></view>
+    <view class="plan-box data-v-0857d250">
+        <view class="plan-item data-v-0857d250">
+            <view class="plan-top data-v-0857d250">
+                <image class="data-v-0857d250" src="{{plan1}}"></image>
+                <view class="data-v-0857d250">
+                    <view class="plan-top-title data-v-0857d250">考试计划</view>
+                    <view class="plan-desc data-v-0857d250">考试计划详情及概览</view>
+                </view>
+            </view>
+            <view class="plan-main data-v-0857d250">
+                <view class="plan-desc data-v-0857d250">{{'统计截止时间'+currentTime}}</view>
+                <view class="plan-deal data-v-0857d250">
+                    <view bindtap="__e" class="plan-finish data-v-0857d250" data-event-opts="{{[ [ 'tap',[ [ 'toPage',[0] ] ] ] ]}}" style="margin-right:20rpx;">
+                        <view class="data-v-0857d250">
+                            <view class="plan-finish-top data-v-0857d250">
+                                <view class="plan-top-title data-v-0857d250">{{planingSum+'个'}}</view>
+                                <u-icon bind:__l="__l" class="data-v-0857d250" color="#ced2db" name="arrow-right" vueId="7eaf452e-1"></u-icon>
+                            </view>
+                            <view class="plan-finish-top data-v-0857d250">
+                                <view class="data-v-0857d250">进行中计划</view>
+                                <image class="data-v-0857d250" src="{{icon2}}" style="width:32rpx;height:32rpx;"></image>
+                            </view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="plan-finish data-v-0857d250" data-event-opts="{{[ [ 'tap',[ [ 'toPage',[1] ] ] ] ]}}" style="background:#eaf8f9;">
+                        <view class="data-v-0857d250">
+                            <view class="plan-finish-top data-v-0857d250">
+                                <view class="plan-top-title data-v-0857d250">{{endSum+'个'}}</view>
+                                <u-icon bind:__l="__l" class="data-v-0857d250" color="#ced2db" name="arrow-right" vueId="7eaf452e-2"></u-icon>
+                            </view>
+                            <view class="plan-finish-top data-v-0857d250">
+                                <view class="data-v-0857d250">已结束计划</view>
+                                <image class="data-v-0857d250" src="{{icon2}}" style="width:32rpx;height:32rpx;"></image>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <custom-bar bind:__l="__l" class="data-v-0857d250" from="{{4}}" selected="{{0}}" vueId="7eaf452e-3"></custom-bar>
+</view>

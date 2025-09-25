@@ -1,0 +1,32 @@
+#message-list-page.data-v-0a0ee3b7 {
+    background-color: #f1f5f9;
+    min-height: 100vh;
+}
+
+#message-list-page .message-list.data-v-0a0ee3b7 {
+    background-color: #fff;
+    margin: 24rpx;
+    padding: 24rpx;
+}
+
+#message-list-page .message-list .message-list-tit.data-v-0a0ee3b7 {
+    border-bottom: 1px solid #ddd;
+    font-size: 32rpx;
+    font-weight: 600;
+    margin-bottom: 24rpx;
+    padding-bottom: 24rpx;
+}
+
+#message-list-page .message-list .message-list-tit text.data-v-0a0ee3b7 {
+    color: #145eff;
+    margin-left: 4rpx;
+}
+
+#message-list-page .message-list .message-list-desc.data-v-0a0ee3b7 {
+    color: #999;
+    font-size: 28rpx;
+}
+
+#message-list-page .message-list .message-list-desc.data-v-0a0ee3b7:last-child {
+    margin-top: 15rpx;
+}

@@ -1,0 +1,24 @@
+<u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-b70c1fb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','showPop','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="center" value="{{showPop}}" vueId="2a76d53c-1" vueSlots="{{['default']}}">
+    <view class="title-box data-v-b70c1fb8">用工协议</view>
+    <view class="textInfo data-v-b70c1fb8">
+        <view class="title data-v-b70c1fb8">甲方：<text class="titleInfoBox data-v-b70c1fb8">{{info.jia}}</text>
+        </view>
+        <view class="title data-v-b70c1fb8">乙方：<text class="titleInfoBox data-v-b70c1fb8">{{info.yi}}</text>
+        </view>
+        <view class="data-v-b70c1fb8">一、根据有关规定，经协商，甲乙双方签订本合同相关协议。</view>
+        <view class="data-v-b70c1fb8">二、本协议以完成零工任务为期限</view>
+        <view class="data-v-b70c1fb8">三、工作任务：<view class="_br data-v-b70c1fb8"></view>1.甲方安排乙方在岗位，从事该岗位的相关职责范围的工作。<view class="_br data-v-b70c1fb8"></view>2.乙方的岗位、职责及工作质量要求，按照甲方的有关规定执行；<view class="_br data-v-b70c1fb8"></view>3.乙方应完成工作任务，执行安全规程，遵守劳动纪律和职业道德；<view class="_br data-v-b70c1fb8"></view>4.因甲方生产（工作）情况发生变化或乙方不能胜任岗位时，乙方应服从甲方的工作安排和调配。<view class="_br data-v-b70c1fb8"></view>5.甲方应为乙方提供必要岗前培训教育，经培训合格后方可上岗。<view class="_br data-v-b70c1fb8"></view>
+        </view>
+        <view class="data-v-b70c1fb8" style="margin:40rpx 0;">四、劳动报酬：<view class="_br data-v-b70c1fb8"></view>{{'1.工资标准： '+info.acb2a3+'/'+info.acb2a4_desc}}<view class="_br data-v-b70c1fb8"></view>2.根据乙方的完成情况发放</view>
+        <view class="data-v-b70c1fb8">五、劳动纪律：<view class="_br data-v-b70c1fb8"></view>1、乙方应严格遵守国家法律法规；遵守甲方各项规章制度；严格遵守安全操作规程；爱护甲方设备和公共财物，不无故损坏公物，如有损坏须照价赔偿。保守甲方机密，维护甲方利益，服从甲方的领导、管理和教育。<view class="_br data-v-b70c1fb8"></view>2、乙方违反劳动纪律, 甲方可视情节对其进行批评教育,按有关规定给予必要的纪律、经济处罚直至解聘。</view>
+        <view class="data-v-b70c1fb8" style="margin:40rpx 0;">六、协议的终止、变更、续签和解除：<view class="_br data-v-b70c1fb8"></view>1、本协议期限届满时即终止, 由于生产、工作需要, 在双方同意条件下, 可续签协议, 并应提前5天办理续签协议手续。<view class="_br data-v-b70c1fb8"></view>2、经双方协商同意, 可以变更协议有关内容并办理协议变更手续。<view class="_br data-v-b70c1fb8"></view>3、甲方可以根据国家有关规定和生产经营状况解除本协议。<view class="_br data-v-b70c1fb8"></view>4、甲方违反本协议或国家法律、法规, 侵害乙方合法权益, 乙方可以解除本协议。<view class="_br data-v-b70c1fb8"></view>5、任何一方提前解除协议, 均应提前5日通知对方。<view class="_br data-v-b70c1fb8"></view>
+        </view>
+        <view class="data-v-b70c1fb8">七、任何一方违反本协议规定, 给对方造成经济损失, 应视其后果和责任大小按有关规定予以赔偿。。</view>
+        <view class="data-v-b70c1fb8" style="margin:40rpx 0;">八、本协议未尽事宜, 凡属国家有规定的, 按有关规定执行；凡属国家没有规定的, 甲、乙双方可协商修订、补充。</view>
+        <view class="data-v-b70c1fb8">九、本协议双方签字即生效。协议一式贰份，甲、乙双方各持一份,具有同等法律效力。</view>
+    </view>
+    <view class="{{['data-v-b70c1fb8',true?'post-statement-button':'',hasYesBtn?'no-yes-button':'']}}">
+        <view bindtap="__e" class="btn-reset data-v-b70c1fb8" data-event-opts="{{[ [ 'tap',[ [ 'fnClose',['$event'] ] ] ] ]}}">取消</view>
+        <view bindtap="__e" class="btn-yes data-v-b70c1fb8" data-event-opts="{{[ [ 'tap',[ [ 'fnApply',['$event'] ] ] ] ]}}" wx:if="{{hasYesBtn}}">签约</view>
+    </view>
+</u-popup>

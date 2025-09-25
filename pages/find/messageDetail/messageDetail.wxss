@@ -1,0 +1,45 @@
+.message-detail.data-v-a6dc9378 {
+    background-color: #fff;
+    padding: 32rpx;
+}
+
+.message-detail .message-detail-head.data-v-a6dc9378 {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 32rpx;
+    padding-bottom: 32rpx;
+}
+
+.message-detail .message-detail-content.data-v-a6dc9378 {
+    overflow-x: scroll;
+}
+
+.message-detail .message-title.data-v-a6dc9378 {
+    font-size: 36rpx;
+    font-weight: 700;
+    line-height: 72rpx;
+}
+
+.message-detail .message-date.data-v-a6dc9378 {
+    color: #999;
+    font-size: 28rpx;
+    text-align: center;
+}
+
+.message-detail.data-v-a6dc9378 ._div,.message-detail.data-v-a6dc9378 ._p,.message-detail.data-v-a6dc9378 .MsoNormal {
+    background: #fff!important;
+}
+
+.message-detail.data-v-a6dc9378 .back-index {
+    background: #cdddff!important;
+}
+
+.message-detail .downMessage.data-v-a6dc9378 {
+    color: #1b8ee0;
+    font-size: 24rpx;
+    margin: 20rpx 0 10rpx;
+    text-align: center;
+}
+
+.message-detail .downMessage .message-item.data-v-a6dc9378 {
+    padding: 10rpx 0;
+}

@@ -1,0 +1,56 @@
+<view class="page-box data-v-7dad9cb3">
+    <view class="{{['diy-nav','','data-v-7dad9cb3',isNavChange===1?'diy-nav-plus':'']}}">
+        <view class="statusBar data-v-7dad9cb3" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+        <view class="c-flex diy-nav-box data-v-7dad9cb3">
+            <view class="diy-nav-left c-flex-1 data-v-7dad9cb3">
+                <image bindtap="__e" class="diy-nav-icon data-v-7dad9cb3" data-event-opts="{{[ [ 'tap',[ [ 'homePage',['$event'] ] ] ] ]}}" mode="aspectFit" src="{{navIcon}}"></image>
+            </view>
+            <view class="diy-nav-mid data-v-7dad9cb3">我的</view>
+            <view class="diy-nav-right c-flex-1 data-v-7dad9cb3"></view>
+        </view>
+    </view>
+    <view class="cont data-v-7dad9cb3">
+        <image class="cont-bg data-v-7dad9cb3" mode="widthFix" src="{{bgScr}}"></image>
+        <view class="data-v-7dad9cb3" style="{{'padding-top:'+navHeight+'px'+';'}}"></view>
+        <view class="top c-flex data-v-7dad9cb3">
+            <view class="top-left data-v-7dad9cb3">
+                <image class="top-head data-v-7dad9cb3" mode="aspectFill" src="{{headIcon02}}"></image>
+            </view>
+            <view class="top-mid data-v-7dad9cb3">
+                <view class="top-name c-flex data-v-7dad9cb3">
+                    <view class="top-name-details data-v-7dad9cb3" wx:if="{{userToken!==''}}">{{''+(roleObj.userName&&roleObj.userName!==null&&roleObj.userName!==''?roleObj.userName:'')+''}}</view>
+                    <view class="top-name-details data-v-7dad9cb3" wx:if="{{userToken===''}}">未登录</view>
+                    <image class="top-name-tag data-v-7dad9cb3" mode="aspectFit" src="{{tagIcon}}" wx:if="{{roleObj.userName&&roleObj.userName!==null&&roleObj.userName!==''}}"></image>
+                </view>
+                <view class="top-idCard data-v-7dad9cb3">{{''+(roleObj.userAccountPlus&&roleObj.userAccountPlus!==null&&roleObj.userAccountPlus!==''?roleObj.userAccountPlus:'')+''}}</view>
+            </view>
+            <view bindtap="__e" class="top-tip data-v-7dad9cb3" data-event-opts="{{[ [ 'tap',[ [ 'personDate',['$event'] ] ] ] ]}}" wx:if="{{roleObj.userName&&roleObj.userName!==null&&roleObj.userName!==''}}">个人资料</view>
+            <u-icon bind:__l="__l" bind:click="__e" class="top-icon data-v-7dad9cb3" color="#6D95EE" data-event-opts="{{[ [ '^click',[ ['personDate'] ] ] ]}}" name="arrow-right" size="24" vueId="38067ab3-1" wx:if="{{roleObj.userName&&roleObj.userName!==null&&roleObj.userName!==''}}"></u-icon>
+        </view>
+        <view class="mid data-v-7dad9cb3">
+            <view class="mid-title data-v-7dad9cb3">我的常用</view>
+            <view class="mid-row c-flex data-v-7dad9cb3">
+                <view bindtap="__e" class="mid-item mid-item-margin data-v-7dad9cb3" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['',1] ] ] ] ]}}">
+                    <image class="mid-item-bg data-v-7dad9cb3" mode="aspectFill" src="{{funBg01}}"></image>
+                    <image class="mid-item-icon data-v-7dad9cb3" mode="aspectFit" src="{{funIcon01}}"></image>
+                    <view class="mid-item-value data-v-7dad9cb3">考勤打卡</view>
+                </view>
+                <view bindtap="__e" class="mid-item data-v-7dad9cb3" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['',2] ] ] ] ]}}">
+                    <image class="mid-item-bg data-v-7dad9cb3" mode="aspectFill" src="{{funBg02}}"></image>
+                    <image class="mid-item-icon data-v-7dad9cb3" mode="aspectFit" src="{{funIcon02}}"></image>
+                    <view class="mid-item-value data-v-7dad9cb3">消息通知</view>
+                    <view class="mid-item-dot data-v-7dad9cb3" wx:if="{{newNum>0}}">{{newNum}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="fun data-v-7dad9cb3">
+            <view class="fun-title data-v-7dad9cb3">我的内容</view>
+            <view bindtap="__e" class="fun-row c-flex data-v-7dad9cb3" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['$0',3],[ [ ['funList','',index] ] ] ] ] ] ]}}" wx:for="{{funList}}" wx:key="index">
+                <image class="fun-row-icon data-v-7dad9cb3" mode="aspectFit" src="{{item.icon}}"></image>
+                <view class="fun-row-value c-flex-1 data-v-7dad9cb3">{{item.name}}</view>
+                <u-icon bind:__l="__l" class="data-v-7dad9cb3" color="#D8D8D8" name="arrow-right" size="26" vueId="{{'38067ab3-2-'+index}}"></u-icon>
+            </view>
+        </view>
+    </view>
+    <student-bar-index bind:__l="__l" class="data-v-7dad9cb3 vue-ref" current_menu="{{3}}" data-ref="indexTabbar" vueId="38067ab3-3"></student-bar-index>
+</view>

@@ -1,0 +1,4 @@
+<view class="none-box" wx:if="{{isShow}}">
+    <image mode="widthFix" src="{{imgBase+'/static/images/none-data.png'}}"></image>
+    <view class="none-data">{{''+tip+''}}</view>
+</view>

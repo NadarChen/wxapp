@@ -1,0 +1,5 @@
+<u-navbar bind:__l="__l" class="data-v-5d3e3e64" isBack="{{isBack}}" isHome="{{isHome}}" vueId="4a8a0f22-1" vueSlots="{{['center']}}">
+    <view class="{{['tab-content','data-v-5d3e3e64',isBack?'is-back':'']}}" slot="center">
+        <u-tabs activeColor="#333333" bind:__l="__l" bind:change="__e" class="data-v-5d3e3e64" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" fontSize="36" inactiveColor="#333333" isScroll="{{false}}" list="{{tabsList}}" name="cate_name" vueId="{{'4a8a0f22-2'+','+'4a8a0f22-1'}}"></u-tabs>
+    </view>
+</u-navbar>

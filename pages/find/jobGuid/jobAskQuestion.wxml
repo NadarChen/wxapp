@@ -1,0 +1,74 @@
+<view class="page-box data-v-68f56578">
+    <scroll-view bindscrolltolower="__e" class="fair-list data-v-68f56578" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 120rpx);">
+        <view class="guid-box data-v-68f56578">
+            <view class="guid-info data-v-68f56578">
+                <view class="info-lt data-v-68f56578">
+                    <u-image bind:__l="__l" class="data-v-68f56578" height="158rpx" src="{{guidInfo.headUrl}}" vueId="94906ae4-1" width="158rpx"></u-image>
+                </view>
+                <view class="info-rt data-v-68f56578">
+                    <view class="guid-top data-v-68f56578">
+                        <text class="guid-name data-v-68f56578">{{guidInfo.aac003}}</text>
+                        <text class="{{['data-v-68f56578',true?'guid-status':'',guidInfo.yae421==99?'status-no':'']}}">{{(guidInfo.yae421!=99?'已认证':'未认证')+''}}</text>
+                        <view class="data-v-68f56578">
+                            <text class="data-v-68f56578">{{guidInfo.aac004?$root.g0:'未知'}}</text>
+                            <text class="info-list data-v-68f56578">{{(guidInfo.age?guidInfo.age:'-')+'岁'}}</text>
+                        </view>
+                        <view class="data-v-68f56578">
+                            <text class="data-v-68f56578">{{guidInfo.aac011?$root.g1:'学历未知'}}</text>
+                        </view>
+                        <view class="data-v-68f56578">
+                            <text class="data-v-68f56578">{{guidInfo.aae005?guidInfo.aae005:'电话未知'}}</text>
+                        </view>
+                    </view>
+                    <view class="guid-tags data-v-68f56578">
+                        <text class="data-v-68f56578">{{guidInfo.aac354?$root.g2:'擅长指导类型未知'}}</text>
+                        <text class="data-v-68f56578">{{guidInfo.aac355?$root.g3:'职业指导等级未知'}}</text>
+                    </view>
+                    <view class="guid-type data-v-68f56578">{{guidInfo.level}}</view>
+                </view>
+            </view>
+            <view class="guid-detail data-v-68f56578">
+                <view class="guid-title data-v-68f56578">导师简介</view>
+                <view class="guid-decr data-v-68f56578">{{''+(guidInfo.aac358?guidInfo.aac358:'暂无')+''}}</view>
+            </view>
+        </view>
+    </scroll-view>
+    <view class="guid-bottom data-v-68f56578">
+        <view bindtap="__e" class="bottom-item data-v-68f56578" data-event-opts="{{[ [ 'tap',[ [ 'callPhone',['$0'],['guidInfo.aae005'] ] ] ] ]}}">
+            <view class="ic ic-tel _i data-v-68f56578"></view>
+            <text class="data-v-68f56578">电话沟通</text>
+        </view>
+        <view bindtap="__e" class="bottom-item active data-v-68f56578" data-event-opts="{{[ [ 'tap',[ [ 'showAskQuestionWin',['$event'] ] ] ] ]}}">
+            <view class="ic ic-online _i data-v-68f56578"></view>
+            <text class="data-v-68f56578">在线交流</text>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-68f56578" data-event-opts="{{[ [ '^close',[ ['closeAskQuestionWin'] ] ],[ '^input',[ [ '__set_model',[ '','showAskQuestion','$event',[] ] ] ] ] ]}}" mode="center" value="{{showAskQuestion}}" vueId="94906ae4-2" vueSlots="{{['default']}}" width="686rpx">
+        <view class="askquestion-box data-v-68f56578">
+            <view class="askquestion-title data-v-68f56578">
+                <view class="title-lt data-v-68f56578">
+                    <text class="data-v-68f56578">问题咨询</text>
+                </view>
+            </view>
+            <view class="askquestion-center data-v-68f56578">
+                <view class="askquestion-item data-v-68f56578">
+                    <view class="tit data-v-68f56578">
+                        <text class="data-v-68f56578" style="color:red;">*</text>职业指导类别</view>
+                    <view class="input-box data-v-68f56578">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" class="data-v-68f56578" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','acc690_desc','$event',[] ] ] ] ] ]}}" placeholder="请选择" type="text" value="{{acc690_desc}}" vueId="{{'94906ae4-3'+','+'94906ae4-2'}}"></u-input>
+                        <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-68f56578" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc690'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc690','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g4}}" value="{{showObj.acc690}}" vueId="{{'94906ae4-4'+','+'94906ae4-2'}}"></u-select>
+                    </view>
+                </view>
+                <view class="askquestion-item data-v-68f56578">
+                    <view class="tit data-v-68f56578">
+                        <text class="data-v-68f56578" style="color:red;">*</text>问题咨询内容</view>
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-68f56578" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc04y','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入咨询的内容..." type="textarea" value="{{acc04y}}" vueId="{{'94906ae4-5'+','+'94906ae4-2'}}"></u-input>
+                </view>
+            </view>
+            <view class="askquestion-bottom data-v-68f56578">
+                <u-button bind:__l="__l" bind:click="__e" class="askquestion-btn data-v-68f56578" data-event-opts="{{[ [ '^click',[ ['askquestionCancel'] ] ] ]}}" vueId="{{'94906ae4-6'+','+'94906ae4-2'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="askquestion-btn data-v-68f56578" data-event-opts="{{[ [ '^click',[ ['askquestionOk'] ] ] ]}}" disabled="{{submitDisabled}}" type="primary" vueId="{{'94906ae4-7'+','+'94906ae4-2'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

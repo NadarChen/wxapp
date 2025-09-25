@@ -1,0 +1,13 @@
+{
+    "navigationBarTitleText": "职业指导师资申请认定",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-tag": "/uview-ui/components/u-tag/u-tag",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select",
+        "yt-calendar": "/components/yt-calendar/yt-calendar",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

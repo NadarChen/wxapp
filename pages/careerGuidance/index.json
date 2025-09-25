@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "职业指导管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image"
+    }
+}

@@ -1,0 +1,14 @@
+<view class="{{['mini-cell-wrapper','data-v-6b635514',label?'exist-label':'',className]}}">
+    <view class="left data-v-6b635514">
+        <view class="data-v-6b635514">
+            <view class="title _p data-v-6b635514" wx:if="{{title}}">
+                <label class="_span data-v-6b635514" style="color:red;" wx:if="{{required}}">*</label>{{title}}</view>
+            <view class="label _p data-v-6b635514" wx:if="{{label}}">{{label}}</view>
+        </view>
+    </view>
+    <view class="right data-v-6b635514">
+        <view class="value _p data-v-6b635514" wx:if="{{value}}">{{value}}</view>
+        <label catchtap="__e" class="close-icon _span data-v-6b635514" data-event-opts="{{[ [ 'tap',[ [ 'handleClear',['$event'] ] ] ] ]}}" wx:if="{{clear&&value!='请选择'&&value!=''}}">×</label>
+    </view>
+    <view class="icon icon-arrow-right _i data-v-6b635514" hidden="{{!!hideCircle}}"></view>
+</view>

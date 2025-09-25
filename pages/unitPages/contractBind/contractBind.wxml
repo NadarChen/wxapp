@@ -1,0 +1,32 @@
+<view class="page-box data-v-a83f5712">
+    <view class="bind-box data-v-a83f5712">
+        <view class="contract-search data-v-a83f5712">
+            <u-search bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-a83f5712" data-event-opts="{{[ [ '^search',[ ['seachQuery'] ] ],[ '^custom',[ ['seachQuery'] ] ],[ '^input',[ [ '__set_model',[ '','unitWord','$event',[] ] ] ] ] ]}}" placeholder="请输入需要搜索的企业名称" value="{{unitWord}}" vueId="5faa8922-1"></u-search>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="data-v-a83f5712" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 120rpx);">
+            <yt-none bind:__l="__l" class="data-v-a83f5712" isShow="{{showNone}}" tip="暂无相关企业信息" vueId="5faa8922-2"></yt-none>
+            <view class="bind-list data-v-a83f5712">
+                <view class="bind-item data-v-a83f5712" wx:for="{{bindList}}" wx:key="index">
+                    <view class="bind-lt data-v-a83f5712">
+                        <view class="bind-icon data-v-a83f5712">
+                            <u-image bind:__l="__l" class="data-v-a83f5712" height="100%" mode="scaleToFill" src="{{item.logoUrl}}" vueId="{{'5faa8922-3-'+index}}" width="100%"></u-image>
+                        </view>
+                    </view>
+                    <view class="bind-rt data-v-a83f5712">
+                        <view class="bind-name data-v-a83f5712">
+                            <view class="name-lt data-v-a83f5712">{{item.aab004}}</view>
+                            <view bindtap="__e" class="name-rt data-v-a83f5712" data-event-opts="{{[ [ 'tap',[ [ 'apply',['$0'],[ [ ['bindList','',index] ] ] ] ] ] ]}}">申请签约</view>
+                        </view>
+                        <view class="bind-decr data-v-a83f5712">
+                            <text class="data-v-a83f5712">【简介信息】</text>
+                            <view class="data-v-a83f5712" wx:if="{{item.aab092}}">
+                                <u-parse bind:__l="__l" class="text_over data-v-a83f5712" html="{{item.aab092}}" vueId="{{'5faa8922-4-'+index}}"></u-parse>
+                            </view>
+                            <view class="data-v-a83f5712" wx:else>该单位暂无单位介绍。</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

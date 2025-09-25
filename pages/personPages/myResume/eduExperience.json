@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "教育经历",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-select": "/uview-ui/components/u-select/u-select",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "mini-major": "/components/mini-major/mini-major",
+        "u-calendar": "/uview-ui/components/u-calendar/u-calendar",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

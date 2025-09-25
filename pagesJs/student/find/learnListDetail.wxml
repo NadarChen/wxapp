@@ -1,0 +1,48 @@
+<view class="page-box data-v-5099f4a1">
+    <view class="theme-top data-v-5099f4a1">
+        <view class="theme-top-bg data-v-5099f4a1"></view>
+        <view class="theme-title data-v-5099f4a1">
+            <image class="theme-title-icon data-v-5099f4a1" mode="aspectFit" src="{{studyIcon06}}"></image>{{''+(info.de002&&info.de002!==null&&info.de002!==''?info.de002:'')+''}}</view>
+        <view class="theme-details data-v-5099f4a1">{{(info.de003&&info.de003!==null&&info.de003!==''?info.de003:'')+''}}</view>
+        <view class="theme-time c-flex data-v-5099f4a1">
+            <view class="c-flex-1 data-v-5099f4a1">{{(info.de007&&info.de007!==null&&info.de007!==''?info.de007:'')+''}}</view>
+            <view class="data-v-5099f4a1">{{info.de008&&info.de008!==null&&info.de008!==''?info.de008:''}}</view>
+        </view>
+    </view>
+    <view class="tab-three data-v-5099f4a1">
+        <view class="tab-two-title data-v-5099f4a1">学员留言</view>
+        <view class="tab-num data-v-5099f4a1">{{'共 '+$root.g0+' 条留言'}}</view>
+        <view class="tab-tip data-v-5099f4a1">温馨提示：网络文明需要大家的共同维护，请勿发布不当言论。若发布了不当言论，平台将保留追究法律责任的权力！</view>
+        <view class="cont-null data-v-5099f4a1" wx:if="{{$root.g1===0}}">
+            <image class="cont-null-icon data-v-5099f4a1" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-5099f4a1">暂无留言</view>
+        </view>
+        <view class="tab-three-item c-flex data-v-5099f4a1" wx:for="{{list}}" wx:key="index">
+            <view class="tab-three-item-left data-v-5099f4a1">
+                <image class="tab-three-item-head data-v-5099f4a1" mode="aspectFill" src="{{headScr02}}"></image>
+            </view>
+            <view class="tab-three-item-right  data-v-5099f4a1">
+                <view class="tab-three-item-name c-flex data-v-5099f4a1">
+                    <view class="tab-three-item-value data-v-5099f4a1">{{item.bae001}}</view>
+                    <view class="tab-three-item-time c-flex-1 data-v-5099f4a1">{{item.bae003}}</view>
+                    <view bindtap="__e" class="tab-three-item-button-del data-v-5099f4a1" data-event-opts="{{[ [ 'tap',[ [ 'delPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">删除</view>
+                </view>
+                <view class="tab-three-item-row data-v-5099f4a1">{{item.bde001}}</view>
+                <view class="tab-four-item-row data-v-5099f4a1" wx:if="{{item.bde002&&item.bde002!==null&&item.bde002!==''}}">{{'答：'+item.bde002}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-5099f4a1" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="7ab5bef6-1" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <view class="apply-bottom-null data-v-5099f4a1"></view>
+    <view class="apply-bottom  data-v-5099f4a1">
+        <view class="apply-bottom-cont c-flex data-v-5099f4a1">
+            <view class="c-flex apply-bottom-box c-flex-1 data-v-5099f4a1">
+                <image class="bottom-icon data-v-5099f4a1" mode="aspectFit" src="{{commentScr01}}"></image>
+                <view class="bottom-right data-v-5099f4a1">
+                    <u-input autoHeight="{{autoHeight}}" bind:__l="__l" bind:input="__e" class="data-v-5099f4a1" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','applyVlue','$event',[] ] ] ] ] ]}}" height="{{height}}" placeholder="{{placeholder}}" type="textarea" value="{{applyVlue}}" vueId="7ab5bef6-2"></u-input>
+                </view>
+            </view>
+            <view bindtap="__e" class="{{['apply-bottom-right','data-v-5099f4a1',applyVlue!==''?'apply-bottom-right-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['$event'] ] ] ] ]}}">发布</view>
+        </view>
+    </view>
+</view>

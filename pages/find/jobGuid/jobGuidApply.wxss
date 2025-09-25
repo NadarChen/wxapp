@@ -1,0 +1,192 @@
+.page-box .job-step {
+    background: #fff;
+    margin-bottom: 24rpx;
+    padding: 30rpx 24rpx;
+}
+
+.page-box .content-box {
+    background: #fff;
+    padding: 0 32rpx;
+}
+
+.page-box .content-box .job-box,.page-box .content-box .msg-box {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0;
+}
+
+.page-box .content-box .job-box:last-child,.page-box .content-box .msg-box:last-child {
+    border-bottom: none;
+}
+
+.page-box .content-box .job-box .info-box,.page-box .content-box .msg-box .info-box {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .job-box .info-box.cloumn,.page-box .content-box .msg-box .info-box.cloumn {
+    display: block;
+}
+
+.page-box .content-box .job-box .info-box.cloumn .input-box,.page-box .content-box .msg-box .info-box.cloumn .input-box {
+    margin-top: 20rpx;
+}
+
+.page-box .content-box .job-box .info-box.cloumn .input-box .input-text,.page-box .content-box .msg-box .info-box.cloumn .input-box .input-text {
+    margin-right: 20rpx;
+}
+
+.page-box .content-box .job-box .info-box .tit,.page-box .content-box .msg-box .info-box .tit {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    line-height: 40rpx;
+}
+
+.page-box .content-box .job-box .info-box .input-box,.page-box .content-box .msg-box .info-box .input-box {
+    -webkit-flex: 1;
+    flex: 1;
+    padding: 0 10rpx;
+}
+
+.page-box .content-box .job-box .info-box .input-box.row,.page-box .content-box .msg-box .info-box .input-box.row {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .job-box .icon-box,.page-box .content-box .msg-box .icon-box {
+    width: 16rpx;
+}
+
+.page-box .content-box .jobSal-box {
+    border-bottom: 1px solid #eee;
+    padding: 30rpx 0;
+}
+
+.page-box .content-box .jobSal-box .input-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .jobSal-box .input-box .inputItem {
+    width: 220rpx;
+}
+
+.page-box .content-box .jobSal-box .input-box .center {
+    height: 70rpx;
+    line-height: 70rpx;
+    width: 40rpx;
+}
+
+.page-box .content-box .detail-map {
+    height: 300rpx;
+}
+
+.ql-container {
+    height: auto;
+    min-height: 80rpx;
+}
+
+.bottom-box {
+    display: -webkit-flex;
+    display: flex;
+    height: 100rpx;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    margin-bottom: 24rpx;
+    margin-top: 48rpx;
+    padding: 0 32rpx;
+}
+
+.bottomBtn {
+    width: 40%;
+}
+
+.apply-box {
+    background: #fff;
+    margin-bottom: 24rpx;
+}
+
+.apply-box:last-child {
+    margin-bottom: 0;
+}
+
+.apply-box .apply-title {
+    color: #24272d;
+    font-family: PingFangSC-Medium;
+    font-size: 34rpx;
+    font-weight: 500;
+    line-height: 48rpx;
+    padding: 32rpx 32rpx 10rpx;
+    position: relative;
+}
+
+.apply-box .apply-title:before {
+    background-image: linear-gradient(180deg,#145eff,#90acff);
+    border-radius: 1px;
+    content: "";
+    height: 42rpx;
+    left: 0;
+    position: absolute;
+    top: 38rpx;
+    width: 10rpx;
+}
+
+.upload-file {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    padding: 14rpx 0 24rpx;
+}
+
+.upload-file .file-box {
+    border: 1px dashed #2855df;
+    border-radius: 4px;
+    height: 220rpx;
+    text-align: center;
+    width: 330rpx;
+}
+
+.upload-file .file-box,.upload-file .file-box .file-tip {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.upload-file .file-box .file-tip .file-text {
+    color: #2855df;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    padding-top: 24rpx;
+    text-align: center;
+}
+
+.upload-file .file-box .file-img {
+    height: 200rpx;
+    width: 300rpx;
+}

@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "紧缺目录分析",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image"
+    }
+}

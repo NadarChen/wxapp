@@ -1,0 +1,86 @@
+.broadcast-img-box {
+    grid-column-gap: 16rpx;
+    display: grid;
+    grid-template-columns: repeat(4,160rpx);
+}
+
+.broadcast-img-box .broadcast-img-list {
+    margin-bottom: 8rpx;
+    position: relative;
+}
+
+.broadcast-img-box .broadcast-img-list .close-icon {
+    background: rgba(0,0,0,.5);
+    border-radius: 0 0 0 48rpx;
+    padding: 8rpx;
+    position: absolute;
+    right: 0;
+    z-index: 99;
+}
+
+.broadcast-img-box .broadcast-img-btn,.broadcast-img-box .broadcast-img-item {
+    background-color: #f0f8ff;
+    border-radius: 6rpx;
+    height: 160rpx;
+    overflow: hidden;
+    position: relative;
+}
+
+.broadcast-img-box .broadcast-img-btn .broadcast-img-btn-icon,.broadcast-img-box .broadcast-img-item .broadcast-img-btn-icon {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 24rpx;
+    left: 50%;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(-50%,-50%);
+    transform: translate(-50%,-50%);
+}
+
+.broadcast-img-box .broadcast-img-btn .broadcast-img-btn-icon .upload-icon,.broadcast-img-box .broadcast-img-item .broadcast-img-btn-icon .upload-icon {
+    margin: auto;
+    width: 32rpx;
+}
+
+.broadcast-img-box .broadcast-img-btn .broadcast-img-btn-icon text,.broadcast-img-box .broadcast-img-item .broadcast-img-btn-icon text {
+    white-space: nowrap;
+}
+
+.page-box {
+    height: 100%;
+}
+
+.page-box .content-box {
+    background: #fff;
+    padding: 0 32rpx;
+}
+
+.page-box .content-box .headImg-box {
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0 20rpx;
+}
+
+.page-box .content-box .headImg-box .headImg {
+    background: #fff;
+    border-radius: 50%;
+    box-sizing: border-box;
+    height: 102rpx;
+    padding: 4rpx;
+    position: relative;
+    width: 102rpx;
+}
+
+.page-box .content-box .headImg-box .r-text {
+    color: #5797b5;
+    line-height: 80rpx;
+}
+
+.jobName-btn {
+    padding: 40rpx 0 80rpx;
+}

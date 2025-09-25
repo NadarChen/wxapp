@@ -1,0 +1,11 @@
+{
+    "component": true,
+    "usingComponents": {
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-picker": "/uview-ui/components/u-picker/u-picker",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "维权记录",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none"
+    }
+}

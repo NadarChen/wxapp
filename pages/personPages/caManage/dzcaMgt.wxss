@@ -1,0 +1,19 @@
+.imageBox.data-v-a1febc1a {
+    height: 120px;
+    margin: 20px auto;
+    width: 120px;
+}
+
+.viewImage.data-v-a1febc1a {
+    width: 120px;
+}
+
+.loading-content.data-v-a1febc1a {
+    margin-top: 200rpx;
+    text-align: center;
+}
+
+.loading-content-txt.data-v-a1febc1a {
+    color: #145eff;
+    margin-top: 32rpx;
+}

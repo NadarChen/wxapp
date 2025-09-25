@@ -1,0 +1,32 @@
+<view class="projectDetail-box data-v-e269edae">
+    <view class="box-header data-v-e269edae">
+        <view class="search data-v-e269edae">
+            <u-search bgColor="transparent" bind:__l="__l" bind:change="__e" bind:input="__e" bind:search="__e" borderColor="#FFFFFF33" class="data-v-e269edae" color="#ffffff99" data-event-opts="{{[ [ '^change',[ ['searchList'] ] ],[ '^search',[ ['searchList'] ] ],[ '^input',[ [ '__set_model',[ '','searchName','$event',[] ] ] ] ] ]}}" placeholder="请输入职业编码" placeholderColor="#ffffff99" searchIconColor="#ffffff99" shape="square" showAction="{{false}}" value="{{searchName}}" vueId="4a969cfd-1"></u-search>
+        </view>
+        <view class="current data-v-e269edae">
+            <view class="label data-v-e269edae">当前机构名称：</view>
+            <view class="value data-v-e269edae">{{orgName}}</view>
+        </view>
+    </view>
+    <view class="box-list data-v-e269edae">
+        <scroll-view bindscrolltolower="__e" class="data-v-e269edae" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 150px);">
+            <view class="card data-v-e269edae" wx:for="{{listData}}" wx:key="index">
+                <view class="card-title data-v-e269edae">{{item.bdf067Str}}</view>
+                <view class="data-box data-v-e269edae">
+                    <view class="data data-v-e269edae">
+                        <view class="label data-v-e269edae">工种职业方向：</view>
+                        <view class="value data-v-e269edae">{{item.bdf069Str}}</view>
+                    </view>
+                    <view class="data data-v-e269edae">
+                        <view class="label data-v-e269edae">职业编码：</view>
+                        <view class="value data-v-e269edae">{{item.bdf068}}</view>
+                    </view>
+                    <view class="data data-v-e269edae">
+                        <view class="label data-v-e269edae">认定级别：</view>
+                        <view class="value data-v-e269edae">{{item.bdf070}}</view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

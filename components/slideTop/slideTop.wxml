@@ -1,0 +1,76 @@
+<view animation="{{animationData}}" class="slide-top-comp data-v-00c06a84" enablePullDownRefresh="{{false}}" style="{{'top:'+moveTop+';'}}">
+    <view class="slide-tit-box _div data-v-00c06a84" wx:if="{{!noTab}}">
+        <view bindtouchend="__e" bindtouchstart="__e" class="slide-tit _div data-v-00c06a84" data-event-opts="{{[ [ 'touchstart',[ [ 'touchStart',['$event'] ] ] ],[ 'touchend',[ [ 'touchEnd',['$event'] ] ] ] ]}}">
+            <label class="line-top _span data-v-00c06a84"></label>
+            <view class="slide-tit-cont _p data-v-00c06a84">
+                <label class="_span data-v-00c06a84">在招职位</label>
+                <label class="_span data-v-00c06a84">{{totalList}}</label>
+            </view>
+            <u-search bind:__l="__l" bind:input="__e" bind:search="__e" class="data-v-00c06a84" data-event-opts="{{[ [ '^search',[ ['searchKeword'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入关键字搜索" showAction="{{false}}" value="{{keyword}}" vueId="174d6702-1"></u-search>
+        </view>
+        <view class="search-condition _div data-v-00c06a84">
+            <view class="search-list _div data-v-00c06a84">
+                <u-tabs activeItemStyle="{{activeStyle}}" bind:__l="__l" bind:change="__e" bold="{{false}}" class="data-v-00c06a84" commonBg="#F4F5F7" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['change'] ] ] ]}}" fontSize="28" gutter="{{24}}" height="54" inactiveColor="#666" isScroll="{{true}}" list="{{navList}}" marginRight="15" name="aca112" showBar="{{false}}" vueId="174d6702-2"></u-tabs>
+            </view>
+            <view class="search-second-list _div data-v-00c06a84">
+                <view class="_ul data-v-00c06a84">
+                    <view bindtap="__e" class="{{['_li','data-v-00c06a84',secondNavCurrent==index?'second-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'changeSecondnav',[index] ] ] ] ]}}" wx:for="{{secondNav}}" wx:key="index">{{item.title}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="slide-tit-box _div data-v-00c06a84" wx:else>
+        <view bindtouchend="__e" bindtouchstart="__e" class="slide-tit-notab _div data-v-00c06a84" data-event-opts="{{[ [ 'touchstart',[ [ 'touchStart',['$event'] ] ] ],[ 'touchend',[ [ 'touchEnd',['$event'] ] ] ] ]}}">
+            <view bindtap="__e" class="cancel-it _div data-v-00c06a84" data-event-opts="{{[ [ 'tap',[ ['closeWin'] ] ] ]}}">关闭</view>
+            <label class="line-top _span data-v-00c06a84"></label>
+            <label class="line _span data-v-00c06a84"></label>
+            <view class="slide-tit-cont _p data-v-00c06a84">
+                <label class="_span data-v-00c06a84">当前投递所选企业</label>
+                <label class="_span data-v-00c06a84">{{aab004}}</label>
+            </view>
+        </view>
+    </view>
+    <view class="index_page data-v-00c06a84">
+        <scroll-view bindscroll="__e" bindscrolltolower="__e" class="content data-v-00c06a84" data-event-opts="{{[ [ 'scroll',[ [ 'scroll',['$event'] ] ] ],[ 'scrolltolower',[ [ 'loadMore',[false] ] ] ] ]}}" scrollTop="scrollTop" scrollWithAnimation="{{true}}" scrollY="true" style="height:calc(80vh - 340rpx);">
+            <block wx:if="{{$root.g0>0}}">
+                <view bindtouchmove="__e" class="job-list data-v-00c06a84" data-event-opts="{{[ [ 'touchmove',[ [ 'touchMove',['$event'] ] ] ] ]}}">
+                    <view class="item_cont job-item data-v-00c06a84" wx:for="{{$root.l1}}" wx:key="index">
+                        <view bindtap="__e" class="job-info data-v-00c06a84" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">
+                            <view class="job-top data-v-00c06a84">
+                                <view class="job-name data-v-00c06a84">{{item.$orig.acb213}}</view>
+                                <view class="job-money data-v-00c06a84">{{item.m0}}</view>
+                            </view>
+                            <view class="job-request data-v-00c06a84">
+                                <view class="decr-list data-v-00c06a84">
+                                    <text class="data-v-00c06a84">{{item.$orig.acc217_dsc}}</text>
+                                    <text class="data-v-00c06a84">{{item.$orig.aac011_dsc}}</text>
+                                </view>
+                            </view>
+                            <view class="job-decr data-v-00c06a84">
+                                <view class="decr-list data-v-00c06a84" wx:if="{{item.$orig.acb214_desc}}">
+                                    <text class="data-v-00c06a84" wx:for="{{item.l0}}" wx:for-index="key" wx:for-item="val" wx:key="key">{{val}}</text>
+                                </view>
+                                <view class="decr-list data-v-00c06a84" wx:else>
+                                    <text class="data-v-00c06a84">未知信息</text>
+                                </view>
+                            </view>
+                        </view>
+                        <view bindtap="__e" class="company-item data-v-00c06a84" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['list','',index,'aab001'] ] ] ] ] ] ]}}">
+                            <view class="data-v-00c06a84">
+                                <view class="company-lt data-v-00c06a84">
+                                    <u-image bind:__l="__l" class="company-icon data-v-00c06a84" height="42rpx" slot="icon" src="{{item.$orig.companyLogo}}" vueId="{{'174d6702-3-'+index}}" width="42rpx"></u-image>
+                                    <view class="info-decr data-v-00c06a84">
+                                        <view class="company-name data-v-00c06a84">{{item.$orig.acb224}}</view>
+                                    </view>
+                                </view>
+                            </view>
+                            <view class="company-address data-v-00c06a84">{{''+(item.$orig.acb217||'')+''}}</view>
+                        </view>
+                    </view>
+                </view>
+                <u-loadmore bind:__l="__l" class="data-v-00c06a84" status="{{status}}" vueId="174d6702-4"></u-loadmore>
+            </block>
+            <u-empty bind:__l="__l" class="data-v-00c06a84" mode="data" text="暂无在招职位" vueId="174d6702-5" wx:else></u-empty>
+        </scroll-view>
+    </view>
+</view>

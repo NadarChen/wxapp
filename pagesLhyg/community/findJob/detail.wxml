@@ -1,0 +1,84 @@
+<view class="page-box data-v-26665871">
+    <view class="demandInfo data-v-26665871">
+        <view class="demand-detail data-v-26665871">
+            <u-section arrow="{{false}}" bind:__l="__l" class="info-top data-v-26665871" fontSize="32" lineColor="#0453F5" right="{{false}}" title="需求信息" type="line" vueId="b3359296-1"></u-section>
+            <view class="info-bottom data-v-26665871">
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">服务类型：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb213}}</view>
+                </view>
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">所在区域：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb217}}</view>
+                </view>
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">详细地址：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb303}}</view>
+                </view>
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">开始时间：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb2a5?$root.g0:'暂无'}}</view>
+                </view>
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">结束时间：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb2a6?$root.g1:'暂无'}}</view>
+                </view>
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">用工人数：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb21g}}</view>
+                </view>
+                <view class="info-detail data-v-26665871">
+                    <view class="describe data-v-26665871">工作描述：</view>
+                    <view class="content data-v-26665871">{{gdDetail.acb216}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="employer-info data-v-26665871">
+            <u-section arrow="{{false}}" bind:__l="__l" class="info-top data-v-26665871" fontSize="32" lineColor="#0453F5" right="{{false}}" subColor="color: #666666" title="雇主信息" type="line" vueId="b3359296-2"></u-section>
+            <view class="employer-bottom data-v-26665871">
+                <view class="bottom-lf data-v-26665871">
+                    <u-image bind:__l="__l" class="portrait-icon data-v-26665871" height="68rpx" src="{{baseImgUrl+'/index/icon_portrait1.png'}}" vueId="b3359296-3" width="68rpx"></u-image>
+                    <view class="bottom-lf-content data-v-26665871">
+                        <view class="name data-v-26665871">{{gdDetail.aae004+'•'+(gdDetail.aac003?'老板':'人力资源部HR')}}</view>
+                        <view class="type data-v-26665871">{{gdDetail.aac003?'个人发布':'单位发布'}}</view>
+                    </view>
+                </view>
+                <view bindtap="__e" class="bottom-rt data-v-26665871" data-event-opts="{{[ [ 'tap',[ [ 'phoneCall',['$0'],['gdDetail.aae005'] ] ] ] ]}}">
+                    <label class="_span data-v-26665871">联系雇主</label>
+                </view>
+            </view>
+        </view>
+        <view class="order-status data-v-26665871" wx:if="{{gdDetail.acc3a1Desc}}">
+            <u-section arrow="{{false}}" bind:__l="__l" class="info-top data-v-26665871" fontSize="32" lineColor="#0453F5" right="{{false}}" subColor="color: #666666" title="投递订单状态" type="line" vueId="b3359296-4"></u-section>
+            <view class="order-status-w data-v-26665871">{{gdDetail.acc3a1Desc}}</view>
+        </view>
+        <view class="order-status data-v-26665871" wx:if="{{gdDetail.acc3b2Desc}}">
+            <u-section arrow="{{false}}" bind:__l="__l" class="info-top data-v-26665871" fontSize="32" lineColor="#0453F5" right="{{false}}" subColor="color: #666666" title="邀请订单状态" type="line" vueId="b3359296-5"></u-section>
+            <view class="order-status-w data-v-26665871">{{gdDetail.acc3b2Desc}}</view>
+        </view>
+        <view class="{{['data-v-26665871',true?'yinchang':'',gdDetail.showQRCode?'order-status':'']}}">
+            <u-section arrow="{{false}}" bind:__l="__l" class="info-top data-v-26665871" fontSize="32" lineColor="#0453F5" right="{{false}}" subColor="color: #666666" title="订单码" type="line" vueId="b3359296-6"></u-section>
+            <view class="qrcode data-v-26665871">
+                <canvas canvasId="qrcode" class="data-v-26665871" id="qrcode" style="{{'width:'+size+'px'+';'+'height:'+size+'px'+';'}}" type="2d"></canvas>
+            </view>
+        </view>
+    </view>
+    <view class="detail-bottom data-v-26665871">
+        <view class="bottom-lt data-v-26665871">
+            <view class="bottom-btn data-v-26665871">
+                <button class="sharebtn data-v-26665871" hoverClass="iconHover" openType="share">
+                    <u-icon bind:__l="__l" class="data-v-26665871" color="#999999" name="share" size="40" vueId="b3359296-7"></u-icon>
+                </button>
+                <text class="data-v-26665871" style="color:#999999;">分享</text>
+            </view>
+            <view bindtap="__e" class="bottom-btn data-v-26665871" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">
+                <u-icon bind:__l="__l" class="data-v-26665871" color="{{acc3k0?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="b3359296-8"></u-icon>
+                <text class="data-v-26665871" style="{{'color:'+(acc3k0?'#145EFF':'#999999')+';'}}">{{acc3k0?'已收藏':'收藏'}}</text>
+            </view>
+        </view>
+        <view class="bottom-rt data-v-26665871">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-26665871" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" type="primary" vueId="b3359296-9" vueSlots="{{['default']}}" wx:if="{{gdDetail.current!=3&&(!gdDetail.acc3a1||gdDetail.acc3a1=='3'||gdDetail.acc3a1=='2')}}">抢单</u-button>
+            <u-button bind:__l="__l" class="data-v-26665871" customStyle="{{customStyle}}" disabled="{{true}}" shape="circle" type="primary" vueId="b3359296-10" vueSlots="{{['default']}}" wx:else>抢单中</u-button>
+        </view>
+    </view>
+</view>

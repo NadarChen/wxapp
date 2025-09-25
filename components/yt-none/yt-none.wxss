@@ -1,0 +1,17 @@
+.none-box {
+    margin-top: 150rpx;
+    padding: 24rpx;
+    text-align: center;
+}
+
+.none-box>image {
+    height: 120rpx;
+    width: 240rpx;
+}
+
+.none-data {
+    color: #666;
+    font-size: 30rpx;
+    letter-spacing: 4rpx;
+    line-height: 70rpx;
+}

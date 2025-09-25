@@ -1,0 +1,26 @@
+<view class="page-box data-v-67733910">
+    <view class="pageMain data-v-67733910">
+        <u-form bind:__l="__l" class="data-v-67733910 vue-ref" data-ref="uForm" labelWidth="{{140}}" model="{{form}}" vueId="f2172c14-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" class="data-v-67733910" label="请假类型" prop="adz233" required="{{true}}" vueId="{{'f2172c14-2'+','+'f2172c14-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-67733910" collect="ADZ233" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','adz233','$event',[] ],['form'] ] ] ] ]}}" placeholder="请选择请假类型" value="{{form.adz233}}" vueId="{{'f2172c14-3'+','+'f2172c14-2'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-67733910" label="开始时间" prop="adz231" required="{{true}}" vueId="{{'f2172c14-4'+','+'f2172c14-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-67733910" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '$0','adz231','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请选择开始时间" value="{{form.adz231}}" vueId="{{'f2172c14-5'+','+'f2172c14-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-67733910" label="结束时间" prop="adz232" required="{{true}}" vueId="{{'f2172c14-6'+','+'f2172c14-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-67733910" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '$0','adz232','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请选择结束时间" value="{{form.adz232}}" vueId="{{'f2172c14-7'+','+'f2172c14-6'}}"></u-input>
+            </u-form-item>
+            <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-67733910" data-event-opts="{{[ [ '^change',[ ['changeAdz231'] ] ],[ '^input',[ [ '__set_model',[ '','calenderShowAdz231','$event',[] ] ] ] ] ]}}" maxDate="{{form.adz232?form.adz232:'2100-01-01'}}" minDate="{{startTime}}" mode="date" toolTip="请选择开始时间" value="{{calenderShowAdz231}}" vueId="{{'f2172c14-8'+','+'f2172c14-1'}}"></u-calendar>
+            <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-67733910" data-event-opts="{{[ [ '^change',[ ['changeAdz232'] ] ],[ '^input',[ [ '__set_model',[ '','calenderShowAdz232','$event',[] ] ] ] ] ]}}" maxDate="2100-01-01" minDate="{{form.adz231?form.adz231:startTime}}" mode="date" toolTip="请选择结束时间" value="{{calenderShowAdz232}}" vueId="{{'f2172c14-9'+','+'f2172c14-1'}}"></u-calendar>
+            <u-form-item bind:__l="__l" class="data-v-67733910" label="时间类型" prop="adz229" required="{{true}}" vueId="{{'f2172c14-10'+','+'f2172c14-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-67733910" collect="ADZ229" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','adz229','$event',[] ],['form'] ] ] ] ]}}" placeholder="请选择时间类型" value="{{form.adz229}}" vueId="{{'f2172c14-11'+','+'f2172c14-10'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-67733910" label="请假原因" labelPosition="top" prop="aae013" vueId="{{'f2172c14-12'+','+'f2172c14-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" border="{{true}}" borderColor="#CCCCCC" class="data-v-67733910" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae013','$event',[] ],['form'] ] ] ] ]}}" height="187" placeholder="请输入请假原因" type="textarea" value="{{form.aae013}}" vueId="{{'f2172c14-13'+','+'f2172c14-12'}}"></u-input>
+            </u-form-item>
+        </u-form>
+        <view class="submit-box data-v-67733910">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-67733910" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="f2172c14-14" vueSlots="{{['default']}}">提交</u-button>
+        </view>
+    </view>
+</view>

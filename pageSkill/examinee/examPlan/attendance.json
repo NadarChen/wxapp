@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "签到打卡",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-alert-tips": "/uview-ui/components/u-alert-tips/u-alert-tips"
+    }
+}

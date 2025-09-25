@@ -1,0 +1,37 @@
+<view class="page-box data-v-1ecdbc75">
+    <view class="cont-top data-v-1ecdbc75">
+        <view class="cont-top-title data-v-1ecdbc75">{{''+form.bdf002+''}}</view>
+        <view class="cont-top-title2 data-v-1ecdbc75" wx:if="{{form.details&&form.details!=='null'&&form.details!==''}}">{{'机构地址：'+form.details+''}}</view>
+        <view class="tel-box  data-v-1ecdbc75">
+            <view class="c-flex data-v-1ecdbc75" style="margin-bottom:20rpx;" wx:if="{{form.distance&&form.distance!==null&&form.distance!==''&&form.distance!=='null'}}">
+                <view class="tel-box-label data-v-1ecdbc75">距离您:</view>
+                <view class="tel-box-value-top data-v-1ecdbc75">{{''+form.distance+'km'}}</view>
+            </view>
+            <view class="c-flex data-v-1ecdbc75" style="margin-bottom:20rpx;">
+                <view class="tel-box-label data-v-1ecdbc75">是否评价机构:</view>
+                <view class="tel-box-value-top data-v-1ecdbc75">{{''+(form.bdf050==='1'?'是':'否')+''}}</view>
+            </view>
+            <view class="c-flex data-v-1ecdbc75" style="margin-bottom:20rpx;">
+                <view class="tel-box-label data-v-1ecdbc75">培训机构类型:</view>
+                <view class="tel-box-value-top data-v-1ecdbc75">{{''+(bdf006Name!==''?bdf006Name:'暂无')+''}}</view>
+            </view>
+            <view class="c-flex data-v-1ecdbc75">
+                <view class="tel-box-label data-v-1ecdbc75">培训人员规模:</view>
+                <view class="tel-box-value-top data-v-1ecdbc75">{{''+(form.bdf010&&form.bdf010!==''&&form.bdf010!=='null'?form.bdf010+'人':'暂无')+''}}</view>
+            </view>
+        </view>
+        <view class="tel-box  data-v-1ecdbc75">
+            <view class="c-flex data-v-1ecdbc75">
+                <view class="tel-box-label data-v-1ecdbc75">联系电话:</view>
+                <view class="tel-box-value data-v-1ecdbc75">{{''+(form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'?form.bdf019:'暂无')+''}}</view>
+                <view bindtap="__e" class="tel-box-button data-v-1ecdbc75" data-event-opts="{{[ [ 'tap',[ [ 'telPage',['$event'] ] ] ] ]}}" wx:if="{{form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'}}">拨打电话</view>
+            </view>
+        </view>
+        <view class="tel-box  data-v-1ecdbc75">
+            <view class="cont-title data-v-1ecdbc75">机构工种开展培训资格</view>
+            <view class="areaPop-cont data-v-1ecdbc75">
+                <view class="areaPop-cont-item data-v-1ecdbc75" wx:for="{{list}}" wx:key="index">{{item}}</view>
+            </view>
+        </view>
+    </view>
+</view>

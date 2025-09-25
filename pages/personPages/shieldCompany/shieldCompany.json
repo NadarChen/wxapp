@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "屏蔽单位",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-search": "/uview-ui/components/u-search/u-search"
+    }
+}

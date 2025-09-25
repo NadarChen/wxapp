@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "工作经历",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "mini-work-type": "/components/mini-workType/mini-workType",
+        "u-calendar": "/uview-ui/components/u-calendar/u-calendar",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

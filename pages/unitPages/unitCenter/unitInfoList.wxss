@@ -1,0 +1,146 @@
+.u-notice-bar .u-swiper-item .u-news-item {
+    text-align: right;
+    width: 100%;
+}
+
+.page-box {
+    background-color: #fff;
+    height: 100%;
+}
+
+.page-box,.page-box .top-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+}
+
+.page-box .top-box .centerBox {
+    height: 102rpx;
+    margin: 0 auto;
+    padding: 8rpx 0;
+    width: 102rpx;
+}
+
+.page-box .top-box .centerBox .headImg {
+    height: 102rpx;
+    position: relative;
+    width: 102rpx;
+}
+
+.page-box .top-box .centerBox .headImg .icon-box {
+    background-image: linear-gradient(180deg,#f99c79,#ff5834);
+    border-radius: 15px;
+    bottom: -6rpx;
+    height: 30rpx;
+    left: 11rpx;
+    position: absolute;
+    width: 80rpx;
+}
+
+.page-box .top-box .centerBox .headImg .icon-box>._img {
+    display: block;
+    height: 15rpx;
+    left: 8rpx;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 12rpx;
+}
+
+.page-box .top-box .centerBox .headImg .icon-box>view {
+    color: #fff;
+    display: block;
+    font-family: PingFangSC-Medium;
+    font-size: 16rpx;
+    height: 22rpx;
+    left: 24rpx;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.page-box .top-box .centerBox .userName {
+    line-height: 102rpx;
+}
+
+.page-box .top-box .bottomBox .unitName,.page-box .top-box .centerBox .userName {
+    color: #fff;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+    height: 50rpx;
+    text-shadow: 0 2rpx 4rpx rgba(0,0,0,.5);
+}
+
+.page-box .top-box .bottomBox .unitName {
+    margin: 19rpx 0 4rpx;
+    text-align: center;
+}
+
+.page-box .top-box .bottomBox .unitInfo {
+    color: #fff;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    height: 33rpx;
+    margin-bottom: 32rpx;
+    text-align: center;
+}
+
+.page-box .content-box {
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.page-box .content-box .otherAction {
+    background: #fff;
+    border-radius: 18rpx;
+    height: auto;
+    padding: 32rpx 32rpx 0;
+    width: 100%;
+}
+
+.page-box .content-box .otherAction .item-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 33rpx 0;
+}
+
+.page-box .content-box .otherAction .item-box .left-box {
+    display: -webkit-flex;
+    display: flex;
+}
+
+.page-box .content-box .otherAction .item-box .left-box u-image {
+    margin-right: 31rpx;
+}
+
+.page-box .content-box .otherAction .item-box .left-box text {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+}
+
+.page-box .content-box .otherAction .item-box .right-box {
+    display: -webkit-flex;
+    display: flex;
+    line-height: 42rpx;
+}
+
+.page-box .content-box .otherAction .item-box .right-box>view {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    margin-right: 12rpx;
+}
+
+.page-box .content-box .otherAction .item-box .right-box>view>text {
+    color: #e65074;
+    line-height: 42rpx;
+}

@@ -1,0 +1,11 @@
+<view class="tabbar data-v-69e9fc34">
+    <view class="tabbar-list data-v-69e9fc34">
+        <view bindtap="__e" class="{{['data-v-69e9fc34',true?'tabbar-item':'',current==index?'active':'',item.isUp!=undefined?'isUp':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0',index],[ [ ['tabBarList','',index] ] ] ] ] ] ]}}" wx:for="{{tabBarList}}" wx:key="index">
+            <view class="bar-icon data-v-69e9fc34">
+                <u-image bind:__l="__l" class="data-v-69e9fc34" height="100%" src="{{baseImgUrl+item.icon}}" vueId="{{'d3548840-1-'+index}}" width="100%" wx:if="{{current!=index}}"></u-image>
+                <u-image bind:__l="__l" class="data-v-69e9fc34" height="100%" src="{{baseImgUrl+item.iconHover}}" vueId="{{'d3548840-2-'+index}}" width="100%" wx:else></u-image>
+            </view>
+            <view class="bar-text data-v-69e9fc34">{{item.name}}</view>
+        </view>
+    </view>
+</view>

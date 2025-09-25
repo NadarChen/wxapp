@@ -1,0 +1,6 @@
+<view class="data-v-946469b6" wx:if="{{$root.g0>0}}">
+    <view class="title3 data-v-946469b6">请选择签章：</view>
+    <view class="uni-padding-wrap uni-common-mt data-v-946469b6" wx:for="{{listDate}}" wx:key="index">
+        <button bindtap="__e" class="data-v-946469b6" data-event-opts="{{[ [ 'tap',[ [ 'signWithPin',['$0'],[ [ ['listDate','',index] ] ] ] ] ] ]}}" style="width:90%;margin-top:20px;" type="default">{{item.entName}}</button>
+    </view>
+</view>

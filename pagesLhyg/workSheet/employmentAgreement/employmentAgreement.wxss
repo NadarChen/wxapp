@@ -1,0 +1,30 @@
+.textInfo.data-v-4c51152d {
+    color: #393939;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 48rpx;
+    padding: 22rpx 20rpx;
+}
+
+.title.data-v-4c51152d {
+    font-weight: 500;
+}
+
+.input-box.data-v-4c51152d {
+    border-bottom: 1px solid #333;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+    height: 47rpx;
+    margin-left: 5rpx;
+    width: 300rpx;
+}
+
+.input-box-short.data-v-4c51152d {
+    width: 100rpx;
+}
+
+.data-v-4c51152d .input-box view {
+    border: none!important;
+}

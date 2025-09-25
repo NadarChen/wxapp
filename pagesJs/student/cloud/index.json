@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "云课堂",
+    "navigationStyle": "custom",
+    "usingComponents": {
+        "student-bar-index": "/pagesJs/student/components/studentBar-index/studentBar-index"
+    }
+}

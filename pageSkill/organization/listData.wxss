@@ -1,0 +1,167 @@
+.box-header.data-v-6ea780d9 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #054ae3;
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 110px;
+    padding: 15px;
+}
+
+.box-header .tab.data-v-6ea780d9 {
+    color: #ffffff99;
+    display: -webkit-flex;
+    display: flex;
+    font-family: Source Han Sans CN;
+    font-size: 16px;
+    font-weight: regular;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    letter-spacing: 0;
+    line-height: 24px;
+    text-align: left;
+    width: 100%;
+}
+
+.box-header .search.data-v-6ea780d9 {
+    background-color: #ffffff33;
+    margin-top: 18px;
+    width: 100%;
+}
+
+.box-header .search .area.data-v-6ea780d9 {
+    box-sizing: border-box;
+    color: #ffffff99;
+    height: 33px;
+    line-height: 33px;
+    padding-left: 16px;
+    width: 100%;
+}
+
+.box-header .active.data-v-6ea780d9 {
+    border-bottom: 2px solid #fff;
+    color: #fff;
+}
+
+.box-list.data-v-6ea780d9 {
+    background-color: #eff2f9;
+    box-sizing: border-box;
+    height: calc(100vh - 110px);
+    padding: 15px;
+}
+
+.box-list .card.data-v-6ea780d9 {
+    background: #fff;
+    border-radius: 4px;
+    box-sizing: border-box;
+    height: 150px;
+    margin-top: 14px;
+    padding: 10px 15px;
+}
+
+.box-list .card.data-v-6ea780d9:nth-child(1) {
+    margin-top: 0;
+}
+
+.box-list .card .card-title.data-v-6ea780d9 {
+    color: #333;
+    font-family: Microsoft YaHei;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 28px;
+    text-align: justified;
+}
+
+.box-list .card .card-address.data-v-6ea780d9 {
+    color: #999;
+    font-family: Microsoft YaHei;
+    font-size: 12px;
+    font-weight: regular;
+    letter-spacing: 0;
+    line-height: 18px;
+    text-align: left;
+}
+
+.box-list .card .card-view.data-v-6ea780d9 {
+    display: -webkit-flex;
+    display: flex;
+    gap: 11px;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    margin-top: 9px;
+}
+
+.box-list .card .card-view .view-left.data-v-6ea780d9,.box-list .card .card-view .view-right.data-v-6ea780d9 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #eff2f9;
+    border-radius: 2px;
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    height: 42px;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 14px 11px;
+    width: 50%;
+}
+
+.box-list .card .card-view .view-left .left-title.data-v-6ea780d9,.box-list .card .card-view .view-right .left-title.data-v-6ea780d9 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.box-list .card .card-view .view-left .left-title .left-name.data-v-6ea780d9,.box-list .card .card-view .view-right .left-title .left-name.data-v-6ea780d9 {
+    color: #999;
+    font-family: Microsoft YaHei;
+    font-size: 12px;
+    font-weight: regular;
+    letter-spacing: 0;
+    line-height: 18px;
+    margin-left: 4px;
+    text-align: left;
+}
+
+.box-list .card .card-view .view-left .left-number.data-v-6ea780d9,.box-list .card .card-view .view-right .left-number.data-v-6ea780d9 {
+    color: #054ae3;
+    font-family: Microsoft YaHei;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 16px;
+    text-align: left;
+}
+
+.box-list .card .card-view .view-left .right-number.data-v-6ea780d9,.box-list .card .card-view .view-right .right-number.data-v-6ea780d9 {
+    color: #42c09c;
+    font-family: Microsoft YaHei;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 16px;
+    text-align: left;
+}
+
+.box-list .card .card-view .view-right.data-v-6ea780d9 {
+    background: #eff2f9;
+    border-radius: 2px;
+    height: 42px;
+    width: 50%;
+}
+
+.box-list .card .card-footer.data-v-6ea780d9 {
+    color: #666;
+    font-family: Source Han Sans CN;
+    font-size: 12px;
+    font-weight: regular;
+    letter-spacing: 0;
+    line-height: normal;
+    text-align: left;
+}

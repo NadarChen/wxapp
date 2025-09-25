@@ -1,0 +1,54 @@
+<view class="page-box data-v-2f1f6456">
+    <view class="page-bg data-v-2f1f6456">
+        <view class="data-v-2f1f6456">
+            <view class="fb-txt1 data-v-2f1f6456">期待您的反馈</view>
+            <view class="fb-txt2 data-v-2f1f6456">请对此次考试进行打分</view>
+        </view>
+        <image class="fb-img data-v-2f1f6456" src="{{fb}}"></image>
+    </view>
+    <view class="success-box data-v-2f1f6456" wx:if="{{isSuccess}}">
+        <image class="success-img data-v-2f1f6456" src="{{fb2}}"></image>
+        <view class="data-v-2f1f6456">评价成功！</view>
+    </view>
+    <view class="fb-box data-v-2f1f6456" wx:else>
+        <view class="plan-title data-v-2f1f6456" wx:if="{{isEvaluate}}">
+            <view class="plan-center data-v-2f1f6456">
+                <image class="tag-img data-v-2f1f6456" src="{{plan1}}" wx:if="{{item.bdz050=='1'}}"></image>
+                <image class="tag-img data-v-2f1f6456" src="{{plan2}}" wx:if="{{item.bdz050=='2'}}"></image>
+                <image class="tag-img data-v-2f1f6456" src="{{plan3}}" wx:if="{{item.bdz050=='3'}}"></image>
+                <view class="plan-item-ti data-v-2f1f6456">{{item.bdz011}}</view>
+            </view>
+        </view>
+        <view class="plan-desc data-v-2f1f6456" wx:if="{{isEvaluate}}">
+            <view class="plan-left data-v-2f1f6456">评价类型：</view>
+            <view class="plan-right data-v-2f1f6456">{{item.appraiseType}}</view>
+        </view>
+        <view class="plan-desc-bottom data-v-2f1f6456"></view>
+        <view class="form-row-box data-v-2f1f6456">
+            <view class="from-box-label data-v-2f1f6456">审核效率</view>
+            <view class="form-box-value data-v-2f1f6456">
+                <u-rate allowHalf="{{true}}" bind:__l="__l" bind:input="__e" class="data-v-2f1f6456" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdc003','$event',[] ],['form'] ] ] ] ]}}" readonly="{{isEvaluate}}" size="30" value="{{form.bdc003}}" vueId="2599edd1-1"></u-rate>
+                <text class="data-v-2f1f6456" style="margin-right:30rpx;" wx:if="{{form.bdc003}}">{{form.bdc003+'分'}}</text>
+            </view>
+        </view>
+        <view class="form-row-box data-v-2f1f6456">
+            <view class="from-box-label data-v-2f1f6456">监管效能</view>
+            <view class="form-box-value data-v-2f1f6456">
+                <u-rate allowHalf="{{true}}" bind:__l="__l" bind:input="__e" class="data-v-2f1f6456" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdc004','$event',[] ],['form'] ] ] ] ]}}" readonly="{{isEvaluate}}" size="30" value="{{form.bdc004}}" vueId="2599edd1-2"></u-rate>
+                <text class="data-v-2f1f6456" style="margin-right:30rpx;" wx:if="{{form.bdc004}}">{{form.bdc004+'分'}}</text>
+            </view>
+        </view>
+        <view class="form-row-box data-v-2f1f6456">
+            <view class="from-box-label data-v-2f1f6456">公众满意度</view>
+            <view class="form-box-value data-v-2f1f6456">
+                <u-rate allowHalf="{{true}}" bind:__l="__l" bind:input="__e" class="data-v-2f1f6456" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdc005','$event',[] ],['form'] ] ] ] ]}}" readonly="{{isEvaluate}}" size="30" value="{{form.bdc005}}" vueId="2599edd1-3"></u-rate>
+                <text class="data-v-2f1f6456" style="margin-right:30rpx;" wx:if="{{form.bdc005}}">{{form.bdc005+'分'}}</text>
+            </view>
+        </view>
+    </view>
+    <view class="footer data-v-2f1f6456">
+        <button bindtap="__e" class="footer-btn back-btn data-v-2f1f6456" data-event-opts="{{[ [ 'tap',[ [ 'goBack',['$event'] ] ] ] ]}}" wx:if="{{isEvaluate}}">返回</button>
+        <button bindtap="__e" class="footer-btn data-v-2f1f6456" data-event-opts="{{[ [ 'tap',[ [ 'onsubmit',['$event'] ] ] ] ]}}" wx:if="{{!isSuccess&&!isEvaluate}}">提交</button>
+    </view>
+    <u-modal asyncClose="{{true}}" bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-2f1f6456 vue-ref" content="提交后评价无法修改!" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" data-ref="uModal" showCancelButton="{{true}}" title="确定提交评价吗？" value="{{show}}" vueId="2599edd1-4"></u-modal>
+</view>

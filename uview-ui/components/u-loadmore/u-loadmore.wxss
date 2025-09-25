@@ -1,0 +1,48 @@
+u-line.data-v-874545c0 {
+    -webkit-flex: none;
+    flex: none;
+}
+
+.u-load-more-inner.data-v-874545c0,.u-load-more-wrap.data-v-874545c0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.u-load-more-inner.data-v-874545c0 {
+    padding: 0 12rpx;
+}
+
+.u-more.data-v-874545c0 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: relative;
+}
+
+.u-dot-text.data-v-874545c0 {
+    font-size: 28rpx;
+}
+
+.u-loadmore-icon-wrap.data-v-874545c0 {
+    margin-right: 8rpx;
+}
+
+.u-loadmore-icon.data-v-874545c0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+}

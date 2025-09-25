@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "证书管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "t-captcha": "plugin://wx1fe8d9a3cb067a75/t-captcha"
+    }
+}

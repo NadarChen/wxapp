@@ -1,0 +1,10 @@
+<view class="message-detail data-v-971e50da">
+    <back-index bind:__l="__l" class="data-v-971e50da" types="{{false}}" vueId="4caac85a-1"></back-index>
+    <view class="message-detail-head data-v-971e50da">
+        <view class="message-title data-v-971e50da">{{messageDetail.title}}</view>
+        <view class="message-date data-v-971e50da">{{'发布时间：'+(messageDetail.publishDate?$root.g0:'未知')+''}}</view>
+    </view>
+    <view class="message-detail-content data-v-971e50da">
+        <rich-text class="data-v-971e50da" nodes="{{messageDetail.txt}}"></rich-text>
+    </view>
+</view>

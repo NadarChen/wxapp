@@ -1,0 +1,24 @@
+<u-popup bind:__l="__l" class="data-v-5f7e9125 vue-ref" data-ref="popup" type="center" vueId="df57d6fe-1" vueSlots="{{['default']}}">
+    <view class="popup-content data-v-5f7e9125">
+        <view class="popup-title data-v-5f7e9125">缴费信息新增</view>
+        <u-form-item bind:__l="__l" class="data-v-5f7e9125" label="缴费开始年月" labelWidth="{{labelWidth2}}" required="{{true}}" vueId="{{'df57d6fe-2'+','+'df57d6fe-1'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-5f7e9125" data-event-opts="{{[ [ '^click',[ ['showStartDatePicker'] ] ],[ '^input',[ [ '__set_model',[ '$0','aae030','$event',[] ],['formData'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" type="select" value="{{formData.aae030}}" vueId="{{'df57d6fe-3'+','+'df57d6fe-2'}}"></u-input>
+            <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-5f7e9125" data-event-opts="{{[ [ '^confirm',[ ['handleStartDateChange'] ] ],[ '^input',[ [ '__set_model',[ '','startDateVisible','$event',[] ] ] ] ] ]}}" mode="time" params="{{monthParams}}" value="{{startDateVisible}}" vueId="{{'df57d6fe-4'+','+'df57d6fe-2'}}"></u-picker>
+        </u-form-item>
+        <u-form-item bind:__l="__l" class="data-v-5f7e9125" label="缴费结束年月" labelWidth="{{labelWidth2}}" required="{{true}}" vueId="{{'df57d6fe-5'+','+'df57d6fe-1'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-5f7e9125" data-event-opts="{{[ [ '^click',[ ['showEndDatePicker'] ] ],[ '^input',[ [ '__set_model',[ '$0','aae031','$event',[] ],['formData'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" type="select" value="{{formData.aae031}}" vueId="{{'df57d6fe-6'+','+'df57d6fe-5'}}"></u-input>
+            <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-5f7e9125" data-event-opts="{{[ [ '^confirm',[ ['handleEndDateChange'] ] ],[ '^input',[ [ '__set_model',[ '','endDateVisible','$event',[] ] ] ] ] ]}}" mode="time" params="{{monthParams}}" value="{{endDateVisible}}" vueId="{{'df57d6fe-7'+','+'df57d6fe-5'}}"></u-picker>
+        </u-form-item>
+        <u-form-item bind:__l="__l" class="data-v-5f7e9125" label="补贴类型" labelWidth="{{labelWidth2}}" required="{{true}}" vueId="{{'df57d6fe-8'+','+'df57d6fe-1'}}" vueSlots="{{['default']}}">
+            <yt-select bind:__l="__l" bind:input="__e" class="data-v-5f7e9125" collect="aae140" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae140','$event',[] ],['formData'] ] ] ] ]}}" disabled="{{isGetBank}}" filterArr="[110,310]" value="{{formData.aae140}}" vueId="{{'df57d6fe-9'+','+'df57d6fe-8'}}"></yt-select>
+        </u-form-item>
+        <view class="popup-footer data-v-5f7e9125">
+            <view class="my-tmp-btn data-v-5f7e9125">
+                <u-button bind:__l="__l" bind:click="__e" class="uni-button data-v-5f7e9125" data-event-opts="{{[ [ '^click',[ ['handleCancel'] ] ] ]}}" vueId="{{'df57d6fe-10'+','+'df57d6fe-1'}}" vueSlots="{{['default']}}">取消</u-button>
+            </view>
+            <view class="my-tmp-btn data-v-5f7e9125">
+                <u-button bind:__l="__l" bind:click="__e" class="uni-button data-v-5f7e9125" data-event-opts="{{[ [ '^click',[ ['handleConfirm'] ] ] ]}}" type="primary" vueId="{{'df57d6fe-11'+','+'df57d6fe-1'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </view>
+</u-popup>

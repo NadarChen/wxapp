@@ -1,0 +1,22 @@
+<view class="giveServiceTo data-v-66aadadb">
+    <view class="service-title data-v-66aadadb">
+        <image class="serviceIcon data-v-66aadadb" src="{{serviceIcon}}"></image>
+        <label class="_span data-v-66aadadb">{{evaluateData.aaa121_desc?evaluateData.aaa121_desc:'---'}}</label>
+    </view>
+    <view class="satisfaction-box data-v-66aadadb">
+        <view class="satisfaction-p data-v-66aadadb">满意度:</view>
+        <view class="satisfaction-star data-v-66aadadb">
+            <image bindtap="__e" class="starIcon data-v-66aadadb" data-event-opts="{{[ [ 'tap',[ [ 'handleStar',[index] ] ] ] ]}}" src="{{starHoverIcon}}" wx:for="{{starNum}}" wx:key="index"></image>
+            <image bindtap="__e" class="starIcon data-v-66aadadb" data-event-opts="{{[ [ 'tap',[ [ 'handleStar',[index+starNum] ] ] ] ]}}" src="{{starDefaultIcon}}" wx:for="{{5-starNum}}"></image>
+        </view>
+    </view>
+    <view class="service-form data-v-66aadadb" hidden="{{!(starNum<4)}}">
+        <view class="service-form-p data-v-66aadadb">{{floorTitle}}</view>
+        <view class="tag-out data-v-66aadadb">
+            <view bindtap="__e" class="{{['data-v-66aadadb',true?'tag-li':'',tag.isActive?'tag-li-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleTag',['$0',index],[ [ ['checkedList','',index] ] ] ] ] ] ]}}" wx:for="{{checkedList}}" wx:for-item="tag" wx:key="index">{{tag.label}}</view>
+        </view>
+    </view>
+    <view class="inp-out data-v-66aadadb">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-66aadadb" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" disabled="{{disabledApply}}" type="primary" vueId="6eb1018b-1" vueSlots="{{['default']}}">提交</u-button>
+    </view>
+</view>

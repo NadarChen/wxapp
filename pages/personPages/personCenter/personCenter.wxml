@@ -1,0 +1,95 @@
+<view class="page-box data-v-c3494db4">
+    <view class="banner data-v-c3494db4">
+        <u-image bind:__l="__l" class="data-v-c3494db4" height="100%" src="{{imgSrc+'personCenter/bg_img.png'}}" vueId="2d104ca0-1" width="100%"></u-image>
+    </view>
+    <view class="top-box data-v-c3494db4">
+        <view class="centerBox data-v-c3494db4">
+            <view bindtap="__e" class="headImg data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPageBaseInfo',['$event'] ] ] ] ]}}">
+                <u-image bind:__l="__l" class="data-v-c3494db4" height="94rpx" shape="circle" src="{{headImg}}" vueId="2d104ca0-2" width="94rpx"></u-image>
+                <view class="icon-box data-v-c3494db4" wx:if="{{baseInfo.aac001!=null}}">
+                    <image class="ic-rz data-v-c3494db4" src="{{imgSrc+'renzheng.png'}}"></image>
+                    <text class="data-v-c3494db4" style="width:100px;">{{userInfo.realFlag?'已认证':'未认证'}}</text>
+                </view>
+            </view>
+            <view class="userName data-v-c3494db4">
+                <text class="data-v-c3494db4" wx:if="{{baseInfo.aac003}}">{{baseInfo.aac003+''}}</text>
+            </view>
+            <view bindtap="__e" class="data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['chatIM'] ] ] ] ]}}">
+                <u-icon bind:__l="__l" class="data-v-c3494db4" color="#FFFFFF" name="bell" size="36rpx" vueId="2d104ca0-3"></u-icon>
+                <u-badge bind:__l="__l" class="data-v-c3494db4" count="{{unreadNum}}" type="error" vueId="2d104ca0-4"></u-badge>
+            </view>
+        </view>
+        <view class="center-nav data-v-c3494db4">
+            <view bindtap="__e" class="nav-item data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPageBaseInfo',['$event'] ] ] ] ]}}">
+                <text class="data-v-c3494db4">{{baseInfo.age?baseInfo.age:'--'}}</text>
+                <text class="data-v-c3494db4">年龄信息</text>
+            </view>
+            <view class="line data-v-c3494db4"></view>
+            <view bindtap="__e" class="nav-item data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ ['showAae008'] ] ] ]}}">
+                <text class="break-txt data-v-c3494db4">{{baseInfo.aac016?baseInfo.aac016=='0'?'在职':'待岗':'--'}}</text>
+                <text class="data-v-c3494db4">当前状态</text>
+            </view>
+            <view class="line data-v-c3494db4"></view>
+            <view bindtap="__e" class="nav-item data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPageBaseInfo',['$event'] ] ] ] ]}}">
+                <text class="break-txt data-v-c3494db4">{{baseInfo.acc217_dsc?baseInfo.acc217_dsc:'--'}}</text>
+                <text class="data-v-c3494db4">工作经验</text>
+            </view>
+            <view class="line data-v-c3494db4"></view>
+            <view bindtap="__e" class="nav-item data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPageBaseInfo',['$event'] ] ] ] ]}}">
+                <text class="break-txt data-v-c3494db4">{{baseInfo.aac011_dsc?baseInfo.aac011_dsc:'--'}}</text>
+                <text class="data-v-c3494db4">学历信息</text>
+            </view>
+        </view>
+    </view>
+    <view class="content-box data-v-c3494db4">
+        <view class="myBusiness data-v-c3494db4">
+            <view class="titlt data-v-c3494db4">
+                <view class="left-box data-v-c3494db4">我的业务</view>
+                <view class="right-box data-v-c3494db4" style="width:50%;">
+                    <u-notice-bar bind:__l="__l" class="data-v-c3494db4" color="#333333" duration="{{3000}}" list="{{notices}}" mode="vertical" padding="0" type="none" volumeIcon="{{false}}" vueId="2d104ca0-5"></u-notice-bar>
+                </view>
+            </view>
+            <view class="action-box data-v-c3494db4">
+                <view class="action-item data-v-c3494db4">
+                    <u-image bind:__l="__l" bind:click="__e" class="action-img data-v-c3494db4" data-event-opts="{{[ [ '^click',[ [ 'toPage',['/pages/businessPages/businessQuery/businessQuery'] ] ] ] ]}}" height="54" src="{{imgSrc+'deliver_record.png'}}" vueId="2d104ca0-6" width="48"></u-image>
+                    <view class="data-v-c3494db4">我的办件</view>
+                </view>
+                <view bindtap="__e" class="action-item data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pages/personPages/personCenter/wdqz'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="action-img data-v-c3494db4" height="52" src="{{imgSrc+'Invite_interview.png'}}" vueId="2d104ca0-7" width="48"></u-image>
+                    <view class="data-v-c3494db4">我的求职</view>
+                </view>
+                <view bindtap="__e" class="action-item data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pagesLhyg/pagesZh/findJob/findJob'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="action-img data-v-c3494db4" height="50" src="{{imgSrc+'myCollection.png'}}" vueId="2d104ca0-8" width="48"></u-image>
+                    <view class="data-v-c3494db4">打零工</view>
+                </view>
+            </view>
+        </view>
+        <view class="otherAction data-v-c3494db4">
+            <view bindtap="__e" class="item-box data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0'],[ [ ['navList','',index,'pageUrl'] ] ] ] ] ] ]}}" wx:for="{{navList}}" wx:key="index">
+                <view class="left-box data-v-c3494db4">
+                    <u-image bind:__l="__l" class="data-v-c3494db4" height="42" src="{{imgSrc+item.imgUrl}}" vueId="{{'2d104ca0-9-'+index}}" width="36"></u-image>
+                    <text class="data-v-c3494db4" style="margin-left:10rpx;">{{item.name}}</text>
+                </view>
+                <view class="right-box data-v-c3494db4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-c3494db4" color="#ddd" data-event-opts="{{[ [ '^click',[ [''] ] ] ]}}" name="arrow-right" size="26rpx" vueId="{{'2d104ca0-10-'+index}}"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-c3494db4" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{show}}" vueId="2d104ca0-11" vueSlots="{{['default']}}">
+        <view class="apply-choice data-v-c3494db4">
+            <view class="choice-title data-v-c3494db4">选择就职状态</view>
+            <view class="choice-list data-v-c3494db4">
+                <u-radio-group bind:__l="__l" bind:change="__e" class="data-v-c3494db4" data-event-opts="{{[ [ '^change',[ ['radioGroupChange'] ] ] ]}}" value="{{choose_aae008}}" vueId="{{'2d104ca0-12'+','+'2d104ca0-11'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-radio bind:__l="__l" class="data-v-c3494db4" name="0" vueId="{{'2d104ca0-13'+','+'2d104ca0-12'}}" vueSlots="{{['default']}}">已找到工作</u-radio>
+                    <u-radio bind:__l="__l" class="data-v-c3494db4" name="1" vueId="{{'2d104ca0-14'+','+'2d104ca0-12'}}" vueSlots="{{['default']}}">未找到工作</u-radio>
+                </u-radio-group>
+            </view>
+            <view class="choice-btn data-v-c3494db4">
+                <view bindtap="__e" class="btn-reset data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">关闭</view>
+                <view bindtap="__e" class="btn-yes data-v-c3494db4" data-event-opts="{{[ [ 'tap',[ [ 'fnChoose',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+    <tab-bar-index barType="0" bind:__l="__l" class="data-v-c3494db4 vue-ref" current_menu="{{4}}" data-ref="indexTabbar" vueId="2d104ca0-15"></tab-bar-index>
+</view>

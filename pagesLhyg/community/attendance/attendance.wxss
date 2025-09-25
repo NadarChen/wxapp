@@ -1,0 +1,16 @@
+.page-box.data-v-63efefea {
+    padding-top: 30vh;
+}
+
+.btn.data-v-63efefea {
+    background: linear-gradient(180deg,#2094ff,#0453f5);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 42rpx;
+    font-weight: 600;
+    letter-spacing: 8rpx;
+    margin: 0 auto;
+    padding: 60rpx;
+    width: -webkit-fit-content;
+    width: fit-content;
+}

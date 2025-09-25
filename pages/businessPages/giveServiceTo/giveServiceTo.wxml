@@ -1,0 +1,32 @@
+<view class="giveServiceTo data-v-0635041b">
+    <view class="service-title data-v-0635041b">
+        <image class="serviceIcon data-v-0635041b" src="{{serviceIcon}}"></image>
+        <label class="_span data-v-0635041b">就业人员登记服务</label>
+    </view>
+    <view class="satisfaction-box data-v-0635041b">
+        <view class="satisfaction-p data-v-0635041b">满意度:</view>
+        <view class="satisfaction-star data-v-0635041b">
+            <image bindtap="__e" class="starIcon data-v-0635041b" data-event-opts="{{[ [ 'tap',[ [ 'handleStar',[index] ] ] ] ]}}" src="{{starHoverIcon}}" wx:for="{{starNum}}" wx:key="index"></image>
+            <image bindtap="__e" class="starIcon data-v-0635041b" data-event-opts="{{[ [ 'tap',[ [ 'handleStar',[index+starNum] ] ] ] ]}}" src="{{starDefaultIcon}}" wx:for="{{5-starNum}}"></image>
+        </view>
+    </view>
+    <view class="service-form data-v-0635041b">
+        <view class="service-form-p data-v-0635041b">-请选择下方评价-</view>
+        <view class="radio-out data-v-0635041b">
+            <u-radio-group bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-0635041b" data-event-opts="{{[ [ '^change',[ ['radioGroupChange'] ] ],[ '^input',[ [ '__set_model',[ '','radioValue','$event',[] ] ] ] ] ]}}" value="{{radioValue}}" vueId="7f27ff6a-1" vueSlots="{{['default']}}" width="100%">
+                <u-radio bind:__l="__l" bind:change="__e" class="data-v-0635041b" data-event-opts="{{[ [ '^change',[ ['radioChange'] ] ] ]}}" name="{{item.value}}" vueId="{{'7f27ff6a-2-'+index+','+'7f27ff6a-1'}}" vueSlots="{{['default']}}" wx:for="{{radioList}}" wx:key="index">{{''+item.name+''}}</u-radio>
+            </u-radio-group>
+        </view>
+        <view class="service-form-p data-v-0635041b">请选择下方或自定义任一标签</view>
+        <view class="tag-out data-v-0635041b">
+            <view bindtap="__e" class="{{['data-v-0635041b',true?'tag-li':'',tag.isActive?'tag-li-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleTag',['$0',index],[ [ ['tagList','',index] ] ] ] ] ] ]}}" wx:for="{{tagList}}" wx:for-item="tag" wx:key="index">{{tag.title}}</view>
+        </view>
+    </view>
+    <view class="inp-out data-v-0635041b">
+        <view class="common-title data-v-0635041b">意见建议</view>
+        <textarea id name bindinput="__e" class="suggest-in data-v-0635041b" cols="30" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','suggest','$event',[] ] ] ] ] ]}}" placeholder="请输入" rows="10" value="{{suggest}}"></textarea>
+        <view class="tips-p data-v-0635041b">
+            <label class="_span data-v-0635041b" style="color:red;">*</label>当前评价为实名评价，且会同步显示！</view>
+        <u-button bind:__l="__l" class="data-v-0635041b" type="primary" vueId="7f27ff6a-3" vueSlots="{{['default']}}">提交</u-button>
+    </view>
+</view>

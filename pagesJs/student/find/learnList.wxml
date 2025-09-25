@@ -1,0 +1,22 @@
+<view class="page-box data-v-229b02b0">
+    <view class="top data-v-229b02b0">
+        <view class="top-search data-v-229b02b0">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-229b02b0" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','de002','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.de002}}" vueId="30c5d456-1"></u-search>
+        </view>
+    </view>
+    <view class="cont data-v-229b02b0" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-229b02b0" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-229b02b0" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-229b02b0">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="study-row c-flex data-v-229b02b0" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{list}}" wx:key="index">
+            <image class="study-left data-v-229b02b0" mode="aspectFit" src="{{studyIcon05}}"></image>
+            <view class="study-right  data-v-229b02b0">
+                <view class="study-title data-v-229b02b0">{{''+(item.de002&&item.de002!==null&&item.de002!==''?item.de002:'')+''}}<text class="data-v-229b02b0" wx:if="{{item.de004==2}}">置顶</text>
+                </view>
+                <view class="study-tip data-v-229b02b0" wx:if="{{item.de008&&item.de008!==null&&item.de008!==''}}">{{''+(item.de008&&item.de008!==null&&item.de008!==''?item.de008:'')+' 发布'}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-229b02b0" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="30c5d456-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

@@ -1,0 +1,96 @@
+<view class="page-box data-v-8f9a48ea">
+    <view class="cont-top data-v-8f9a48ea">
+        <view class="statics-box data-v-8f9a48ea">
+            <view class="statics-top c-flex data-v-8f9a48ea">
+                <view class="statics-top-label c-flex-1 data-v-8f9a48ea">培训券概览</view>
+                <view class="statics-top-right data-v-8f9a48ea">
+                    <view class="statics-top-right-box c-flex data-v-8f9a48ea">
+                        <view bindtap="__e" class="statics-top-select data-v-8f9a48ea" data-event-opts="{{[ [ 'tap',[ [ 'typeChange',['$event'] ] ] ] ]}}">{{''+typeList[typeIndex].label+''}}</view>
+                        <view bindtap="__e" class="c-flex c-column statics-top-select-icon data-v-8f9a48ea" data-event-opts="{{[ [ 'tap',[ [ 'typeChange',['$event'] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="statics-top-select-icon1 data-v-8f9a48ea" color="#333333" name="arrow-up-fill" size="16" vueId="4e2916db-1"></u-icon>
+                            <u-icon bind:__l="__l" class="statics-top-select-icon2 data-v-8f9a48ea" color="#333333" name="arrow-down-fill" size="16" vueId="4e2916db-2"></u-icon>
+                        </view>
+                        <view class="{{['statics-top-right-pop','data-v-8f9a48ea',typeShow?'statics-top-right-pop-plus':'']}}">
+                            <view bindtap="__e" class="{{['statics-top-right-pop-row','data-v-8f9a48ea',typeIndex===item.value?'statics-top-right-pop-row-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectTypeChange',['$0'],[ [ ['typeList','',index,'value'] ] ] ] ] ] ]}}" wx:for="{{typeList}}" wx:key="index">{{item.label}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="statics-time c-flex data-v-8f9a48ea">
+                <view class="statics-time-value c-flex-1 data-v-8f9a48ea">{{'统计截止 '+currentDate}}</view>
+            </view>
+            <view class="statics-row-plus c-flex data-v-8f9a48ea">
+                <view class="statics-row-plus-item c-flex-1 data-v-8f9a48ea">
+                    <image class="statics-row-plus-icon data-v-8f9a48ea" mode="aspectFit" src="{{staticSrc01}}"></image>
+                    <view class="statics-row-plus-right data-v-8f9a48ea">
+                        <view class="statics-row-plus-num data-v-8f9a48ea">0</view>
+                        <view class="statics-row-plus-label data-v-8f9a48ea">培训券发放</view>
+                    </view>
+                </view>
+            </view>
+            <view class="statics-row c-flex data-v-8f9a48ea">
+                <view class="statics-row-item c-flex-1 data-v-8f9a48ea">
+                    <image class="statics-row-icon data-v-8f9a48ea" mode="aspectFit" src="{{staticSrc02}}"></image>
+                    <view class="statics-row-right data-v-8f9a48ea">
+                        <view class="statics-row-num data-v-8f9a48ea">{{''+($root.g0?personList[personIndex].one:0)+''}}</view>
+                        <view class="statics-row-label data-v-8f9a48ea">培训券领取</view>
+                    </view>
+                </view>
+                <view class="statics-row-item-right c-flex-1 data-v-8f9a48ea">
+                    <image class="statics-row-icon data-v-8f9a48ea" mode="aspectFit" src="{{staticSrc03}}"></image>
+                    <view class="statics-row-right data-v-8f9a48ea">
+                        <view class="statics-row-num data-v-8f9a48ea">{{''+($root.g1?personList[personIndex].two:0)+''}}</view>
+                        <view class="statics-row-label data-v-8f9a48ea">领取率</view>
+                    </view>
+                </view>
+            </view>
+            <view class="statics-row-line data-v-8f9a48ea" wx:if="{{false}}"></view>
+            <view class="swiper data-v-8f9a48ea" wx:if="{{false}}">
+                <swiper autoplay="{{autoplay}}" circular="{{true}}" class="swiper-box data-v-8f9a48ea" duration="{{duration}}" indicatorActiveColor="#054AE3" indicatorColor="#EFF2F9" indicatorDots="{{indicatorDots}}" interval="{{interval}}">
+                    <swiper-item class="data-v-8f9a48ea" wx:for="{{3}}" wx:key="index">
+                        <view class="swiper-row c-flex data-v-8f9a48ea" wx:for="{{5}}" wx:key="index">
+                            <view class="swiper-row-left data-v-8f9a48ea">任*</view>
+                            <view class="swiper-row-mid data-v-8f9a48ea">成功领取一张培训券！</view>
+                            <view class="swiper-row-right data-v-8f9a48ea">2024-09-12 23:24</view>
+                        </view>
+                    </swiper-item>
+                </swiper>
+            </view>
+        </view>
+    </view>
+    <view class="cont-mid data-v-8f9a48ea">
+        <view class="cont-mid-box data-v-8f9a48ea">
+            <view class="cont-mid-title data-v-8f9a48ea">培训券领取</view>
+            <view class="cont-null data-v-8f9a48ea">
+                <image class="cont-null-icon data-v-8f9a48ea" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-8f9a48ea">暂无培训券</view>
+            </view>
+            <view class="cont-item c-flex data-v-8f9a48ea" wx:for="{{0}}" wx:key="index">
+                <image class="cont-item-bg data-v-8f9a48ea" mode="widthFix" src="{{index===0?ticketBg01:index===1?ticketBg02:ticketBg01}}"></image>
+                <view class="cont-set-box data-v-8f9a48ea">
+                    <image class="cont-set-bg data-v-8f9a48ea" mode="aspectFill" src="{{classBgSrc02}}"></image>
+                    <view class="{{['cont-set-mask','data-v-8f9a48ea',index===0?'cont-set-mask-yellow':index===1?'cont-set-mask-blue':'cont-set-mask-yellow']}}"></view>
+                </view>
+                <view class="cont-item-box c-flex data-v-8f9a48ea">
+                    <view class="cont-item-tag data-v-8f9a48ea">
+                        <view class="cont-item-tag-value data-v-8f9a48ea">抵用券</view>
+                        <image class="cont-item-tag-bg data-v-8f9a48ea" mode="aspectFit" src="{{index===0?ticketTag01:index===1?ticketTag02:ticketTag01}}"></image>
+                    </view>
+                    <view class="cont-item-left c-flex data-v-8f9a48ea">
+                        <view class="{{['cont-item-money','data-v-8f9a48ea',index===0?'cont-item-big-yellow':index===1?'cont-item-big-blue':'cont-item-big-yellow']}}">{{''+$root.m0+''}}<text class="data-v-8f9a48ea">{{unit}}</text>
+                        </view>
+                        <view class="{{['cont-item-rules','data-v-8f9a48ea',index===0?'cont-item-small-yellow':index===1?'cont-item-small-blue':'cont-item-small-yellow']}}">使用规则<u-icon bind:__l="__l" class="cont-item-rules-icon data-v-8f9a48ea" color="{{index===0?'#885B52':index===1?'#596B93':index===2?'#333333':'#885B52'}}" name="arrow-right" size="20" vueId="{{'4e2916db-3-'+index}}"></u-icon>
+                        </view>
+                    </view>
+                    <view class="cont-item-right data-v-8f9a48ea">
+                        <view class="{{['cont-item-title','data-v-8f9a48ea',index===0?'cont-item-big-yellow':index===1?'cont-item-big-blue':'cont-item-big-yellow']}}">职业技能抵用券哈哈哈哈哈</view>
+                        <view class="{{['cont-item-mid','data-v-8f9a48ea',index===0?'cont-item-small-yellow':index===1?'cont-item-small-blue':'cont-item-small-yellow']}}">2026.02.02到期</view>
+                        <view class="cont-item-bottom-plus data-v-8f9a48ea">
+                            <view class="{{['cont-item-bottom-plus-button','','data-v-8f9a48ea',index===0?'cont-item-button-yellow':'cont-item-button-blue ']}}">领取</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

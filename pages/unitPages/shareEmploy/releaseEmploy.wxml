@@ -1,0 +1,181 @@
+<view class="page-box">
+    <view class="job-step">
+        <u-steps bind:__l="__l" current="{{stepCurrent}}" list="{{stepList}}" mode="number" vueId="e10f806a-1"></u-steps>
+    </view>
+    <view class="content-box" hidden="{{!(stepCurrent==0)}}">
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>岗位类别</view>
+                <view class="input-box">
+                    <mini-work-type bind:__l="__l" bind:jobChange="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^jobChange',[ ['changeWorkType'] ] ] ]}}" defaultVal="{{acb603Desc}}" vueId="e10f806a-2"></mini-work-type>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="e10f806a-3"></u-icon>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>岗位名称</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb603Desc','$event',[] ] ] ] ] ]}}" placeholder="请输入岗位名称" type="text" value="{{acb603Desc}}" vueId="e10f806a-4"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>用工类型</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','acb604_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择用工类型" type="text" value="{{acb604_dsc}}" vueId="e10f806a-5"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAcb604'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb604','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g0}}" value="{{showObj.acb604}}" vueId="e10f806a-6"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="e10f806a-7"></u-icon>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>平均月薪</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['validateNumAcb00w'] ] ],[ '^input',[ [ '__set_model',[ '','acb00w','$event',[] ] ] ] ] ]}}" placeholder="请填写平均月薪" type="number" value="{{acb00w}}" vueId="e10f806a-8"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>需求人数</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['validateNumAcb601'] ] ],[ '^input',[ [ '__set_model',[ '','acb601','$event',[] ] ] ] ] ]}}" placeholder="请输入需求人数(整数)" type="number" value="{{acb601}}" vueId="e10f806a-9"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>截止日期</view>
+                <view class="input-box">
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','acb602','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择截止时间" type="text" value="{{acb602}}" vueId="e10f806a-10"></u-input>
+                    </view>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['changeAcb602'] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow','$event',[] ] ] ] ] ]}}" maxDate="{{maxDate}}" mode="date" toolTip="请选择招聘截止时间" value="{{calenderShow}}" vueId="e10f806a-11"></u-calendar>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="e10f806a-12"></u-icon>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box cloumn">
+                <view class="tit">
+                    <text style="color:red;">*</text>用工描述</view>
+                <view class="input-box">
+                    <editor bindinput="__e" bindready="__e" data-event-opts="{{[ [ 'ready',[ [ 'acb608Ready',['$event'] ] ] ],[ 'input',[ [ 'acb608Change',['$event'] ] ] ] ]}}" id="editor" placeholder="请输入用工描述" showImgToolbar="{{true}}"></editor>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="content-box" hidden="{{!(stepCurrent==1)}}">
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>联系人</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e2'] ] ],[ '^input',[ [ '__set_model',[ '','acb607','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择联系人" type="text" value="{{acb607}}" vueId="e10f806a-13"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmContact'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb607','$event',[] ],['showObj'] ] ] ] ]}}" list="{{contactList}}" value="{{showObj.acb607}}" vueId="e10f806a-14"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="e10f806a-15"></u-icon>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>联系电话</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{false}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb606','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请输入联系电话" type="text" value="{{acb606}}" vueId="e10f806a-16"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>工作地点</view>
+                <view class="input-box">
+                    <yt-address bind:__l="__l" bind:change="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ],[ '^input',[ [ '__set_model',[ '','acb217','$event',[] ] ] ] ] ]}}" limitFloor="3" value="{{acb217}}" vueId="e10f806a-17"></yt-address>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="e10f806a-18"></u-icon>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>工作详细地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['changeAcb605'] ] ],[ '^input',[ [ '__set_model',[ '','acb605','$event',[] ] ] ] ] ]}}" placeholder="请输入工作详细地址" type="text" value="{{acb605}}" vueId="e10f806a-19"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box-map">
+            <view class="tit">
+                <text style="color:red;">*</text>地图标点</view>
+            <view class="map-box">
+                <map bindregionchange="__e" bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'handleMapTap',['$event'] ] ] ],[ 'regionchange',[ [ 'regionchange',['$event'] ] ] ] ]}}" enableZoom="{{true}}" id="map" latitude="{{myLocation.latitude}}" longitude="{{myLocation.longitude}}" markers="{{covers}}" scale="{{16}}" style="width:100%;height:100%;"></map>
+            </view>
+        </view>
+    </view>
+    <view class="content-box" hidden="{{!(stepCurrent==2)}}">
+        <view class="listPerson">
+            <view class="info-box">
+                <text>人员列表</text>
+            </view>
+            <view class="icon-box">
+                <u-image mode bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['addPersonInfo'] ] ] ]}}" height="36rpx" src="{{imgSrc+'add.png'}}" vueId="e10f806a-20" width="36rpx"></u-image>
+            </view>
+        </view>
+        <view wx:if="{{$root.g1>0}}">
+            <view class="personInfo" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="detail">
+                    <view class="job">
+                        <view class="info-box">
+                            <text style="margin-right:20rpx;font-weight:600;font-size:30rpx;">{{item.$orig.aac003}}</text>
+                            <text class="padding-box">{{item.$orig.aac002}}</text>
+                        </view>
+                    </view>
+                    <view class="ares">
+                        <view class="info-box">
+                            <text class="break-txt">{{'联系电话:'+item.$orig.aae005}}</text>
+                            <text class="break-txt">{{'性别:'+(item.$orig.aac004?item.g2:'未知')}}</text>
+                            <text class="break-txt">{{'年龄:'+item.$orig.age}}</text>
+                        </view>
+                    </view>
+                </view>
+                <view bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'deletePerson',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}" style="color:#145EFF;">删除</view>
+            </view>
+        </view>
+        <view wx:else>
+            <yt-none bind:__l="__l" isShow="{{true}}" tip="暂无人员" vueId="e10f806a-21"></yt-none>
+        </view>
+    </view>
+    <view class="bottom-box">
+        <view class="bottomBtn">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['prehandle'] ] ] ]}}" disabled="{{stepCurrent==0}}" type="primary" vueId="e10f806a-22" vueSlots="{{['default']}}">上一步</u-button>
+        </view>
+        <view class="bottomBtn" hidden="{{!(stepCurrent==$root.g3-1)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleSave'] ] ] ]}}" disabled="{{saveDisabled}}" type="primary" vueId="e10f806a-23" vueSlots="{{['default']}}">保存</u-button>
+        </view>
+        <view class="bottomBtn" hidden="{{!(stepCurrent<$root.g4-1)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['nexthandle'] ] ] ]}}" type="primary" vueId="e10f806a-24" vueSlots="{{['default']}}">下一步</u-button>
+        </view>
+    </view>
+    <u-modal bind:__l="__l" bind:cancel="__e" bind:confirm="__e" bind:input="__e" cancelText="否" confirmText="是" content="{{tipContent}}" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^cancel',[ ['cancel'] ] ],[ '^input',[ [ '__set_model',[ '','showModal','$event',[] ] ] ] ] ]}}" showCancelButton="{{true}}" value="{{showModal}}" vueId="e10f806a-25"></u-modal>
+    <add-person bind:__l="__l" bind:confirm="__e" class="vue-ref" data-event-opts="{{[ [ '^confirm',[ ['addPerson'] ] ] ]}}" data-ref="addModal" vueId="e10f806a-26"></add-person>
+</view>

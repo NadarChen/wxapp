@@ -1,0 +1,1 @@
+<qiun-data-charts bind:__l="__l" chartData="{{chartData}}" class="data-v-1faaf426" ontouch="{{true}}" opts="{{opts}}" type="line" vueId="5497dcc0-1"></qiun-data-charts>

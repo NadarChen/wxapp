@@ -1,0 +1,183 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="headImg-box">
+            <view bindtap="__e" class="headImg" data-event-opts="{{[ [ 'tap',[ [ 'previewAllImage',[ '$0',[headImg] ],['headImg'] ] ] ] ]}}">
+                <u-image bind:__l="__l" height="94rpx" shape="circle" src="{{headImg}}" vueId="4a84916e-1" width="94rpx"></u-image>
+            </view>
+            <view bindtap="__e" class="r-text" data-event-opts="{{[ [ 'tap',[ [ 'chooseAvatar',['$event'] ] ] ] ]}}">修改头像</view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位名称</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab004','$event',[] ],['companyInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{companyInfo.aab004}}" vueId="4a84916e-2"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">统一社会信用代码</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab998','$event',[] ],['companyInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{companyInfo.aab998}}" vueId="4a84916e-3"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>所属行业</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^click',[ ['toSearch'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab022_dsc','$event',[] ],['companyInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{companyInfo.aab022_dsc}}" vueId="4a84916e-4"></u-input>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="4a84916e-5"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>行政区划</view>
+                <view class="input-box">
+                    <yt-address bind:__l="__l" bind:change="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^change',[ ['addressBackAab301'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab301_desc','$event',[] ],['companyInfo'] ] ] ] ]}}" inputAlign="left" limitFloor="3" value="{{companyInfo.aab301_desc}}" vueId="4a84916e-6"></yt-address>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="4a84916e-7"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>联系人</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae004','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="text" value="{{companyInfo.aae004}}" vueId="4a84916e-8"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>联系人手机号</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ [ 'isMobilePhone',['$0'],['companyInfo.aae005'] ] ] ],[ '^input',[ [ '__set_model',[ '$0','aae005','$event',[] ],['companyInfo'] ] ] ] ]}}" maxlength="{{11}}" placeholder="请填写" type="number" value="{{companyInfo.aae005}}" vueId="4a84916e-9"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>单位地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae006','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="text" value="{{companyInfo.aae006}}" vueId="4a84916e-10"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位网址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae392','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="text" value="{{companyInfo.aae392}}" vueId="4a84916e-11"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">经营地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab060','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="text" value="{{companyInfo.aab060}}" vueId="4a84916e-12"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">经营范围</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab061','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="text" value="{{companyInfo.aab061}}" vueId="4a84916e-13"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位邮箱</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ [ 'ifEmail',['$0'],['companyInfo.aae159'] ] ] ],[ '^input',[ [ '__set_model',[ '$0','aae159','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="text" value="{{companyInfo.aae159}}" vueId="4a84916e-14"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位类型</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab019_dsc','$event',[] ],['companyInfo'] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择" type="text" value="{{companyInfo.aab019_dsc}}" vueId="4a84916e-15"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAab019'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab019','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g0}}" value="{{showObj.aab019}}" vueId="4a84916e-16"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="4a84916e-17"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">经济类型</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab020_dsc','$event',[] ],['companyInfo'] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择" type="text" value="{{companyInfo.aab020_dsc}}" vueId="4a84916e-18"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAab020'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab020','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g1}}" value="{{showObj.aab020}}" vueId="4a84916e-19"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="4a84916e-20"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位规模</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e2'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab056_dsc','$event',[] ],['companyInfo'] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择" type="text" value="{{companyInfo.aab056_dsc}}" vueId="4a84916e-21"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAab056'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab056','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g2}}" value="{{showObj.aab056}}" vueId="4a84916e-22"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="4a84916e-23"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位亮点</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{feedbackTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab093','$event',[] ],['companyInfo'] ] ] ] ]}}" placeholder="请填写" type="textarea" value="{{companyInfo.aab093}}" vueId="4a84916e-24"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">单位简介</view>
+                <view class="input-box" style="background-color:#F0F4F9;">
+                    <editor bindinput="__e" data-event-opts="{{[ [ 'input',[ [ 'aab092Change',['$event'] ] ] ] ]}}" id="editor" placeholder="请描述您的公司…"></editor>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">宣传照片</view>
+                <view class="input-box broadcast-img-box">
+                    <block wx:if="{{$root.g3>0}}">
+                        <view class="broadcast-img-list" wx:for="{{broadcastImg}}" wx:key="index">
+                            <u-icon bind:__l="__l" bind:click="__e" class="close-icon" color="#fff" data-event-opts="{{[ [ '^click',[ [ 'deleteImg',['$0',index],[ [ ['broadcastImg','',index] ] ] ] ] ] ]}}" name="close" size="20" vueId="{{'4a84916e-25-'+index}}"></u-icon>
+                            <u-image bind:__l="__l" bind:click="__e" class="broadcast-img-item" data-event-opts="{{[ [ '^click',[ [ 'previewAllImage',['$0','$1'],[ [ ['broadcastImg','',index] ],'broadcastImg' ] ] ] ] ]}}" height="160" src="{{item}}" vueId="{{'4a84916e-26-'+index}}"></u-image>
+                        </view>
+                    </block>
+                    <view bindtap="__e" class="broadcast-img-btn" data-event-opts="{{[ [ 'tap',[ [ 'uploadBroadcast',['$event'] ] ] ] ]}}">
+                        <view class="broadcast-img-btn-icon">
+                            <u-icon bind:__l="__l" class="upload-icon" color="#145EFF" name="plus" size="32" vueId="4a84916e-27"></u-icon>
+                            <text>上传图片</text>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-btn">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveCheck'] ] ] ]}}" style="width:100%;" type="primary" vueId="4a84916e-28" vueSlots="{{['default']}}" wx:if="{{!isSaveSuccess}}">确认并保存</u-button>
+        </view>
+    </view>
+</view>

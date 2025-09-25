@@ -1,0 +1,40 @@
+<view class="data-v-e8de8c1a">
+    <view class="search-condition data-v-e8de8c1a">
+        <view class="employ-nav data-v-e8de8c1a">
+            <u-tabs activeColor="#ffffff" barHeight="5" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'3rpx' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" class="data-v-e8de8c1a" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['clickTab'] ] ] ]}}" gutter="24" height="42" inactiveColor="#ffffff" list="{{employNav}}" vueId="32f1f51a-1"></u-tabs>
+        </view>
+        <view class="search-add data-v-e8de8c1a">
+            <view class="search-box data-v-e8de8c1a">
+                <u-icon bind:__l="__l" class="search-icon data-v-e8de8c1a" color="#979797" name="search" size="30" vueId="32f1f51a-2"></u-icon>
+                <input bindinput="__e" class="search-input data-v-e8de8c1a" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','acb603Desc','$event',[] ] ] ] ] ]}}" placeholder="请输入用工描述" placeholderClass="placeholder-class" type="text" value="{{acb603Desc}}"></input>
+                <text bindtap="__e" class="search-text data-v-e8de8c1a" data-event-opts="{{[ [ 'tap',[ ['fnSearch'] ] ] ]}}">查询</text>
+            </view>
+        </view>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="companyList data-v-e8de8c1a" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100vh;">
+        <yt-none bind:__l="__l" class="data-v-e8de8c1a" isShow="{{showNone}}" tip="暂无共享用工信息" vueId="32f1f51a-3"></yt-none>
+        <view bindtap="__e" class="companyIem data-v-e8de8c1a" data-event-opts="{{[ [ 'tap',[ [ 'goDetails',['$0'],[ [ ['employList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="control data-v-e8de8c1a">
+                <view class="employTop data-v-e8de8c1a">
+                    <view class="data-v-e8de8c1a">
+                        <image class="data-v-e8de8c1a" mode="scaleToFill" src="{{item.$orig.imgUrl}}"></image>
+                    </view>
+                    <view class="data-v-e8de8c1a">
+                        <view class="data-v-e8de8c1a">
+                            <label class="employName _span data-v-e8de8c1a" title="{{item.$orig.aab004}}">{{item.$orig.aab004}}</label>
+                            <label class="employType _span data-v-e8de8c1a" style="background:#fa2020;" wx:if="{{item.$orig.acb604==1}}">缺</label>
+                            <label class="employType _span data-v-e8de8c1a" style="background:#07be62;" wx:if="{{item.$orig.acb604==0}}">余</label>
+                        </view>
+                        <view class="data-v-e8de8c1a">{{'行业属性：'+(item.$orig.aab022?item.g0:'未知行业')}}</view>
+                    </view>
+                </view>
+                <view class="content data-v-e8de8c1a">
+                    <view class="data-v-e8de8c1a">{{item.$orig.acb603Desc}}</view>
+                    <view class="data-v-e8de8c1a">
+                        <label class="_span data-v-e8de8c1a" style="color:#4834E9;font-weight:500;">{{item.$orig.acb601}}</label>人</view>
+                </view>
+                <view class="foot data-v-e8de8c1a">{{'【工作地点】：'+item.$orig.acb605+''}}</view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

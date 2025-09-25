@@ -1,0 +1,55 @@
+<view class="page-box data-v-a69a6eb8">
+    <u-sticky bind:__l="__l" class="data-v-a69a6eb8" vueId="2cb2663c-1" vueSlots="{{['default']}}">
+        <view bindtap="__e" class="right-text data-v-a69a6eb8" data-event-opts="{{[ [ 'tap',[ ['handleTo'] ] ] ]}}">
+            <view class="ic .ic-toudi _i data-v-a69a6eb8" style="margin-right:10rpx;"></view>已发布工单</view>
+    </u-sticky>
+    <view class="lhyg-pageMain data-v-a69a6eb8">
+        <u-form bind:__l="__l" class="data-v-a69a6eb8 vue-ref" data-ref="uForm" labelPosition="top" model="{{form}}" vueId="2cb2663c-2" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="工作名称" prop="acb213" required="{{true}}" vueId="{{'2cb2663c-3'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb213','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入工作名称" value="{{form.acb213}}" vueId="{{'2cb2663c-4'+','+'2cb2663c-3'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="联系人" prop="aae004" required="{{true}}" vueId="{{'2cb2663c-5'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae004','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入联系人姓名" value="{{form.aae004}}" vueId="{{'2cb2663c-6'+','+'2cb2663c-5'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="联系电话" prop="aae005" required="{{true}}" vueId="{{'2cb2663c-7'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae005','$event',[] ],['form'] ] ] ] ]}}" maxlength="{{11}}" placeholder="请输入联系电话" value="{{form.aae005}}" vueId="{{'2cb2663c-8'+','+'2cb2663c-7'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="服务类型" prop="acb2a1" required="{{true}}" vueId="{{'2cb2663c-9'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb2a1Desc','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择工种信息" value="{{form.acb2a1Desc}}" vueId="{{'2cb2663c-10'+','+'2cb2663c-9'}}"></u-input>
+                <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^confirm',[ ['industryChange'] ] ],[ '^input',[ [ '__set_model',[ '','industryShow','$event',[] ] ] ] ] ]}}" list="{{jobList}}" mode="mutil-column-auto" value="{{industryShow}}" vueId="{{'2cb2663c-11'+','+'2cb2663c-9'}}"></u-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="工作人数" prop="acb21g" required="{{true}}" vueId="{{'2cb2663c-12'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb21g','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入工作人数" value="{{form.acb21g}}" vueId="{{'2cb2663c-13'+','+'2cb2663c-12'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="起止时间" prop="qzsj" required="{{true}}" vueId="{{'2cb2663c-14'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '$0','qzsj','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" placeholder="{{rules.qzsj[0].message}}" value="{{form.qzsj}}" vueId="{{'2cb2663c-15'+','+'2cb2663c-14'}}"></u-input>
+            </u-form-item>
+            <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^change',[ ['rqChange'] ] ],[ '^input',[ [ '__set_model',[ '','rqShow','$event',[] ] ] ] ] ]}}" maxDate="2100-01-01" minDate="{{startTime}}" mode="range" value="{{rqShow}}" vueId="{{'2cb2663c-16'+','+'2cb2663c-2'}}" vueSlots="{{['tooltip']}}">
+                <view class="data-v-a69a6eb8" slot="tooltip">
+                    <view class="title data-v-a69a6eb8">请选择起止时间</view>
+                </view>
+            </u-calendar>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="详细地址" prop="acb303" required="{{true}}" vueId="{{'2cb2663c-17'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <yt-address-detail bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^change',[ ['addressChange'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb303','$event',[] ],['form'] ] ] ] ]}}" inputAlign="left" isQuery="{{true}}" limitFloor="3" value="{{form.acb303}}" vueId="{{'2cb2663c-18'+','+'2cb2663c-17'}}"></yt-address-detail>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="结算方式" prop="acb2a4" required="{{true}}" vueId="{{'2cb2663c-19'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-radio-group bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^change',[ ['radioChange'] ] ],[ '^input',[ [ '__set_model',[ '','editName','$event',[] ] ] ] ] ]}}" value="{{editName}}" vueId="{{'2cb2663c-20'+','+'2cb2663c-19'}}" vueSlots="{{['default']}}">
+                    <u-radio bind:__l="__l" class="data-v-a69a6eb8" disabled="{{item.disabled}}" name="{{item.name}}" vueId="{{'2cb2663c-21-'+index+','+'2cb2663c-20'}}" vueSlots="{{['default']}}" wx:for="{{jsfsRadioList}}" wx:key="index">{{''+item.name+''}}</u-radio>
+                </u-radio-group>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="结算金额(元)" prop="acb2a3" required="{{true}}" vueId="{{'2cb2663c-22'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb2a3','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入结算金额" type="number" value="{{form.acb2a3}}" vueId="{{'2cb2663c-23'+','+'2cb2663c-22'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="工作描述" prop="acb216" required="{{true}}" vueId="{{'2cb2663c-24'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb216','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入工作描述" type="textarea" value="{{form.acb216}}" vueId="{{'2cb2663c-25'+','+'2cb2663c-24'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-a69a6eb8" label="是否立即发布" prop="acb2a2" required="{{true}}" vueId="{{'2cb2663c-26'+','+'2cb2663c-2'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-a69a6eb8" collect="YESORNO" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb2a2','$event',[] ],['form'] ] ] ] ]}}" inputAlign="left" style="width:20px;" value="{{form.acb2a2}}" vueId="{{'2cb2663c-27'+','+'2cb2663c-26'}}"></yt-select>
+            </u-form-item>
+        </u-form>
+        <view class="submit-box data-v-a69a6eb8">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-a69a6eb8" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="2cb2663c-28" vueSlots="{{['default']}}">提交</u-button>
+        </view>
+    </view>
+    <tab-bar-lgindex barType="{{userInfo.userType}}" bind:__l="__l" class="data-v-a69a6eb8 vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="2cb2663c-29"></tab-bar-lgindex>
+</view>

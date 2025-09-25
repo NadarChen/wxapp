@@ -1,0 +1,70 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>毕业学校</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc261','$event',[] ] ] ] ] ]}}" placeholder="请填写学校名称" type="text" value="{{acc261}}" vueId="41f16c63-1"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>学历</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','aac011_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择学历" type="text" value="{{aac011_dsc}}" vueId="41f16c63-2"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac011'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac011','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g0}}" value="{{showObj.aac011}}" vueId="41f16c63-3"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="41f16c63-4"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">所学专业</view>
+                <view class="input-box">
+                    <mini-major bind:__l="__l" bind:majorChange="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^majorChange',[ ['majorChange'] ] ] ]}}" defaultValue="{{acc262Desc}}" placeholder="请选择专业" vueId="41f16c63-5"></mini-major>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="41f16c63-6"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">主修课程</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc263','$event',[] ] ] ] ] ]}}" placeholder="请填写主修课程" type="text" value="{{acc263}}" vueId="41f16c63-7"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobTime-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>在校时间</view>
+                <view class="input-box">
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'focusEvent',[1] ] ] ],[ '^input',[ [ '__set_model',[ '','aae030Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="入学时间" type="text" value="{{aae030Desc}}" vueId="41f16c63-8"></u-input>
+                    </view>
+                    <view class="center">-</view>
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'focusEvent',[2] ] ] ],[ '^input',[ [ '__set_model',[ '','aae031Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="毕业时间" type="text" value="{{aae031Desc}}" vueId="41f16c63-9"></u-input>
+                    </view>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ [ 'timeEvent',[1,'$event'] ] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow1','$event',[] ] ] ] ] ]}}" mode="date" value="{{calenderShow1}}" vueId="41f16c63-10"></u-calendar>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ [ 'timeEvent',[2,'$event'] ] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow2','$event',[] ] ] ] ] ]}}" mode="date" value="{{calenderShow2}}" vueId="41f16c63-11"></u-calendar>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="content-btn" wx:if="{{editFlag}}">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['delEvent'] ] ] ]}}" style="width:30%;" vueId="41f16c63-12" vueSlots="{{['default']}}">删除</u-button>
+        <view class="_div" style="width:10%;"></view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:60%;" type="primary" vueId="41f16c63-13" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+    <view class="content-btn" wx:else>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="41f16c63-14" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

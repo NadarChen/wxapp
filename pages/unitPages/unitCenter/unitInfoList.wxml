@@ -1,0 +1,42 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="otherAction">
+            <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ ['toUnitBaseInfoPage'] ] ] ]}}">
+                <view class="left-box">
+                    <u-image bind:__l="__l" height="42" src="{{imgSrc+'perfect_unit_info.png'}}" vueId="acdb4f10-1" width="36"></u-image>
+                    <text style="margin-left:10rpx;">公司基本信息</text>
+                </view>
+                <view class="right-box">
+                    <u-icon bind:__l="__l" bind:click="__e" color="#ddd" data-event-opts="{{[ [ '^click',[ [''] ] ] ]}}" name="arrow-right" size="26rpx" vueId="acdb4f10-2"></u-icon>
+                </view>
+            </view>
+            <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ ['toUnitPerkPage'] ] ] ]}}">
+                <view class="left-box">
+                    <u-image bind:__l="__l" height="36" src="{{imgSrc+'gift.png'}}" vueId="acdb4f10-3" width="36"></u-image>
+                    <text style="margin-left:10rpx;">公司福利</text>
+                </view>
+                <view class="right-box">
+                    <u-icon bind:__l="__l" bind:click="__e" color="#ddd" data-event-opts="{{[ [ '^click',[ [''] ] ] ]}}" name="arrow-right" size="26rpx" vueId="acdb4f10-4"></u-icon>
+                </view>
+            </view>
+            <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ ['toContactPage'] ] ] ]}}">
+                <view class="left-box">
+                    <u-image bind:__l="__l" height="36" src="{{imgSrc+'zplxr.png'}}" vueId="acdb4f10-5" width="36"></u-image>
+                    <text style="margin-left:10rpx;">招聘联系人</text>
+                </view>
+                <view class="right-box">
+                    <u-icon bind:__l="__l" bind:click="__e" color="#ddd" data-event-opts="{{[ [ '^click',[ [''] ] ] ]}}" name="arrow-right" size="26rpx" vueId="acdb4f10-6"></u-icon>
+                </view>
+            </view>
+            <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ ['toContactAddress'] ] ] ]}}">
+                <view class="left-box">
+                    <u-image bind:__l="__l" height="36" src="{{imgSrc+'zplxdz.png'}}" vueId="acdb4f10-7" width="36"></u-image>
+                    <text style="margin-left:10rpx;">招聘联系地址</text>
+                </view>
+                <view class="right-box">
+                    <u-icon bind:__l="__l" bind:click="__e" color="#ddd" data-event-opts="{{[ [ '^click',[ [''] ] ] ]}}" name="arrow-right" size="26rpx" vueId="acdb4f10-8"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

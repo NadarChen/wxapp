@@ -1,0 +1,19 @@
+<view class="page-box data-v-037251ba">
+    <view class="eva-out data-v-037251ba">
+        <view class="eva_box1 data-v-037251ba">本次指导感受怎么样?</view>
+        <view class="eva_box2 data-v-037251ba">您的评价将帮助他人做的更好</view>
+        <u-rate activeColor="#FFAC00" bind:__l="__l" bind:change="__e" class="data-v-037251ba" data-event-opts="{{[ [ '^change',[ ['starClick'] ] ] ]}}" minCount="1" size="62" value="{{form.aae572}}" vueId="6ad8668c-1"></u-rate>
+        <view class="eva_box4 data-v-037251ba">
+            <text class="data-v-037251ba" wx:if="{{form.aae572==0}}">未评价</text>
+            <text class="data-v-037251ba" wx:else>{{eInf[form.aae572-1]}}</text>
+        </view>
+    </view>
+    <u-form bind:__l="__l" class="data-v-037251ba vue-ref" data-ref="uForm" model="{{form}}" vueId="6ad8668c-2" vueSlots="{{['default']}}">
+        <u-form-item bind:__l="__l" class="data-v-037251ba" label="评价内容" labelPosition="top" prop="acg008" required="{{true}}" vueId="{{'6ad8668c-3'+','+'6ad8668c-2'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:input="__e" class="data-v-037251ba" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acg008','$event',[] ],['form'] ] ] ] ]}}" type="textarea" value="{{form.acg008}}" vueId="{{'6ad8668c-4'+','+'6ad8668c-3'}}"></u-input>
+        </u-form-item>
+    </u-form>
+    <view class="apply-box data-v-037251ba">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-037251ba" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="6ad8668c-5" vueSlots="{{['default']}}">确认提交</u-button>
+    </view>
+</view>

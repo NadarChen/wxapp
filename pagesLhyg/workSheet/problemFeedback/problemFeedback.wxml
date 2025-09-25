@@ -1,0 +1,21 @@
+<view class="page-box data-v-14c0f239">
+    <view class="info-box data-v-14c0f239">
+        <view class="title data-v-14c0f239">
+            <view class="title-icon data-v-14c0f239"></view>
+            <view class="title-content data-v-14c0f239">我要反馈</view>
+        </view>
+        <view class="info-content data-v-14c0f239">
+            <textarea bindinput="__e" class="data-v-14c0f239" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','acc3z3','$event',[] ] ] ] ] ]}}" placeholder="你想说点什么?" style="height:240rpx;width:100%;" value="{{acc3z3}}"></textarea>
+        </view>
+    </view>
+    <view class="info-box data-v-14c0f239">
+        <view class="title data-v-14c0f239">
+            <view class="title-icon data-v-14c0f239"></view>
+            <view class="title-content data-v-14c0f239">联系电话</view>
+        </view>
+        <u-input bind:__l="__l" bind:input="__e" class="data-v-14c0f239" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','phone','$event',[] ] ] ] ] ]}}" placeholder="请留下联系电话" type="text" value="{{phone}}" vueId="f9445426-1"></u-input>
+    </view>
+    <view class="cancel-box data-v-14c0f239">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-14c0f239" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" type="primary" vueId="f9445426-2" vueSlots="{{['default']}}">提交</u-button>
+    </view>
+</view>

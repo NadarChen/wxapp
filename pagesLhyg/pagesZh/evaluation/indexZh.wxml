@@ -1,0 +1,86 @@
+<view class="evaluation data-v-6cc20d39">
+    <view class="navBar data-v-6cc20d39">
+        <view bindtap="__e" class="{{['data-v-6cc20d39',current===index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabchange',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{item}}</view>
+    </view>
+    <view class="gredit-bottom data-v-6cc20d39" hidden="{{!(current==0)}}">
+        <view class="nav-list data-v-6cc20d39">
+            <view bindtap="__e" class="{{['data-v-6cc20d39',true?'nav-li':'',nav_cur==0?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[0] ] ] ] ]}}">全部</view>
+            <view bindtap="__e" class="{{['data-v-6cc20d39',true?'nav-li':'',nav_cur==1?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[1] ] ] ] ]}}">好评</view>
+            <view bindtap="__e" class="{{['data-v-6cc20d39',true?'nav-li':'',nav_cur==2?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[2] ] ] ] ]}}">中评</view>
+            <view bindtap="__e" class="{{['data-v-6cc20d39',true?'nav-li':'',nav_cur==3?'nav-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[3] ] ] ] ]}}">差评</view>
+        </view>
+        <scroll-view class="data-v-6cc20d39" scrollY="true" style="height:calc(100vh - 240rpx);">
+            <yt-none bind:__l="__l" class="data-v-6cc20d39" isShow="{{showNone}}" tip="暂无评价信息" vueId="2b801aed-1"></yt-none>
+            <view class="gredit-li data-v-6cc20d39" wx:for="{{evaListEd}}" wx:key="index">
+                <u-image bind:__l="__l" class="data-v-6cc20d39" height="98" shape="circle" src="{{pic}}" style="display:inline-block;" vueId="{{'2b801aed-2-'+index}}" width="98"></u-image>
+                <view class="gredit-li-r data-v-6cc20d39">
+                    <view class="base-top data-v-6cc20d39">
+                        <view class="base-name data-v-6cc20d39">{{item.acb2f3?item.acb2f3:'暂无'}}</view>
+                        <view class="base-time data-v-6cc20d39">{{item.aae036?item.aae036:'暂无'}}</view>
+                    </view>
+                    <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-6cc20d39" readonly="{{true}}" value="{{item.acb2f6}}" vueId="{{'2b801aed-3-'+index}}"></u-rate>
+                    <view class="base-gredit data-v-6cc20d39">{{item.acb2f7}}</view>
+                    <view class="gredit-tags data-v-6cc20d39">
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acb2f8=='1'}}">到岗</view>
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acb2f9=='1'}}">准时</view>
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acb2fa=='1'}}">技术水平高</view>
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acb2fb=='1'}}">态度好</view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <view class="personBox data-v-6cc20d39" hidden="{{!(current===1)}}">
+        <scroll-view class="data-v-6cc20d39" scrollY="true" style="height:calc(100vh - 120rpx);">
+            <yt-none bind:__l="__l" class="data-v-6cc20d39" isShow="{{showNoneWill}}" tip="暂无待评价信息" vueId="2b801aed-4"></yt-none>
+            <view class="yg-li data-v-6cc20d39" wx:for="{{evaListWill}}" wx:key="index">
+                <u-image bind:__l="__l" class="data-v-6cc20d39" height="98" shape="circle" src="{{pic}}" style="display:inline-block;margin-right:10rpx;" vueId="{{'2b801aed-5-'+index}}" width="98"></u-image>
+                <view class="yg-li-r-info data-v-6cc20d39">
+                    <view class="yg-li-r-info-title data-v-6cc20d39">
+                        <view class="title-name data-v-6cc20d39">{{item.acb213}}</view>
+                        <view class="title-salary data-v-6cc20d39">薪资:<label class="_span data-v-6cc20d39">{{item.acb2a3?item.acb2a3:'暂无'}}</label>{{'元-'+(item.acb2a4Desc?item.acb2a4Desc:'暂无')+''}}</view>
+                    </view>
+                    <view class="yg-li-r-info-label data-v-6cc20d39">
+                        <view class="label-l data-v-6cc20d39">
+                            <view class="label-l-bottom data-v-6cc20d39">
+                                <view class="ic ic_company _i data-v-6cc20d39" style="margin-right:12rpx;margin-top:-10rpx;width:30rpx;height:30rpx;"></view>
+                                <text class="data-v-6cc20d39" wx:if="{{item.aab004}}">
+                                    <text class="data-v-6cc20d39" style="color:#666666;">用工机构：</text>{{item.aab004?item.aab004:'---'}}</text>
+                                <text class="data-v-6cc20d39" wx:if="{{item.aac003}}">
+                                    <text class="data-v-6cc20d39" style="color:#666666;">用工个人：</text>{{item.aac003?item.aac003:'---'}}</text>
+                            </view>
+                        </view>
+                        <view bindtap="__e" class="buttonStyle data-v-6cc20d39" data-event-opts="{{[ [ 'tap',[ [ 'handleOn',['$0',index],[ [ ['evaListWill','',index] ] ] ] ] ] ]}}">评价</view>
+                    </view>
+                    <view class="yg-li-tags data-v-6cc20d39">
+                        <view class="ic ic-seat-gary _i data-v-6cc20d39" style="margin-right:4rpx;width:30rpx;height:30rpx;"></view>
+                        <view class="yg-li-tag data-v-6cc20d39">地址信息：<text class="font-style data-v-6cc20d39">{{item.acb303}}</text>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <view class="personBox data-v-6cc20d39" hidden="{{!(current===2)}}">
+        <scroll-view class="data-v-6cc20d39" scrollY="true" style="height:calc(100vh - 120rpx);">
+            <yt-none bind:__l="__l" class="data-v-6cc20d39" isShow="{{showNoneo}}" tip="暂无已评价信息" vueId="2b801aed-6"></yt-none>
+            <view class="yg-li data-v-6cc20d39" wx:for="{{evaListEdo}}" wx:key="index">
+                <u-image bind:__l="__l" class="data-v-6cc20d39" height="98" shape="circle" src="{{pic}}" style="display:inline-block;margin-right:10rpx;" vueId="{{'2b801aed-7-'+index}}" width="98"></u-image>
+                <view class="yg-li-r-info data-v-6cc20d39">
+                    <view class="yg-li-r-info-title data-v-6cc20d39">
+                        <view class="title-name data-v-6cc20d39">{{item.acb213}}</view>
+                        <view class="title-salary data-v-6cc20d39">薪资:<label class="_span data-v-6cc20d39">{{item.acb2a3?item.acb2a3:'暂无'}}</label>{{'元-'+(item.acb2a4Desc?item.acb2a4Desc:'暂无')+''}}</view>
+                    </view>
+                    <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-6cc20d39" readonly="{{true}}" value="{{item.acc3f6}}" vueId="{{'2b801aed-8-'+index}}"></u-rate>
+                    <view class="base-gredit data-v-6cc20d39" wx:if="{{item.acc3f7}}">{{item.acc3f7}}</view>
+                    <view class="gredit-tags data-v-6cc20d39">
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acc3f8=='1'}}">正常用工</view>
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acc3f9=='1'}}">按时支付工资</view>
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acc3fa=='0'}}">无额外工作</view>
+                        <view class="tags data-v-6cc20d39" wx:if="{{item.acc3fb=='1'}}">态度好</view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "我的历程",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none"
+    }
+}

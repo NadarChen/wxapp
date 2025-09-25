@@ -1,0 +1,61 @@
+.container.data-v-2d9410ab {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.video-player.data-v-2d9410ab {
+    background-color: #000;
+    height: 100%;
+    width: 100%;
+}
+
+.top-container.data-v-2d9410ab {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin: 42rpx 20rpx;
+}
+
+.top-container.data-v-2d9410ab,.top_box.data-v-2d9410ab {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.top_box.data-v-2d9410ab {
+    width: 100%;
+}
+
+.top_drop.data-v-2d9410ab {
+    background-color: blue;
+    border-radius: 50%;
+    height: 20rpx;
+    margin-right: 16rpx;
+    width: 20rpx;
+}
+
+.top-right-box.data-v-2d9410ab {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+}
+
+.top_text.data-v-2d9410ab {
+    color: #fff;
+    font-size: 16px;
+    margin-left: 16rpx;
+    width: 100%;
+}
+
+.top_time.data-v-2d9410ab {
+    color: #fff;
+    font-size: 10px;
+    text-align: center;
+    width: 100%;
+}

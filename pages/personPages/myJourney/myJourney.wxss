@@ -1,0 +1,170 @@
+.journey-list.data-v-61216a10 {
+    padding: 32rpx;
+}
+
+.journey-list .journey-item.data-v-61216a10 {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px 0 #ebebf0;
+    margin-bottom: 24rpx;
+    padding: 0 32rpx;
+}
+
+.journey-list .journey-item .journey-top.data-v-61216a10 {
+    border-bottom: 1px solid #eee;
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 1.8px;
+    line-height: 76rpx;
+}
+
+.journey-list .journey-item .journey-center.data-v-61216a10 {
+    padding: 16rpx 0;
+}
+
+.journey-list .journey-item .journey-center .journey-title.data-v-61216a10 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 8rpx;
+}
+
+.journey-list .journey-item .journey-center .journey-title .title-lt.data-v-61216a10 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+    max-width: 420rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.journey-list .journey-item .journey-center .journey-title .title-rt.data-v-61216a10 {
+    color: #f92b2a;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+}
+
+.journey-list .journey-item .journey-center .journey-decr.data-v-61216a10 {
+    margin-bottom: 24rpx;
+}
+
+.journey-list .journey-item .journey-center .journey-decr text.data-v-61216a10 {
+    color: #666;
+    display: inline-block;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 1.8px;
+    line-height: 36rpx;
+    max-width: 160rpx;
+    overflow: hidden;
+    padding: 0 12rpx;
+    position: relative;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.journey-list .journey-item .journey-center .journey-decr text.data-v-61216a10:after {
+    background: #aaa;
+    content: "";
+    height: 36rpx;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 1px;
+}
+
+.journey-list .journey-item .journey-center .journey-decr text.data-v-61216a10:last-child:after {
+    display: none;
+}
+
+.journey-list .journey-item .journey-center .journey-decr text.data-v-61216a10:first-child {
+    padding-left: 0;
+}
+
+.journey-list .journey-item .journey-center .journey-unit.data-v-61216a10 {
+    padding-bottom: 4rpx;
+}
+
+.journey-list .journey-item .journey-center .journey-unit text.data-v-61216a10 {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    padding-left: 8rpx;
+}
+
+.journey-list .journey-item .journey-bottom.data-v-61216a10 {
+    -webkit-align-items: center;
+    align-items: center;
+    border-top: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 24rpx 0;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-lt text.data-v-61216a10 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    padding-left: 24rpx;
+    position: relative;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-lt text.blue-text.data-v-61216a10 {
+    color: #145eff;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-lt text.blue-text.data-v-61216a10:before {
+    background: #145eff;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-lt text.data-v-61216a10:before {
+    background: #999;
+    border-radius: 50%;
+    content: "";
+    height: 16rpx;
+    left: 0;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 16rpx;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-rt button.data-v-61216a10 {
+    background: none;
+    border: 1px solid #145eff;
+    border-radius: 4px;
+    color: #145eff;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    height: 54rpx;
+    line-height: 50rpx;
+    padding: 0;
+    text-align: center;
+    width: 154rpx;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-rt button[disabled].data-v-61216a10 {
+    border: 1px solid #aaa;
+    color: #999;
+}
+
+.journey-list .journey-item .journey-bottom .bottom-rt button.data-v-61216a10:after {
+    border: none;
+}

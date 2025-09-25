@@ -1,0 +1,70 @@
+.u-avatar.data-v-4f1b1b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    border-radius: 10px;
+    color: #606266;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+    font-size: 28rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: relative;
+}
+
+.u-avatar__img.data-v-4f1b1b40 {
+    height: 100%;
+    width: 100%;
+}
+
+.u-avatar__sex.data-v-4f1b1b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    border: 1px solid #fff;
+    border-radius: 100rpx;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    height: 32rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: absolute;
+    right: -7%;
+    top: 5%;
+    width: 32rpx;
+    z-index: 1;
+}
+
+.u-avatar__sex--man.data-v-4f1b1b40 {
+    background-color: #2979ff;
+}
+
+.u-avatar__sex--woman.data-v-4f1b1b40 {
+    background-color: #fa3534;
+}
+
+.u-avatar__sex--none.data-v-4f1b1b40 {
+    background-color: #f90;
+}
+
+.u-avatar__level.data-v-4f1b1b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #f90;
+    border: 1px solid #fff;
+    border-radius: 100rpx;
+    bottom: 5%;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    height: 32rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: absolute;
+    right: -7%;
+    width: 32rpx;
+    z-index: 1;
+}

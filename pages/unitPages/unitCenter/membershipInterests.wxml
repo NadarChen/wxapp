@@ -1,0 +1,88 @@
+<view class="page-box data-v-1a528605">
+    <view class="bg-circle-left data-v-1a528605">
+        <u-image bind:__l="__l" class="data-v-1a528605" height="100%" src="{{imgSrc+'bg-circle-left.png'}}" vueId="2ffebba1-1" width="100%"></u-image>
+    </view>
+    <view class="bg-circle-right data-v-1a528605">
+        <u-image bind:__l="__l" class="data-v-1a528605" height="100%" src="{{imgSrc+'bg-circle-right.png'}}" vueId="2ffebba1-2" width="100%"></u-image>
+    </view>
+    <view class="page-box-content data-v-1a528605">
+        <scroll-view class="data-v-1a528605" scrollY="true" style="height:calc(100vh - 57rpx);">
+            <view class="membership-title data-v-1a528605">会员权益</view>
+            <view class="bg-line data-v-1a528605" style="{{'background-image:'+'url('+imgSrc+'bg_line.png) left center no-repeat;background-size: 100% 100%'+';'}}">
+                <view class="bg-icon-left data-v-1a528605">
+                    <view class="{{['data-v-1a528605',active==1?'ring-style-active style-left-active':'ring-style style-left']}}"></view>
+                    <view class="{{['data-v-1a528605',active==1?'active-text active-text-left':'normal-text-left']}}">等待开通</view>
+                </view>
+                <view class="bg-icon-center data-v-1a528605">
+                    <view class="{{['data-v-1a528605',active==2?'ring-style-active style-center-active':'ring-style style-center']}}"></view>
+                    <view class="{{['data-v-1a528605',active==2?'active-text active-text-center':'normal-text-center']}}">会员</view>
+                </view>
+                <view class="bg-icon-right data-v-1a528605">
+                    <view class="{{['data-v-1a528605',active==3?'ring-style-active style-right-active':'ring-style style-right']}}"></view>
+                    <view class="{{['data-v-1a528605',active==3?'active-text active-text-right':'normal-text-right']}}">会员到期</view>
+                </view>
+            </view>
+            <view class="bg-card data-v-1a528605" style="{{'background-image:'+'url('+imgSrc+'bg_card.png) left center no-repeat;background-size: 100% 100%'+';'}}">
+                <view class="data-v-1a528605">
+                    <u-image bind:__l="__l" class="membership-badge data-v-1a528605" mode="widthFix" src="{{imgSrc+'membership-badge.png'}}" vueId="2ffebba1-3"></u-image>
+                    <view class="bg-card-huiyuan data-v-1a528605">会员信息</view>
+                </view>
+                <view class="bg-card-left data-v-1a528605">
+                    <view class="bg-card-left-title data-v-1a528605">{{memberInfo.ms_classname}}</view>
+                    <view class="bg-card-left-line data-v-1a528605"></view>
+                    <view class="_p data-v-1a528605" style="margin-bottom:15rpx;">{{aab004}}</view>
+                    <view class="_p data-v-1a528605">会员到期时间：<text class="data-v-1a528605">{{memberInfo.outdate}}</text>
+                    </view>
+                </view>
+            </view>
+            <view class="membership-interests data-v-1a528605">
+                <view class="membership-interests-bg data-v-1a528605">
+                    <view class="data-v-1a528605">
+                        <u-image bind:__l="__l" class="membership-icon-left data-v-1a528605" mode="widthFix" src="{{imgSrc+'membership-icon-left.png'}}" vueId="2ffebba1-4"></u-image>
+                        <u-image bind:__l="__l" class="data-v-1a528605" height="66rpx" mode="widthFix" src="{{imgSrc+'membership-icon-word.png'}}" vueId="2ffebba1-5" width="188rpx"></u-image>
+                        <u-image bind:__l="__l" class="membership-icon-right data-v-1a528605" mode="widthFix" src="{{imgSrc+'membership-icon-right.png'}}" vueId="2ffebba1-6"></u-image>
+                    </view>
+                </view>
+                <view class="membership-interests-bg1 data-v-1a528605">
+                    <view class="interests-item data-v-1a528605">
+                        <view class="data-v-1a528605" wx:for="{{interestsList}}" wx:key="index">
+                            <u-image bind:__l="__l" class="data-v-1a528605" height="100rpx" src="{{imgSrc+item.imgUrl}}" style="display:inline-block;" vueId="{{'2ffebba1-7-'+index}}" width="100rpx"></u-image>
+                            <view class="interests-title data-v-1a528605">{{item.title}}</view>
+                            <view class="data-v-1a528605">{{item.des}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="membership-msg data-v-1a528605">
+                <view class="membership-msg-title data-v-1a528605">
+                    <u-image bind:__l="__l" class="membership-icon-left data-v-1a528605" mode="widthFix" src="{{imgSrc+'membership-icon-left.png'}}" vueId="2ffebba1-8"></u-image>会员信息<u-image bind:__l="__l" class="membership-icon-right data-v-1a528605" mode="widthFix" src="{{imgSrc+'membership-icon-right.png'}}" vueId="2ffebba1-9"></u-image>
+                </view>
+                <view class="membership-msg-contet data-v-1a528605">
+                    <view class="membership-msg-item data-v-1a528605" wx:for="{{List}}" wx:key="index">
+                        <view class="data-v-1a528605">
+                            <u-image bind:__l="__l" class="data-v-1a528605" height="35rpx" mode="widthFix" src="{{imgSrc+item.imgUrl}}" vueId="{{'2ffebba1-10-'+index}}" width="42rpx"></u-image>
+                            <view class="left-item data-v-1a528605">
+                                <view class="_p data-v-1a528605">{{item.title}}</view>
+                                <text class="data-v-1a528605">{{item.des}}</text>
+                            </view>
+                        </view>
+                        <view class="data-v-1a528605">
+                            <view class="data-v-1a528605" wx:if="{{index==0}}">到期时间：<text class="data-v-1a528605">{{item.right}}</text>
+                            </view>
+                            <block wx:else>
+                                <view class="data-v-1a528605" wx:if="{{index==1}}">
+                                    <text class="data-v-1a528605">{{item.right}}</text>个</view>
+                                <block wx:else>
+                                    <view class="data-v-1a528605" wx:if="{{index==2}}">
+                                        <text class="data-v-1a528605">{{item.right}}</text>份</view>
+                                    <view class="data-v-1a528605" wx:else>
+                                        <text class="data-v-1a528605">{{item.right}}</text>次</view>
+                                </block>
+                            </block>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

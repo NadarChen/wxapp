@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "课程考勤详情",
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#054AE3",
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-icon": "/uview-ui/components/u-icon/u-icon"
+    }
+}

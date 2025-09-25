@@ -1,0 +1,24 @@
+.page.data-v-f150fbe4 {
+    background: #f4f5f6;
+    position: relative;
+}
+
+.imageBox.data-v-f150fbe4 {
+    height: 120px;
+    margin: 20px auto;
+    width: 120px;
+}
+
+.viewImage.data-v-f150fbe4 {
+    width: 120px;
+}
+
+.loading-content.data-v-f150fbe4 {
+    margin-top: 200rpx;
+    text-align: center;
+}
+
+.loading-content-txt.data-v-f150fbe4 {
+    color: #145eff;
+    margin-top: 32rpx;
+}

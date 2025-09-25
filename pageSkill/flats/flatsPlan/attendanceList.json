@@ -1,0 +1,8 @@
+{
+    "navigationBarTitleText": "考勤记录",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "u-alert-tips": "/uview-ui/components/u-alert-tips/u-alert-tips"
+    }
+}

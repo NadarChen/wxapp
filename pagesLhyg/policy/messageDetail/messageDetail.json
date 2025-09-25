@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "政策详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex"
+    }
+}

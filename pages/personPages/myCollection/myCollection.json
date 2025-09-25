@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "我的收藏",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

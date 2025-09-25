@@ -1,0 +1,92 @@
+<view class="evaluation data-v-6cba170c">
+    <view class="navBar data-v-6cba170c">
+        <view bindtap="__e" class="{{['data-v-6cba170c',current===index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabchange',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{item}}</view>
+    </view>
+    <view class="gredit-bottom data-v-6cba170c" hidden="{{!(current==0)}}">
+        <yt-none bind:__l="__l" class="data-v-6cba170c" isShow="{{showNone}}" tip="暂无评价信息" vueId="2a894b7a-1"></yt-none>
+        <view class="gredit-li data-v-6cba170c" wx:for="{{evaListEd}}" wx:key="index">
+            <u-image bind:__l="__l" class="data-v-6cba170c" height="98" shape="circle" src="{{femalePic}}" style="display:inline-block;" vueId="{{'2a894b7a-2-'+index}}" width="98" wx:if="{{item.aac004==2}}"></u-image>
+            <u-image bind:__l="__l" class="data-v-6cba170c" height="98" shape="circle" src="{{malePic}}" style="display:inline-block;" vueId="{{'2a894b7a-3-'+index}}" width="98" wx:if="{{item.aac004==1}}"></u-image>
+            <view class="gredit-li-r data-v-6cba170c">
+                <view class="base-top data-v-6cba170c">
+                    <view class="base-name data-v-6cba170c">{{item.acc3f5?item.acc3f5:'暂无'}}</view>
+                    <view class="base-time data-v-6cba170c">{{item.aae036?item.aae036:'暂无'}}</view>
+                </view>
+                <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-6cba170c" readonly="{{true}}" value="{{item.acc3f6}}" vueId="{{'2a894b7a-4-'+index}}"></u-rate>
+                <view class="b-info data-v-6cba170c">
+                    <view class="b-info-l data-v-6cba170c">{{item.acb213?item.acb213:'暂无'}}</view>
+                    <view class="b-info-r data-v-6cba170c">{{''+(item.acb2a3?item.acb2a3:'暂无')+'元-'+(item.acb2a4Desc?item.acb2a4Desc:'暂无')+''}}</view>
+                </view>
+                <view class="base-gredit data-v-6cba170c" wx:if="{{item.acc3f7}}">{{item.acc3f7}}</view>
+                <view class="gredit-tags data-v-6cba170c">
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acc3f8=='1'}}">正常用工</view>
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acc3f9=='1'}}">按时支付工资</view>
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acc3fa=='0'}}">无额外工作</view>
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acc3fb=='1'}}">态度好</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="personBox data-v-6cba170c" hidden="{{!(current===1)}}">
+        <yt-none bind:__l="__l" class="data-v-6cba170c" isShow="{{showNoneWill}}" tip="暂无待评价信息" vueId="2a894b7a-5"></yt-none>
+        <view class="personItem personItem1 data-v-6cba170c" wx:for="{{evaListWill}}" wx:key="index">
+            <view class="control data-v-6cba170c">
+                <view class="contentTop data-v-6cba170c">
+                    <view class="leftBox data-v-6cba170c">
+                        <u-image bind:__l="__l" class="data-v-6cba170c" height="98" shape="circle" src="{{femalePic}}" vueId="{{'2a894b7a-6-'+index}}" width="98" wx:if="{{item.aac004==2}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-6cba170c" height="98" shape="circle" src="{{malePic}}" vueId="{{'2a894b7a-7-'+index}}" width="98" wx:if="{{item.aac004==1}}"></u-image>
+                        <view class="content-des data-v-6cba170c">
+                            <view class="data-v-6cba170c">
+                                <view class="data-v-6cba170c">{{item.aac003}}</view>
+                                <view class="ic ic-female _i data-v-6cba170c" style="margin-top:4rpx;" wx:if="{{item.aac004==2}}"></view>
+                                <view class="ic ic-male _i data-v-6cba170c" style="margin-top:4rpx;" wx:if="{{item.aac004==1}}"></view>
+                                <view class="data-v-6cba170c">{{(item.age||'--')+'岁'}}</view>
+                            </view>
+                            <view class="data-v-6cba170c">服务类型：<label class="_span data-v-6cba170c">{{item.acc3c3Desc?item.acc3c3Desc:'暂无'}}</label>
+                            </view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="buttonStyle data-v-6cba170c" data-event-opts="{{[ [ 'tap',[ [ 'handleOn',['$0',index],[ [ ['evaListWill','',index] ] ] ] ] ] ]}}">评价</view>
+                </view>
+                <view class="contentBot data-v-6cba170c">
+                    <view class="data-v-6cba170c">{{item.acb213?item.acb213:'暂无'}}</view>
+                    <view class="data-v-6cba170c">{{(item.acb2a3?item.acb2a3:'暂无')+'元-'+(item.acb2a4Desc?item.acb2a4Desc:'暂无')}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="personBox data-v-6cba170c" hidden="{{!(current===2)}}">
+        <yt-none bind:__l="__l" class="data-v-6cba170c" isShow="{{showNoneo}}" tip="暂无已评价信息" vueId="2a894b7a-8"></yt-none>
+        <view class="personItem data-v-6cba170c" wx:for="{{evaListEdo}}" wx:key="index">
+            <view class="control data-v-6cba170c">
+                <view class="contentTop data-v-6cba170c">
+                    <view class="leftBox data-v-6cba170c">
+                        <u-image bind:__l="__l" class="data-v-6cba170c" height="98" shape="circle" src="{{femalePic}}" vueId="{{'2a894b7a-9-'+index}}" width="98" wx:if="{{item.aac004==2}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-6cba170c" height="98" shape="circle" src="{{malePic}}" vueId="{{'2a894b7a-10-'+index}}" width="98" wx:if="{{item.aac004==1}}"></u-image>
+                        <view class="content-des data-v-6cba170c">
+                            <view class="data-v-6cba170c">
+                                <view class="data-v-6cba170c">{{item.acb2f5}}</view>
+                                <view class="ic ic-female _i data-v-6cba170c" wx:if="{{item.aac004==2}}"></view>
+                                <view class="ic ic-male _i data-v-6cba170c" wx:if="{{item.aac004==1}}"></view>
+                                <view class="data-v-6cba170c">{{(item.age||'--')+'岁'}}</view>
+                            </view>
+                            <view class="data-v-6cba170c">服务类型：<label class="_span data-v-6cba170c">{{item.acc3c3Desc?item.acc3c3Desc:'暂无'}}</label>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                <view class="contentBot data-v-6cba170c" style="margin-bottom:5rpx;">
+                    <view class="data-v-6cba170c">{{item.acb213?item.acb213:'暂无'}}</view>
+                    <view class="data-v-6cba170c">{{(item.acb2a3?item.acb2a3:'暂无')+'元-'+(item.acb2a4Desc?item.acb2a4Desc:'暂无')}}</view>
+                </view>
+                <view class="base-gredit data-v-6cba170c">{{item.acb2f7}}</view>
+                <view class="gredit-tags data-v-6cba170c">
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acb2f8=='1'}}">到岗</view>
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acb2f9=='1'}}">准时</view>
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acb2fa=='1'}}">技术水平高</view>
+                    <view class="tags data-v-6cba170c" wx:if="{{item.acb2fb=='1'}}">态度好</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

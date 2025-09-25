@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "单位中心",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-badge": "/uview-ui/components/u-badge/u-badge",
+        "u-notice-bar": "/uview-ui/components/u-notice-bar/u-notice-bar",
+        "tab-bar-index": "/components/tabBar-index/tabBar-index"
+    }
+}

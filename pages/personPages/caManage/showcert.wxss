@@ -1,0 +1,130 @@
+.uni-wrap.data-v-3cd001f8 {
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.dynamic.data-v-3cd001f8 {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 2.5px 2.5px 7.5px rgba(0,0,0,.08),-2.5px -2.5px 7.5px rgba(0,0,0,.08);
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    margin-left: 3%;
+    margin-top: 20px;
+    min-height: 184.5px;
+    padding: 10px 0;
+    position: relative;
+    width: 94%;
+}
+
+.text-content.data-v-3cd001f8 {
+    margin-bottom: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    overflow: hidden;
+}
+
+.text-content-title.data-v-3cd001f8 {
+    box-sizing: border-box;
+    color: #737373;
+    float: left;
+    font-size: 13px;
+    padding-right: 5px;
+    width: 30%;
+}
+
+.text-content-content.data-v-3cd001f8 {
+    color: #1a1a1a;
+    float: left;
+    font-size: 13px;
+    width: 70%;
+    word-break: break-all;
+}
+
+.topTitleGeren.data-v-3cd001f8 {
+    background-color: #14a9ef;
+    border-radius: 5px 0 12px 0;
+    color: #fff;
+    font-size: 11px;
+    height: 26px;
+    left: 0;
+    line-height: 26px;
+    position: absolute;
+    text-align: center;
+    top: 0;
+    width: 88px;
+}
+
+.imageBox.data-v-3cd001f8 {
+    height: 120px;
+    margin: 20px auto;
+    text-align: center;
+    width: 120px;
+}
+
+.viewImage.data-v-3cd001f8 {
+    width: 120px;
+}
+
+.textCertificate.data-v-3cd001f8 {
+    color: #999;
+    font-size: 28rpx;
+}
+
+.ca-down.data-v-3cd001f8 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 32rpx;
+}
+
+.common-title.data-v-3cd001f8 {
+    box-sizing: border-box;
+    color: #333;
+    font-family: PingFangSC-Medium,PingFang SC;
+    font-size: 32rpx;
+    font-weight: 500;
+    height: 90rpx;
+    line-height: 90rpx;
+    margin: 20rpx auto 0;
+    padding-left: 24rpx;
+    position: relative;
+    width: 94%;
+}
+
+.common-title.data-v-3cd001f8::after {
+    background: #004cfa;
+    content: "";
+    height: 32rpx;
+    left: 0;
+    position: absolute;
+    top: 29rpx;
+    width: 6rpx;
+}
+
+.popup-content.data-v-3cd001f8 {
+    background-color: #fff;
+    padding: 30rpx;
+}
+
+.popup-title.data-v-3cd001f8 {
+    font-size: 32rpx;
+    font-weight: 700;
+    margin-bottom: 30rpx;
+    text-align: center;
+}
+
+.popup-confirm-btn.data-v-3cd001f8 {
+    margin-top: 40rpx;
+    padding: 0 20rpx;
+}

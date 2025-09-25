@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "投递记录",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "u-tabs-swiper": "/uview-ui/components/u-tabs-swiper/u-tabs-swiper",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-steps": "/uview-ui/components/u-steps/u-steps"
+    }
+}

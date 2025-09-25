@@ -1,0 +1,92 @@
+.sc-box.data-v-7343e434 {
+    background: #f0f2f9;
+}
+
+.sc-box .yg-li.data-v-7343e434 {
+    background: #fff;
+    border-radius: 10rpx;
+    margin: 20rpx;
+    padding: 20rpx;
+}
+
+.sc-box .yg-li .out-content.data-v-7343e434 {
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    padding-bottom: 10rpx;
+}
+
+.sc-box .yg-li .out-content .yg-li-l-icon.data-v-7343e434 {
+    width: 120rpx;
+}
+
+.sc-box .yg-li .out-content .yg-li-l-icon image.data-v-7343e434 {
+    height: 100rpx;
+    width: 100rpx;
+}
+
+.sc-box .yg-li .out-content .yg-li-r-info.data-v-7343e434 {
+    margin-left: 8rpx;
+    width: 90%;
+}
+
+.sc-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-title.data-v-7343e434 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 700;
+    margin-right: 10rpx;
+}
+
+.sc-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-label.data-v-7343e434 {
+    color: #9a9a9a;
+    font-size: 30rpx;
+    margin-top: 10rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 95%;
+}
+
+.sc-box .yg-li .time-box.data-v-7343e434 {
+    color: #9a9a9a;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-top: 10rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.sc-box .yg-li .time-box text.data-v-7343e434 {
+    color: #333;
+    font-weight: 500;
+}
+
+.sc-box .yg-li .opera-box.data-v-7343e434 {
+    margin-top: 10rpx;
+    text-align: right;
+}
+
+.sc-box .yg-li .opera-box .opera-btn.data-v-7343e434 {
+    border-radius: 29rpx;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 65rpx;
+    letter-spacing: 0;
+    line-height: 65rpx;
+    margin-right: 12rpx;
+    padding: 0 24rpx;
+    text-align: center;
+}
+
+.sc-box .yg-li .opera-box .opera-btn-chat.data-v-7343e434 {
+    background: #fff;
+    border: 1rpx solid #737478;
+    color: #737478;
+}

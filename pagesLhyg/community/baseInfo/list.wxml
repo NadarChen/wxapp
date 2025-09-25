@@ -1,0 +1,44 @@
+<view class="page-box data-v-70a32329">
+    <view class="search-box data-v-70a32329">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-70a32329" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入基地名称" value="{{keyword}}" vueId="b87c7a06-1"></u-search>
+    </view>
+    <view bindtap="__e" class="btn-add data-v-70a32329" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['1'] ] ] ] ]}}">新增</view>
+    <scroll-view bindscrolltolower="__e" class="data-v-70a32329" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-70a32329" isShow="{{noData}}" tip="暂无基地数据" vueId="b87c7a06-2"></yt-none>
+        <view class="list-box data-v-70a32329">
+            <view bindtap="__e" class="list-item data-v-70a32329" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['3','$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-70a32329">{{''+(item.bcb01c||'--')+''}}</view>
+                <view class="item-info data-v-70a32329">
+                    <view class="label data-v-70a32329">所属社区：</view>
+                    <view class="value data-v-70a32329">{{''+(item.bcb01a||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-70a32329">
+                    <view class="label data-v-70a32329">详细地址：</view>
+                    <view class="value data-v-70a32329">{{''+(item.aac041||'--')+''}}</view>
+                </view>
+                <view class="btns-box data-v-70a32329">
+                    <view catchtap="__e" class="btn btn-edit data-v-70a32329" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['2','$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">编辑</view>
+                    <view catchtap="__e" class="btn btn-set data-v-70a32329" data-event-opts="{{[ [ 'tap',[ [ 'initToSet',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">删除组长</view>
+                    <view catchtap="__e" class="btn btn-delete data-v-70a32329" data-event-opts="{{[ [ 'tap',[ [ 'handleDelete',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">删除</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-modal asyncClose="{{true}}" bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-70a32329 vue-ref" confirmText="删除" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','modalShow','$event',[] ] ] ] ] ]}}" data-ref="uModal" showCancelButton="{{true}}" title="选择组长" value="{{modalShow}}" vueId="b87c7a06-3" vueSlots="{{['default']}}" width="80%">
+        <view class="slot-content list-box data-v-70a32329">
+            <scroll-view bindscrolltolower="__e" class="data-v-70a32329" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScrollModal',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:60vh;">
+                <yt-none bind:__l="__l" class="data-v-70a32329" isShow="{{noDataW}}" tip="暂无组长数据" vueId="{{'b87c7a06-4'+','+'b87c7a06-3'}}"></yt-none>
+                <u-checkbox-group bind:__l="__l" class="data-v-70a32329" vueId="{{'b87c7a06-5'+','+'b87c7a06-3'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-70a32329" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['disWorkList','',index] ] ] ] ] ] ]}}" name="{{item.aac003}}" value="{{item.checked}}" vueId="{{'b87c7a06-6-'+index+','+'b87c7a06-5'}}" vueSlots="{{['default']}}" wx:for="{{disWorkList}}" wx:key="index">
+                        <view class="list-item data-v-70a32329">
+                            <view class="item-title data-v-70a32329">{{''+(item.aac003||'--')+''}}</view>
+                            <view class="item-info data-v-70a32329">
+                                <view class="value data-v-70a32329">{{''+(item.bcb01c||'--')+''}}</view>
+                            </view>
+                        </view>
+                    </u-checkbox>
+                </u-checkbox-group>
+            </scroll-view>
+        </view>
+    </u-modal>
+</view>

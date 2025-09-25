@@ -1,0 +1,8 @@
+{
+    "navigationBarTitleText": "职业指导-选择人员身份",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-icon": "/uview-ui/components/u-icon/u-icon"
+    }
+}

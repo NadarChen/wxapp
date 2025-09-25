@@ -1,0 +1,143 @@
+.page-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+}
+
+.page-box .otherAction {
+    background: #fff;
+    border-radius: 18rpx;
+    margin-bottom: 132rpx;
+    padding: 32rpx 32rpx 0;
+}
+
+.page-box .otherAction .item-box {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 33rpx 0;
+}
+
+.page-box .otherAction .item-box,.page-box .otherAction .item-box .left-box {
+    display: -webkit-flex;
+    display: flex;
+}
+
+.page-box .otherAction .item-box .left-box u-image {
+    margin-right: 31rpx;
+}
+
+.page-box .otherAction .item-box .left-box text {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+}
+
+.page-box .otherAction .item-box .right-box {
+    display: -webkit-flex;
+    display: flex;
+    line-height: 42rpx;
+}
+
+.page-box .otherAction .item-box .right-box>view {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    margin-right: 12rpx;
+}
+
+.page-box .otherAction .item-box .right-box>view>text {
+    color: #e65074;
+    line-height: 42rpx;
+}
+
+.modal-box {
+    background: #fff;
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    height: calc(100% - 100rpx);
+    left: 0;
+    overflow: auto;
+    padding: 24rpx 24rpx 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+}
+
+.modal-box .companyName-box,.modal-box .jobName-box {
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0 20rpx;
+}
+
+.modal-box .companyName-box .info-box,.modal-box .jobName-box .info-box {
+    width: 640rpx;
+}
+
+.modal-box .companyName-box .info-box .tit,.modal-box .jobName-box .info-box .tit {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    height: 37rpx;
+}
+
+.modal-box .companyName-box .icon-box,.modal-box .jobName-box .icon-box {
+    margin-top: 36rpx;
+}
+
+.modal-box .jobTime-box .input-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.modal-box .jobTime-box .input-box .inputItem {
+    width: 320rpx;
+}
+
+.modal-box .jobTime-box .input-box .center {
+    height: 70rpx;
+    line-height: 70rpx;
+    width: 40rpx;
+}
+
+.modal-fixed {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    bottom: 0;
+    display: -webkit-flex;
+    display: flex;
+    height: 100rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    left: 0;
+    position: fixed;
+    width: 100%;
+}
+
+.modal-fixed .modal-btn {
+    color: #2847df;
+    font-family: PingFangSC-Semibold;
+    font-size: 36rpx;
+    height: 100rpx;
+    line-height: 100rpx;
+    text-align: center;
+    width: 350rpx;
+}
+
+.modal-fixed .modal-btn.active {
+    background-image: linear-gradient(90deg,#537eff,#2847df);
+    color: #fff;
+    font-weight: 600;
+    width: calc(100% - 350rpx);
+}

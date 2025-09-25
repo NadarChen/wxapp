@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "求职意向",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "mini-work-type": "/components/mini-workType/mini-workType",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-select": "/uview-ui/components/u-select/u-select",
+        "yt-address": "/components/yt-address/yt-address",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

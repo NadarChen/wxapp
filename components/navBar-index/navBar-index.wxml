@@ -1,0 +1,28 @@
+<view class="navbar data-v-e15768b8">
+    <view class="header-bg data-v-e15768b8" style="{{'height:'+imgHeight+'rpx'+';'}}" wx:if="{{bannerUrl!=''}}">
+        <u-image bind:__l="__l" class="data-v-e15768b8" height="100%" src="{{bannerUrl}}" vueId="5b35a9e2-1" width="100%"></u-image>
+    </view>
+    <u-navbar backIconColor="#ffffff" background="{{background}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-e15768b8" height="44" isBack="{{isBack}}" vueId="5b35a9e2-2" vueSlots="{{['default','center']}}">
+        <view bindtap="__e" class="header-back data-v-e15768b8" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}" slot="left" wx:if="{{!isBack}}">
+            <view class="seat-box data-v-e15768b8">
+                <view class="ic ic-seat-white _i data-v-e15768b8"></view>
+                <text class="data-v-e15768b8">{{aab301_dsc}}</text>
+            </view>
+        </view>
+        <view class="header2search data-v-e15768b8" slot="center">
+            <view class="header-title data-v-e15768b8">{{isTitle}}</view>
+            <view class="title-search data-v-e15768b8" wx:if="{{isTitle==''}}">
+                <view class="ic ic-search-white _i data-v-e15768b8"></view>
+                <u-input bind:__l="__l" bind:confirm="__e" bind:input="__e" class="search-input data-v-e15768b8" customStyle="{{ { color:'#ffffff',fontSize:'24rpx' } }}" data-event-opts="{{[ [ '^confirm',[ ['changeKey'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" height="64" placeholder="{{userInfo.aac001?'搜索职位/单位信息..':userInfo.aab001?'搜索个人信息..':'请输入搜索信息'}}" placeholderStyle="color: #ffffff;" value="{{keyword}}" vueId="{{'5b35a9e2-3'+','+'5b35a9e2-2'}}"></u-input>
+                <view bindtap="__e" class="ic ic-sys _i data-v-e15768b8" data-event-opts="{{[ [ 'tap',[ ['scan'] ] ] ]}}"></view>
+            </view>
+        </view>
+    </u-navbar>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="14" class="data-v-e15768b8" data-event-opts="{{[ [ '^close',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','showAddress','$event',[] ] ] ] ] ]}}" height="auto" mode="top" value="{{showAddress}}" vueId="5b35a9e2-4" vueSlots="{{['default']}}">
+        <view class="data-v-e15768b8" style="padding-top:8%;">
+            <view class="tag-box data-v-e15768b8">
+                <u-tag bind:__l="__l" bind:click="__e" class="tag data-v-e15768b8" data-event-opts="{{[ [ '^click',[ [ 'fnSelectAddr',['$0'],[ [ ['addrs','',index] ] ] ] ] ] ]}}" mode="{{item.m0}}" text="{{item.$orig.label}}" vueId="{{'5b35a9e2-5-'+index+','+'5b35a9e2-4'}}" wx:for="{{$root.l0}}" wx:key="index"></u-tag>
+            </view>
+        </view>
+    </u-popup>
+</view>

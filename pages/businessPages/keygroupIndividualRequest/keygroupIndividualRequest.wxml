@@ -1,0 +1,22 @@
+<view class="empEntrepreCertificateManage">
+    <view class="form-box">
+        <view class="common-title">个人基本信息</view>
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="7f0ddb9d-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" data-custom-hidden="{{!false}}" label="人员编号" labelWidth="{{labelWidth}}" prop="aac001" required="{{true}}" vueId="{{'7f0ddb9d-2'+','+'7f0ddb9d-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac001','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac001}}" vueId="{{'7f0ddb9d-3'+','+'7f0ddb9d-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="身份证号码" labelWidth="{{labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'7f0ddb9d-4'+','+'7f0ddb9d-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'7f0ddb9d-5'+','+'7f0ddb9d-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="姓名" labelWidth="{{labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'7f0ddb9d-6'+','+'7f0ddb9d-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'7f0ddb9d-7'+','+'7f0ddb9d-6'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="证件类型" labelWidth="{{labelWidth}}" prop="aac058" required="{{true}}" vueId="{{'7f0ddb9d-8'+','+'7f0ddb9d-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" collect="aac058" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac058','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.aac058}}" vueId="{{'7f0ddb9d-9'+','+'7f0ddb9d-8'}}"></yt-select>
+            </u-form-item>
+        </u-form>
+        <view style="padding:48rpx 0;">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handlePriview'] ] ] ]}}" disabled="{{disabledApply}}" type="primary" vueId="7f0ddb9d-10" vueSlots="{{['default']}}">就业创业证预览</u-button>
+        </view>
+    </view>
+</view>

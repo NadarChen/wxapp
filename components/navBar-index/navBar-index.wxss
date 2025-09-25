@@ -1,0 +1,115 @@
+.data-v-e15768b8.u-slot-content {
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.tag-box.data-v-e15768b8 {
+    display: block!important;
+    width: 85%;
+}
+
+.tag-box .tag.data-v-e15768b8 {
+    display: inline-block!important;
+    margin: 20rpx 5%;
+}
+
+.header-bg.data-v-e15768b8 {
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 0;
+}
+
+.seat-box.data-v-e15768b8 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+    margin: 0 24rpx;
+}
+
+.seat-box text.data-v-e15768b8 {
+    color: #fff;
+    font-family: PingFangSC-Medium;
+    font-size: 24rpx;
+    padding-left: 8rpx;
+    white-space: nowrap;
+}
+
+.header-search.data-v-e15768b8 {
+    left: 145rpx;
+    position: absolute;
+}
+
+.header2search.data-v-e15768b8 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.header-title.data-v-e15768b8 {
+    color: #fff;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+    left: 50%;
+    line-height: 64rpx;
+    max-width: 60%;
+    overflow: hidden;
+    position: absolute;
+    text-align: center;
+    text-overflow: ellipsis;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    white-space: nowrap;
+    z-index: 1;
+}
+
+.title-search.data-v-e15768b8 {
+    background: hsla(0,0%,100%,.2);
+    border-radius: 32rpx;
+    box-sizing: border-box;
+    height: 64rpx;
+    padding: 0 62rpx;
+    position: relative;
+    width: 405rpx;
+}
+
+.title-search .ic-search-white.data-v-e15768b8,.title-search .ic-sys.data-v-e15768b8 {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.title-search .ic-search-white.data-v-e15768b8 {
+    left: 24rpx;
+}
+
+.title-search .ic-sys.data-v-e15768b8 {
+    right: 24rpx;
+}
+
+.title-search .search-input.data-v-e15768b8 {
+    color: #fff;
+    font-size: 24rpx;
+}
+
+.addr-text.data-v-e15768b8,.logout.data-v-e15768b8 {
+    color: #fff;
+    font-size: 22rpx;
+    padding: 0 5rpx;
+}
+
+.u-navbar-inner.data-v-e15768b8 {
+    margin-right: unset!important;
+}

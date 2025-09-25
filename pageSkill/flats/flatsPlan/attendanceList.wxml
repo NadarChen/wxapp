@@ -1,0 +1,25 @@
+<view class="page-box data-v-a973ab3a">
+    <view class="top-box data-v-a973ab3a">
+        <u-tabs activeColor="#fff" bgColor="#054ae3" bind:__l="__l" bind:change="__e" class="data-v-a973ab3a" current="{{activeIndex}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" inactiveColor="#97b4f3" isScroll="{{false}}" list="{{tabs}}" vueId="8500b9fa-1"></u-tabs>
+    </view>
+    <view class="data-v-a973ab3a" wx:if="{{$root.g0}}">
+        <view class="li-tip data-v-a973ab3a">
+            <u-alert-tips bind:__l="__l" class="li-tip-msg data-v-a973ab3a" title="{{closeTip}}" type="warning" vueId="8500b9fa-2"></u-alert-tips>
+        </view>
+    </view>
+    <view class="exam-tab data-v-a973ab3a">
+        <view class="data-v-a973ab3a" style="display:flex;">
+            <view class="['exam-tab-item', 'cexam-item'] data-v-a973ab3a" wx:for="{{examList}}" wx:key="index">{{''+item.label+''}}</view>
+        </view>
+        <view class="data-v-a973ab3a" style="color:#999;">
+            <text class="data-v-a973ab3a">{{''+(activeIndex==0?'未考勤':'已考勤')+''}}</text>
+            <text class="data-v-a973ab3a" style="color:#333;">{{''+total+''}}</text>人</view>
+    </view>
+    <scroll-view bindrefresherrefresh="__e" bindscrolltolower="__e" class="data-v-a973ab3a" data-event-opts="{{[ [ 'refresherrefresh',[ [ 'onPullRefresh',['$event'] ] ] ],[ 'scrolltolower',[ [ 'scrolltolower',['$event'] ] ] ] ]}}" lowerThreshold="10" refresherEnabled="{{true}}" refresherTriggered="{{trigger}}" scrollY="true" style="flex:1;overflow-y:auto;">
+        <view class="item-box data-v-a973ab3a" wx:if="{{$root.g1>0}}" wx:for="{{list}}">
+            <view class="data-v-a973ab3a" style="font-weight:bold;flex:3;">{{item.aac003}}</view>
+            <view class="data-v-a973ab3a" style="color:#999;flex:6;">{{'准考证号：'+item.bdc027Str}}</view>
+            <view class="item-right data-v-a973ab3a" wx:if="{{activeIndex==1}}">{{item.bdz066+' 打卡'}}</view>
+        </view>
+    </scroll-view>
+</view>

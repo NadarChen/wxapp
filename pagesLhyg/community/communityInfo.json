@@ -1,0 +1,13 @@
+{
+    "navigationBarTitleText": "社区信息维护",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-address-detail": "/components/yt-address-detail/yt-address-detail",
+        "u-upload": "/uview-ui/components/u-upload/u-upload",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

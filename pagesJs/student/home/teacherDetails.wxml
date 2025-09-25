@@ -1,0 +1,144 @@
+<view class="page-box data-v-e22a6148">
+    <view class="top data-v-e22a6148">
+        <view class="top-head c-flex data-v-e22a6148">
+            <view class="top-head-left data-v-e22a6148">
+                <view class="top-head-name data-v-e22a6148">{{form.aac003+''}}<image class="top-head-sex data-v-e22a6148" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{form.aac004==='2'}}"></image>
+                    <image class="top-head-sex data-v-e22a6148" mode="aspectFit" src="{{sexSrc03}}" wx:if="{{form.aac004==='1'}}"></image>
+                </view>
+                <view class="top-head-id data-v-e22a6148" wx:if="{{form.bdc026&&form.bdc026!==null}}">{{'教师备案号：'+form.bdc026+''}}</view>
+            </view>
+            <view class="top-head-right data-v-e22a6148">
+                <image class="top-head-head data-v-e22a6148" mode="aspectFill" src="{{headScr02}}" wx:if="{{form.aac004==='2'}}"></image>
+                <image class="top-head-head data-v-e22a6148" mode="aspectFill" src="{{headScr03}}" wx:if="{{form.aac004==='1'}}"></image>
+            </view>
+        </view>
+        <view class="info-box data-v-e22a6148">
+            <view class="info-top-name c-flex-1 data-v-e22a6148">基础信息</view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">证件类型：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.aac043Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148" wx:if="{{form.aac044&&form.aac044!==null}}">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">证件号码：</view>
+                <view class="info-row-value data-v-e22a6148" wx:if="{{idShow}}">{{form.aac044}}</view>
+                <view class="info-row-value data-v-e22a6148" wx:if="{{!idShow}}">{{form.aac044Plus}}</view>
+                <u-icon bind:__l="__l" bind:click="__e" class="info-row-icon data-v-e22a6148" color="#333333" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye" size="30" vueId="4e6f9d2a-1" wx:if="{{!idShow}}"></u-icon>
+                <u-icon bind:__l="__l" bind:click="__e" class="info-row-icon data-v-e22a6148" color="#333333" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye-fill" size="32" vueId="4e6f9d2a-2" wx:if="{{idShow}}"></u-icon>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">民族：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.aac005Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">出生日期：</view>
+                <view class="info-row-value data-v-e22a6148">{{''+(form.aac006&&form.aac006!==null&&form.aac006!==''?form.aac006:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">年龄：</view>
+                <view class="info-row-value data-v-e22a6148">{{''+(form.bdc037&&form.bdc037!==null&&form.bdc037!==''?form.bdc037:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148" wx:if="{{form.aac067&&form.aac067!==null}}">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">联系电话：</view>
+                <view class="info-row-value data-v-e22a6148" wx:if="{{telShow}}">{{form.aac067}}</view>
+                <view class="info-row-value data-v-e22a6148" wx:if="{{!telShow}}">{{form.aac067Plus}}</view>
+                <u-icon bind:__l="__l" bind:click="__e" class="info-row-icon data-v-e22a6148" color="#333333" data-event-opts="{{[ [ '^click',[ ['telLook'] ] ] ]}}" name="eye" size="30" vueId="4e6f9d2a-3" wx:if="{{!telShow}}"></u-icon>
+                <u-icon bind:__l="__l" bind:click="__e" class="info-row-icon data-v-e22a6148" color="#333333" data-event-opts="{{[ [ '^click',[ ['telLook'] ] ] ]}}" name="eye-fill" size="32" vueId="4e6f9d2a-4" wx:if="{{telShow}}"></u-icon>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">政治面貌：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.bdc034Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">教师类别：</view>
+                <view class="info-row-value data-v-e22a6148">{{''+($root.m0===1?'创业教师':$root.m1===2?'技能培训教师':'班主任')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">师资等级：</view>
+                <view class="info-row-value data-v-e22a6148">{{$root.m2===1?'省级':'州市级'}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="cont data-v-e22a6148">
+        <view class="info-box data-v-e22a6148">
+            <view class="info-top-name c-flex-1 data-v-e22a6148">学历工作信息</view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">毕业院校：</view>
+                <view class="info-row-value data-v-e22a6148">{{''+(form.bdc004&&form.bdc004!==null&&form.bdc004!==''?form.bdc004:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">学历：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.aac011Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">所学专业：</view>
+                <view class="info-row-value data-v-e22a6148">{{''+(form.bdc005&&form.bdc005!==null&&form.bdc005!==''?form.bdc005:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">工作经历：</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-value c-flex-1 data-v-e22a6148">{{''+(form.bdc014&&form.bdc014!==null&&form.bdc014!==''?form.bdc014:'')+''}}</view>
+            </view>
+        </view>
+        <view class="info-box data-v-e22a6148">
+            <view class="info-top-name c-flex-1 data-v-e22a6148">居住信息</view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">户籍地或从业机构注册地：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.bdc007Str+form.bdc008Str+form.bdc009Str}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">居住地址：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.bdc010Str+form.bdc011Str+form.bdc012Str+form.bdc013+''}}</view>
+            </view>
+        </view>
+        <view class="info-box data-v-e22a6148">
+            <view class="info-top-name c-flex-1 data-v-e22a6148">机构信息</view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">机构名称：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.bdc030}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">统一社会信用代码：</view>
+                <view class="info-row-value data-v-e22a6148">{{form.bdc038}}</view>
+            </view>
+        </view>
+        <view class="info-box data-v-e22a6148" wx:if="{{false}}">
+            <view class="info-top-name c-flex-1 data-v-e22a6148">附件</view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">劳动合同证明材料：：</view>
+            </view>
+            <view class="cont-file c-flex data-v-e22a6148">
+                <view class="cont-file-left data-v-e22a6148">
+                    <image class="cont-file-icon data-v-e22a6148" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                </view>
+                <view class="cont-file-mid c-flex-1 data-v-e22a6148">完成数据库维护清相关说明.pdf</view>
+                <view class="cont-file-right data-v-e22a6148">查看</view>
+            </view>
+            <view class="info-row c-flex data-v-e22a6148">
+                <view class="info-row-label c-flex-1 data-v-e22a6148">社保证明材料：</view>
+            </view>
+            <view class="cont-file c-flex data-v-e22a6148">
+                <view class="cont-file-left data-v-e22a6148">
+                    <image class="cont-file-icon data-v-e22a6148" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                </view>
+                <view class="cont-file-mid c-flex-1 data-v-e22a6148">完成数据库维护清相关说明.pdf</view>
+                <view class="cont-file-right data-v-e22a6148">查看</view>
+            </view>
+        </view>
+        <view class="info-box data-v-e22a6148" wx:if="{{$root.g0}}">
+            <view class="info-top-name c-flex-1 data-v-e22a6148">职业（工种）资格</view>
+            <view class="data-v-e22a6148" wx:if="{{$root.g1}}">
+                <view class="certificate data-v-e22a6148" wx:for="{{form.occList}}" wx:key="index">
+                    <image class="certificate-bg data-v-e22a6148" mode="aspectFit" src="{{certificateSrc01}}"></image>
+                    <view class="certificate-title c-flex data-v-e22a6148">
+                        <image class="certificate-title-icon data-v-e22a6148" mode="aspectFit" src="{{certificateSrc02}}"></image>
+                        <view class="certificate-title-value data-v-e22a6148">{{''+(item.bdz008&&item.bdz008!==null&&item.bdz008!==''?'编号':'')+item.bdz008+''}}</view>
+                    </view>
+                    <view class="certificate-name data-v-e22a6148">{{item.bdz003}}</view>
+                    <view class="certificate-date data-v-e22a6148">{{'发证日期：'+item.bdz006}}</view>
+                    <view class="certificate-date data-v-e22a6148">{{'证书等级：'+item.bdz004}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

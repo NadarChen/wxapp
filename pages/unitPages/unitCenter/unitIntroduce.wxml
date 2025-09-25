@@ -1,0 +1,14 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>单位简介</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" customStyle="{{feedbackTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aab092','$event',[] ] ],['onKeyInput'] ] ] ]}}" height="200" maxlength="4000" placeholder="请描述您的公司…" type="textarea" value="{{aab092}}" vueId="4bbfc70e-1"></u-input>
+                </view>
+            </view>
+        </view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['updatePerk'] ] ] ]}}" style="width:100%;" type="primary" vueId="4bbfc70e-2" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

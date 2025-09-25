@@ -1,0 +1,177 @@
+.navBar.data-v-02d853db {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #fff;
+    font-size: 32rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 26rpx;
+}
+
+.navBar .tabs-list.data-v-02d853db,.navBar.data-v-02d853db {
+    display: -webkit-flex;
+    display: flex;
+}
+
+.navBar .tabs-list .tabs-item.data-v-02d853db {
+    padding-right: 20rpx;
+}
+
+.navBar .tabs-list .tabs-item .active.data-v-02d853db {
+    color: #0453f5;
+    font-family: PingFangSC-Medium;
+}
+
+.navBar .right-text.data-v-02d853db {
+    color: #0453f5;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    text-align: center;
+}
+
+.gdList.data-v-02d853db {
+    margin: 20rpx;
+}
+
+.person-item.data-v-02d853db {
+    background: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 2rpx 4rpx 0rpx #ebebf0;
+    margin-bottom: 20rpx;
+    padding: 25rpx;
+}
+
+.person-item.data-v-02d853db:last-child {
+    margin-bottom: 0rpx;
+}
+
+.job-title.data-v-02d853db {
+    line-height: 50rpx;
+    overflow: hidden;
+}
+
+.job-title .job-name.data-v-02d853db {
+    color: #333;
+    float: left;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 600;
+}
+
+.job-title .job-name .ddState.data-v-02d853db {
+    border: 1px solid #1579fe;
+    border-radius: 24rpx;
+    color: #1579ff;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 48rpx;
+    letter-spacing: 0;
+    margin-left: 4rpx;
+    padding: 0 12rpx;
+}
+
+.job-title .job-price.data-v-02d853db {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    text-align: right;
+}
+
+.job-title .job-price .price-num.data-v-02d853db {
+    color: red;
+}
+
+.mid-info.data-v-02d853db {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 37rpx;
+}
+
+.mid-info text.data-v-02d853db {
+    color: #666;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 500rpx;
+}
+
+.last.data-v-02d853db {
+    margin: 10rpx 0 20rpx;
+}
+
+.time.data-v-02d853db {
+    background: #f9fafb;
+    border-radius: 8rpx;
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    letter-spacing: 0;
+    margin-bottom: 30rpx;
+    padding: 20rpx;
+}
+
+.time text.data-v-02d853db {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-left: 30rpx;
+}
+
+.bottom-info.data-v-02d853db .u-dropdown__menu__item {
+    -webkit-justify-content: normal;
+    justify-content: normal;
+}
+
+.bottom-info.data-v-02d853db .u-dropdown__content {
+    left: -30rpx;
+}
+
+.bottom-info.data-v-02d853db .u-dropdown__content__mask {
+    position: relative;
+}
+
+.bottom-info.data-v-02d853db {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.bottom-info .slot-content.data-v-02d853db {
+    background-color: #fff;
+    text-align: center;
+    width: 150rpx;
+}
+
+.bottom-info .slot-content view.data-v-02d853db {
+    border-bottom: 1rpx solid #f5f5f5;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 27rpx;
+    font-weight: 400;
+    padding: 10rpx;
+}
+
+.bottom-info view.data-v-02d853db {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+}

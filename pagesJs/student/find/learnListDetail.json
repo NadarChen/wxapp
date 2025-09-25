@@ -1,0 +1,8 @@
+{
+    "navigationBarTitleText": "主题详情",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore",
+        "u-input": "/uview-ui/components/u-input/u-input"
+    }
+}

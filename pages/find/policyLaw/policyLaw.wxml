@@ -1,0 +1,15 @@
+<view class="page-box data-v-10f3ff74">
+    <view class="search-box data-v-10f3ff74">
+        <u-search actionStyle="{{ { borderRadius:'0 12rpx 12rpx 0',background:'#145eff',color:'#fff',height:'100%',height:'68rpx',lineHeight:'68rpx',marginLeft:0 } }}" bgColor="#fff" bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-10f3ff74" data-event-opts="{{[ [ '^search',[ ['fnQuery'] ] ],[ '^custom',[ ['fnQuery'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入关键字搜索" shape="square" value="{{keyword}}" vueId="0d8c7012-1"></u-search>
+    </view>
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-10f3ff74" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['changeTab'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="0d8c7012-2"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="law-list data-v-10f3ff74" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" id="scroll" scrollY="true" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-10f3ff74" isShow="{{showNone}}" tip="暂无相关政策信息" vueId="0d8c7012-3"></yt-none>
+        <view bindtap="__e" class="message-list data-v-10f3ff74" data-event-opts="{{[ [ 'tap',[ [ 'fnToDetail',['$0'],[ [ ['lawList','',index] ] ] ] ] ] ]}}" wx:for="{{lawList}}" wx:key="index">
+            <view class="message-list-tit data-v-10f3ff74">{{item.acz02q}}</view>
+            <view class="message-list-desc data-v-10f3ff74">
+                <view class="message-list-time data-v-10f3ff74">{{'发布时间：'+item.acc645+''}}</view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

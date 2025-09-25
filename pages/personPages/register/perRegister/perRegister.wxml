@@ -1,0 +1,38 @@
+<view class="perRegister data-v-32febdde">
+    <u-form bind:__l="__l" class="data-v-32febdde vue-ref" data-ref="uForm" model="{{form}}" vueId="2cd97ee8-1" vueSlots="{{['default']}}">
+        <view class="form-box data-v-32febdde">
+            <view class="form-title data-v-32febdde">基础信息</view>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="姓名" labelWidth="{{labelWidth}}" prop="name" required="{{true}}" vueId="{{'2cd97ee8-2'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','name','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.name}}" vueId="{{'2cd97ee8-3'+','+'2cd97ee8-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="身份证号" labelWidth="{{labelWidth}}" prop="certNo" required="{{true}}" vueId="{{'2cd97ee8-4'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','certNo','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.certNo}}" vueId="{{'2cd97ee8-5'+','+'2cd97ee8-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="证件类型" labelWidth="{{labelWidth}}" prop="certType" required="{{true}}" vueId="{{'2cd97ee8-6'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','certType','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.certType}}" vueId="{{'2cd97ee8-7'+','+'2cd97ee8-6'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="电话号码" labelWidth="{{labelWidth}}" prop="mobile" required="{{true}}" vueId="{{'2cd97ee8-8'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','mobile','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" maxlength="{{11}}" type="number" value="{{form.mobile}}" vueId="{{'2cd97ee8-9'+','+'2cd97ee8-8'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="短信验证码" labelWidth="{{labelWidth}}" prop="checkCode" required="{{true}}" vueId="{{'2cd97ee8-10'+','+'2cd97ee8-1'}}" vueSlots="{{['default','right']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checkCode','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.checkCode}}" vueId="{{'2cd97ee8-11'+','+'2cd97ee8-10'}}"></u-input>
+                <label bindtap="__e" class="{{['_span','data-v-32febdde',true?'tel-send-btn':'',telDisabled?'tel-send-btn-disabled':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'getYZM',['$event'] ] ] ] ]}}" slot="right">{{sendTxt}}</label>
+            </u-form-item>
+        </view>
+        <view class="form-box data-v-32febdde">
+            <view class="form-title data-v-32febdde">账号信息</view>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="账号" labelWidth="{{labelWidth}}" prop="loginid" required="{{true}}" vueId="{{'2cd97ee8-12'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','loginid','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.loginid}}" vueId="{{'2cd97ee8-13'+','+'2cd97ee8-12'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="密码" labelWidth="{{labelWidth}}" prop="password" required="{{true}}" vueId="{{'2cd97ee8-14'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','password','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" type="password" value="{{form.password}}" vueId="{{'2cd97ee8-15'+','+'2cd97ee8-14'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-32febdde" label="确认密码" labelWidth="{{labelWidth}}" prop="passwordConfirm" required="{{true}}" vueId="{{'2cd97ee8-16'+','+'2cd97ee8-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','passwordConfirm','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" type="password" value="{{form.passwordConfirm}}" vueId="{{'2cd97ee8-17'+','+'2cd97ee8-16'}}"></u-input>
+            </u-form-item>
+        </view>
+    </u-form>
+    <view class="opera-btn data-v-32febdde">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-32febdde" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" type="primary" vueId="2cd97ee8-18" vueSlots="{{['default']}}">提交</u-button>
+    </view>
+</view>

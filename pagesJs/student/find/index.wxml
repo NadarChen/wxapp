@@ -1,0 +1,81 @@
+<view class="page-box data-v-59c08d80">
+    <view class="{{['diy-nav','','data-v-59c08d80',isNavChange===1?'diy-nav-plus':'']}}">
+        <view class="statusBar data-v-59c08d80" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+        <view class="c-flex diy-nav-box data-v-59c08d80">
+            <view class="diy-nav-left c-flex-1 data-v-59c08d80">
+                <image bindtap="__e" class="diy-nav-icon data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'homePage',['$event'] ] ] ] ]}}" mode="aspectFit" src="{{navIcon}}"></image>
+            </view>
+            <view class="diy-nav-mid data-v-59c08d80">发现</view>
+            <view class="diy-nav-right c-flex-1 data-v-59c08d80"></view>
+        </view>
+    </view>
+    <view class="cont data-v-59c08d80">
+        <view class="cont-bg data-v-59c08d80"></view>
+        <view class="data-v-59c08d80" style="{{'padding-top:'+navHeight+'px'+';'}}"></view>
+        <view class="title-one c-flex data-v-59c08d80">
+            <view class="title-left c-flex-1 data-v-59c08d80">活动信息</view>
+        </view>
+        <view class="active data-v-59c08d80">
+            <view bindtap="__e" class="active-item data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'ticketActivePage',['$event'] ] ] ] ]}}" wx:if="{{false}}">
+                <image class="active-pic data-v-59c08d80" mode="widthFix" src="{{activeIcon01}}"></image>
+                <view class="active-details data-v-59c08d80">
+                    <view class="active-title active-color-one data-v-59c08d80">职业技能电子培训券</view>
+                    <view class="active-tip active-color-two data-v-59c08d80">助力学员快速就业新举措</view>
+                </view>
+            </view>
+            <view bindtap="__e" class="active-item data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'searchClassPage',['$event'] ] ] ] ]}}">
+                <image class="active-pic data-v-59c08d80" mode="widthFix" src="{{activeIcon02}}"></image>
+                <view class="active-details data-v-59c08d80">
+                    <view class="active-title active-color-three data-v-59c08d80">找培训班级</view>
+                    <view class="active-tip active-color-four data-v-59c08d80">为学员推荐附近的培训班级</view>
+                </view>
+            </view>
+        </view>
+        <view class="title-two c-flex data-v-59c08d80">
+            <view class="title-left c-flex-1 data-v-59c08d80">讲师风采</view>
+            <view bindtap="__e" class="title-right data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'lecturerPage',['$event'] ] ] ] ]}}">更多 +</view>
+        </view>
+        <view class="cont-null data-v-59c08d80" wx:if="{{$root.g0===0}}">
+            <image class="cont-null-icon data-v-59c08d80" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-59c08d80">暂无内容</view>
+        </view>
+        <scroll-view class="class data-v-59c08d80" scrollX="{{true}}">
+            <view bindtap="__e" class="class-row data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'lecturerDetails',['$0'],[ [ ['famousTeacherList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="c-flex data-v-59c08d80">
+                    <view class="class-left data-v-59c08d80">
+                        <image class="class-pic data-v-59c08d80" mode="aspectFill" src="{{famousTeacherSrc01}}" wx:if="{{item.$orig.isPic===0||!item.$orig.bdc007Obj.fileBase64||item.$orig.bdc007Obj.fileBase64===null}}"></image>
+                        <image class="class-pic data-v-59c08d80" mode="aspectFill" src="{{item.$orig.bdc007Obj.fileBase64}}" wx:if="{{item.$orig.isPic===1&&item.$orig.bdc007Obj.fileBase64&&item.$orig.bdc007Obj.fileBase64!==null&&item.$orig.bdc007Obj.fileBase64!==''}}"></image>
+                    </view>
+                    <view class="class-right data-v-59c08d80">
+                        <view class="class-title data-v-59c08d80">{{''+(item.$orig.aac003&&item.$orig.aac003!==null&&item.$orig.aac003!==''?item.$orig.aac003:'')+''}}</view>
+                        <view class="class-tag c-flex data-v-59c08d80">
+                            <view class="class-tag-item data-v-59c08d80" wx:if="{{item.g1}}">{{''+item.$orig.bdc003List[0]+''}}</view>
+                            <view class="class-tag-item data-v-59c08d80" wx:if="{{item.g2}}">{{''+item.$orig.bdc003List[1]+''}}</view>
+                        </view>
+                        <view class="class-details data-v-59c08d80">{{''+(item.$orig.bdc008&&item.$orig.bdc008!==null&&item.$orig.bdc008!==''?item.$orig.bdc008:'')+''}}</view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+        <view class="title-two c-flex data-v-59c08d80">
+            <view class="title-left c-flex-1 data-v-59c08d80">学习社区</view>
+            <view bindtap="__e" class="title-right data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'learnPage',['$event'] ] ] ] ]}}">更多 +</view>
+        </view>
+        <view class="cont-null data-v-59c08d80" wx:if="{{$root.g3===0}}">
+            <image class="cont-null-icon data-v-59c08d80" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-59c08d80">暂无内容</view>
+        </view>
+        <view class="study c-flex data-v-59c08d80" wx:if="{{$root.g4>0}}">
+            <view bindtap="__e" class="study-row data-v-59c08d80" data-event-opts="{{[ [ 'tap',[ [ 'studyDetails',['$0'],[ [ ['studyTagList','',index] ] ] ] ] ] ]}}" wx:for="{{studyTagList}}" wx:key="index">
+                <view class="c-flex data-v-59c08d80">
+                    <image class="study-left data-v-59c08d80" mode="aspectFit" src="{{index===0?studyIcon01:index===1?studyIcon02:index===2?studyIcon03:studyIcon04}}"></image>
+                    <view class="study-right  data-v-59c08d80">
+                        <view class="study-title data-v-59c08d80">{{''+(item.de002&&item.de002!==null&&item.de002!==''?item.de002:'')+''}}</view>
+                    </view>
+                </view>
+                <view class="study-tip data-v-59c08d80" wx:if="{{item.de008&&item.de008!==null&&item.de008!==''}}">{{''+(item.de008&&item.de008!==null&&item.de008!==''?item.de008:'')+'发布'}}</view>
+            </view>
+        </view>
+    </view>
+    <student-bar-index bind:__l="__l" class="data-v-59c08d80 vue-ref" current_menu="{{2}}" data-ref="indexTabbar" vueId="435cb8f4-1"></student-bar-index>
+</view>

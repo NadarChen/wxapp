@@ -1,0 +1,172 @@
+.plan-item.data-v-4485f314 {
+    background: #fff;
+    border-radius: 10rpx;
+    margin: 0 30rpx 20rpx;
+    padding: 30rpx;
+}
+
+.plan-title.data-v-4485f314 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 20rpx;
+}
+
+.tag-img.data-v-4485f314 {
+    height: 36rpx;
+    margin-right: 20rpx;
+    width: 76rpx;
+}
+
+.plan-item-ti.data-v-4485f314 {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 700;
+    letter-spacing: 0rpx;
+    line-height: 48rpx;
+    z-index: 1;
+}
+
+.plan-desc.data-v-4485f314 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    margin-bottom: 10rpx;
+}
+
+.plan-left.data-v-4485f314 {
+    color: #999;
+}
+
+.plan-right.data-v-4485f314 {
+    color: #333;
+    -webkit-flex: 8;
+    flex: 8;
+}
+
+.plan-desc-bottom.data-v-4485f314 {
+    border-bottom: 1rpx solid #f5f5f5;
+    margin: 30rpx 0;
+}
+
+.plan-examType.data-v-4485f314 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 20rpx;
+}
+
+.plan-examType-text.data-v-4485f314 {
+    color: #333;
+    font-size: 28rpx;
+    font-weight: 700;
+    line-height: 40rpx;
+}
+
+.plan-exam.data-v-4485f314 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #eff2f9;
+    border-radius: 8px;
+    display: -webkit-flex;
+    display: flex;
+    height: 120rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 20rpx;
+    padding: 20rpx;
+    width: 100%;
+}
+
+.plan-exam-img.data-v-4485f314 {
+    height: 28rpx;
+    margin-right: 10rpx;
+    width: 30rpx;
+}
+
+.plan-center.data-v-4485f314 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.plan-exam-timetxt.data-v-4485f314 {
+    color: #999;
+}
+
+.plan-exam-time.data-v-4485f314 {
+    color: #333;
+    margin-top: 10rpx;
+}
+
+.plan-sign.data-v-4485f314 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-top: 20rpx;
+    width: 100%;
+}
+
+.plan-sign .plan-sign-text.data-v-4485f314 {
+    color: #054ae3;
+    font-size: 28rpx;
+}
+
+.plan-sign .displan-sign-text.data-v-4485f314 {
+    color: #333;
+}
+
+.plan-sign .displan-sign-btn.data-v-4485f314 {
+    background: #c5c6c8!important;
+}
+
+.plan-sign .plan-sign-btn.data-v-4485f314 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: linear-gradient(-90deg,#054ae3,#469cf1);
+    border-radius: 40px;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    height: 72rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    width: 240rpx;
+}
+
+.plan-sign .plan-sign-btn image.data-v-4485f314 {
+    height: 40rpx;
+    margin-right: 10rpx;
+    width: 40rpx;
+}
+
+.plan-sign .plan-sign-btn-refuse.data-v-4485f314 {
+    background: linear-gradient(-90deg,#eb2b2a,#f58566);
+    width: 216rpx;
+}
+
+.plan-sign .plan-sign-btn-receive.data-v-4485f314 {
+    background: linear-gradient(-90deg,#054ae3,#469cf1);
+    margin-right: 20rpx;
+    width: 216rpx;
+}
+
+.showTime.data-v-4485f314 {
+    background-color: #f6f6f6;
+    font-size: 25rpx;
+    padding: 5rpx;
+    position: relative;
+}

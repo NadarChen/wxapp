@@ -1,0 +1,34 @@
+<view class="page-box data-v-3e2401e8">
+    <view class="top data-v-3e2401e8">
+        <view class="top-tab c-flex data-v-3e2401e8">
+            <view bindtap="__e" class="{{['top-tab-item','data-v-3e2401e8',tabIndex===item.id?'top-tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0'],[ [ ['tabList','',index] ] ] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+    </view>
+    <view class="cont data-v-3e2401e8" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-3e2401e8" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-3e2401e8" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-3e2401e8">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont3-item data-v-3e2401e8" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{list}}" wx:key="index">
+            <view class="cont3-title data-v-3e2401e8">{{''+(item.bdf037&&item.bdf037!==null&&item.bdf037!==''?item.bdf037:'')+''}}</view>
+            <view class="cont3-row data-v-3e2401e8">
+                <text class="data-v-3e2401e8">抽查课程：</text>{{''+(item.bde024&&item.bde024!==null&&item.bde024!==''?item.bde024:'')+''}}</view>
+            <view class="cont3-row data-v-3e2401e8">
+                <text class="data-v-3e2401e8">上课时间：</text>{{item.bde051+' ~ '+item.bde028+''}}</view>
+            <view class="cont3-row data-v-3e2401e8">
+                <text class="data-v-3e2401e8">抽查类别：</text>{{(item.bde016==='0'?'现场视频录制':item.bde016==='1'?'现场照片':'')+''}}</view>
+            <view class="cont3-row data-v-3e2401e8">
+                <text class="data-v-3e2401e8">完成时限：</text>{{(item.bde001&&item.bde001!==null&&item.bde001!==''?item.bde001:0)+'分钟以内提交'}}</view>
+            <view class="cont3-bottom c-flex data-v-3e2401e8">
+                <view class="cont3-bottom-label cont3-bottom-label-yellow c-flex-1 data-v-3e2401e8"></view>
+                <view class="cont3-bottom-label cont3-bottom-label-green  data-v-3e2401e8" wx:if="{{item.bde009==='3'}}">已完成</view>
+                <view class="cont3-bottom-label cont3-bottom-label-yellow  data-v-3e2401e8" wx:if="{{item.bde009==='1'}}">待评价</view>
+                <view class="c-flex cont3-bottom-button data-v-3e2401e8" wx:if="{{item.bde009!=='3'&&item.bde009!=='1'}}">
+                    <image class="cont3-bottom-button-icon data-v-3e2401e8" mode="aspectFit" src="{{dealSrc01}}"></image>
+                    <view class="cont3-bottom-button-value data-v-3e2401e8">前往处理</view>
+                </view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-3e2401e8" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="f34687c4-1" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

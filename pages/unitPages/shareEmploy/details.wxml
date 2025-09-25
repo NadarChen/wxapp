@@ -1,0 +1,47 @@
+<view class="details data-v-257c0268">
+    <view class="detailTop data-v-257c0268">
+        <u-section bind:__l="__l" class="employment-section data-v-257c0268" fontSize="30" lineColor="#0453F5" right="{{false}}" subColor="color: #666666" title="{{title}}" type="line" vueId="ebf668c4-1"></u-section>
+        <view class="line data-v-257c0268"></view>
+        <view class="itemDetails data-v-257c0268">
+            <view class="data-v-257c0268">岗位名称:</view>
+            <view class="data-v-257c0268">{{employInfo.acb603Desc}}</view>
+        </view>
+        <view class="itemDetails data-v-257c0268">
+            <view class="data-v-257c0268">发布日期:</view>
+            <view class="data-v-257c0268">{{employInfo.acb609}}</view>
+        </view>
+        <view class="itemDetails data-v-257c0268">
+            <view class="data-v-257c0268">截止日期:</view>
+            <view class="data-v-257c0268">{{employInfo.acb602}}</view>
+        </view>
+        <view class="itemDetails data-v-257c0268">
+            <view class="data-v-257c0268">用工人数:</view>
+            <view class="data-v-257c0268">{{employInfo.acb601+'人'}}</view>
+        </view>
+        <view class="itemDetails data-v-257c0268">
+            <view class="data-v-257c0268">工作地点:</view>
+            <view class="data-v-257c0268">{{employInfo.acb605}}</view>
+        </view>
+        <view class="describeDetails data-v-257c0268">
+            <view class="data-v-257c0268">用工描述:</view>
+            <view class="decr-black data-v-257c0268">
+                <label class="_span data-v-257c0268">{{$root.g0}}</label>
+            </view>
+        </view>
+    </view>
+    <view class="detailUser data-v-257c0268">
+        <u-section bind:__l="__l" class="employment-section data-v-257c0268" fontSize="30" lineColor="#0453F5" right="{{false}}" title="公司信息" vueId="ebf668c4-2"></u-section>
+        <view class="line data-v-257c0268"></view>
+        <view class="userInfo data-v-257c0268">
+            <view class="data-v-257c0268">
+                <view class="data-v-257c0268">
+                    <image class="data-v-257c0268" mode="scaleToFill" src="{{employInfo.imgUrl}}"></image>
+                </view>
+                <view class="data-v-257c0268">
+                    <view class="data-v-257c0268">{{employInfo.acb607+'•'+employInfo.acb606}}</view>
+                    <view class="data-v-257c0268">{{employInfo.aab004}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

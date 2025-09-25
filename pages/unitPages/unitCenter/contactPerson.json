@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "招聘联系人",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

@@ -1,0 +1,258 @@
+.evaluation.data-v-6cba170c {
+    -ms-overflow-style: none;
+    background-color: #f0f3f9;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.navBar.data-v-6cba170c {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    height: 92rpx;
+    margin-bottom: 28rpx;
+    padding: 26rpx 0rpx 23rpx 32rpx;
+}
+
+.navBar view.data-v-6cba170c {
+    color: #676767;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    margin-right: 43rpx;
+    text-align: center;
+}
+
+.navBar .active.data-v-6cba170c {
+    color: #0453f5;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+}
+
+.gredit-bottom .gredit-li.data-v-6cba170c {
+    background-color: #fff;
+    border-bottom: 1rpx solid #f5f5f5;
+    display: -webkit-flex;
+    display: flex;
+    overflow: hidden;
+    padding: 30rpx;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r.data-v-6cba170c {
+    -webkit-flex: 6;
+    flex: 6;
+    margin-left: 20rpx;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r .base-top.data-v-6cba170c {
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    line-height: 60rpx;
+    overflow: hidden;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r .base-top .base-name.data-v-6cba170c {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    line-height: 36rpx;
+    overflow: hidden;
+    padding-bottom: 15rpx;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r .base-top .base-time.data-v-6cba170c {
+    color: #9a9a9a;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 36rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r .b-info.data-v-6cba170c {
+    background: #f9fafb;
+    border-radius: 8rpx;
+    height: 68rpx;
+    line-height: 68rpx;
+    margin: 10rpx 0;
+    padding: 0 24rpx;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r .b-info .b-info-l.data-v-6cba170c {
+    color: #333;
+    float: left;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    letter-spacing: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 60%;
+}
+
+.gredit-bottom .gredit-li .gredit-li-r .b-info .b-info-r.data-v-6cba170c {
+    color: #9a9a9a;
+    float: left;
+    font-family: PingFangSC-Medium;
+    font-size: 24rpx;
+    font-weight: 500;
+    overflow: hidden;
+    text-align: right;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 40%;
+}
+
+.base-gredit.data-v-6cba170c {
+    color: #343434;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    padding: 15rpx 0;
+}
+
+.gredit-tags .tags.data-v-6cba170c {
+    border: 1rpx solid #ddd;
+    border-radius: 25rpx;
+    color: #999;
+    float: left;
+    font-size: 24rpx;
+    line-height: 50rpx;
+    margin-bottom: 5rpx;
+    margin-right: 12rpx;
+    padding: 0 24rpx;
+}
+
+.personItem.data-v-6cba170c {
+    background-color: #fff;
+    border-bottom: 1rpx solid #eee;
+    height: 348rpx;
+}
+
+.personItem .control.data-v-6cba170c {
+    margin: 0 auto;
+    padding-top: 24rpx;
+    width: 690rpx;
+}
+
+.personItem .control .contentTop.data-v-6cba170c {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.personItem .control .contentTop .leftBox.data-v-6cba170c,.personItem .control .contentTop.data-v-6cba170c {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.personItem .control .contentTop .leftBox .content-des.data-v-6cba170c {
+    margin-left: 10rpx;
+}
+
+.personItem .control .contentTop .leftBox .content-des>view.data-v-6cba170c:first-child {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.personItem .control .contentTop .leftBox .content-des>view:first-child>view.data-v-6cba170c:first-child {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 28rpx;
+    font-weight: 500;
+    margin-right: 9rpx;
+}
+
+.personItem .control .contentTop .leftBox .content-des>view:first-child>view.data-v-6cba170c:nth-child(2) {
+    border-radius: 4rpx;
+    height: 28rpx;
+    margin-right: 12px;
+    width: 28rpx;
+}
+
+.personItem .control .contentTop .leftBox .content-des>view:first-child>view.data-v-6cba170c:last-child {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+}
+
+.personItem .control .contentTop .leftBox .content-des>view.data-v-6cba170c:last-child {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    margin-top: 18rpx;
+}
+
+.personItem .control .contentTop .buttonStyle.data-v-6cba170c {
+    border: 1rpx solid #0453f5;
+    border-radius: 30px;
+    color: #0453f5;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 60rpx;
+    letter-spacing: 0;
+    line-height: 60rpx;
+    text-align: center;
+    width: 130rpx;
+}
+
+.personItem .control .contentBot.data-v-6cba170c {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #f9fafb;
+    border-radius: 8px;
+    display: -webkit-flex;
+    display: flex;
+    height: 68rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin: 28rpx 0rpx 31rpx;
+    padding: 0rpx 32rpx;
+    width: 686rpx;
+}
+
+.personItem .control .contentBot>view.data-v-6cba170c {
+    font-family: PingFangSC-Medium;
+    font-weight: 500;
+}
+
+.personItem .control .contentBot>view.data-v-6cba170c:first-child {
+    color: #333;
+    font-size: 26rpx;
+    letter-spacing: 0;
+}
+
+.personItem .control .contentBot>view.data-v-6cba170c:last-child {
+    color: #9a9a9a;
+    font-family: PingFangSC-Medium;
+    font-size: 24rpx;
+}
+
+.personItem.data-v-6cba170c:last-child {
+    border-bottom: none;
+}
+
+.personItem1.data-v-6cba170c {
+    height: 240rpx;
+}

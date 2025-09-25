@@ -1,0 +1,116 @@
+<view class="collGredFlxmpeSiSubsAppy data-v-fb4e778a">
+    <yt-business-top bind:__l="__l" class="data-v-fb4e778a" current="{{baseConfig.current}}" vueId="6e7f77aa-1"></yt-business-top>
+    <view class="form-box data-v-fb4e778a" hidden="{{!(baseConfig.current==0)}}">
+        <view class="common-title data-v-fb4e778a">基础信息</view>
+        <view class="data-v-fb4e778a" style="padding:24rpx 0;">
+            <label class="_span data-v-fb4e778a" style="color:red;">注: 高校毕业生灵活就业社保补贴申报地原则上需与就业登记地一致</label>
+        </view>
+        <u-form bind:__l="__l" class="data-v-fb4e778a vue-ref" data-ref="uForm" model="{{form}}" vueId="6e7f77aa-2" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="身份证号" labelWidth="{{baseConfig.labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'6e7f77aa-3'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'6e7f77aa-4'+','+'6e7f77aa-3'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="姓名" prop="aac003" required="{{true}}" vueId="{{'6e7f77aa-5'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'6e7f77aa-6'+','+'6e7f77aa-5'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="性别" labelWidth="{{baseConfig.labelWidth}}" prop="aac004" required="{{true}}" vueId="{{'6e7f77aa-7'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" collect="aac004" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac004','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.aac004}}" vueId="{{'6e7f77aa-8'+','+'6e7f77aa-7'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="出生年月" labelWidth="{{baseConfig.labelWidth}}" prop="aac006" required="{{true}}" vueId="{{'6e7f77aa-9'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-date-picker bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac006','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" validNowTime="right" value="{{form.aac006}}" vueId="{{'6e7f77aa-10'+','+'6e7f77aa-9'}}"></yt-date-picker>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="学历" labelWidth="{{baseConfig.labelWidth}}" prop="aac011" required="{{true}}" vueId="{{'6e7f77aa-11'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" collect="aac011" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac011','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aac011}}" vueId="{{'6e7f77aa-12'+','+'6e7f77aa-11'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="民族" labelWidth="{{baseConfig.labelWidth}}" prop="aac005" required="{{true}}" vueId="{{'6e7f77aa-13'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" collect="aac005" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac005','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.aac005}}" vueId="{{'6e7f77aa-14'+','+'6e7f77aa-13'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="手机号码" labelWidth="{{baseConfig.labelWidth}}" prop="aac067" required="{{true}}" vueId="{{'6e7f77aa-15'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac067','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac067}}" vueId="{{'6e7f77aa-16'+','+'6e7f77aa-15'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="毕业时间" labelWidth="{{baseConfig.labelWidth}}" prop="aac046" required="{{true}}" vueId="{{'6e7f77aa-17'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-date-picker bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^change',[ ['aac046Change'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac046','$event',[] ],['form'] ] ] ] ]}}" value="{{form.aac046}}" vueId="{{'6e7f77aa-18'+','+'6e7f77aa-17'}}"></yt-date-picker>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="毕业院校" labelWidth="{{baseConfig.labelWidth}}" prop="aac180" required="{{true}}" vueId="{{'6e7f77aa-19'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac180','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.aac180}}" vueId="{{'6e7f77aa-20'+','+'6e7f77aa-19'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="灵活就业登记时间" labelWidth="{{baseConfig.labelWidth}}" prop="aae043" required="{{true}}" vueId="{{'6e7f77aa-21'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-date-picker bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^change',[ ['ycc039Change'] ] ],[ '^input',[ [ '__set_model',[ '$0','aae043','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.aae043}}" vueId="{{'6e7f77aa-22'+','+'6e7f77aa-21'}}"></yt-date-picker>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="申报地" labelWidth="{{baseConfig.labelWidth}}" labelPosition="top" prop="bae438" required="{{true}}" vueId="{{'6e7f77aa-23'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-address-business bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^change',[ ['addressBackAab302'] ] ],[ '^input',[ [ '__set_model',[ '$0','bae438','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" placeholder="请选择" value="{{form.bae438}}" vueId="{{'6e7f77aa-24'+','+'6e7f77aa-23'}}"></yt-address-business>
+            </u-form-item>
+            <view class="common-title data-v-fb4e778a">社保卡信息</view>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="开户银行" labelWidth="{{baseConfig.labelWidth}}" prop="aaf200" required="{{true}}" vueId="{{'6e7f77aa-25'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-fb4e778a" collect="aaf200" data-event-opts="{{[ [ '^change',[ ['bnk508_dscChange'] ] ],[ '^input',[ [ '__set_model',[ '$0','aaf200','$event',[] ],['form'] ] ] ] ]}}" disabled="{{isGetBank}}" value="{{form.aaf200}}" vueId="{{'6e7f77aa-26'+','+'6e7f77aa-25'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="银行户名" labelWidth="{{baseConfig.labelWidth}}" prop="aae009" required="{{true}}" vueId="{{'6e7f77aa-27'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" clearable="{{false}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae009','$event',[] ],['form'] ] ] ] ]}}" disabled="{{isGetBank}}" inputAlign="right" value="{{form.aae009}}" vueId="{{'6e7f77aa-28'+','+'6e7f77aa-27'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="银行账号" labelWidth="{{baseConfig.labelWidth}}" prop="aae010" required="{{true}}" vueId="{{'6e7f77aa-29'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" clearable="{{false}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae010','$event',[] ],['form'] ] ] ] ]}}" disabled="{{isGetBank}}" inputAlign="right" value="{{form.aae010}}" vueId="{{'6e7f77aa-30'+','+'6e7f77aa-29'}}"></u-input>
+            </u-form-item>
+            <view class="opera-box data-v-fb4e778a">
+                <view class="opera-btn data-v-fb4e778a">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ ['showPopup'] ] ] ]}}" disabled="{{disabledSave}}" type="primary" vueId="{{'6e7f77aa-31'+','+'6e7f77aa-2'}}" vueSlots="{{['default']}}">补贴添加</u-button>
+                </view>
+            </view>
+            <view class="common-title data-v-fb4e778a">灵活就业信息</view>
+            <view class="xz-list data-v-fb4e778a">
+                <view class="data-v-fb4e778a" hidden="{{!($root.g0==0)}}" style="text-align:center;line-height:60rpx;color:#999999;">---暂无灵活就业信息---</view>
+                <u-card bind:__l="__l" bind:click="__e" bodyStyle="{{item.a0}}" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ [ 'handleChange',['$0'],[ [ ['empTableData','',index] ] ] ] ] ] ]}}" padding="20" showHead="{{false}}" style="margin:0;" title="{{item.$orig.aac003}}" vueId="{{'6e7f77aa-32-'+index+','+'6e7f77aa-2'}}" vueSlots="{{['body']}}" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="data-v-fb4e778a" slot="body">
+                        <view class="info-li data-v-fb4e778a">{{'就业日期 '+item.$orig.acc114}}</view>
+                        <view class="info-li data-v-fb4e778a">{{'就业形式：\n              '+(item.$orig.aac318?item.g1[0].label:'---')+''}}</view>
+                    </view>
+                </u-card>
+            </view>
+        </u-form>
+        <view class="common-title data-v-fb4e778a">人员补贴信息列表</view>
+        <view class="xz-list data-v-fb4e778a">
+            <view class="data-v-fb4e778a" hidden="{{!($root.g2==0)}}" style="text-align:center;line-height:60rpx;color:#999999;">---暂无补贴信息---</view>
+            <u-card bind:__l="__l" bind:click="__e" bodyStyle="{{ { padding:0 } }}" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ [ 'handleDetail',['$0'],[ [ ['dataSource','',index] ] ] ] ] ] ]}}" padding="20" subTitle="{{'险种：'+item.aae140Desc}}" title="{{'期号:'+item.bdc521}}" vueId="{{'6e7f77aa-33-'+index}}" wx:for="{{dataSource}}" wx:key="index"></u-card>
+        </view>
+        <u-popup bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','popDetails','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{popDetails}}" vueId="6e7f77aa-34" vueSlots="{{['default']}}">
+            <view class="data-v-fb4e778a" style="padding:32rpx;">
+                <u-form bind:__l="__l" class="data-v-fb4e778a vue-ref" data-ref="uForm3" model="{{detailObj}}" vueId="{{'6e7f77aa-35'+','+'6e7f77aa-34'}}" vueSlots="{{['default']}}">
+                    <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="险种" labelWidth="{{baseConfig.labelWidth}}" prop="aae140" vueId="{{'6e7f77aa-36'+','+'6e7f77aa-35'}}" vueSlots="{{['default']}}">
+                        <yt-select bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" collect="aae140" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae140','$event',[] ],['detailObj'] ] ] ] ]}}" disabled="{{true}}" value="{{detailObj.aae140}}" vueId="{{'6e7f77aa-37'+','+'6e7f77aa-36'}}"></yt-select>
+                    </u-form-item>
+                    <u-form-item bind:__l="__l" class="data-v-fb4e778a" label="期号" labelWidth="{{baseConfig.labelWidth2}}" prop="bdc521" vueId="{{'6e7f77aa-38'+','+'6e7f77aa-35'}}" vueSlots="{{['default']}}">
+                        <u-input bind:__l="__l" bind:input="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdc521','$event',[] ],['detailObj'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{detailObj.bdc521}}" vueId="{{'6e7f77aa-39'+','+'6e7f77aa-38'}}"></u-input>
+                    </u-form-item>
+                    <view class="opera-box data-v-fb4e778a">
+                        <view class="opera-btn data-v-fb4e778a">
+                            <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ ['handleDelete'] ] ] ]}}" vueId="{{'6e7f77aa-40'+','+'6e7f77aa-35'}}" vueSlots="{{['default']}}">删除</u-button>
+                        </view>
+                        <view class="opera-btn data-v-fb4e778a">
+                            <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" type="primary" vueId="{{'6e7f77aa-41'+','+'6e7f77aa-35'}}" vueSlots="{{['default']}}">关闭</u-button>
+                        </view>
+                    </view>
+                </u-form>
+            </view>
+        </u-popup>
+    </view>
+    <view class="upload-box data-v-fb4e778a" hidden="{{!(baseConfig.current==1)}}">
+        <view class="common-title data-v-fb4e778a">材料上传</view>
+        <yt-upload-business bind:__l="__l" class="data-v-fb4e778a vue-ref" data-ref="ytUploadBusiness" defaultFile="{{defaultFile}}" paramsUpload="{{paramsUpload}}" vueId="6e7f77aa-42"></yt-upload-business>
+    </view>
+    <view class="finish-box data-v-fb4e778a" hidden="{{!(baseConfig.current==2)}}">
+        <yt-business-finished bind:__l="__l" class="data-v-fb4e778a" finishParams="{{finishParams}}" vueId="6e7f77aa-43"></yt-business-finished>
+    </view>
+    <view class="opera-box data-v-fb4e778a">
+        <view class="opera-btn data-v-fb4e778a" hidden="{{!(baseConfig.current==1)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ [ 'handleOpera',['pre'] ] ] ] ]}}" type="primary" vueId="6e7f77aa-44" vueSlots="{{['default']}}">上一步</u-button>
+        </view>
+        <view class="opera-btn data-v-fb4e778a" hidden="{{!(baseConfig.current==0)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ [ 'handleOpera',['next'] ] ] ] ]}}" disabled="{{disabledNext}}" type="primary" vueId="6e7f77aa-45" vueSlots="{{['default']}}">下一步</u-button>
+        </view>
+        <view class="opera-btn data-v-fb4e778a" hidden="{{!(baseConfig.current==1)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ [ 'handleSubmit',['1'] ] ] ] ]}}" disabled="{{disabledSave}}" type="primary" vueId="6e7f77aa-46" vueSlots="{{['default']}}">提交</u-button>
+        </view>
+        <view class="opera-btn data-v-fb4e778a" hidden="{{!(baseConfig.current==1)}}">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-fb4e778a" data-event-opts="{{[ [ '^click',[ [ 'handleSubmit',['0'] ] ] ] ]}}" disabled="{{disabledSave}}" type="primary" vueId="6e7f77aa-47" vueSlots="{{['default']}}">暂存</u-button>
+        </view>
+    </view>
+    <price-month-add bind:__l="__l" bind:confirm="__e" class="data-v-fb4e778a vue-ref" data-event-opts="{{[ [ '^confirm',[ ['handlePensionConfirm'] ] ] ]}}" data-ref="priceMonthAdd" disabled="{{disabledSave}}" labelWidth="{{baseConfig.labelWidth}}" labelWidth2="{{baseConfig.labelWidth2}}" userFormData="{{form}}" vueId="6e7f77aa-48"></price-month-add>
+</view>

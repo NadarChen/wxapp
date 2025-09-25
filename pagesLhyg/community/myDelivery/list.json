@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "我的投递",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-tag": "/uview-ui/components/u-tag/u-tag"
+    }
+}

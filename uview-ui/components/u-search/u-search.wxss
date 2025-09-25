@@ -1,0 +1,65 @@
+.u-content.data-v-4c556b40,.u-search.data-v-4c556b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+}
+
+.u-content.data-v-4c556b40 {
+    padding: 0 18rpx;
+}
+
+.u-clear-icon.data-v-4c556b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+}
+
+.u-input.data-v-4c556b40 {
+    color: #909399;
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 28rpx;
+    line-height: 1;
+    margin: 0 10rpx;
+}
+
+.u-close-wrap.data-v-4c556b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    border-radius: 50%;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center;
+    width: 40rpx;
+}
+
+.u-placeholder-class.data-v-4c556b40 {
+    color: #909399;
+}
+
+.u-action.data-v-4c556b40 {
+    color: #303133;
+    font-size: 28rpx;
+    overflow: hidden;
+    text-align: center;
+    transition: all .3s;
+    white-space: nowrap;
+    width: 0;
+}
+
+.u-action-active.data-v-4c556b40 {
+    margin-left: 10rpx;
+    width: 80rpx;
+}

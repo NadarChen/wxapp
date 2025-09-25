@@ -1,0 +1,13 @@
+<view class="{{['u-alert-tips','data-v-069e6860',!show?'u-close-alert-tips':'',type?'u-alert-tips--bg--'+type+'-light':'',type?'u-alert-tips--border--'+type+'-disabled':'']}}" style="{{'background-color:'+bgColor+';'+'border-color:'+borderColor+';'}}" wx:if="{{show}}">
+    <view class="u-icon-wrap data-v-069e6860">
+        <u-icon bind:__l="__l" class="u-icon data-v-069e6860" color="{{uIconType}}" customStyle="{{iconStyle}}" name="{{uIcon}}" size="{{description?40:32}}" vueId="65a1b6b4-1" wx:if="{{showIcon}}"></u-icon>
+    </view>
+    <view catchtap="__e" class="u-alert-content data-v-069e6860" data-event-opts="{{[ [ 'tap',[ [ 'click',['$event'] ] ] ] ]}}">
+        <view class="u-alert-title data-v-069e6860" style="{{$root.s0}}">{{''+title+''}}</view>
+        <view class="u-alert-desc data-v-069e6860" style="{{$root.s1}}" wx:if="{{description}}">{{''+description+''}}</view>
+    </view>
+    <view class="u-icon-wrap data-v-069e6860">
+        <u-icon bind:__l="__l" bind:click="__e" class="u-close-icon data-v-069e6860" color="#c0c4cc" data-event-opts="{{[ [ '^click',[ ['close'] ] ] ]}}" hoverClass="u-type-error-hover-color" name="close" size="{{22}}" style="{{'top:'+(description?'18rpx':'24rpx')+';'}}" vueId="65a1b6b4-2" wx:if="{{closeAble&&!closeText}}"></u-icon>
+    </view>
+    <text class="u-close-text data-v-069e6860" style="{{'top:'+(description?'18rpx':'24rpx')+';'}}" wx:if="{{closeAble&&closeText}}">{{closeText}}</text>
+</view>

@@ -1,0 +1,33 @@
+<view class="page-box data-v-71f842a6">
+    <view class="search data-v-71f842a6">
+        <view class="search-box data-v-71f842a6">
+            <view bindtap="__e" class="ic ic-search _i data-v-71f842a6" data-event-opts="{{[ [ 'tap',[ [ 'changeKey',['$event'] ] ] ] ]}}"></view>
+            <u-input bind:__l="__l" bind:input="__e" class="search-input data-v-71f842a6" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" height="60" placeholder="请输入人力资源服务机构名称" value="{{keyword}}" vueId="65ded9c0-1"></u-input>
+        </view>
+    </view>
+    <view class="search-result data-v-71f842a6">
+        <scroll-view bindscrolltolower="__e" class="data-v-71f842a6" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 132rpx);">
+            <yt-none bind:__l="__l" class="data-v-71f842a6" isShow="{{showNone}}" tip="暂无相关人力资源服务机构信息" vueId="65ded9c0-2"></yt-none>
+            <view class="org-list data-v-71f842a6">
+                <view bindtap="__e" class="org-item data-v-71f842a6" data-event-opts="{{[ [ 'tap',[ [ 'fnToDetail',['$0'],[ [ ['orgList','',index] ] ] ] ] ] ]}}" wx:for="{{orgList}}" wx:key="index">
+                    <view class="org-lt data-v-71f842a6">
+                        <view class="org-logo data-v-71f842a6">
+                            <u-image bind:__l="__l" class="data-v-71f842a6" height="100%" mode="scaleToFill" src="{{item.logo}}" vueId="{{'65ded9c0-3-'+index}}" width="100%"></u-image>
+                        </view>
+                    </view>
+                    <view class="org-rt data-v-71f842a6">
+                        <view class="org-name data-v-71f842a6">{{item.aab004}}</view>
+                        <view class="org-decr data-v-71f842a6">
+                            <text class="data-v-71f842a6">【简介信息】</text>
+                            <view class="org-decr-content _div data-v-71f842a6">{{item.aab092}}</view>
+                        </view>
+                        <view class="org-info data-v-71f842a6">
+                            <view class="info-lt data-v-71f842a6">岗位数量：<text class="data-v-71f842a6">{{item.count2}}</text>个</view>
+                            <view class="info-rt data-v-71f842a6">委托企业：<text class="data-v-71f842a6">{{item.count1}}</text>个</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

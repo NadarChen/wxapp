@@ -1,0 +1,112 @@
+<view class="page-box data-v-4fb37cbd">
+    <nav-bar-map background="none" bind:__l="__l" bind:tabsChange="__e" class="data-v-4fb37cbd vue-ref" data-event-opts="{{[ [ '^tabsChange',[ ['tabsChange'] ] ] ]}}" data-ref="indexNavbar" imgHeight="780" vueId="b286c82e-1"></nav-bar-map>
+    <view class="cate-content data-v-4fb37cbd" hidden="{{!(current==0)}}">
+        <view class="job-search data-v-4fb37cbd">
+            <view class="search-box data-v-4fb37cbd">
+                <view class="search-word data-v-4fb37cbd">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','searchWord','$event',[] ] ] ] ] ]}}" placeholder="请输入您当前需要搜索的工作名称" value="{{searchWord}}" vueId="b286c82e-2"></u-input>
+                </view>
+                <view bindtap="__e" class="search-btn data-v-4fb37cbd" data-event-opts="{{[ [ 'tap',[ [ 'getMyLocation',['$event'] ] ] ] ]}}">搜索</view>
+            </view>
+        </view>
+        <view class="map-operation data-v-4fb37cbd">
+            <u-dropdown bind:__l="__l" class="data-v-4fb37cbd" titleSize="26" vueId="b286c82e-3" vueSlots="{{['default']}}">
+                <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','distance','$event',[] ],['filterRange'] ] ] ] ]}}" options="{{filterOptions}}" title="{{mapDistance?mapDistance:'范围'}}" value="{{filterRange.distance}}" vueId="{{'b286c82e-4'+','+'b286c82e-3'}}"></u-dropdown-item>
+                <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','lnla','$event',[] ],['filterRange'] ] ] ] ]}}" height="600" options="{{filterOptionsAddress}}" title="{{mapArea?mapArea:'地区'}}" value="{{filterRange.lnla}}" vueId="{{'b286c82e-5'+','+'b286c82e-3'}}"></u-dropdown-item>
+            </u-dropdown>
+        </view>
+        <view class="map-fixed data-v-4fb37cbd">
+            <map bindcallouttap="__e" bindlabeltap="__e" bindmarkertap="__e" bindregionchange="__e" circles="{{circles}}" class="data-v-4fb37cbd" data-event-opts="{{[ [ 'markertap',[ [ 'markertap',['$event'] ] ] ],[ 'labeltap',[ [ 'labeltap',['$event'] ] ] ],[ 'callouttap',[ [ 'callouttap',['$event'] ] ] ],[ 'regionchange',[ [ 'regionchange',['$event'] ] ] ] ]}}" id="map" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" scale="{{scale}}" showLocation="{{true}}" style="width:100%;height:90vh;">
+                <cover-view class="data-v-4fb37cbd" slot="callout">
+                    <cover-view class="data-v-4fb37cbd" markerId="{{item.$orig.id}}" wx:for="{{$root.l0}}" wx:key="index">
+                        <cover-view class="customCallout data-v-4fb37cbd">
+                            <cover-view class="content1 online data-v-4fb37cbd">{{''+item.$orig.jobInfo.acb213+''}}</cover-view>
+                            <cover-view class="salary-container data-v-4fb37cbd">薪资：<cover-view class="salary-amount data-v-4fb37cbd">{{item.m0+'元/天  '}}</cover-view>
+                            </cover-view>
+                        </cover-view>
+                    </cover-view>
+                </cover-view>
+                <cover-view class="minusAndplus data-v-4fb37cbd">
+                    <cover-view bindtap="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ 'tap',[ [ 'minusAndplus',[1] ] ] ] ]}}">+</cover-view>
+                    <cover-view bindtap="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ 'tap',[ [ 'minusAndplus',[2] ] ] ] ]}}">-</cover-view>
+                </cover-view>
+            </map>
+        </view>
+        <view bindtap="__e" class="job-detail data-v-4fb37cbd" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],['gdObj'] ] ] ] ]}}" hidden="{{!detailShow}}">
+            <view class="job-title data-v-4fb37cbd">
+                <view class="job-name data-v-4fb37cbd">{{''+gdObj.acb213+''}}</view>
+                <view class="job-price data-v-4fb37cbd">薪资：<label class="price-num _span data-v-4fb37cbd">{{gdObj.acb2a3?gdObj.acb2a3:'暂无'}}</label>{{'元/'+gdObj.acb2a4+''}}</view>
+            </view>
+            <view class="mid-info-box data-v-4fb37cbd">
+                <view class="data-v-4fb37cbd">
+                    <view class="mid-info data-v-4fb37cbd">
+                        <view class="ic ic_company _i data-v-4fb37cbd" style="margin-right:8rpx;"></view>
+                        <text class="data-v-4fb37cbd" wx:if="{{gdObj.aab004}}">{{'用工机构：'+(gdObj.aab004?gdObj.aab004:'---')}}</text>
+                        <text class="data-v-4fb37cbd" wx:if="{{gdObj.aac003}}">{{'用工个人：'+(gdObj.aac003?gdObj.aac003:'---')}}</text>
+                    </view>
+                    <view class="mid-info  data-v-4fb37cbd">
+                        <view class="ic ic-seat-gary _i data-v-4fb37cbd" style="margin-right:8rpx;"></view>
+                        <text class="data-v-4fb37cbd">{{'地址信息：'+gdObj.acb303}}</text>
+                    </view>
+                </view>
+                <u-button bind:__l="__l" catch:click="__e" class="data-v-4fb37cbd" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'applicationJob',['$0'],['gdObj'] ] ] ] ]}}" shape="circle" type="primary" vueId="b286c82e-6" vueSlots="{{['default']}}" wx:if="{{!gdObj.acc3a1||gdObj.acc3a1=='3'||gdObj.acc3a1=='2'}}">抢单</u-button>
+                <u-button bind:__l="__l" class="data-v-4fb37cbd" customStyle="{{customStyle}}" disabled="{{true}}" shape="circle" type="primary" vueId="b286c82e-7" vueSlots="{{['default']}}" wx:else>抢单中</u-button>
+            </view>
+            <view class="time data-v-4fb37cbd">发布时间：<text class="data-v-4fb37cbd">{{''+(gdObj.aae036?gdObj.aae036:'---')}}</text>
+            </view>
+        </view>
+    </view>
+    <view class="cate-content cate-list data-v-4fb37cbd" hidden="{{!(current==1)}}">
+        <view class="filter data-v-4fb37cbd">
+            <view class="filter-search data-v-4fb37cbd">
+                <view class="filter-box data-v-4fb37cbd">
+                    <view class="filter-word data-v-4fb37cbd">
+                        <u-input bind:__l="__l" bind:input="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','filterName','$event',[] ] ] ] ] ]}}" placeholder="请输入您当前需要搜索的工作名称" value="{{filterName}}" vueId="b286c82e-8"></u-input>
+                    </view>
+                    <view bindtap="__e" class="filter-btn data-v-4fb37cbd" data-event-opts="{{[ [ 'tap',[ ['handleSearchJob'] ] ] ]}}">搜索</view>
+                </view>
+            </view>
+            <u-dropdown bind:__l="__l" bind:open="__e" class="data-v-4fb37cbd vue-ref" data-event-opts="{{[ [ '^open',[ ['changeAab301'] ] ] ]}}" data-ref="uDropdown" titleSize="26" vueId="b286c82e-9" vueSlots="{{['default']}}">
+                <u-dropdown-item bind:__l="__l" class="data-v-4fb37cbd" title="{{acb215Areaname!=''?acb215Areaname:'工作地区'}}" vueId="{{'b286c82e-10'+','+'b286c82e-9'}}"></u-dropdown-item>
+                <u-dropdown-item bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ '^change',[ ['changeAcb2a1'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb2a1','$event',[] ],['filterArr'] ] ] ] ]}}" height="600" options="{{options2}}" title="{{filterArr.acb2a1?$root.g0:indexValue.aca111?indexValue.aca112:'行业类型'}}" value="{{filterArr.acb2a1}}" vueId="{{'b286c82e-11'+','+'b286c82e-9'}}"></u-dropdown-item>
+                <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-4fb37cbd" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb2a4','$event',[] ],['filterArr'] ] ] ] ]}}" options="{{options3}}" title="{{filterArr.acb2a4?$root.g1:'结算方式'}}" value="{{filterArr.acb2a4}}" vueId="{{'b286c82e-12'+','+'b286c82e-9'}}"></u-dropdown-item>
+            </u-dropdown>
+        </view>
+        <view class="yg-list data-v-4fb37cbd">
+            <scroll-view bindscrolltolower="__e" class="list-scroll data-v-4fb37cbd" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:calc(100vh - 550rpx);">
+                <yt-none bind:__l="__l" class="data-v-4fb37cbd" isShow="{{showZglist}}" tip="暂无招工信息" vueId="b286c82e-13"></yt-none>
+                <view bindtap="__e" class="yg-li data-v-4fb37cbd" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],[ [ ['zgList','',index] ] ] ] ] ] ]}}" wx:for="{{zgList}}" wx:key="index">
+                    <view class="yg-li-r-info data-v-4fb37cbd">
+                        <view class="yg-li-r-info-title data-v-4fb37cbd">
+                            <view class="title-name data-v-4fb37cbd">{{item.acb213}}</view>
+                            <view class="title-salary data-v-4fb37cbd">薪资:<label class="_span data-v-4fb37cbd">{{item.acb2a3?item.acb2a3:'暂无'}}</label>{{'元-'+(item.acb2a4Desc?item.acb2a4Desc:'暂无')+''}}</view>
+                        </view>
+                        <view class="yg-li-r-info-label data-v-4fb37cbd">
+                            <view class="label-l data-v-4fb37cbd">
+                                <view class="label-l-top data-v-4fb37cbd">
+                                    <label class="label-l-top-span2 _span data-v-4fb37cbd">{{item.acb21g+'人'}}</label>
+                                </view>
+                                <view class="label-l-bottom data-v-4fb37cbd">
+                                    <view class="ic ic_company _i data-v-4fb37cbd" style="margin-right:12rpx;margin-top:-10rpx;width:30rpx;height:30rpx;"></view>
+                                    <text class="data-v-4fb37cbd" wx:if="{{item.aab004}}">
+                                        <text class="data-v-4fb37cbd" style="color:#666666;">用工机构：</text>{{item.aab004?item.aab004:'---'}}</text>
+                                    <text class="data-v-4fb37cbd" wx:if="{{item.aac003}}">
+                                        <text class="data-v-4fb37cbd" style="color:#666666;">用工个人：</text>{{item.aac003?item.aac003:'---'}}</text>
+                                </view>
+                            </view>
+                            <u-button bind:__l="__l" catch:click="__e" class="data-v-4fb37cbd" customStyle="{{customStyle1}}" data-event-opts="{{[ [ '^click',[ [ 'applicationJob',['$0'],[ [ ['zgList','',index] ] ] ] ] ] ]}}" shape="circle" type="primary" vueId="{{'b286c82e-14-'+index}}" vueSlots="{{['default']}}" wx:if="{{!item.acc3a1||item.acc3a1=='3'||item.acc3a1=='2'}}">抢单</u-button>
+                            <u-button bind:__l="__l" class="data-v-4fb37cbd" customStyle="{{customStyle}}" disabled="{{true}}" shape="circle" type="primary" vueId="{{'b286c82e-15-'+index}}" vueSlots="{{['default']}}" wx:else>抢单中</u-button>
+                        </view>
+                        <view class="yg-li-tags data-v-4fb37cbd">
+                            <view class="ic ic-seat-gary _i data-v-4fb37cbd" style="margin-right:4rpx;width:30rpx;height:30rpx;"></view>
+                            <view class="yg-li-tag data-v-4fb37cbd">用工地址：<text class="font-style data-v-4fb37cbd">{{item.acb303}}</text>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <yt-address bind:__l="__l" bind:change="__e" class="data-v-4fb37cbd vue-ref" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ] ]}}" data-ref="address" maskClose="{{false}}" shaixuan="{{true}}" showButton="{{true}}" vueId="b286c82e-16"></yt-address>
+    <tab-bar-lgindex barType="UT01" bind:__l="__l" class="data-v-4fb37cbd vue-ref" current_menu="{{0}}" data-ref="indexTabbar" vueId="b286c82e-17"></tab-bar-lgindex>
+</view>

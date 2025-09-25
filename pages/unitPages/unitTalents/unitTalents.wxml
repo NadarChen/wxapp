@@ -1,0 +1,86 @@
+<view class="page-box data-v-3817b41f">
+    <view class="page-custom data-v-3817b41f">
+        <view class="fair-box data-v-3817b41f">
+            <view class="fair-title data-v-3817b41f">
+                <view class="title-lt data-v-3817b41f">
+                    <text class="data-v-3817b41f">招聘会</text>
+                </view>
+                <view bindtap="__e" class="title-rt data-v-3817b41f" data-event-opts="{{[ [ 'tap',[ [ 'fnToFairPage',['$event'] ] ] ] ]}}">
+                    <text class="data-v-3817b41f">更多</text>
+                    <u-icon bind:__l="__l" class="data-v-3817b41f" color="rgba(255,255,255.8)" name="arrow-right" size="20" vueId="6a415e72-1"></u-icon>
+                </view>
+            </view>
+            <view class="train-video data-v-3817b41f">
+                <scroll-view class="scroll-view data-v-3817b41f" scrollX="true" style="width:100%;min-height:160rpx;">
+                    <view bindtap="__e" class="video-item data-v-3817b41f" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobFiarDetailPage',['$0','$1'],[ [ ['fairList','',index,'acb330'] ],[ ['fairList','',index,'acb481'] ] ] ] ] ] ]}}" wx:for="{{fairList}}" wx:key="index">
+                        <u-image bind:__l="__l" borderRadius="6" class="data-v-3817b41f" height="136" src="{{item.imgUrl}}" vueId="{{'6a415e72-2-'+index}}" width="240"></u-image>
+                        <view class="video-info data-v-3817b41f">
+                            <view class="{{['_i','data-v-3817b41f',true?'ic ic-tag':'',item.type==1?'ic-blue-tag':'',item.type==0||item.type==2?'ic-gary-tag':'']}}">{{''+(item.type==1?'正在进行':item.type==0?'即将开始':'已结束')}}</view>
+                            <text class="data-v-3817b41f">{{item.acb331}}</text>
+                        </view>
+                    </view>
+                </scroll-view>
+            </view>
+        </view>
+        <view class="job-nav data-v-3817b41f">
+            <view class="nav-lt data-v-3817b41f">
+                <view class="tab data-v-3817b41f">
+                    <view bindtap="__e" class="{{['data-v-3817b41f',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+                </view>
+            </view>
+            <view class="nav-rt data-v-3817b41f">
+                <text bindtap="__e" class="data-v-3817b41f" data-event-opts="{{[ [ 'tap',[ ['fnToMoreTalent'] ] ] ]}}">查看更多</text>
+                <u-icon bind:__l="__l" class="data-v-3817b41f" color="#CCCCCC" name="arrow-right" size="20" vueId="6a415e72-3"></u-icon>
+            </view>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="fair-list data-v-3817b41f" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:70vh;">
+            <yt-none bind:__l="__l" class="data-v-3817b41f" isShow="{{showNone}}" tip="暂无相关人员推荐" vueId="6a415e72-4"></yt-none>
+            <view bindtap="__e" class="fair-item data-v-3817b41f" data-event-opts="{{[ [ 'tap',[ [ 'fnToShowResumePage',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}" wx:if="{{!showNone}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="personal-info data-v-3817b41f">
+                    <view class="info-box data-v-3817b41f">
+                        <u-image bind:__l="__l" class="data-v-3817b41f" height="102" shape="circle" src="{{item.$orig.imgUrl}}" vueId="{{'6a415e72-5-'+index}}" width="102"></u-image>
+                        <view class="info-list data-v-3817b41f">
+                            <view class="info-top data-v-3817b41f">
+                                <view class="decr-title data-v-3817b41f" wx:if="{{item.$orig.aac003}}">{{''+item.$orig.aac003+''}}</view>
+                                <view catchtap="__e" class="collection-resume data-v-3817b41f" data-event-opts="{{[ [ 'tap',[ [ 'fnCollect',['$0',index],[ [ ['personList','',index] ] ] ] ] ] ]}}">
+                                    <u-icon bind:__l="__l" class="data-v-3817b41f" color="{{item.$orig.acb230?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="{{'6a415e72-6-'+index}}"></u-icon>
+                                    <text class="data-v-3817b41f" style="{{'color:'+(item.$orig.acb230?'#145EFF':'#999999')+';'}}">{{item.$orig.acb230?'已收藏':'收藏'}}</text>
+                                </view>
+                            </view>
+                            <view class="info-decr data-v-3817b41f">
+                                <text class="data-v-3817b41f">{{item.$orig.aac004?item.g0:'性别未知'}}</text>
+                                <text class="data-v-3817b41f">{{(item.$orig.age?item.$orig.age:'-')+'岁'}}</text>
+                                <text class="data-v-3817b41f">{{item.$orig.aac011?item.g1:'学历未知'}}</text>
+                                <text class="data-v-3817b41f">{{item.$orig.acc217?item.g2:'经历未知'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="info-wish data-v-3817b41f" wx:if="{{item.$orig.acc034_dsc}}">{{'期望薪资：'+item.$orig.acc034_dsc}}</view>
+                </view>
+                <view class="personal-time data-v-3817b41f">
+                    <text class="data-v-3817b41f">{{'工种/职位：'+(item.$orig.aca112?item.$orig.aca112:'工种不限')}}</text>
+                    <u-icon bind:__l="__l" class="data-v-3817b41f" color="#cccccc" name="arrow-right" size="20" vueId="{{'6a415e72-7-'+index}}"></u-icon>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-3817b41f" data-event-opts="{{[ [ '^close',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','showCollection','$event',[] ] ] ] ] ]}}" mode="center" value="{{showCollection}}" vueId="6a415e72-8" vueSlots="{{['default']}}" width="686rpx">
+        <view class="collection-box data-v-3817b41f">
+            <view class="collection-title data-v-3817b41f">
+                <view class="title-lt data-v-3817b41f">
+                    <text class="data-v-3817b41f">收藏备注</text>
+                </view>
+            </view>
+            <view class="collection-center data-v-3817b41f">
+                <view class="collection-item data-v-3817b41f">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-3817b41f" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb231','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入收藏备注..." type="textarea" value="{{acb231}}" vueId="{{'6a415e72-9'+','+'6a415e72-8'}}"></u-input>
+                </view>
+            </view>
+            <view class="collection-bottom data-v-3817b41f">
+                <u-button bind:__l="__l" bind:click="__e" class="collection-btn data-v-3817b41f" data-event-opts="{{[ [ '^click',[ ['e1'] ] ] ]}}" vueId="{{'6a415e72-10'+','+'6a415e72-8'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="collection-btn data-v-3817b41f" data-event-opts="{{[ [ '^click',[ ['collection'] ] ] ]}}" type="primary" vueId="{{'6a415e72-11'+','+'6a415e72-8'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+    <u-modal bind:__l="__l" bind:input="__e" class="data-v-3817b41f" content="单位资质认证正在审核中，请耐心等待！" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','zzrzState','$event',[] ] ] ] ] ]}}" showConfirmButton="{{false}}" title="温馨提示" value="{{zzrzState}}" vueId="6a415e72-12"></u-modal>
+</view>

@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "查看简历",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "send-invited-modal": "/components/send-invited-modal/send-invited-modal"
+    }
+}

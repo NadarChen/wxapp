@@ -1,0 +1,51 @@
+<view class="page-box data-v-433af3b6">
+    <view class="person-top  data-v-433af3b6">
+        <view class="person-top-box data-v-433af3b6">
+            <view class="person-top-head c-flex data-v-433af3b6">
+                <image class="person-top-head-pic data-v-433af3b6" mode="aspectFill" src="{{headScr02}}" wx:if="{{!info.bdc007Obj.fileBase64}}"></image>
+                <image class="person-top-head-pic data-v-433af3b6" mode="aspectFill" src="{{info.bdc007Obj.fileBase64}}" wx:if="{{info.bdc007Obj.fileBase64}}"></image>
+                <view class="person-top-head-item data-v-433af3b6">
+                    <view class="person-top-head-item-num data-v-433af3b6">{{''+(info.courseCount&&info.courseCount!==null&&info.courseCount!==''?info.courseCount:0)+''}}</view>
+                    <view class="person-top-head-item-label data-v-433af3b6">课程数量</view>
+                </view>
+                <view class="person-top-head-item data-v-433af3b6">
+                    <view class="person-top-head-item-num data-v-433af3b6">{{''+(info.collectCount&&info.collectCount!==null&&info.collectCount!==''?info.collectCount:0)+''}}</view>
+                    <view class="person-top-head-item-label data-v-433af3b6">收藏量</view>
+                </view>
+            </view>
+            <view class="person-top-title data-v-433af3b6">{{''+(info.aac003&&info.aac003!==null&&info.aac003!==''?info.aac003:'')+''}}</view>
+            <view class="person-top-title2 data-v-433af3b6">{{''+(info.bdc008&&info.bdc008!==null&&info.bdc008!==''?info.bdc008:'')+''}}</view>
+            <view class="person-top-tag c-flex data-v-433af3b6">
+                <view class="person-top-tag-item data-v-433af3b6" wx:for="{{bdc003List}}">{{item}}</view>
+            </view>
+            <view class="person-top-title3 data-v-433af3b6">{{'简介： '+(info.bdc009&&info.bdc009!==null&&info.bdc009!==''?info.bdc009:'')+''}}</view>
+        </view>
+    </view>
+    <view class="cont2 data-v-433af3b6">
+        <view class="tab-box c-flex data-v-433af3b6">
+            <view bindtap="__e" class="{{['tab-item','data-v-433af3b6',tabIndex===index?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}" data-event-params="{{ { index:index } }}" wx:for="{{tabList}}" wx:key="index">{{item}}</view>
+        </view>
+        <view class="class-box data-v-433af3b6">
+            <view class="class-live data-v-433af3b6" wx:if="{{tabIndex===1}}">
+                <image class="class-live-pic data-v-433af3b6" mode="aspectFill" src="{{liveIcon01}}"></image>
+                <view class="class-live-tip data-v-433af3b6">暂无直播</view>
+            </view>
+            <view class="class-row c-flex data-v-433af3b6" wx:if="{{$root.g0}}" wx:for="{{list}}" wx:key="index">
+                <view class="class-left data-v-433af3b6">
+                    <image class="class-pic data-v-433af3b6" mode="aspectFill" src="{{courseBgIcon01}}"></image>
+                </view>
+                <view class="class-right c-flex-1 data-v-433af3b6">
+                    <view class="class-title data-v-433af3b6">{{''+(item.bde003&&item.bde003!==null&&item.bde003!==''?item.bde003:'')+''}}</view>
+                    <view class="class-tag c-flex data-v-433af3b6">
+                        <view class="class-tag-item data-v-433af3b6">{{'课时：'+item.hours+'课时'}}</view>
+                    </view>
+                </view>
+            </view>
+            <view class="cont-null data-v-433af3b6" wx:if="{{tabIndex===0&&isNull}}">
+                <image class="cont-null-icon data-v-433af3b6" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-433af3b6">暂无内容</view>
+            </view>
+            <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-433af3b6" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="242280fe-1" wx:if="{{tabIndex===0&&isLoad}}"></u-loadmore>
+        </view>
+    </view>
+</view>

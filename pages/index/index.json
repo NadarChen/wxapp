@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "就业首页",
+    "navigationStyle": "custom",
+    "usingComponents": {
+        "nav-bar-index": "/components/navBar-index/navBar-index",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "tab-bar-index": "/components/tabBar-index/tabBar-index",
+        "u-modal": "/uview-ui/components/u-modal/u-modal",
+        "rich-text-modal": "/pages/index/components/richTextModal"
+    }
+}

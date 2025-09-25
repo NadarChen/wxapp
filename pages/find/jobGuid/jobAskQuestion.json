@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "职业指导师详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-select": "/uview-ui/components/u-select/u-select",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

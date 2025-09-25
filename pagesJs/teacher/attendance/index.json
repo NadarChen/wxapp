@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "考勤打卡",
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#054AE3",
+    "usingComponents": {
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore",
+        "u-popup": "/uview-ui/components/u-popup/u-popup"
+    }
+}

@@ -1,0 +1,109 @@
+.statisticAnalysis.data-v-c946a29e {
+    background: #f9fbff;
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.statisticAnalysis>.card_list.data-v-c946a29e {
+    padding-top: 23rpx;
+}
+
+.statisticAnalysis>.card_list>.top_card.data-v-c946a29e {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 24rpx;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box.data-v-c946a29e {
+    background: #fff;
+    width: 48%;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box>.box_title.data-v-c946a29e {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    height: 40rpx;
+    line-height: 40rpx;
+    padding-left: 28rpx;
+    position: relative;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box>.box_title.data-v-c946a29e::before {
+    background-color: #0654ff;
+    border-radius: 2rpx;
+    content: "";
+    display: block;
+    height: 80%;
+    left: 12rpx;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(0,-50%);
+    transform: translate(0,-50%);
+    width: 8rpx;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box>.box_content.data-v-c946a29e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    height: 160rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box>.box_content>._img.data-v-c946a29e {
+    height: 100rpx;
+    margin-right: 20rpx;
+    width: 100rpx;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box>.box_content .box_content_text>._p.data-v-c946a29e {
+    font-size: 28rpx;
+}
+
+.statisticAnalysis>.card_list>.top_card>.inner_box>.box_content .box_content_text>._p>text.data-v-c946a29e:nth-of-type(1) {
+    color: #000;
+    font-size: 36rpx;
+    font-weight: 600;
+}
+
+.statisticAnalysis>.card_list>.echart_card.data-v-c946a29e {
+    background: #fff;
+    margin-bottom: 23rpx;
+    padding: 12rpx 0;
+    width: 100%;
+}
+
+.statisticAnalysis>.card_list>.echart_card>.card_title.data-v-c946a29e {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 40rpx;
+    height: 50rpx;
+    line-height: 50rpx;
+    margin-bottom: 12rpx;
+    padding-left: 28rpx;
+    position: relative;
+}
+
+.statisticAnalysis>.card_list>.echart_card>.card_title.data-v-c946a29e::before {
+    background-color: #0654ff;
+    border-radius: 2rpx;
+    content: "";
+    display: block;
+    height: 80%;
+    left: 12rpx;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(0,-50%);
+    transform: translate(0,-50%);
+    width: 8rpx;
+}
+
+.statisticAnalysis>.card_list>.echart_card>.charts-box.data-v-c946a29e {
+    min-height: 400rpx;
+    padding: 0 12rpx;
+}

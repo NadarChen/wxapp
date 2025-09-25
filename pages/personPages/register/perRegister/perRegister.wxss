@@ -1,0 +1,36 @@
+.perRegister.data-v-32febdde {
+    background: #f5f5f5;
+    height: 100%;
+    padding: 32rpx 32rpx 0;
+}
+
+.opera-btn.data-v-32febdde {
+    margin-top: 48rpx;
+}
+
+.data-v-32febdde .u-form-item__message {
+    text-align: right;
+}
+
+.form-box.data-v-32febdde {
+    background: #fff;
+    border-radius: 10rpx;
+    margin-bottom: 32rpx;
+    padding: 0 32rpx;
+}
+
+.form-title.data-v-32febdde {
+    color: #24272d;
+    font-weight: 500;
+    line-height: 70rpx;
+}
+
+.tel-send-btn.data-v-32febdde {
+    color: #2855df;
+    font-size: 28rpx;
+    margin-left: 12rpx;
+}
+
+.tel-send-btn-disabled.data-v-32febdde {
+    color: #999;
+}

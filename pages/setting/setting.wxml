@@ -1,0 +1,70 @@
+<view class="page-box">
+    <view class="otherAction">
+        <view class="item-box" wx:if="{{show_face}}">
+            <view class="left-box">
+                <u-image bind:__l="__l" height="36" src="{{imgSrc+'myTrain.png'}}" vueId="133a9744-1" width="36"></u-image>
+                <text>人脸登录</text>
+            </view>
+            <view class="right-box">
+                <u-switch bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['fnChangeFaceLoginState'] ] ],[ '^input',[ [ '__set_model',[ '','face_login','$event',[] ] ] ] ] ]}}" value="{{face_login}}" vueId="133a9744-2"></u-switch>
+            </view>
+        </view>
+        <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ [ 'fnChangeUser',['$event'] ] ] ] ]}}">
+            <view class="left-box">
+                <u-image bind:__l="__l" height="36" src="{{imgSrc+'myTrain.png'}}" vueId="133a9744-3" width="36"></u-image>
+                <text>切换账号</text>
+            </view>
+            <view class="right-box">
+                <u-icon bind:__l="__l" color="#ddd" name="arrow-right" size="26rpx" vueId="133a9744-4"></u-icon>
+            </view>
+        </view>
+        <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ [ 'unbindPhone2',['$event'] ] ] ] ]}}" wx:if="{{userInfo.userType=='UT01'}}">
+            <view class="left-box">
+                <u-image bind:__l="__l" height="36" src="{{imgSrc+'myTrain.png'}}" vueId="133a9744-5" width="36"></u-image>
+                <text>手机号解绑</text>
+            </view>
+            <view class="right-box">
+                <u-icon bind:__l="__l" color="#ddd" name="arrow-right" size="26rpx" vueId="133a9744-6"></u-icon>
+            </view>
+        </view>
+        <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ [ 'fnLoginOut',['$event'] ] ] ] ]}}">
+            <view class="left-box">
+                <u-image bind:__l="__l" height="36" src="{{imgSrc+'myContract.png'}}" vueId="133a9744-7" width="36"></u-image>
+                <text>退出登录</text>
+            </view>
+            <view class="right-box">
+                <u-icon bind:__l="__l" color="#ddd" name="arrow-right" size="26rpx" vueId="133a9744-8"></u-icon>
+            </view>
+        </view>
+        <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ [ 'modifyPwd',['$event'] ] ] ] ]}}" wx:if="{{userInfo.aab001&&false}}">
+            <view class="left-box">
+                <u-image bind:__l="__l" height="36" src="{{imgSrc+'myContract.png'}}" vueId="133a9744-9" width="36"></u-image>
+                <text>修改密码</text>
+            </view>
+            <view class="right-box">
+                <u-icon bind:__l="__l" color="#ddd" name="arrow-right" size="26rpx" vueId="133a9744-10"></u-icon>
+            </view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="14" data-event-opts="{{[ [ '^close',[ ['closePop'] ] ],[ '^input',[ [ '__set_model',[ '','show_sms','$event',[] ] ] ] ] ]}}" height="40%" mode="bottom" value="{{show_sms}}" vueId="133a9744-11" vueSlots="{{['default']}}">
+        <view class="page-box">
+            <view class="modal-box">
+                <scroll-view scrollY="true" style="height:100%;">
+                    <view class="login-form">
+                        <view class="companyName-box">
+                            <label class="_span">{{'点击获取验证码按钮，将会向您的手机'+markTel+'发送短信验证码，请在下方输入您的验证码以便开通人脸登录！'}}</label>
+                        </view>
+                        <view class="companyName-box">
+                            <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','smsCode','$event',[] ] ] ] ] ]}}" placeholder="请输入验证码" type="text" value="{{smsCode}}" vueId="{{'133a9744-12'+','+'133a9744-11'}}"></u-input>
+                            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['getYZM'] ] ] ]}}" disabled="{{telCodeData.disabled}}" slot="right" type="primary" vueId="{{'133a9744-13'+','+'133a9744-11'}}" vueSlots="{{['default']}}">{{telCodeData.name}}</u-button>
+                        </view>
+                    </view>
+                </scroll-view>
+            </view>
+            <view class="modal-fixed">
+                <view bindtap="__e" class="modal-btn" data-event-opts="{{[ [ 'tap',[ ['closePop'] ] ] ]}}">取消</view>
+                <view bindtap="__e" class="modal-btn active" data-event-opts="{{[ [ 'tap',[ ['doBindInfoByOpenId'] ] ] ]}}">确 定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

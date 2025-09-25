@@ -1,0 +1,94 @@
+<view class="page-box data-v-3cc82f19">
+    <view class="result data-v-3cc82f19">
+        <view class="result-title data-v-3cc82f19">
+            <u-image bind:__l="__l" class="data-v-3cc82f19" height="48rpx" src="{{baseImgUrl+'/static/images/invite_pass.png'}}" vueId="5c3e350d-1" width="54rpx"></u-image>
+            <text class="data-v-3cc82f19" wx:if="{{dataMap.action_status=='0'}}">即将面试！</text>
+            <text class="data-v-3cc82f19" wx:if="{{!dataMap.action_status&&!dataMap.acc312}}">简历已投递！</text>
+            <text class="data-v-3cc82f19" wx:if="{{dataMap.action_status=='1'&&dataMap.acc312=='0'}}">接受面试！</text>
+            <text class="data-v-3cc82f19" wx:if="{{dataMap.action_status=='1'&&dataMap.acc312=='7'}}">面试已通过！</text>
+            <text class="data-v-3cc82f19" wx:if="{{dataMap.action_status=='2'&&dataMap.acc312=='8'}}">面试未通过！</text>
+        </view>
+        <view class="result-wrap data-v-3cc82f19">
+            <view class="result-bg data-v-3cc82f19"></view>
+            <view class="result-box data-v-3cc82f19">
+                <view class="result-top data-v-3cc82f19">
+                    <view class="top-lt data-v-3cc82f19">
+                        <u-image bind:__l="__l" class="data-v-3cc82f19" height="100rpx" src="{{dataMap.companyLogo}}" vueId="5c3e350d-2" width="108rpx"></u-image>
+                    </view>
+                    <view class="top-rt data-v-3cc82f19">
+                        <view class="company-title data-v-3cc82f19">{{dataMap.aab004}}</view>
+                        <view class="company-info data-v-3cc82f19">
+                            <u-image bind:__l="__l" class="data-v-3cc82f19" height="42rpx" src="{{baseImgUrl+'/static/images/head1.png'}}" vueId="5c3e350d-3" width="42rpx"></u-image>
+                            <text class="data-v-3cc82f19">{{dataMap.contactname}}</text>
+                        </view>
+                    </view>
+                </view>
+                <u-read-more bind:__l="__l" class="data-v-3cc82f19" closeText="查看更多" color="#333333" fontSize="26" openText="收起" shadowStyle="{{shadowStyle}}" showHeight="180" toggle="{{true}}" vueId="5c3e350d-4" vueSlots="{{['default']}}">
+                    <view class="result-decr data-v-3cc82f19">
+                        <view class="decr-item data-v-3cc82f19">
+                            <text class="decr-name data-v-3cc82f19">时间</text>
+                            <text class="data-v-3cc82f19">{{dataMap.acb222?dataMap.acb222:'--'}}</text>
+                        </view>
+                        <view class="decr-item data-v-3cc82f19">
+                            <text class="decr-name data-v-3cc82f19">职位</text>
+                            <text class="data-v-3cc82f19">{{dataMap.aca112+'，'+dataMap.slary}}</text>
+                        </view>
+                        <view class="decr-item data-v-3cc82f19">
+                            <text class="decr-name data-v-3cc82f19">联系人</text>
+                            <view class="decr-phone data-v-3cc82f19">
+                                <u-icon bind:__l="__l" class="data-v-3cc82f19" color="#145EFF" name="phone-fill" size="20" vueId="{{'5c3e350d-5'+','+'5c3e350d-4'}}"></u-icon>
+                                <text bindtap="__e" class="data-v-3cc82f19" data-event-opts="{{[ [ 'tap',[ [ 'phoneCall',['$0'],['dataMap.contactmobile'] ] ] ] ]}}">呼叫</text>
+                            </view>
+                        </view>
+                        <view class="decr-item data-v-3cc82f19">
+                            <text class="decr-name data-v-3cc82f19">地址</text>
+                            <text class="data-v-3cc82f19">{{dataMap.acb223?dataMap.acb223:'--'}}</text>
+                        </view>
+                    </view>
+                    <view class="result-map data-v-3cc82f19" wx:if="{{showMap}}">
+                        <map class="data-v-3cc82f19" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" style="width:100%;height:198rpx;"></map>
+                    </view>
+                </u-read-more>
+            </view>
+            <view class="result-box data-v-3cc82f19">
+                <view class="rate-title data-v-3cc82f19">我的历程</view>
+                <view class="rate-box data-v-3cc82f19">
+                    <view class="rate-list data-v-3cc82f19">
+                        <view class="data-v-3cc82f19" wx:for="{{$root.l0}}" wx:key="index">
+                            <view class="rate-item data-v-3cc82f19" wx:if="{{item.$orig.isShow}}">
+                                <view class="rate-node data-v-3cc82f19">
+                                    <view class="node-close data-v-3cc82f19" wx:if="{{item.$orig.isPass==0}}">
+                                        <u-icon bind:__l="__l" class="data-v-3cc82f19" color="#FF1414" name="close-circle-fill" size="28" vueId="{{'5c3e350d-6-'+index}}"></u-icon>
+                                    </view>
+                                    <block wx:if="{{item.$orig.isPass==1}}">
+                                        <view class="node-dot dot-active data-v-3cc82f19" wx:if="{{index<item.g0-1}}"></view>
+                                        <view class="node-done data-v-3cc82f19" wx:else>
+                                            <u-icon bind:__l="__l" class="data-v-3cc82f19" color="#145EFF" name="checkmark-circle-fill" size="28" vueId="{{'5c3e350d-7-'+index}}"></u-icon>
+                                        </view>
+                                    </block>
+                                    <block wx:if="{{item.$orig.isPass==2}}">
+                                        <view class="node-dot data-v-3cc82f19" wx:if="{{index<item.g1-1}}"></view>
+                                        <view class="node-done data-v-3cc82f19" wx:else>
+                                            <u-icon bind:__l="__l" class="data-v-3cc82f19" color="#cccccc" name="checkmark-circle-fill" size="28" vueId="{{'5c3e350d-8-'+index}}"></u-icon>
+                                        </view>
+                                    </block>
+                                </view>
+                                <view class="rate-info data-v-3cc82f19">
+                                    <view class="rate-info-top data-v-3cc82f19">
+                                        <view class="info-name data-v-3cc82f19">{{item.$orig.name}}</view>
+                                        <view class="info-time data-v-3cc82f19">{{item.$orig.time}}</view>
+                                    </view>
+                                    <view class="rate-info-bottom data-v-3cc82f19">
+                                        <view class="info-decr data-v-3cc82f19">{{(item.$orig.statusText!=''?'状态：':'')+item.$orig.decr+''}}</view>
+                                        <view class="{{['data-v-3cc82f19','info-status',item.$orig.isPass!=0?'':'red-text']}}">{{''+item.$orig.statusText}}</view>
+                                    </view>
+                                </view>
+                                <view class="rate-line data-v-3cc82f19" wx:if="{{index<item.g2-1}}"></view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

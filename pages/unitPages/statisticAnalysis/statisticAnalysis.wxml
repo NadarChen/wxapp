@@ -1,0 +1,66 @@
+<view class="statisticAnalysis data-v-c946a29e">
+    <view class="card_list data-v-c946a29e">
+        <view class="top_card data-v-c946a29e">
+            <view class="inner_box data-v-c946a29e">
+                <view class="box_title data-v-c946a29e">收到简历数</view>
+                <view class="box_content data-v-c946a29e">
+                    <image alt class="_img data-v-c946a29e" src="{{baseImgSrc+'/static/images/unitInfo/num_of_people.png'}}"></image>
+                    <view class="box_content_text data-v-c946a29e">
+                        <view class="_p data-v-c946a29e">
+                            <text class="data-v-c946a29e">{{recruitData.resumes||0}}</text>
+                            <text class="data-v-c946a29e">份</text>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="inner_box data-v-c946a29e">
+                <view class="box_title data-v-c946a29e">面试人员数</view>
+                <view class="box_content data-v-c946a29e">
+                    <image alt class="_img data-v-c946a29e" src="{{baseImgSrc+'/static/images/unitInfo/num_of_resumes.png'}}"></image>
+                    <view class="box_content_text data-v-c946a29e">
+                        <view class="_p data-v-c946a29e">
+                            <text class="data-v-c946a29e">{{recruitData.interviews||0}}</text>
+                            <text class="data-v-c946a29e">人</text>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="echart_card data-v-c946a29e">
+            <view class="card_title data-v-c946a29e">招聘数据图</view>
+            <view class="charts-box data-v-c946a29e">
+                <e-recruit-data bind:__l="__l" class="data-v-c946a29e" recruitData="{{recruitData}}" vueId="5f8caf16-1"></e-recruit-data>
+            </view>
+        </view>
+        <view class="echart_card data-v-c946a29e">
+            <view class="card_title data-v-c946a29e">岗位投递趋势图</view>
+            <view class="charts-box data-v-c946a29e">
+                <e-line-chart LineMap="{{LineMap}}" bind:__l="__l" class="data-v-c946a29e" vueId="5f8caf16-2"></e-line-chart>
+            </view>
+        </view>
+        <view class="echart_card data-v-c946a29e">
+            <view class="card_title data-v-c946a29e">渠道质量-投递数量</view>
+            <view class="charts-box data-v-c946a29e">
+                <e-histogram-chart bind:__l="__l" channelMap="{{channelMap}}" class="data-v-c946a29e" vueId="5f8caf16-3"></e-histogram-chart>
+            </view>
+        </view>
+        <view class="echart_card data-v-c946a29e">
+            <view class="card_title data-v-c946a29e">筛选人工作年份分布</view>
+            <view class="charts-box data-v-c946a29e">
+                <e-histogram-chart2 bind:__l="__l" class="data-v-c946a29e" personData="{{personData}}" vueId="5f8caf16-4"></e-histogram-chart2>
+            </view>
+        </view>
+        <view class="echart_card data-v-c946a29e">
+            <view class="card_title data-v-c946a29e">筛选通过和投递量对比</view>
+            <view class="charts-box data-v-c946a29e">
+                <e-histogram-chart3 LineMap="{{LineMap}}" bind:__l="__l" class="data-v-c946a29e" vueId="5f8caf16-5"></e-histogram-chart3>
+            </view>
+        </view>
+        <view class="echart_card data-v-c946a29e">
+            <view class="card_title data-v-c946a29e">面试安排和反馈情况</view>
+            <view class="charts-box data-v-c946a29e">
+                <interview-tabel bind:__l="__l" class="data-v-c946a29e" vueId="5f8caf16-6"></interview-tabel>
+            </view>
+        </view>
+    </view>
+</view>

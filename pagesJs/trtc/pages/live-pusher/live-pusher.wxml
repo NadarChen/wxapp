@@ -1,0 +1,36 @@
+<view style="width:100%;height:100%;background-color:black;">
+    <view style="width:100%;height:100%;">
+        <view style="width:100%;height:100%;">
+            <live-pusher autopush="{{true}}" backgroundMute="{{backgroundMute}}" beauty="{{beauty}}" binderror="__e" bindnetstatus="__e" bindstatechange="__e" data-event-opts="{{[ [ 'statechange',[ [ 'onPushStateChange',['$event'] ] ] ],[ 'netstatus',[ [ 'onPushNetStatus',['$event'] ] ] ],[ 'error',[ [ 'onPushError',['$event'] ] ] ] ]}}" debug="{{debug}}" enableCamera="{{enableCamera}}" hidden="{{hide}}" id="livePusher" mode="{{mode}}" muted="{{muted}}" orientation="{{orientation}}" style="width:100%;height:100%;" url="{{pushUrl}}" waitingImage="https://mc.qcloudimg.com/static/img/daeed8616ac5df256c0591c22a65c4d3/pause_publish.jpg" whiteness="{{whiteness}}">
+                <cover-view class="top-container">
+                    <cover-view class="top_box">
+                        <cover-view>
+                            <cover-image class="top_user_img" src="{{profilepicture}}"></cover-image>
+                        </cover-view>
+                        <cover-view class="top_text">{{bde024}}</cover-view>
+                    </cover-view>
+                    <cover-view class="top-right-box">
+                        <cover-view bindtap="__e" class="top_text" data-event-opts="{{[ [ 'tap',[ [ 'handleStopLive',['$event'] ] ] ] ]}}" style="margin-bottom:12rpx;">结束直播</cover-view>
+                        <cover-view class="top_time">{{$root.m0}}</cover-view>
+                    </cover-view>
+                </cover-view>
+                <cover-view class="operate_box">
+                    <cover-view class="operate-cont">
+                        <cover-view class="bottom_box">
+                            <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onSwitchCameraClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/images/camera.png'}}"></cover-image>
+                            <cover-view bindtap="__e" class="bottom_text" data-event-opts="{{[ [ 'tap',[ [ 'onSwitchCameraClick',['$event'] ] ] ] ]}}">翻转</cover-view>
+                        </cover-view>
+                        <cover-view class="bottom_box">
+                            <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onBeautyClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/images/'+(beauty==0?'beauty-dis':'beauty')+'.png'}}"></cover-image>
+                            <cover-view bindtap="__e" class="bottom_text" data-event-opts="{{[ [ 'tap',[ [ 'onBeautyClick',['$event'] ] ] ] ]}}">美颜</cover-view>
+                        </cover-view>
+                        <cover-view class="bottom_box">
+                            <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onMuteClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/images/'+(muted?'mic-dis':'mic')+'.png'}}"></cover-image>
+                            <cover-view bindtap="__e" class="bottom_text" data-event-opts="{{[ [ 'tap',[ [ 'onMuteClick',['$event'] ] ] ] ]}}">声音</cover-view>
+                        </cover-view>
+                    </cover-view>
+                </cover-view>
+            </live-pusher>
+        </view>
+    </view>
+</view>

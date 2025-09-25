@@ -1,0 +1,65 @@
+<view class="page-box data-v-312ad7d2">
+    <view class="collection data-v-312ad7d2">
+        <view class="collection-title data-v-312ad7d2">
+            <view class="title-lt data-v-312ad7d2">已收藏简历<text class="data-v-312ad7d2">{{total}}</text>个</view>
+            <view bindtap="__e" class="title-rt data-v-312ad7d2" data-event-opts="{{[ [ 'tap',[ [ 'manageCollect',['$event'] ] ] ] ]}}" wx:if="{{total>0}}">{{showCheckbox?'取消':'管理'}}</view>
+        </view>
+        <view class="collection-list data-v-312ad7d2">
+            <scroll-view bindscrolltolower="__e" class="data-v-312ad7d2" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 266rpx);">
+                <yt-none bind:__l="__l" class="data-v-312ad7d2" isShow="{{showNone}}" tip="暂无相关收藏信息" vueId="05e86fcf-1"></yt-none>
+                <view class="fair-list data-v-312ad7d2">
+                    <view class="fair-group data-v-312ad7d2" wx:for="{{$root.l0}}" wx:key="index">
+                        <view class="group-lt data-v-312ad7d2" wx:if="{{showCheckbox}}">
+                            <u-checkbox-group bind:__l="__l" class="data-v-312ad7d2" vueId="{{'05e86fcf-2-'+index}}" vueSlots="{{['default']}}">
+                                <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-312ad7d2" data-event-opts="{{[ [ '^change',[ [ 'changeChecked',['$0'],[ [ ['cb23List','',index] ] ] ] ] ],[ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['cb23List','',index] ] ] ] ] ] ]}}" shape="circle" value="{{item.$orig.checked}}" vueId="{{'05e86fcf-3-'+index+','+'05e86fcf-2-'+index}}"></u-checkbox>
+                            </u-checkbox-group>
+                        </view>
+                        <view class="group-rt data-v-312ad7d2">
+                            <view bindtap="__e" class="fair-item data-v-312ad7d2" data-event-opts="{{[ [ 'tap',[ [ 'fnToShowResumePage',['$0'],[ [ ['cb23List','',index] ] ] ] ] ] ]}}">
+                                <view class="fair-top data-v-312ad7d2">
+                                    <view class="fair-title data-v-312ad7d2">
+                                        <u-image bind:__l="__l" class="data-v-312ad7d2" height="32rpx" src="{{baseImgUrl+'/static/images/ic_job_file.png'}}" vueId="{{'05e86fcf-4-'+index}}" width="36rpx"></u-image>
+                                        <text class="data-v-312ad7d2">{{item.$orig.aca112?item.$orig.aca112:'工种不限'}}</text>
+                                    </view>
+                                    <view class="fair-info data-v-312ad7d2">
+                                        <view class="info-lt data-v-312ad7d2">
+                                            <u-image bind:__l="__l" class="data-v-312ad7d2" height="78rpx" shape="circle" src="{{item.$orig.imgUrl}}" vueId="{{'05e86fcf-5-'+index}}" width="78rpx"></u-image>
+                                        </view>
+                                        <view class="info-rt data-v-312ad7d2">
+                                            <view class="info-title data-v-312ad7d2">
+                                                <view class="title-name data-v-312ad7d2">{{item.$orig.aac003}}</view>
+                                                <view class="title-money data-v-312ad7d2">{{''+(item.$orig.acc034?item.g0:'暂无')+''}}</view>
+                                            </view>
+                                            <view class="info-decr data-v-312ad7d2">
+                                                <text class="data-v-312ad7d2">{{item.g1}}</text>
+                                                <text class="data-v-312ad7d2">{{item.$orig.age+'岁'}}</text>
+                                                <text class="data-v-312ad7d2">{{item.$orig.aac011?item.g2:'学历未知'}}</text>
+                                                <text class="data-v-312ad7d2">{{item.$orig.acc217?item.g3:'专业未知'}}</text>
+                                            </view>
+                                            <view class="info-want data-v-312ad7d2">{{'求职意向：'+(item.$orig.aca112?item.$orig.aca112:'工种不限')}}</view>
+                                            <view class="info-want data-v-312ad7d2">{{'收藏备注：'+(item.$orig.acb231?item.$orig.acb231:'-')}}</view>
+                                        </view>
+                                    </view>
+                                </view>
+                                <view class="fair-bottom data-v-312ad7d2">
+                                    <view class="bottom-lt data-v-312ad7d2">{{'收藏时间：'+(item.$orig.aae395Desc?item.$orig.aae395Desc:'未知')}}</view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+        <view class="collection-bottom data-v-312ad7d2" wx:if="{{showCheckbox}}">
+            <view class="bottom-lt data-v-312ad7d2">
+                <view class="lt-checkbox data-v-312ad7d2">
+                    <u-checkbox-group bind:__l="__l" class="data-v-312ad7d2" vueId="05e86fcf-6" vueSlots="{{['default']}}">
+                        <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-312ad7d2" data-event-opts="{{[ [ '^change',[ ['changeCheckedAll'] ] ],[ '^input',[ [ '__set_model',[ '','isCheckedAll','$event',[] ] ] ] ] ]}}" shape="circle" value="{{isCheckedAll}}" vueId="{{'05e86fcf-7'+','+'05e86fcf-6'}}" vueSlots="{{['default']}}">全选</u-checkbox>
+                    </u-checkbox-group>
+                </view>
+                <view class="lt-text data-v-312ad7d2">已选择<text class="data-v-312ad7d2">{{checkedNum}}</text>份简历</view>
+            </view>
+            <view bindtap="__e" class="bottom-rt data-v-312ad7d2" data-event-opts="{{[ [ 'tap',[ ['delCollection'] ] ] ]}}">取消收藏</view>
+        </view>
+    </view>
+</view>

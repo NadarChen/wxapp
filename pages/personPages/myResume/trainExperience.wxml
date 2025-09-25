@@ -1,0 +1,61 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">培训公司</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc271','$event',[] ] ] ] ] ]}}" placeholder="请填写培训公司名称" type="text" value="{{acc271}}" vueId="b7970ade-1"></u-input>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="b7970ade-2"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">培训课程</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc272','$event',[] ] ] ] ] ]}}" placeholder="如:电气焊" type="text" value="{{acc272}}" vueId="b7970ade-3"></u-input>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="b7970ade-4"></u-icon>
+            </view>
+        </view>
+        <view class="jobTime-box">
+            <view class="info-box">
+                <view class="tit">培训时间</view>
+                <view class="input-box">
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'focusEvent',[1] ] ] ],[ '^input',[ [ '__set_model',[ '','aae030','$event',[] ] ] ] ] ]}}" disabled="true" placeholder="起始时间" type="text" value="{{aae030}}" vueId="b7970ade-5"></u-input>
+                    </view>
+                    <view class="center">-</view>
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'focusEvent',[2] ] ] ],[ '^input',[ [ '__set_model',[ '','aae031','$event',[] ] ] ] ] ]}}" disabled="true" placeholder="结束时间" type="text" value="{{aae031}}" vueId="b7970ade-6"></u-input>
+                    </view>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ [ 'timeEvent',[1,'$event'] ] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow1','$event',[] ] ] ] ] ]}}" mode="date" value="{{calenderShow1}}" vueId="b7970ade-7"></u-calendar>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ [ 'timeEvent',[2,'$event'] ] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow2','$event',[] ] ] ] ] ]}}" mode="date" value="{{calenderShow2}}" vueId="b7970ade-8"></u-calendar>
+                </view>
+            </view>
+        </view>
+        <view class="industry-box">
+            <view class="info-box">
+                <view class="tit">培训内容</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc273','$event',[] ] ] ] ] ]}}" maxlength="600" placeholder="如:电气焊的基础知识,熔焊的实操等" type="textarea" value="{{acc273}}" vueId="b7970ade-9"></u-input>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="b7970ade-10"></u-icon>
+            </view>
+        </view>
+    </view>
+    <view class="content-btn" wx:if="{{editFlag}}">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['delEvent'] ] ] ]}}" style="width:30%;" vueId="b7970ade-11" vueSlots="{{['default']}}">删除</u-button>
+        <view class="_div" style="width:10%;"></view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:60%;" type="primary" vueId="b7970ade-12" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+    <view class="content-btn" wx:else>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="b7970ade-13" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

@@ -1,0 +1,135 @@
+<view class="lhyg-page data-v-26052864">
+    <nav-bar-map background="none" bind:__l="__l" bind:tabsChange="__e" class="data-v-26052864 vue-ref" data-event-opts="{{[ [ '^tabsChange',[ ['tabsChange'] ] ] ]}}" data-ref="indexNavbar" imgHeight="780" vueId="9a9ee210-1"></nav-bar-map>
+    <view class="cate-content data-v-26052864" hidden="{{!(current==0)}}">
+        <view class="filter-search data-v-26052864">
+            <view class="input-box data-v-26052864">
+                <input bindinput="__e" class="input-in data-v-26052864" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','searchWord','$event',[] ] ] ] ] ]}}" placeholder="请输入您当前需要搜索的零工姓名" type="text" value="{{searchWord}}"></input>
+                <button bindtap="__e" class="input-btn data-v-26052864" data-event-opts="{{[ [ 'tap',[ ['queryAllPersons'] ] ] ]}}">搜索</button>
+            </view>
+        </view>
+        <view class="filter-map data-v-26052864">
+            <view catchtap="__e" class="data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">{{''+(acc3c3Search.aca112?acc3c3Search.aca112:'选择服务类型')+''}}</view>
+        </view>
+        <view bindtap="__e" class="filter-map filter-map2 data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'handleBack',['$event'] ] ] ] ]}}">
+            <label class="em-label _span data-v-26052864">返回上一级</label>
+            <label class="em-icon-online _span data-v-26052864">↑</label>
+        </view>
+        <view class="job-map data-v-26052864">
+            <map bindcallouttap="__e" bindlabeltap="__e" bindmarkertap="__e" bindregionchange="__e" class="data-v-26052864" data-event-opts="{{[ [ 'markertap',[ [ 'markertap',['$event'] ] ] ],[ 'labeltap',[ [ 'labeltap',['$event'] ] ] ],[ 'callouttap',[ [ 'callouttap',['$event'] ] ] ],[ 'regionchange',[ [ 'regionchange',['$event'] ] ] ] ]}}" id="map" latitude="{{locallat}}" longitude="{{locallng}}" markers="{{covers}}" scale="{{mapScale}}" showLocation="{{true}}" style="width:100%;height:90vh;">
+                <cover-view class="data-v-26052864" slot="callout" wx:if="{{maFlooor==1}}">
+                    <cover-view class="on-callout-per data-v-26052864" markerId="{{item.id}}" wx:for="{{covers}}" wx:key="id">
+                        <cover-view class="callout-person data-v-26052864">
+                            <cover-image class="data-v-26052864" src="{{seatWhite}}"></cover-image>
+                        </cover-view>
+                        <cover-view class="callout-personName data-v-26052864">{{''+(item.cityInfo.acc3c2?item.cityInfo.acc3c2:'暂无')+''}}</cover-view>
+                        <cover-view class="callout-jpersonNum data-v-26052864">{{''+(item.cityInfo.personNum?item.cityInfo.personNum:'0')+'人'}}</cover-view>
+                    </cover-view>
+                </cover-view>
+                <cover-view class="data-v-26052864" slot="callout" wx:if="{{maFlooor==2}}">
+                    <cover-view class="on-callout data-v-26052864" markerId="{{item.id}}" wx:for="{{covers}}" wx:key="id">
+                        <cover-view class="data-v-26052864" style="width:60rpx;height:60rpx;margin-right:10rpx;">
+                            <cover-image class="data-v-26052864" src="{{femalePic}}" wx:if="{{item.pInfo.aac004=='2'}}"></cover-image>
+                            <cover-image class="data-v-26052864" src="{{malePic}}" wx:if="{{item.pInfo.aac004=='1'}}"></cover-image>
+                        </cover-view>
+                        <cover-view class="data-v-26052864">
+                            <cover-view class="map-name data-v-26052864">{{''+(item.pInfo.aac003?item.pInfo.aac003:'暂无')+''}}</cover-view>
+                            <cover-view class="address-num data-v-26052864">服务类型：<cover-view class="num-st data-v-26052864">{{''+(item.pInfo.acc3c3?item.pInfo.acc3c3:'暂无')+''}}</cover-view>
+                            </cover-view>
+                        </cover-view>
+                    </cover-view>
+                </cover-view>
+                <cover-view class="minusAndplus data-v-26052864">
+                    <cover-view bindtap="__e" class="data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'minusAndplus',[1] ] ] ] ]}}">+</cover-view>
+                    <cover-view bindtap="__e" class="data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'minusAndplus',[2] ] ] ] ]}}">-</cover-view>
+                </cover-view>
+            </map>
+        </view>
+        <view bindtap="__e" class="person-item data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],['personList'] ] ] ] ]}}" hidden="{{!detailShow}}">
+            <view class="person-info data-v-26052864">
+                <view class="person-top data-v-26052864">
+                    <u-image bind:__l="__l" class="data-v-26052864" height="98" shape="circle" src="{{femalePic}}" vueId="9a9ee210-2" width="98" wx:if="{{personList.aac004==2}}"></u-image>
+                    <u-image bind:__l="__l" class="data-v-26052864" height="98" shape="circle" src="{{malePic}}" vueId="9a9ee210-3" width="98" wx:if="{{personList.aac004==1}}"></u-image>
+                    <view class="info_base data-v-26052864">
+                        <view class="person_base data-v-26052864">
+                            <text class="base_name data-v-26052864">{{personList.aac003}}</text>
+                            <view class="ic ic-female _i data-v-26052864" style="margin-top:4rpx;" wx:if="{{personList.aac004=='2'}}"></view>
+                            <view class="ic ic-male _i data-v-26052864" style="margin-top:4rpx;" wx:if="{{personList.aac004=='1'}}"></view>
+                            <text class="base_age data-v-26052864">{{(personList.age||'--')+'岁'}}</text>
+                        </view>
+                        <view class="person-skill data-v-26052864">
+                            <text class="data-v-26052864">{{'服务类型：'+(personList.acc3c3_desc?personList.acc3c3_desc:'暂无')}}</text>
+                        </view>
+                    </view>
+                    <view class="rateStyle data-v-26052864">
+                        <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-26052864" readonly="{{true}}" value="{{personList.star}}" vueId="9a9ee210-4"></u-rate>
+                        <view class="data-v-26052864">综合评分</view>
+                    </view>
+                </view>
+            </view>
+            <view class="botom-info data-v-26052864">
+                <view class="data-v-26052864">
+                    <view class="ic ic-seat-gary _i data-v-26052864"></view>{{'联系地址：'+(personList.aae006||'暂无')}}</view>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-26052864" data-event-opts="{{[ [ '^click',[ [ 'callHei',['$0'],['personList.aae005'] ] ] ] ]}}" size="mini" type="primary" vueId="9a9ee210-5" vueSlots="{{['default']}}">{{personList.aac004==2?'联系她?':'联系他?'}}</u-button>
+            </view>
+        </view>
+    </view>
+    <view class="cate-content cate-list data-v-26052864" hidden="{{!(current==1)}}">
+        <view class="data-v-26052864" style="background-color:white;">
+            <view class="input-box input-slist data-v-26052864">
+                <input bindinput="__e" class="input-in data-v-26052864" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','perVal','$event',[] ] ] ] ] ]}}" placeholder="请输入您当前需要搜索的零工姓名" type="text" value="{{perVal}}"></input>
+                <button bindtap="__e" class="input-btn data-v-26052864" data-event-opts="{{[ [ 'tap',[ ['handleSearch'] ] ] ]}}">搜 索</button>
+            </view>
+        </view>
+        <view class="yg-filter data-v-26052864">
+            <view bindtap="__e" class="{{['data-v-26052864',ygFilterCurrent==1?'yg-filter-li-hover':'',true?'yg-filter-li':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleYgFilter',[1] ] ] ] ]}}">综合推荐</view>
+            <view bindtap="__e" class="{{['data-v-26052864',ygFilterCurrent==2?'yg-filter-li-hover':'',true?'yg-filter-li':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleYgFilter',[2] ] ] ] ]}}">服务最多</view>
+            <view bindtap="__e" class="{{['data-v-26052864',ygFilterCurrent==3?'yg-filter-li-hover':'',true?'yg-filter-li':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleYgFilter',[3] ] ] ] ]}}">离我最近</view>
+            <view bindtap="__e" class="filter-btn data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}">
+                <label class="_span data-v-26052864">{{acc3c3Search.aca112?acc3c3Search.aca112:'筛选服务类型'}}</label>
+                <image mode class="data-v-26052864" src="{{baseImgUrl+'/lhyg/filter-icon.png'}}"></image>
+            </view>
+        </view>
+        <view class="yg-list data-v-26052864">
+            <scroll-view bindscrolltolower="__e" class="data-v-26052864" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleSearch',[true] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:calc(100vh - 520rpx);">
+                <yt-none bind:__l="__l" class="data-v-26052864" isShow="{{showPerson}}" tip="暂无人员信息" vueId="9a9ee210-6"></yt-none>
+                <view catchtap="__e" class="yg-li data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],[ [ ['ygList','',index] ] ] ] ] ] ]}}" wx:for="{{ygList}}" wx:key="index">
+                    <view class="yg-item-top data-v-26052864">
+                        <view class="yg-top-left data-v-26052864">
+                            <view class="data-v-26052864">
+                                <u-image bind:__l="__l" class="data-v-26052864" height="98" shape="circle" src="{{femalePic}}" style="display:inline-block;" vueId="{{'9a9ee210-7-'+index}}" width="98" wx:if="{{item.aac004==2}}"></u-image>
+                                <u-image bind:__l="__l" class="data-v-26052864" height="98" shape="circle" src="{{malePic}}" style="display:inline-block;" vueId="{{'9a9ee210-8-'+index}}" width="98" wx:if="{{item.aac004==1}}"></u-image>
+                            </view>
+                            <view class="data-v-26052864">
+                                <view class="yg-top-left-top data-v-26052864">
+                                    <view class="data-v-26052864">{{item.aac003}}</view>
+                                    <view class="data-v-26052864" style="margin:0 10rpx;">
+                                        <view class="ic ic-female _i data-v-26052864" wx:if="{{item.aac004==2}}"></view>
+                                        <view class="ic ic-male _i data-v-26052864" wx:if="{{item.aac004==1}}"></view>
+                                    </view>
+                                    <view class="data-v-26052864">{{(item.age||'--')+'岁'}}</view>
+                                </view>
+                                <view class="yg-top-left-bot data-v-26052864">服务类型：<label class="_span data-v-26052864">{{item.acc3c3_desc?item.acc3c3_desc:'暂无'}}</label>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="data-v-26052864">
+                            <view class="yg-top-right-star data-v-26052864">
+                                <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-26052864" readonly="{{true}}" value="{{item.star}}" vueId="{{'9a9ee210-9-'+index}}"></u-rate>
+                            </view>
+                            <view class="yg-top-right-score data-v-26052864">综合评分</view>
+                        </view>
+                    </view>
+                    <view class="yg-bot data-v-26052864">
+                        <view class="data-v-26052864">
+                            <view class="ic ic-seat-gary _i data-v-26052864" style="margin-right:10rpx;"></view>
+                            <view class="data-v-26052864">{{'期望地址：'+item.acc3c2}}</view>
+                        </view>
+                        <view catchtap="__e" class="data-v-26052864" data-event-opts="{{[ [ 'tap',[ [ 'callHei',['$0'],[ [ ['ygList','',index,'aae005'] ] ] ] ] ] ]}}">{{''+(item.aac004==2?'联系她?':'联系他?')+''}}</view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <yt-industry bind:__l="__l" bind:change="__e" class="data-v-26052864 vue-ref" data-event-opts="{{[ [ '^change',[ ['industryChange'] ] ] ]}}" data-ref="industry" hideInput="{{true}}" vueId="9a9ee210-10"></yt-industry>
+    <tab-bar-index barType="{{baseInfo.Identity}}" bind:__l="__l" class="data-v-26052864 vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="9a9ee210-11"></tab-bar-index>
+</view>

@@ -1,0 +1,57 @@
+<view class="orderManage data-v-d0b1cb4c">
+    <view class="filter-box data-v-d0b1cb4c">
+        <view class="nav-lt data-v-d0b1cb4c">
+            <view class="tab data-v-d0b1cb4c">
+                <view bindtap="__e" class="{{['data-v-d0b1cb4c',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabsChange',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="search-result data-v-d0b1cb4c">
+        <scroll-view bindscrolltolower="__e" class="job-list data-v-d0b1cb4c" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 120rpx);">
+            <yt-none bind:__l="__l" class="data-v-d0b1cb4c" isShow="{{showGdList}}" tip="暂无工单信息" vueId="5d3cb1ec-1"></yt-none>
+            <view bindtap="__e" class="resultItem data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="itemTop data-v-d0b1cb4c">
+                    <view class="data-v-d0b1cb4c">
+                        <view class="name-style data-v-d0b1cb4c">{{item.$orig.acb213}}</view>
+                        <block wx:if="{{item.$orig.acb2a2==='1'}}">
+                            <view class="common actived data-v-d0b1cb4c" wx:if="{{item.$orig.aae016=='1'}}">
+                                <view class="icon ic_fabuzhong _i data-v-d0b1cb4c"></view>已发布</view>
+                            <block wx:else>
+                                <view class="common data-v-d0b1cb4c" wx:if="{{item.$orig.aae016=='0'}}">
+                                    <view class="icon ic_fabuzhong _i data-v-d0b1cb4c"></view>未通过</view>
+                                <view class="common activeing data-v-d0b1cb4c" wx:else>
+                                    <view class="icon ic_fabuzhong _i data-v-d0b1cb4c"></view>审核中</view>
+                            </block>
+                        </block>
+                        <view class="common actived data-v-d0b1cb4c" wx:if="{{item.$orig.acb2a2==='2'}}">
+                            <view class="icon ic_yiwancheng _i data-v-d0b1cb4c"></view>已完成</view>
+                        <view class="common data-v-d0b1cb4c" wx:if="{{item.$orig.acb2a2==='3'}}">
+                            <view class="icon ic_yiquxiao _i data-v-d0b1cb4c"></view>已取消</view>
+                        <view class="common noActived data-v-d0b1cb4c" wx:if="{{item.$orig.acb2a2==='0'}}">
+                            <view class="icon ic_fabuzhong _i data-v-d0b1cb4c"></view>未发布</view>
+                    </view>
+                    <view class="data-v-d0b1cb4c">
+                        <label class="_span data-v-d0b1cb4c">{{item.$orig.acb2a3}}</label>{{'元'+(item.$orig.acb2a4Desc?'-'+item.$orig.acb2a4Desc:'')}}</view>
+                </view>
+                <view class="itemTWO data-v-d0b1cb4c">
+                    <view class="data-v-d0b1cb4c">
+                        <view class="ic ic_message2 _i data-v-d0b1cb4c"></view>
+                        <view class="data-v-d0b1cb4c">
+                            <label class="_span data-v-d0b1cb4c">{{item.g0}}</label>发布<label class="_span data-v-d0b1cb4c" hidden="{{!(item.$orig.timestatus==0)}}">（已失效）</label>
+                        </view>
+                    </view>
+                    <view class="data-v-d0b1cb4c">签约人数：<label class="_span data-v-d0b1cb4c">{{item.$orig.signNum}}</label>
+                    </view>
+                </view>
+                <view class="itemBtn data-v-d0b1cb4c" hidden="{{!(item.$orig.timestatus!=0)}}">
+                    <view catchtap="__e" class="data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ [ 'handleOffline',['$0',index,'2','2'],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:if="{{current==0&&item.$orig.acb01h=='1'&&item.$orig.aae016=='1'}}">招满</view>
+                    <view catchtap="__e" class="data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ [ 'handleEdit',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acb01h=='1'}}">编辑</view>
+                    <view catchtap="__e" class="data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ [ 'handleOffline',['$0',index,'1','1'],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acb2a2=='0'&&item.$orig.aae016=='1'}}">上线</view>
+                    <view catchtap="__e" class="data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ [ 'handleOffline',['$0',index,'0','4'],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acb2a2=='1'&&item.$orig.aae016=='1'}}">下线</view>
+                    <view catchtap="__e" class="data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ ['handleSearchAll'] ] ] ]}}">刷新</view>
+                    <view catchtap="__e" class="data-v-d0b1cb4c" data-event-opts="{{[ [ 'tap',[ [ 'handleDelete',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}">删除</view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

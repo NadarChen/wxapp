@@ -1,0 +1,7 @@
+{
+    "usingComponents": {
+        "mini-cell": "/components/mini-cell/mini-cell",
+        "u-upload": "/uview-ui/components/u-upload/u-upload"
+    },
+    "component": true
+}

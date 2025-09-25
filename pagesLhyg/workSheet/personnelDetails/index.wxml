@@ -1,0 +1,67 @@
+<view class="page-box data-v-558a0c16">
+    <view class="per-des data-v-558a0c16">
+        <u-image bind:__l="__l" class="data-v-558a0c16" height="156" shape="circle" src="{{femalePic}}" style="display:inline-block;" vueId="5bb6749e-1" width="156" wx:if="{{personList.aac004==2}}"></u-image>
+        <u-image bind:__l="__l" class="data-v-558a0c16" height="156" shape="circle" src="{{malePic}}" style="display:inline-block;" vueId="5bb6749e-2" width="156" wx:if="{{personList.aac004==1}}"></u-image>
+        <view class="person_base data-v-558a0c16">
+            <text class="base_name data-v-558a0c16">{{personList.aac003}}</text>
+            <view class="ic ic-female _i data-v-558a0c16" style="margin:0 20rpx;" wx:if="{{personList.aac004=='2'}}"></view>
+            <view class="ic ic-male _i data-v-558a0c16" style="margin:0 20rpx;" wx:if="{{personList.aac004=='1'}}"></view>
+            <text class="data-v-558a0c16">{{(personList.age||'--')+'岁'}}</text>
+        </view>
+        <view class="person-skill data-v-558a0c16">
+            <text class="data-v-558a0c16">{{'服务类型：'+(personList.acc3c3Desc?personList.acc3c3Desc:'暂无')}}</text>
+        </view>
+    </view>
+    <view class="top-des data-v-558a0c16">
+        <view class="common rate-content data-v-558a0c16">
+            <text class="data-v-558a0c16">{{'累计接单：'+(personList.serviceNum?personList.serviceNum:'--')}}</text>
+            <view class="data-v-558a0c16">评分：<u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-558a0c16" readonly="{{true}}" value="{{personList.star}}" vueId="5bb6749e-3"></u-rate>
+            </view>
+        </view>
+        <view class="common des-content data-v-558a0c16">
+            <view class="title data-v-558a0c16">
+                <view class="title-icon data-v-558a0c16"></view>
+                <view class="title-content data-v-558a0c16">自我介绍</view>
+            </view>
+            <text class="data-v-558a0c16">{{''+(personList.aab092?personList.aab092:'暂无自我介绍信息')+''}}</text>
+        </view>
+        <view class="common fuwu-content data-v-558a0c16">
+            <view class="title data-v-558a0c16">
+                <view class="title-icon data-v-558a0c16"></view>
+                <view class="title-content data-v-558a0c16">服务类型</view>
+            </view>
+            <view class="fuwu data-v-558a0c16">{{''+(personList.acc3c3Desc||'暂无')+''}}</view>
+        </view>
+        <view class="common area-content data-v-558a0c16">
+            <view class="title data-v-558a0c16">
+                <view class="title-icon data-v-558a0c16"></view>
+                <view class="title-content data-v-558a0c16">服务区域</view>
+            </view>
+            <view class="area data-v-558a0c16">
+                <view class="ic ic_fuwuquyu _i data-v-558a0c16" style="margin:0 15rpx 0 25rpx;"></view>
+                <text class="data-v-558a0c16">{{personList.acc3c2}}</text>
+            </view>
+        </view>
+        <view class="common fuwu-content data-v-558a0c16" wx:if="{{imgSrc!=''}}">
+            <view class="title data-v-558a0c16">
+                <view class="title-icon data-v-558a0c16"></view>
+                <view class="title-content data-v-558a0c16">技能证书</view>
+            </view>
+            <image class="u-image data-v-558a0c16" mode="{{imageMode}}" src="{{imgSrc}}"></image>
+        </view>
+    </view>
+    <view class="detail-bottom data-v-558a0c16">
+        <view class="bottom-lt data-v-558a0c16">
+            <view class="bottom-btn data-v-558a0c16">
+                <button bindtap="__e" class="sharebtn data-v-558a0c16" data-event-opts="{{[ [ 'tap',[ [ 'callHei',['$0'],['personList.aae005'] ] ] ] ]}}">
+                    <view class="ic ic_lianxi _i data-v-558a0c16" style="width:32rpx;height:32rpx;"></view>
+                </button>
+                <text class="data-v-558a0c16" style="color:#999999;padding-top:8rpx;">{{'联系'+(personList.aac004=='2'?'她':personList.aac004=='1'?'他':'它')}}</text>
+            </view>
+            <view bindtap="__e" class="bottom-btn data-v-558a0c16" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">
+                <u-icon bind:__l="__l" class="data-v-558a0c16" color="{{acb2k0?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="5bb6749e-4"></u-icon>
+                <text class="data-v-558a0c16" style="{{'color:'+(acb2k0?'#145EFF':'#999999')+';'}}">{{acb2k0?'已收藏':'收藏'}}</text>
+            </view>
+        </view>
+    </view>
+</view>

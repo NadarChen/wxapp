@@ -1,0 +1,19 @@
+{
+    "navigationBarTitleText": "高校毕业生灵活就业社会保险补贴申领",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-business-top": "/components/yt-business-top/yt-business-top",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select",
+        "yt-date-picker": "/components/yt-date-picker/yt-date-picker",
+        "yt-address-business": "/components/yt-address-business/yt-address-business",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-card": "/uview-ui/components/u-card/u-card",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "yt-upload-business": "/components/yt-upload-business/yt-upload-business",
+        "yt-business-finished": "/components/yt-business-finished/yt-business-finished",
+        "price-month-add": "/pages/businessPages/collGredFlxmpeSiSubsAppy/components/priceMonthAdd"
+    }
+}

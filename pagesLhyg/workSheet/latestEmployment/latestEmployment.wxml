@@ -1,0 +1,34 @@
+<view class="page-box data-v-700c5562">
+    <view class="employment-section data-v-700c5562">
+        <u-section bind:__l="__l" bind:click="__e" class="data-v-700c5562" data-event-opts="{{[ [ '^click',[ ['selectMore'] ] ] ]}}" fontSize="30" lineColor="#0453F5" subTitle="{{chooseCity}}" subColor="color: #666666" title="最新用工需求" type="line" vueId="37415597-1"></u-section>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="data-v-700c5562" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 144rpx);">
+        <view class="employment-item data-v-700c5562" wx:for="{{demandList}}" wx:key="index">
+            <view class="employment-info data-v-700c5562">
+                <view class="employment-top data-v-700c5562">
+                    <view class="employment-name data-v-700c5562">{{item.acb213}}</view>
+                    <view class="employment-money data-v-700c5562">{{item.acb00w}}</view>
+                </view>
+                <view class="employment-decr data-v-700c5562">
+                    <view class="decr1 data-v-700c5562">
+                        <text class="data-v-700c5562">{{item.acb605}}</text>
+                        <text class="data-v-700c5562">{{'发布时间：'+item.aae163}}</text>
+                    </view>
+                </view>
+                <view class="employment-requirement data-v-700c5562">
+                    <text class="data-v-700c5562">{{'需求描述：'+item.describe}}</text>
+                </view>
+            </view>
+            <view class="employment-publisher data-v-700c5562">
+                <u-image bind:__l="__l" class="data-v-700c5562" height="64" shape="circle" src="{{item.aae707}}" style="display:inline-block;" vueId="{{'37415597-2-'+index}}" width="64"></u-image>
+                <view class="publisher-info data-v-700c5562">
+                    <text class="data-v-700c5562">{{item.aac003+'•'+item.occupation}}</text>
+                    <text class="data-v-700c5562">{{item.acb2a7}}</text>
+                </view>
+                <view class="data-v-700c5562">
+                    <u-button bind:__l="__l" class="data-v-700c5562" size="mini" type="primary" vueId="{{'37415597-3-'+index}}" vueSlots="{{['default']}}">去接单</u-button>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

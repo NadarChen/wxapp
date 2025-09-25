@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "工单管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none"
+    }
+}

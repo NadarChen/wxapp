@@ -1,0 +1,37 @@
+<view class="page-box data-v-bd9c8448">
+    <view class="shake-tip data-v-bd9c8448">
+        <view class="ic ic-y1y _i data-v-bd9c8448"></view>
+        <text bindtap="__e" class="data-v-bd9c8448" data-event-opts="{{[ [ 'tap',[ ['fnQueryJobList'] ] ] ]}}">当前职位不符合？继续摇动</text>
+    </view>
+    <view class="shake-list data-v-bd9c8448">
+        <view class="shake-item data-v-bd9c8448" wx:for="{{shakeList}}" wx:key="index">
+            <view class="job-info data-v-bd9c8448">
+                <view class="job-top data-v-bd9c8448">
+                    <view class="job-name data-v-bd9c8448">{{item.acb213}}</view>
+                    <view class="job-money data-v-bd9c8448">{{item.slary}}</view>
+                </view>
+                <view class="job-decr data-v-bd9c8448">
+                    <text class="data-v-bd9c8448">{{item.ycb213_dsc&&item.ycb213_dsc!='null'?item.ycb213_dsc:'经历不限'}}</text>
+                    <text class="data-v-bd9c8448">{{item.acc217_dsc&&item.acc217_dsc!='null'?item.acc217_dsc:'经验不限'}}</text>
+                    <text class="data-v-bd9c8448">{{item.aac011_dsc&&item.aac011_dsc!='null'?item.aac011_dsc:'学历不限'}}</text>
+                    <text class="data-v-bd9c8448">{{item.ycb213_dsc&&item.ycb213_dsc!='null'?item.ycb213_dsc:'工作方式不限'}}</text>
+                </view>
+                <view class="job-tags data-v-bd9c8448">
+                    <view class="tag-item data-v-bd9c8448" wx:for="{{item.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{item1}}</view>
+                </view>
+            </view>
+            <view class="company-info data-v-bd9c8448">
+                <view class="shake-lt data-v-bd9c8448">
+                    <view class="com-name data-v-bd9c8448">{{item.aab004}}</view>
+                    <view class="shake-addr data-v-bd9c8448">
+                        <view class="ic ic-seat _i data-v-bd9c8448"></view>
+                        <view class="shake-text data-v-bd9c8448">{{item.acb217?item.acb217:'单位所在地'}}</view>
+                    </view>
+                </view>
+                <view class="shake-rt data-v-bd9c8448">
+                    <view bindtap="__e" class="shake-btn data-v-bd9c8448" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobDetal',['$0'],[ [ ['shakeList','',index] ] ] ] ] ] ]}}">查看详情</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,15 @@
+{
+  "libVersion": "3.10.1",
+  "projectname": "就业彩云南-wx9391b8234e521f4a",
+  "setting": {
+    "urlCheck": false,
+    "coverView": true,
+    "ignoreDevUnusedFiles": false,
+    "lazyloadPlaceholderEnable": false,
+    "skylineRenderEnable": false,
+    "preloadBackgroundData": false,
+    "autoAudits": false,
+    "showShadowRootInWxmlPanel": true,
+    "compileHotReLoad": true
+  }
+}

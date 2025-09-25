@@ -1,0 +1,13 @@
+{
+    "navigationBarTitleText": "工单管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-dropdown": "/uview-ui/components/u-dropdown/u-dropdown",
+        "u-dropdown-item": "/uview-ui/components/u-dropdown-item/u-dropdown-item",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "tab-bar-xfl-dw-index": "/components/tabBar-xflDwIndex/tabBar-xflDwIndex"
+    }
+}

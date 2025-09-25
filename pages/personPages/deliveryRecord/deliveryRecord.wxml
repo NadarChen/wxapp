@@ -1,0 +1,199 @@
+<view class="page-box">
+    <back-index bind:__l="__l" vueId="5857f280-1"></back-index>
+    <view class="nav-bar">
+        <u-tabs-swiper activeColor="#2855DF" activeItemStyle="{{ { fontFamily:'PingFangSC-Medium',color:'#333333' } }}" barHeight="4" barWidth="100" bgColor="#FFFFFF" bind:__l="__l" bind:change="__e" class="vue-ref" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" data-ref="tabs" fontSize="32" height="70" list="{{tabList}}" vueId="5857f280-2"></u-tabs-swiper>
+    </view>
+    <view class="content-box">
+        <swiper bindanimationfinish="__e" bindtransition="__e" class="swiper-box" current="{{swiperCurrent}}" data-event-opts="{{[ [ 'transition',[ [ 'transition',['$event'] ] ] ],[ 'animationfinish',[ [ 'animationfinish',['$event'] ] ] ] ]}}">
+            <swiper-item class="swiper-item">
+                <yt-none bind:__l="__l" isShow="{{$root.m0}}" tip="~暂无相关投递记录~" vueId="5857f280-3"></yt-none>
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ [ 'onreachBottom',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:90vh;">
+                    <view class="rercord-list">
+                        <view class="record-item" wx:for="{{recordList}}" wx:key="index">
+                            <view bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['recordList','',index,'acb210'] ] ] ] ] ] ]}}">
+                                <view class="record-title">
+                                    <view class="record-name">{{item.acb213}}</view>
+                                    <view class="record-state">
+                                        <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'showStep',['$0'],[ [ ['recordList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='0'}}">未查看</text>
+                                        <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'showStep',['$0'],[ [ ['recordList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='1'}}">已查看</text>
+                                        <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'showStep',['$0'],[ [ ['recordList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='2'}}">面试邀请</text>
+                                        <text wx:if="{{item.acc676=='3'}}">投递回绝</text>
+                                        <text wx:if="{{item.acc04z=='2'}}">我已拒绝面试</text>
+                                    </view>
+                                </view>
+                                <view class="record-info">
+                                    <view class="record-info-item">
+                                        <text>{{item.salary}}</text>
+                                        <text>{{item.acc217Desc}}</text>
+                                        <text>{{item.aac011Desc}}</text>
+                                    </view>
+                                    <view class="record-info-item">{{item.acb217}}</view>
+                                    <view class="record-info-item">{{item.aae043||item.aae052||'--'}}</view>
+                                    <view class="record-welfare">
+                                        <text class="welfare-item" wx:for="{{item.newWalfare}}" wx:for-index="welfareIndex" wx:for-item="welfareItem" wx:key="welfareIndex">{{''+welfareItem+''}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                            <view bindtap="__e" class="record-bottom" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['recordList','',index,'aab001'] ] ] ] ] ] ]}}">
+                                <view class="record-company">
+                                    <view class="company-name">{{item.aab004}}</view>
+                                    <view class="company-tab">
+                                        <text class="record-company-type">{{item.comtags}}</text>
+                                    </view>
+                                </view>
+                                <view class="record-btn">
+                                    <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0'],[ [ ['recordList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='2'&&item.acc301=='0'}}">面试评价</text>
+                                    <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0',1],[ [ ['recordList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc310&&item.acc301=='1'}}">查看评价</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item">
+                <yt-none bind:__l="__l" isShow="{{$root.m1}}" tip="~暂无相关投递记录~" vueId="5857f280-4"></yt-none>
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ [ 'onreachBottom',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:90vh;">
+                    <view class="rercord-list">
+                        <view class="record-item" wx:for="{{checked}}" wx:key="index">
+                            <view bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['checked','',index,'acb210'] ] ] ] ] ] ]}}">
+                                <view class="record-title">
+                                    <view class="record-name">{{item.acb213}}</view>
+                                    <view class="record-state">
+                                        <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'showStep',['$0'],[ [ ['checked','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='1'}}">已查看</text>
+                                    </view>
+                                </view>
+                                <view class="record-info">
+                                    <view class="record-info-item">
+                                        <text>{{item.salary}}</text>
+                                        <text>{{item.acc217Desc}}</text>
+                                        <text>{{item.aac011Desc}}</text>
+                                    </view>
+                                    <view class="record-info-item">{{item.acb217}}</view>
+                                    <view class="record-info-item">{{item.aae043||item.aae052||'--'}}</view>
+                                    <view class="record-welfare">
+                                        <text class="welfare-item" wx:for="{{item.newWalfare}}" wx:for-index="welfareIndex" wx:for-item="welfareItem" wx:key="welfareIndex">{{''+welfareItem+''}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                            <view class="record-bottom">
+                                <view bindtap="__e" class="record-company" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['checked','',index,'aab001'] ] ] ] ] ] ]}}">
+                                    <view class="company-name">{{item.aab004}}</view>
+                                    <view class="company-tab">
+                                        <text class="record-company-type">{{item.comtags}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item">
+                <yt-none bind:__l="__l" isShow="{{$root.m2}}" tip="~暂无相关投递记录~" vueId="5857f280-5"></yt-none>
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ [ 'onreachBottom',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:90vh;width:100%;">
+                    <view class="rercord-list">
+                        <view class="record-item" wx:for="{{interviewList}}" wx:key="index">
+                            <view bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['interviewList','',index,'acb210'] ] ] ] ] ] ]}}">
+                                <view class="record-title">
+                                    <view class="record-name">{{item.acb213}}</view>
+                                    <view class="record-state">
+                                        <text wx:if="{{item.acc676=='2'&&item.acc301=='1'}}">已评价</text>
+                                        <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'showStep',['$0'],[ [ ['interviewList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='2'}}">面试邀请</text>
+                                        <text wx:if="{{item.acc04z=='2'}}">我已拒绝面试</text>
+                                    </view>
+                                </view>
+                                <view class="record-info">
+                                    <view class="record-info-item">
+                                        <text>{{item.salary}}</text>
+                                        <text>{{item.acc217Desc}}</text>
+                                        <text>{{item.aac011Desc}}</text>
+                                    </view>
+                                    <view class="record-info-item">{{item.acb217}}</view>
+                                    <view class="record-info-item">{{item.aae043||item.aae052||'--'}}</view>
+                                    <view class="record-welfare">
+                                        <text class="welfare-item" wx:for="{{item.newWalfare}}" wx:for-index="welfareIndex" wx:for-item="welfareItem" wx:key="welfareIndex">{{''+welfareItem+''}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                            <view bindtap="__e" class="record-bottom" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['interviewList','',index,'aab001'] ] ] ] ] ] ]}}">
+                                <view class="record-company">
+                                    <view class="company-name">{{item.aab004}}</view>
+                                    <view class="company-tab">
+                                        <text class="record-company-type">{{item.comtags}}</text>
+                                    </view>
+                                </view>
+                                <view class="record-btn">
+                                    <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0'],[ [ ['interviewList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc676=='2'&&item.acc301=='0'}}">面试评价</text>
+                                    <text catchtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0',1],[ [ ['interviewList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acc310&&item.acc301=='1'}}">查看评价</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item">
+                <yt-none bind:__l="__l" isShow="{{$root.m3}}" tip="~暂无相关投递记录~" vueId="5857f280-6"></yt-none>
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ [ 'onreachBottom',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:90vh;">
+                    <view class="rercord-list">
+                        <view class="record-item" wx:for="{{rejectList}}" wx:key="index">
+                            <view bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['rejectList','',index,'acb210'] ] ] ] ] ] ]}}">
+                                <view class="record-title">
+                                    <view class="record-name">{{item.acb213}}</view>
+                                    <view class="record-state">
+                                        <text wx:if="{{item.acc676=='3'}}">投递回绝</text>
+                                    </view>
+                                </view>
+                                <view class="record-info">
+                                    <view class="record-info-item">
+                                        <text>{{item.salary}}</text>
+                                        <text>{{item.acc217Desc}}</text>
+                                        <text>{{item.aac011Desc}}</text>
+                                    </view>
+                                    <view class="record-info-item">{{item.acb217}}</view>
+                                    <view class="record-info-item">{{item.aae043||item.aae052||'--'}}</view>
+                                    <view class="record-welfare">
+                                        <text class="welfare-item" wx:for="{{item.newWalfare}}" wx:for-index="welfareIndex" wx:for-item="welfareItem" wx:key="welfareIndex">{{''+welfareItem+''}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                            <view class="refuse-regard" wx:if="{{item.acc302}}">
+                                <u-image bind:__l="__l" class="imgBlank" height="24rpx" src="{{baseImgSrc+'/static/images/ic_refuse_tip.png'}}" vueId="{{'5857f280-7-'+index}}" width="24rpx"></u-image>
+                                <text class="label">拒绝理由：</text>{{(item.acc302?item.acc302:'--')+''}}</view>
+                            <view bindtap="__e" class="record-bottom" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['rejectList','',index,'aab001'] ] ] ] ] ] ]}}">
+                                <view class="record-company">
+                                    <view class="company-name">{{item.aab004}}</view>
+                                    <view class="company-tab">
+                                        <text class="record-company-type">{{item.comtags}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+        </swiper>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="pop" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','detailShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{detailShow}}" vueId="5857f280-8" vueSlots="{{['default']}}">
+        <view class="step">
+            <u-steps bind:__l="__l" current="{{checkInterviewStep.acc676=='0'?0:checkInterviewStep.acc676=='1'?1:checkInterviewStep.acc676=='2'?2:0}}" list="{{popList}}" vueId="{{'5857f280-9'+','+'5857f280-8'}}"></u-steps>
+        </view>
+        <view class="step-detail">
+            <view class="checked">
+                <view class="step-detail-time">{{'投递时间:'+(checkInterviewStep.aae043||checkInterviewStep.aae052||'--')+''}}</view>
+                <view class="step-detail-name">{{checkInterviewStep.aab004}}</view>
+                <view class="step-detail-desc">{{'成功申请职位：'+checkInterviewStep.acb213}}</view>
+            </view>
+            <view class="checked" wx:if="{{checkInterviewStep.acc676=='1'}}">
+                <view class="step-detail-name">{{checkInterviewStep.aab004}}</view>
+                <view class="step-detail-desc">已查看您的简历，请耐心等待</view>
+            </view>
+            <view class="interview" wx:if="{{checkInterviewStep.acc676=='2'}}">
+                <view class="step-detail-name">{{checkInterviewStep.aab004}}</view>
+                <view class="step-detail-interview-time">{{'面试时间:'+checkInterviewStep.acb222}}</view>
+                <view class="step-detail-contacs">{{'联系人:'+checkInterviewStep.acb224}}</view>
+                <view class="step-detail-contacs-phone">{{'联系电话:'+checkInterviewStep.acb225}}</view>
+                <view class="step-detail-interview-address">{{'面试地址:'+checkInterviewStep.acb223}}</view>
+                <view class="step-detail-interview-explain">{{'面试说明:'+checkInterviewStep.acb221}}</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

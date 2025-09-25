@@ -1,0 +1,3 @@
+<view class="u-tr data-v-db134d00">
+    <slot></slot>
+</view>

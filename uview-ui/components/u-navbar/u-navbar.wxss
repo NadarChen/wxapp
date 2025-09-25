@@ -1,0 +1,107 @@
+.u-navbar.data-v-1194bf80 {
+    width: 100%;
+}
+
+.u-navbar-fixed.data-v-1194bf80 {
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 991;
+}
+
+.u-status-bar.data-v-1194bf80 {
+    width: 100%;
+}
+
+.u-navbar-inner.data-v-1194bf80 {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    position: relative;
+}
+
+.u-back-wrap.data-v-1194bf80,.u-navbar-inner.data-v-1194bf80 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+}
+
+.u-back-wrap.data-v-1194bf80 {
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-grow: 0;
+    flex-grow: 0;
+    padding: 14rpx 14rpx 14rpx 24rpx;
+}
+
+.u-home-wrap.data-v-1194bf80 {
+    background-color: #ddd;
+    border-radius: 50%;
+    font-size: 24rpx;
+    height: 75rpx;
+    margin-left: 20rpx;
+    padding: 20rpx;
+    position: fixed;
+    width: 75rpx;
+}
+
+.u-back-text.data-v-1194bf80 {
+    font-size: 30rpx;
+    padding-left: 4rpx;
+}
+
+.u-navbar-content-title.data-v-1194bf80 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-flex-shrink: 0;
+    flex-shrink: 0;
+    height: 60rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    left: 0;
+    position: absolute;
+    right: 0;
+    text-align: center;
+}
+
+.u-navbar-centent-slot.data-v-1194bf80 {
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.u-title.data-v-1194bf80 {
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 32rpx;
+    line-height: 60rpx;
+}
+
+.u-navbar-right.data-v-1194bf80 {
+    -webkit-justify-content: flex-end;
+    justify-content: flex-end;
+}
+
+.u-navbar-left.data-v-1194bf80,.u-navbar-right.data-v-1194bf80,.u-slot-content.data-v-1194bf80 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+}
+
+.u-navbar-left.data-v-1194bf80 {
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+}

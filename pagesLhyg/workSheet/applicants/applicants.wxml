@@ -1,0 +1,34 @@
+<view class="page-box data-v-43ab178f">
+    <view class="title data-v-43ab178f">{{'申请人数：'+num+'人'}}</view>
+    <scroll-view bindscrolltolower="__e" class="data-v-43ab178f" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 50rpx);">
+        <view class="person-item data-v-43ab178f" wx:for="{{personList}}" wx:key="index">
+            <view class="person-info data-v-43ab178f">
+                <view class="person-top data-v-43ab178f">
+                    <u-image bind:__l="__l" class="data-v-43ab178f" height="98" shape="circle" src="{{item.aae707}}" style="display:inline-block;" vueId="{{'31b85b57-1-'+index}}" width="98"></u-image>
+                    <view class="info_base data-v-43ab178f">
+                        <view class="person_base data-v-43ab178f">
+                            <text class="base_name data-v-43ab178f">{{item.aac003}}</text>
+                            <view class="ic ic-female _i data-v-43ab178f" style="margin-top:4rpx;" wx:if="{{item.aac004==0}}"></view>
+                            <view class="ic ic-male _i data-v-43ab178f" style="margin-top:4rpx;" wx:if="{{item.aac004==1}}"></view>
+                            <text class="base_age data-v-43ab178f">{{item.age}}</text>
+                        </view>
+                        <view class="person-skill data-v-43ab178f">
+                            <text class="data-v-43ab178f">{{'擅长技能：'+item.acc3c3_desc}}</text>
+                        </view>
+                    </view>
+                    <view class="rateStyle data-v-43ab178f">
+                        <u-rate activeColor="#FFAC00" bind:__l="__l" class="data-v-43ab178f" readonly="{{true}}" value="{{item.score}}" vueId="{{'31b85b57-2-'+index}}"></u-rate>
+                        <view class="data-v-43ab178f">综合评分</view>
+                    </view>
+                </view>
+            </view>
+            <view class="botom-info data-v-43ab178f">
+                <text class="data-v-43ab178f">{{'申请时间：'+item.date}}</text>
+                <view class="data-v-43ab178f">
+                    <u-button bind:__l="__l" class="data-v-43ab178f" plain="{{true}}" shape="circle" size="mini" type="primary" vueId="{{'31b85b57-3-'+index}}" vueSlots="{{['default']}}">聊一聊</u-button>
+                    <u-button bind:__l="__l" class="data-v-43ab178f" customStyle="{{customStyle}}" shape="circle" size="mini" type="primary" vueId="{{'31b85b57-4-'+index}}" vueSlots="{{['default']}}">选择</u-button>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

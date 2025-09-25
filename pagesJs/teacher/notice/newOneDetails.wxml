@@ -1,0 +1,19 @@
+<view class="page-box data-v-15fbe102">
+    <view class="cont data-v-15fbe102">
+        <view class="cont-box data-v-15fbe102">
+            <view class="cont-title data-v-15fbe102">消息通知</view>
+            <view class="cont-row c-flex data-v-15fbe102">
+                <view class="cont-row-label c-flex-1 data-v-15fbe102">消息标题：</view>
+                <view class="cont-row-value data-v-15fbe102">{{''+(form.bac084&&form.bac084!==null&&form.bac084!==''?form.bac084:'')}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-15fbe102">
+                <view class="cont-row-label c-flex-1 data-v-15fbe102">消息内容：</view>
+                <view class="cont-row-value data-v-15fbe102">{{''+(form.bac087&&form.bac087!==null&&form.bac087!==''?form.bac087:'')}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-15fbe102">
+                <view class="cont-row-label c-flex-1 data-v-15fbe102">发布时间：</view>
+                <view class="cont-row-value data-v-15fbe102">{{''+(form.bae001&&form.bae001!==null&&form.bae001!==''?form.bae001:'')}}</view>
+            </view>
+        </view>
+    </view>
+</view>

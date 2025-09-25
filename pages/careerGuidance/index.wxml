@@ -1,0 +1,19 @@
+<view class="page-box data-v-3c2915f2">
+    <view class="page-custom pbTab pTop0 data-v-3c2915f2">
+        <view class="find-list data-v-3c2915f2">
+            <view class="find-item data-v-3c2915f2" wx:for="{{findList}}" wx:key="index">
+                <view class="find-lt data-v-3c2915f2">
+                    <view class="find-icon data-v-3c2915f2">
+                        <u-image bind:__l="__l" class="data-v-3c2915f2" height="100%" src="{{baseImgUrl+item.iconPath}}" vueId="{{'48fa2954-1-'+index}}" width="100%"></u-image>
+                    </view>
+                    <view class="find-info data-v-3c2915f2">
+                        <view class="find-title data-v-3c2915f2">{{item.title}}</view>
+                    </view>
+                </view>
+                <view bindtap="__e" class="find-rt data-v-3c2915f2" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0','$1'],[ [ ['findList','',index,'url'] ],[ ['findList','',index,'title'] ] ] ] ] ] ]}}">
+                    <view class="find-btn data-v-3c2915f2">去查看</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,26 @@
+<view class="page-box data-v-536ba169">
+    <view class="info-title data-v-536ba169">基本信息</view>
+    <view class="info-desc data-v-536ba169">让我们更懂你，才能为你推荐更多的匹配内容</view>
+    <view class="radio-box data-v-536ba169">
+        <view class="data-v-536ba169">性别</view>
+        <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-536ba169" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','sexValue','$event',[] ] ] ] ] ]}}" value="{{sexValue}}" vueId="1a090cbd-1" vueSlots="{{['default']}}">
+            <u-radio bind:__l="__l" bind:change="__e" class="data-v-536ba169" data-event-opts="{{[ [ '^change',[ [ 'radioClick',['$0',index],[ [ ['sexList','',index] ] ] ] ] ] ]}}" label="{{item}}" name="{{item}}" vueId="{{'1a090cbd-2-'+index+','+'1a090cbd-1'}}" vueSlots="{{['default']}}" wx:for="{{sexList}}" wx:key="index">{{item+''}}</u-radio>
+        </u-radio-group>
+    </view>
+    <view class="data-v-536ba169">
+        <view class="job-title data-v-536ba169">期望的行业</view>
+        <view class="tags-box data-v-536ba169">
+            <view class="tags-list data-v-536ba169" wx:for="{{tagList}}" wx:key="index">
+                <view bindtap="__e" class="{{['data-v-536ba169',true?'tags-li':'',item.checked?'tags-li-checked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'checkboxClick',[index] ] ] ] ]}}">{{''+item.name+''}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="radio-box data-v-536ba169">
+        <view class="data-v-536ba169">身份选择</view>
+        <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-536ba169" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','identityValue','$event',[] ] ] ] ] ]}}" value="{{identityValue}}" vueId="1a090cbd-3" vueSlots="{{['default']}}">
+            <u-radio bind:__l="__l" bind:change="__e" class="data-v-536ba169" data-event-opts="{{[ [ '^change',[ [ 'identityClick',['$0',index],[ [ ['identityList','',index] ] ] ] ] ] ]}}" label="{{item}}" name="{{item}}" vueId="{{'1a090cbd-4-'+index+','+'1a090cbd-3'}}" vueSlots="{{['default']}}" wx:for="{{identityList}}" wx:key="index">{{item+''}}</u-radio>
+        </u-radio-group>
+    </view>
+    <u-button bind:__l="__l" bind:click="__e" class="data-v-536ba169" customStyle="{{customStyle1}}" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" type="primary" vueId="1a090cbd-5" vueSlots="{{['default']}}">确人信息</u-button>
+    <u-button bind:__l="__l" bind:click="__e" class="data-v-536ba169" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['notFilled'] ] ] ]}}" hairLine="{{false}}" vueId="1a090cbd-6" vueSlots="{{['default']}}">暂不填写</u-button>
+</view>

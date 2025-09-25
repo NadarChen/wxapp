@@ -1,0 +1,131 @@
+<view class="page-box data-v-23eb04da">
+    <view class="fair-top data-v-23eb04da">
+        <view class="top-lt data-v-23eb04da">
+            <view class="top-lt-title data-v-23eb04da">{{fairInfo.acb331?fairInfo.acb331:''}}</view>
+            <view class="top-lt-decr data-v-23eb04da">
+                <view class="data-v-23eb04da">
+                    <text class="data-v-23eb04da">{{(fairInfo.ycb336?$root.g0:'')+(fairInfo.ycb341?'/'+$root.g1:'')}}</text>
+                </view>
+                <view class="data-v-23eb04da">
+                    <text class="data-v-23eb04da">{{fairInfo.acb303&&fairInfo.acb303!='null'?fairInfo.acb303:''}}</text>
+                </view>
+                <view class="data-v-23eb04da">
+                    <text class="data-v-23eb04da">{{fairInfo.jobfair_date}}</text>
+                </view>
+            </view>
+        </view>
+        <view class="top-rt data-v-23eb04da">
+            <u-image bind:__l="__l" borderRadius="4" class="data-v-23eb04da" height="184" mode="scaleToFill" src="{{fairInfo.imgUrl}}" vueId="5976176c-1" width="210"></u-image>
+        </view>
+    </view>
+    <view class="fair-decr data-v-23eb04da">
+        <view class="grid-item data-v-23eb04da" wx:for="{{decrList}}" wx:for-index="listIndex" wx:for-item="listItem" wx:key="listIndex">
+            <view class="grid-num data-v-23eb04da">{{listItem.number&&listItem.number!='null'?listItem.number:'0'}}</view>
+            <view class="grid-text data-v-23eb04da">{{listItem.title}}</view>
+        </view>
+    </view>
+    <view class="fair-detail data-v-23eb04da">
+        <view class="detail-tab data-v-23eb04da">
+            <view bindtap="__e" class="{{['data-v-23eb04da',true?'tab-nav':'',current==0?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[0] ] ] ] ]}}">
+                <view class="ic ic-jianjie _i data-v-23eb04da"></view>
+                <text class="data-v-23eb04da">招聘会简介</text>
+            </view>
+            <view bindtap="__e" class="{{['data-v-23eb04da',true?'tab-nav':'',current==1?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[1] ] ] ] ]}}">
+                <view class="ic wh30 ic-company _i data-v-23eb04da"></view>
+                <text class="data-v-23eb04da">参会企业</text>
+            </view>
+        </view>
+        <view class="detail-tab-con data-v-23eb04da" hidden="{{!(current=='0')}}">
+            <view class="detail-item data-v-23eb04da">
+                <view class="detail-con data-v-23eb04da">
+                    <view class="decr-text data-v-23eb04da">{{fairInfo.ycb340?fairInfo.ycb340:'暂无招聘会简介'}}</view>
+                </view>
+            </view>
+            <view class="detail-item data-v-23eb04da">
+                <view class="detail-title data-v-23eb04da">时间及地点</view>
+                <view class="detail-con data-v-23eb04da">
+                    <view class="decr-text decr-name data-v-23eb04da">{{'名称：'+(fairInfo.acb331&&fairInfo.acb331!='null'?fairInfo.acb331:'')}}</view>
+                    <view class="decr-text data-v-23eb04da">{{'类型：'+(fairInfo.ycb336=='1'?'现场招聘':fairInfo.ycb336=='2'?'网络招聘':'未知招聘类型')+''}}</view>
+                    <view class="decr-text data-v-23eb04da">{{'时间：'+(fairInfo.jobfair_date?fairInfo.jobfair_date:'')}}</view>
+                    <view class="decr-text data-v-23eb04da" style="color:red;">{{'签到时间：'+(fairInfo.jobfair_date?fairInfo.jobfair_date:'')+''}}</view>
+                    <view class="decr-text data-v-23eb04da" wx:if="{{fairInfo.acb303}}">{{'地点：'+(fairInfo.acb303&&fairInfo.acb303!='null'?fairInfo.acb303:'---')}}</view>
+                    <view class="decr-text data-v-23eb04da">{{'联系电话：'+(fairInfo.aae005&&fairInfo.aae005!='null'?fairInfo.aae005:'')+''}}</view>
+                </view>
+            </view>
+            <view class="detail-item data-v-23eb04da">
+                <view class="detail-title data-v-23eb04da">参与单位</view>
+                <view class="detail-con data-v-23eb04da">
+                    <view class="decr-text data-v-23eb04da">{{'主办单位：'+(fairInfo.ycb338&&fairInfo.ycb338!='null'?fairInfo.ycb338:'暂无主办单位')}}</view>
+                    <view class="decr-text data-v-23eb04da" wx:if="{{fairInfo.ycb339}}">{{'承办单位：'+(fairInfo.ycb339&&fairInfo.ycb339!='null'?fairInfo.ycb339:'暂无承办单位')}}</view>
+                    <view class="decr-text data-v-23eb04da" wx:if="{{fairInfo.ycb340}}">{{'协办单位：'+(fairInfo.ycb340&&fairInfo.ycb340!='null'?fairInfo.ycb340:'暂无协办单位')}}</view>
+                </view>
+            </view>
+            <view bindtap="__e" class="detail-item data-v-23eb04da" data-event-opts="{{[ [ 'tap',[ [ 'fnLiveFair',['$0'],['fairInfo.acb339'] ] ] ] ]}}" hidden="{{!liveShow}}">
+                <view class="detail-title data-v-23eb04da">观看直播(点击)</view>
+                <view class="detail-con data-v-23eb04da">
+                    <view class="decr-text data-v-23eb04da">{{'直播房间号：'+(fairInfo.acb339?fairInfo.acb339:'尚未设置直播')}}</view>
+                </view>
+            </view>
+            <view class="detail-item data-v-23eb04da">
+                <view class="detail-title data-v-23eb04da">宣传内容</view>
+                <view class="detail-con data-v-23eb04da">
+                    <view class="_div data-v-23eb04da">{{fairInfo.ycb337}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="detail-tab-con data-v-23eb04da" hidden="{{!(current=='1')}}">
+            <scroll-view bindscrolltolower="__e" class="data-v-23eb04da" data-event-opts="{{[ [ 'scrolltolower',[ [ '',['$event'] ] ] ] ]}}" scrollY="true" style="height:50vh;">
+                <yt-none bind:__l="__l" class="data-v-23eb04da" isShow="{{showNone}}" tip="暂无参会企业信息" vueId="5976176c-2"></yt-none>
+                <view class="unit-list data-v-23eb04da">
+                    <view bindtap="__e" class="unit-item data-v-23eb04da" data-event-opts="{{[ [ 'tap',[ [ 'clickJob',['$0'],[ [ ['comList','',index,'aab001'] ] ] ] ] ] ]}}" wx:for="{{comList}}" wx:key="index">
+                        <view class="unit-lt data-v-23eb04da">
+                            <view class="unit-icon data-v-23eb04da">
+                                <u-image bind:__l="__l" class="data-v-23eb04da" height="100%" mode="scaleToFill" src="{{item.unitLogo}}" vueId="{{'5976176c-3-'+index}}" width="100%"></u-image>
+                            </view>
+                        </view>
+                        <view class="unit-rt data-v-23eb04da">
+                            <view class="unit-name data-v-23eb04da">{{item.aab004}}</view>
+                            <view class="unit-decr data-v-23eb04da">
+                                <view class="decr-item data-v-23eb04da">
+                                    <u-icon bind:__l="__l" class="decr-icon data-v-23eb04da" color="#999999" name="map" size="28" vueId="{{'5976176c-4-'+index}}"></u-icon>
+                                    <text class="data-v-23eb04da">{{item.aab301_dsc}}</text>
+                                </view>
+                            </view>
+                            <view class="unit-info data-v-23eb04da">
+                                <view class="info-lt data-v-23eb04da" wx:if="{{fairInfo.ycb336=='1'}}">展位号：<text class="data-v-23eb04da">{{item.acb32b}}</text>
+                                </view>
+                                <view class="info-rt data-v-23eb04da">招聘人数：<text class="data-v-23eb04da">{{item.acb343&&item.acb343!='null'?item.acb343:'0'}}</text>个</view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+        <view class="btn_group data-v-23eb04da">
+            <u-button bind:__l="__l" class="data-v-23eb04da" disabled="{{true}}" type="primary" vueId="5976176c-5" vueSlots="{{['default']}}" wx:if="{{end_flag}}">签到终止</u-button>
+            <block wx:else>
+                <u-button bind:__l="__l" bind:getphonenumber="__e" class="data-v-23eb04da" data-event-opts="{{[ [ '^getphonenumber',[ ['getPhoneNumber'] ] ] ]}}" openType="getPhoneNumber" type="primary" vueId="5976176c-6" vueSlots="{{['default']}}" wx:if="{{!aab001&&!userInfo.user_id}}">登录后签到</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-23eb04da" data-event-opts="{{[ [ '^click',[ ['fnPersonSignIn'] ] ] ]}}" disabled="{{is_apply}}" type="primary" vueId="5976176c-7" vueSlots="{{['default']}}" wx:if="{{userInfo.user_id}}">{{''+(is_apply?'已签到':'签到')+''}}</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-23eb04da" data-event-opts="{{[ [ '^click',[ ['fnUnitSignIn'] ] ] ]}}" disabled="{{true}}" type="primary" vueId="5976176c-8" vueSlots="{{['default']}}" wx:if="{{aab001}}">{{''+(is_apply?'企业无需签到':'企业无需签到')+''}}</u-button>
+            </block>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" borderRadius="14" class="data-v-23eb04da vue-ref" data-ref="job" mode="center" vueId="5976176c-9" vueSlots="{{['default']}}" width="90%">
+        <view class="modal-box data-v-23eb04da">
+            <view class="jobName-box data-v-23eb04da">
+                <view class="info-box data-v-23eb04da">
+                    <view class="tit data-v-23eb04da">岗位</view>
+                    <view class="input-box data-v-23eb04da">
+                        <u-checkbox-group bind:__l="__l" bind:change="__e" class="data-v-23eb04da" data-event-opts="{{[ [ '^change',[ ['checkboxGroupChange'] ] ] ]}}" vueId="{{'5976176c-10'+','+'5976176c-9'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                            <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-23eb04da" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['cb21List','',index] ] ] ] ] ] ]}}" name="{{item.name}}" value="{{item.checked}}" vueId="{{'5976176c-11-'+index+','+'5976176c-10'}}" vueSlots="{{['default']}}" wx:for="{{cb21List}}" wx:key="index">{{item.name+''}}</u-checkbox>
+                        </u-checkbox-group>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="modal-fixed data-v-23eb04da">
+            <view bindtap="__e" class="modal-btn data-v-23eb04da" data-event-opts="{{[ [ 'tap',[ ['closeReappointment'] ] ] ]}}">取消</view>
+            <view bindtap="__e" class="modal-btn active data-v-23eb04da" data-event-opts="{{[ [ 'tap',[ ['doReappointment'] ] ] ]}}">确 定</view>
+        </view>
+    </u-popup>
+</view>

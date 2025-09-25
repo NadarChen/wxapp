@@ -1,0 +1,42 @@
+.mini-popup-wrapper.data-v-251cf3f8 {
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 999;
+}
+
+.mini-popup-content.data-v-251cf3f8 {
+    -webkit-animation: bottomIn .5s ease-out;
+    animation: bottomIn .5s ease-out;
+    bottom: 0;
+    height: auto;
+    left: 0;
+    position: absolute;
+    width: 100%;
+    z-index: 1001;
+}
+
+.mini-popup-content.out.data-v-251cf3f8 {
+    -webkit-animation-name: bottomOut;
+    animation-name: bottomOut;
+}
+
+.mini-popup-mask.data-v-251cf3f8 {
+    -webkit-animation: fadeIn .5s ease-in-out;
+    animation: fadeIn .5s ease-in-out;
+    background-color: rgba(0,0,0,.3);
+    bottom: 0;
+    left: 0;
+    opacity: 1;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.mini-popup-mask.out.data-v-251cf3f8 {
+    -webkit-animation-name: fadeOut;
+    animation-name: fadeOut;
+}

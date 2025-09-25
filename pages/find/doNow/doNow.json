@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "码上办",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-search": "/uview-ui/components/u-search/u-search"
+    }
+}

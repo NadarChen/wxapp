@@ -1,0 +1,31 @@
+<view class="page-box">
+    <view class="content-box">
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="147e85de-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="姓名" labelWidth="{{labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'147e85de-2'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'147e85de-3'+','+'147e85de-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="身份证号" labelWidth="{{labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'147e85de-4'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'147e85de-5'+','+'147e85de-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="联系方式" labelWidth="{{labelWidth}}" prop="acb501" required="{{true}}" vueId="{{'147e85de-6'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb501','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="right" value="{{form.acb501}}" vueId="{{'147e85de-7'+','+'147e85de-6'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="期望岗位" labelWidth="{{labelWidth}}" prop="acc3c3Desc" required="{{true}}" vueId="{{'147e85de-8'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc3c3Desc','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" placeholder="请选择工种信息" value="{{form.acc3c3Desc}}" vueId="{{'147e85de-9'+','+'147e85de-8'}}"></u-input>
+                <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['jobChange'] ] ],[ '^input',[ [ '__set_model',[ '','jobListShow','$event',[] ] ] ] ] ]}}" list="{{jobListLG}}" mode="mutil-column-auto" value="{{jobListShow}}" vueId="{{'147e85de-10'+','+'147e85de-8'}}"></u-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="工作地点" labelWidth="{{labelWidth}}" prop="aab301QyDesc" required="{{true}}" vueId="{{'147e85de-11'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <yt-address-detail bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['addressChange'] ] ],[ '^input',[ [ '__set_model',[ '$0','aab301QyDesc','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="right" isQuery="{{true}}" limitFloor="3" value="{{form.aab301QyDesc}}" vueId="{{'147e85de-12'+','+'147e85de-11'}}"></yt-address-detail>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="所属幸福里社区" labelWidth="{{labelWidth}}" prop="bcb01a" required="{{true}}" vueId="{{'147e85de-13'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bcb01a','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.bcb01a}}" vueId="{{'147e85de-14'+','+'147e85de-13'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="是否脱贫监测户" labelWidth="{{labelWidth}}" prop="aac320" required="{{true}}" vueId="{{'147e85de-15'+','+'147e85de-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" collect="YESORNO" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac320','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="right" value="{{form.aac320}}" vueId="{{'147e85de-16'+','+'147e85de-15'}}"></yt-select>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="footer-box">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" type="primary" vueId="147e85de-17" vueSlots="{{['default']}}" wx:if="{{type=='1'}}">确认并保存</u-button>
+    </view>
+</view>

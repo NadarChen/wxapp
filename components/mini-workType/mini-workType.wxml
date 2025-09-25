@@ -1,0 +1,68 @@
+<view class="app data-v-0fabea48">
+    <view class="cell-li data-v-0fabea48">
+        <u-input bind:__l="__l" bind:click="__e" class="data-v-0fabea48" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['showPopFilter'] ] ] ]}}" disabled="{{true}}" placeholder="{{placeholder}}" type="text" value="{{jobValue}}" vueId="345c4084-1"></u-input>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-0fabea48" closeable="{{false}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','pickActive','$event',[] ] ] ] ] ]}}" height="65vh" maskCloseAble="{{maskClose}}" mode="bottom" value="{{pickActive}}" vueId="345c4084-2" vueSlots="{{['default']}}">
+        <view class="choose-pick data-v-0fabea48">
+            <view class="save-box data-v-0fabea48">
+                <view class="bottom-box data-v-0fabea48">
+                    <view class="bottomBtn data-v-0fabea48">
+                        <label bindtap="__e" class="_span data-v-0fabea48" data-event-opts="{{[ [ 'tap',[ [ 'jobCancel',['$event'] ] ] ] ]}}">取消</label>
+                    </view>
+                    <view class="bottomBtn data-v-0fabea48">
+                        <label bindtap="__e" class="_span data-v-0fabea48" data-event-opts="{{[ [ 'tap',[ [ 'jobConfirm',['$event'] ] ] ] ]}}">确定</label>
+                    </view>
+                </view>
+            </view>
+            <view class="choose-text data-v-0fabea48">
+                <view class="jobSpan data-v-0fabea48">{{'当前选择: '+(jobInfo.aca112?jobInfo.aca112:'暂未选择')+''}}<label bindtap="__e" class="deleteBtn _span data-v-0fabea48" data-event-opts="{{[ [ 'tap',[ [ 'deleteInfo',['$event'] ] ] ] ]}}" hidden="{{!jobInfo}}">删除</label>
+                </view>
+            </view>
+            <scroll-view class="data-v-0fabea48" scrollY="true" style="height:680rpx;">
+                <view class="pick-out-list data-v-0fabea48">
+                    <view class="pick-floor data-v-0fabea48" wx:for="{{$root.l2}}" wx:key="index">
+                        <view bindtap="__e" class="pick-li data-v-0fabea48" data-event-opts="{{[ [ 'tap',[ [ 'changePick',[index] ] ] ] ]}}">
+                            <view class="pick-li-info data-v-0fabea48">{{item.$orig.aca112}}</view>
+                            <view class="pick-li-r data-v-0fabea48" wx:if="{{item.g0!=0}}">
+                                <image class="_img data-v-0fabea48" src="{{baseImgSrc+'/static/images/ic_more.png'}}"></image>
+                            </view>
+                            <view class="pick-li-r data-v-0fabea48" wx:if="{{item.g1==0}}">
+                                <label class="_span data-v-0fabea48">✔</label>
+                            </view>
+                        </view>
+                        <view class="pick-floor1 data-v-0fabea48" hidden="{{!(item.$orig.active==true)}}" wx:for="{{item.l1}}" wx:for-index="index2" wx:for-item="item2" wx:key="index2">
+                            <view bindtap="__e" class="{{['data-v-0fabea48',true?'pick-li':'',item2.g2?'pick-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'changePick1',[index,index2] ] ] ] ]}}">
+                                <view class="pick-li-info data-v-0fabea48">{{item2.$orig.aca112}}</view>
+                                <view class="pick-li-r data-v-0fabea48" wx:if="{{item2.g3!=0}}">
+                                    <image class="_img data-v-0fabea48" src="{{baseImgSrc+'/static/images/ic_more.png'}}"></image>
+                                </view>
+                                <view class="pick-li-r data-v-0fabea48" wx:if="{{item2.g4==0}}">
+                                    <label class="_span data-v-0fabea48">✔</label>
+                                </view>
+                            </view>
+                            <view class="pick-floor2 data-v-0fabea48" hidden="{{!(item2.$orig.active==true)}}" wx:for="{{item2.l0}}" wx:for-index="index3" wx:for-item="item3" wx:key="index3">
+                                <view bindtap="__e" class="{{['data-v-0fabea48',true?'pick-li':'',item3.g5?'pick-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'changePick2',[index,index2,index3] ] ] ] ]}}">
+                                    <view class="pick-li-info data-v-0fabea48">{{item3.$orig.aca112}}</view>
+                                    <view class="pick-li-r data-v-0fabea48" wx:if="{{item3.g6!=0}}">
+                                        <image class="_img data-v-0fabea48" src="{{baseImgSrc+'/static/images/ic_more.png'}}"></image>
+                                    </view>
+                                    <view class="pick-li-r data-v-0fabea48" wx:if="{{item3.g7==0}}">
+                                        <label class="_span data-v-0fabea48">✔</label>
+                                    </view>
+                                </view>
+                                <view class="pick-floor3 data-v-0fabea48" hidden="{{!(item3.$orig.active==true)}}" wx:for="{{item3.$orig.children}}" wx:for-index="index4" wx:for-item="item4" wx:key="index4">
+                                    <view bindtap="__e" class="{{['data-v-0fabea48',true?'pick-li':'',item4.active?'pick-li-hover':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'changeJob',[index,index2,index3,index4] ] ] ] ]}}">
+                                        <view class="pick-li-info data-v-0fabea48">{{item4.aca112}}</view>
+                                        <view class="pick-li-r data-v-0fabea48">
+                                            <label class="_span data-v-0fabea48">✔</label>
+                                        </view>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+</view>

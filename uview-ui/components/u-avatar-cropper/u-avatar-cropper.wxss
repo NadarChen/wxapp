@@ -1,0 +1,57 @@
+.content.data-v-90d78b40 {
+    background: #fff;
+}
+
+.cropper.data-v-90d78b40 {
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 11;
+}
+
+.cropper-buttons.data-v-90d78b40 {
+    background-color: #000;
+    color: #eee;
+}
+
+.cropper-wrapper.data-v-90d78b40 {
+    background-color: #000;
+    position: relative;
+    width: 100%;
+}
+
+.cropper-buttons.data-v-90d78b40,.cropper-wrapper.data-v-90d78b40 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.cropper-buttons.data-v-90d78b40 {
+    bottom: 0;
+    font-size: 28rpx;
+    left: 0;
+    position: fixed;
+    width: 100vw;
+}
+
+.cropper-buttons .getCropperImage.data-v-90d78b40,.cropper-buttons .upload.data-v-90d78b40 {
+    text-align: center;
+    width: 50%;
+}
+
+.cropper-buttons .upload.data-v-90d78b40 {
+    padding-left: 50rpx;
+    text-align: left;
+}
+
+.cropper-buttons .getCropperImage.data-v-90d78b40 {
+    padding-right: 50rpx;
+    text-align: right;
+}

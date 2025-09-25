@@ -1,0 +1,70 @@
+.badage.data-v-36169a38 {
+    height: 187rpx;
+    position: absolute;
+    right: 0;
+    top: -25px;
+    width: 183rpx;
+    z-index: 0;
+}
+
+.plan-title.data-v-36169a38 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 20rpx;
+}
+
+.tag-img.data-v-36169a38 {
+    height: 36rpx;
+    margin-right: 20rpx;
+    width: 76rpx;
+}
+
+.plan-item-ti.data-v-36169a38 {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 700;
+    letter-spacing: 0rpx;
+    line-height: 48rpx;
+    z-index: 1;
+}
+
+.plan-desc.data-v-36169a38 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    margin-bottom: 10rpx;
+}
+
+.plan-left.data-v-36169a38 {
+    color: #999;
+    -webkit-flex: 3;
+    flex: 3;
+}
+
+.plan-right.data-v-36169a38 {
+    color: #333;
+    -webkit-flex: 8;
+    flex: 8;
+}
+
+.card-btn.data-v-36169a38,.plan-center.data-v-36169a38 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.card-btn.data-v-36169a38 {
+    color: #054ae3;
+    font-size: 28rpx;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    margin-top: 30rpx;
+}

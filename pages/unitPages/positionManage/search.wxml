@@ -1,0 +1,11 @@
+<view class="container data-v-46ff2051">
+    <view class="header-search data-v-46ff2051">
+        <view class="searchWrap data-v-46ff2051">
+            <u-search actionText="确认" bind:__l="__l" bind:change="__e" bind:custom="__e" bind:input="__e" class="search-bar data-v-46ff2051" clearabled="{{false}}" data-event-opts="{{[ [ '^change',[ ['throttleFn'] ] ],[ '^custom',[ ['handleActionClick'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="{{tipTxt}}" showBar="{{false}}" showAction="{{type==3?false:true}}" value="{{keyword}}" vueId="ce352a56-1"></u-search>
+        </view>
+    </view>
+    <view class="{{['searchList','data-v-46ff2051',type==3?'bklist':'']}}">
+        <view bindtap="__e" class="search-item _p data-v-46ff2051" data-event-opts="{{[ [ 'tap',[ [ 'selected',['$0'],[ [ ['indexList','',index] ] ] ] ] ] ]}}" wx:for="{{indexList}}" wx:key="index">{{''+item.label+''}}</view>
+    </view>
+    <u-empty bind:__l="__l" class="data-v-46ff2051" iconSize="180" marginTop="50px" mode="search" show="{{isEmpty}}" text="暂无搜索结果" textSize="16px" vueId="ce352a56-2"></u-empty>
+</view>

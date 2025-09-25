@@ -1,0 +1,3 @@
+<view class="page-box data-v-72e3ac32">
+    <web-view class="data-v-72e3ac32" src="{{videoUrl}}" webviewStyles="width:100;height:100%;"></web-view>
+</view>

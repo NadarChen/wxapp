@@ -1,0 +1,48 @@
+<view class="page-box data-v-6db09526">
+    <view class="collection data-v-6db09526">
+        <back-index bind:__l="__l" class="data-v-6db09526" vueId="486290a0-1"></back-index>
+        <view class="collection-title data-v-6db09526">
+            <view class="title-lt data-v-6db09526">已收藏职位<text class="data-v-6db09526">{{total}}</text>个</view>
+        </view>
+        <view class="collection-list data-v-6db09526">
+            <scroll-view bindscrolltolower="__e" class="data-v-6db09526" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 140rpx);">
+                <yt-none bind:__l="__l" class="data-v-6db09526" isShow="{{showNone}}" tip="暂无相关收藏信息" vueId="486290a0-2"></yt-none>
+                <view class="fair-list data-v-6db09526">
+                    <view class="fair-list-item data-v-6db09526" wx:for="{{jobList}}" wx:key="index">
+                        <view class="fair-group data-v-6db09526">
+                            <view class="group-rt data-v-6db09526">
+                                <view class="{{['job-item','data-v-6db09526',item.acb468=='0'?'job-item-active':'']}}">
+                                    <view bindtap="__e" class="job-info data-v-6db09526" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['jobList','',index] ] ] ] ] ] ]}}">
+                                        <view class="job-top data-v-6db09526">
+                                            <view class="job-name data-v-6db09526">
+                                                <text class="outline-tag data-v-6db09526" wx:if="{{item.acb468=='0'}}">已下架</text>{{item.acb213}}</view>
+                                            <view class="job-money data-v-6db09526">{{item.salary}}</view>
+                                        </view>
+                                        <view class="job-decr data-v-6db09526">
+                                            <text class="data-v-6db09526">{{item.acc217Desc?item.acc217Desc:'经验不限'}}</text>
+                                            <text class="data-v-6db09526">{{item.aac011Desc?item.aac011Desc:'学历不限'}}</text>
+                                        </view>
+                                        <view class="job-tags data-v-6db09526">
+                                            <text class="tag-item data-v-6db09526" wx:for="{{item.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{item1}}</text>
+                                        </view>
+                                    </view>
+                                    <view catchtap="__e" class="company-item data-v-6db09526" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['jobList','',index,'aab001'] ] ] ] ] ] ]}}">
+                                        <view class="company-lt data-v-6db09526">
+                                            <u-image bind:__l="__l" borderRadius="6rpx" class="company-icon data-v-6db09526" height="68rpx" slot="icon" src="{{item.companyLogo}}" vueId="{{'486290a0-3-'+index}}" width="68rpx"></u-image>
+                                            <view class="info-decr data-v-6db09526">
+                                                <view class="company-name data-v-6db09526">{{item.aab004}}</view>
+                                                <view class="company-decr data-v-6db09526">{{''+item.comtags+''}}</view>
+                                            </view>
+                                        </view>
+                                    </view>
+                                </view>
+                                <u-button bind:__l="__l" bind:click="__e" class="cancel-collect data-v-6db09526" data-event-opts="{{[ [ '^click',[ [ 'cancelCollection',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}" size="mini" type="primary" vueId="{{'486290a0-4-'+index}}" vueSlots="{{['default']}}">取消收藏</u-button>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="data-v-6db09526" style="text-align:center;padding:24rpx 0;" wx:if="{{this.pageNumber>this.pages}}">—没有更多数据了—</view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+</view>

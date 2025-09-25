@@ -1,0 +1,75 @@
+.page-box .list-box.data-v-36a9fe30 {
+    padding: 24rpx;
+}
+
+.page-box .list-box .list-item.data-v-36a9fe30 {
+    background-color: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 8rpx 16rpx 0rpx hsla(0,0%,80%,.4);
+    margin-bottom: 32rpx;
+    padding: 32rpx;
+}
+
+.page-box .list-box .list-item .item-title.data-v-36a9fe30 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 36rpx;
+    font-weight: 600;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 32rpx;
+}
+
+.page-box .list-box .list-item .item-info.data-v-36a9fe30 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 30rpx;
+    margin-bottom: 16rpx;
+}
+
+.page-box .list-box .list-item .item-info .label.data-v-36a9fe30 {
+    color: #969ba4;
+}
+
+.page-box .list-box .list-item .item-info .value.data-v-36a9fe30 {
+    color: #333;
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.page-box .list-box .list-item .item-info .value .price-num.data-v-36a9fe30 {
+    color: red;
+}
+
+.page-box .list-box .list-item .btns-box.data-v-36a9fe30 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    gap: 20rpx;
+    margin-top: 40rpx;
+}
+
+.page-box .list-box .list-item .btns-box .btn.data-v-36a9fe30 {
+    background: #1989fa;
+    border: 2rpx solid #1989fa;
+    border-radius: 16rpx;
+    color: #fffefe;
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 32rpx;
+    height: 70rpx;
+    line-height: 70rpx;
+    text-align: center;
+}
+
+.page-box .list-box .list-item .btns-box .btn-delete.data-v-36a9fe30 {
+    background: #fff;
+    border: 2rpx solid #fa3534;
+    color: #fa3534;
+}

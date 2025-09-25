@@ -1,0 +1,30 @@
+<view class="page-box data-v-0b73fce9">
+    <view class="top data-v-0b73fce9">
+        <view class="top-search data-v-0b73fce9">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-0b73fce9" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','de002','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入学员名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.de002}}" vueId="630c213d-1"></u-search>
+        </view>
+    </view>
+    <view class="cont data-v-0b73fce9" style="{{'padding-top:'+paddingTop+'rpx'+';'+'padding-bottom:'+paddingBottom+'rpx'+';'}}">
+        <view class="cont-null data-v-0b73fce9" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-0b73fce9" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-0b73fce9">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item data-v-0b73fce9" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+            <view class="cont-item-title c-flex data-v-0b73fce9">
+                <view class="conbae001t-item-title-value data-v-0b73fce9">{{item.de002}}</view>
+            </view>
+            <view class="cont-item-row data-v-0b73fce9">
+                <view class="cont-item-row-label data-v-0b73fce9">证件号码：</view>{{item.de003+''}}</view>
+            <view class="cont-item-row data-v-0b73fce9">
+                <view class="cont-item-row-label data-v-0b73fce9">联系电话：</view>{{item.de004+''}}</view>
+            <view class="cont-item-row data-v-0b73fce9">
+                <view class="cont-item-row-label data-v-0b73fce9">录入时间：</view>{{item.bae001+''}}</view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-0b73fce9" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="630c213d-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <view class="leave-bottom data-v-0b73fce9">
+        <view class="leave-bottom-box data-v-0b73fce9">
+            <view bindtap="__e" class="leave-bottom-botton data-v-0b73fce9" data-event-opts="{{[ [ 'tap',[ [ 'addPage',['$event'] ] ] ] ]}}">新增意向学员</view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,19 @@
+<view class="empEntrepreCertificateManage data-v-b49de58a">
+    <view class="form-box data-v-b49de58a">
+        <view class="common-title data-v-b49de58a">个人基本信息</view>
+        <u-form bind:__l="__l" class="data-v-b49de58a vue-ref" data-ref="uForm" model="{{form}}" vueId="10711b2b-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" class="data-v-b49de58a" data-custom-hidden="{{!false}}" label="人员编号" labelWidth="{{baseConfig.labelWidth}}" prop="aac001" required="{{true}}" vueId="{{'10711b2b-2'+','+'10711b2b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-b49de58a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac001','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac001}}" vueId="{{'10711b2b-3'+','+'10711b2b-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-b49de58a" label="身份证号码" labelWidth="{{baseConfig.labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'10711b2b-4'+','+'10711b2b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-b49de58a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'10711b2b-5'+','+'10711b2b-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-b49de58a" label="姓名" labelWidth="{{baseConfig.labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'10711b2b-6'+','+'10711b2b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-b49de58a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'10711b2b-7'+','+'10711b2b-6'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-b49de58a" label="证件类型" labelWidth="{{baseConfig.labelWidth}}" prop="aac058" required="{{true}}" vueId="{{'10711b2b-8'+','+'10711b2b-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" class="data-v-b49de58a" collect="aac058" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac058','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.aac058}}" vueId="{{'10711b2b-9'+','+'10711b2b-8'}}"></yt-select>
+            </u-form-item>
+        </u-form>
+    </view>
+</view>

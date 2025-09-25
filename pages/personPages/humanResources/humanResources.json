@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "人力资源超市",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-image": "/uview-ui/components/u-image/u-image"
+    }
+}

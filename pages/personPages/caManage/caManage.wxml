@@ -1,0 +1,25 @@
+<view class="page-box data-v-97d4f274">
+    <view class="ca-group data-v-97d4f274">
+        <view bindtap="__e" class="ca-decr data-v-97d4f274" data-event-opts="{{[ [ 'tap',[ [ 'setCertDefault',['$0'],[ [ ['companyEntrance','',index] ] ] ] ] ] ]}}" wx:for="{{companyEntrance}}">
+            <view class="decr-item data-v-97d4f274">
+                <text class="decr-label data-v-97d4f274">ID:</text>
+                <text class="decr-span data-v-97d4f274">{{item.entCode}}</text>
+            </view>
+            <view class="decr-item data-v-97d4f274">
+                <text class="decr-label data-v-97d4f274">名称:</text>
+                <text class="decr-span data-v-97d4f274">{{''+item.entName+''}}</text>
+            </view>
+            <view class="decr-item data-v-97d4f274">
+                <text class="decr-label data-v-97d4f274">证书签发时间:</text>
+                <text class="decr-span data-v-97d4f274">{{item.not_before}}</text>
+            </view>
+            <view class="decr-item data-v-97d4f274">
+                <text class="decr-label data-v-97d4f274">证书到期时间:</text>
+                <text class="decr-span data-v-97d4f274">{{item.not_after}}</text>
+            </view>
+        </view>
+        <view class="ca-down data-v-97d4f274">
+            <view bindtap="__e" class="btn-down data-v-97d4f274" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pages/personPages/caManage/downcert'] ] ] ] ]}}">点击下载</view>
+        </view>
+    </view>
+</view>

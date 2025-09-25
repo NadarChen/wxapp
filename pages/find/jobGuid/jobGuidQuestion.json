@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "职业导师面板",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

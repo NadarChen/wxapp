@@ -1,0 +1,13 @@
+<view class="container data-v-7f83c284">
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-7f83c284" closeable="{{!showButton}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','showTypeOfWork','$event',[] ] ] ] ] ]}}" height="900rpx" maskCloseAble="{{maskClose}}" mode="bottom" value="{{showTypeOfWork}}" vueId="70f50f02-1" vueSlots="{{['default']}}">
+        <view class="header-search data-v-7f83c284">
+            <view class="searchWrap data-v-7f83c284">
+                <u-search actionText="确认" bind:__l="__l" bind:change="__e" bind:custom="__e" bind:input="__e" class="search-bar data-v-7f83c284" clearabled="{{false}}" data-event-opts="{{[ [ '^change',[ ['throttleFn'] ] ],[ '^custom',[ ['handleActionClick'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="{{tipTxt}}" showBar="{{false}}" showAction="{{type==3?false:true}}" value="{{keyword}}" vueId="{{'70f50f02-2'+','+'70f50f02-1'}}"></u-search>
+            </view>
+        </view>
+        <view class="{{['searchList','data-v-7f83c284',type==3?'bklist':'']}}">
+            <view bindtap="__e" class="search-item _p data-v-7f83c284" data-event-opts="{{[ [ 'tap',[ [ 'selected',['$0'],[ [ ['indexList','',index] ] ] ] ] ] ]}}" wx:for="{{indexList}}" wx:key="index">{{''+item.label+''}}</view>
+        </view>
+        <u-empty bind:__l="__l" class="data-v-7f83c284" iconSize="180" marginTop="50px" mode="search" show="{{isEmpty}}" text="暂无搜索结果" textSize="16px" vueId="{{'70f50f02-3'+','+'70f50f02-1'}}"></u-empty>
+    </u-popup>
+</view>

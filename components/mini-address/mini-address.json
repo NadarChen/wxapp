@@ -1,0 +1,7 @@
+{
+    "component": true,
+    "usingComponents": {
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "mini-popup": "/components/mini-popup/mini-popup"
+    }
+}

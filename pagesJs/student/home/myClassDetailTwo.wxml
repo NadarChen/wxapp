@@ -1,0 +1,85 @@
+<view class="page-box data-v-8573fd6a">
+    <view class="top data-v-8573fd6a">
+        <image class="top-pic data-v-8573fd6a" mode="aspectFill" src="{{classBgSrc01}}"></image>
+    </view>
+    <view class="cont data-v-8573fd6a">
+        <view class="cont-title data-v-8573fd6a">{{''+form.bdf037+''}}</view>
+        <view class="cont-tag c-flex data-v-8573fd6a">
+            <view class="cont-tag-item data-v-8573fd6a">{{''+form.bcb013}}</view>
+        </view>
+        <view class="cont-row-plus data-v-8573fd6a" wx:if="{{form.bvf010&&form.bvf010!==null&&form.bvf010!==''}}">
+            <view class="cont-row-plus-title data-v-8573fd6a">培训地址:</view>
+            <view class="cont-row-plus-value data-v-8573fd6a">{{form.bvf010}}</view>
+        </view>
+        <view class="tel-box data-v-8573fd6a" wx:if="{{form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'}}">
+            <view class="tel-box-label data-v-8573fd6a">联系电话</view>
+            <view class="c-flex data-v-8573fd6a">
+                <view class="tel-box-value data-v-8573fd6a">{{''+(form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'?form.bdf019:'暂无')+''}}</view>
+                <view bindtap="__e" class="tel-box-button data-v-8573fd6a" data-event-opts="{{[ [ 'tap',[ [ 'telPage',['$event'] ] ] ] ]}}" wx:if="{{form.bdf019&&form.bdf019!==''&&form.bdf019!=='null'}}">拨打电话</view>
+            </view>
+        </view>
+        <view class="cont-row c-flex data-v-8573fd6a" wx:if="{{form.bdf002&&form.bdf002!==null&&form.bdf002!==''}}">
+            <view class="cont-row-label c-flex-1 data-v-8573fd6a">所属机构：</view>
+            <view class="cont-row-value data-v-8573fd6a">{{''+form.bdf002}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-8573fd6a">
+            <view class="cont-row-label c-flex-1 data-v-8573fd6a">培训时间：</view>
+            <view class="cont-row-value data-v-8573fd6a">{{form.bdf031+' ~ '+form.bdf032}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-8573fd6a">
+            <view class="cont-row-label c-flex-1 data-v-8573fd6a">培训项目等级（工种等级）：</view>
+            <view class="cont-row-value data-v-8573fd6a">{{''+bcb015Name}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-8573fd6a">
+            <view class="cont-row-label c-flex-1 data-v-8573fd6a">培训班级分类：</view>
+            <view class="cont-row-value data-v-8573fd6a">{{''+(form.bdf014==='1'?'技能培训':form.bdf014==='2'?'创业培训':form.bdf014==='3'?'以工代训':form.bdf014==='4'?'企业新型学徒':'')+''}}</view>
+        </view>
+        <view class="data-v-8573fd6a">
+            <view class="cont-row c-flex data-v-8573fd6a">
+                <view class="cont-row-label c-flex-1 data-v-8573fd6a">培训人数：</view>
+                <view class="cont-row-value data-v-8573fd6a">{{form.bdf030}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-8573fd6a">
+                <view class="cont-row-label c-flex-1 data-v-8573fd6a">培训人员类别：</view>
+                <view class="cont-row-value data-v-8573fd6a">{{form.bdf008Name}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-8573fd6a">
+                <view class="cont-row-label c-flex-1 data-v-8573fd6a">培训班级简介：</view>
+                <view class="cont-row-value data-v-8573fd6a">{{''+(form.bdf045&&form.bdf045!==null&&form.bdf045!==''?form.bdf045:'')+''}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="bottom data-v-8573fd6a" wx:if="{{$root.m0}}">
+        <view class="bottom-padding c-flex data-v-8573fd6a">
+            <view class="bottom-left data-v-8573fd6a">
+                <view class="bottom-time-one data-v-8573fd6a" wx:if="{{$root.m1!==1}}">{{form.bdf031+'开班'}}</view>
+                <view class="bottom-time-two data-v-8573fd6a" wx:if="{{$root.m2===1}}">距开班仅剩<text class="data-v-8573fd6a">{{timeObj.days}}</text>天<text class="data-v-8573fd6a">{{timeObj.hours}}</text>时<text class="data-v-8573fd6a">{{timeObj.minutes}}</text>分</view>
+                <view class="bottom-personNum-one data-v-8573fd6a" wx:if="{{$root.m3!==1}}">{{'已有'+count+'人报名'}}</view>
+                <view class="bottom-personNum-two data-v-8573fd6a" wx:if="{{$root.m4===1}}">已有<text class="data-v-8573fd6a">{{count}}</text>人报名</view>
+            </view>
+            <view bindtap="__e" class="{{['bottom-right','','data-v-8573fd6a',$root.m5===1?'bottom-right-blue':'bottom-right-gray ']}}" data-event-opts="{{[ [ 'tap',[ [ 'applyPage',['$event'] ] ] ] ]}}">{{''+($root.m6===1?'立即报名':$root.m7===2?'已报名':'报名已截止')+''}}</view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="8" class="data-v-8573fd6a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','tipShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="center" value="{{tipShow}}" vueId="290aadca-1" vueSlots="{{['default']}}">
+        <view class="tipPop data-v-8573fd6a">
+            <image class="tipPop-top data-v-8573fd6a" mode="widthFix" src="{{signIcon01}}"></image>
+            <view class="tipPop-mid data-v-8573fd6a">
+                <view class="tipPop-mid-title data-v-8573fd6a">请报名的学员务必认真阅读此报名须知，一旦报名成功，即视为您认可本校的一切规定，并成为一种协议。</view>
+                <view class="tipPop-mid-flow data-v-8573fd6a">报名流程：</view>
+                <view class="{{['tipPop-row','data-v-8573fd6a',index!==$root.g0-1?'tipPop-row-plus':'']}}" wx:for="{{flowList}}" wx:key="index">
+                    <view class="tipPop-row-left data-v-8573fd6a"></view>
+                    <view class="tipPop-row-right data-v-8573fd6a">{{item}}</view>
+                </view>
+                <view class="tipPop-row-line data-v-8573fd6a"></view>
+                <view class="tipPop-row-tip data-v-8573fd6a">注：</view>
+                <view class="tipPop-row-tip data-v-8573fd6a">1、学员也可在线下联系机构进行报名；</view>
+                <view class="tipPop-row-tip data-v-8573fd6a">2、凡是满本省就业培训补贴政策的学员均可享受补贴，并根据申请资质准备个人申请材料；</view>
+                <view class="tipPop-row-tip data-v-8573fd6a">3、学员所报班级不足开班人数时, 本校保留不开班的权利。</view>
+            </view>
+            <view class="tipPop-bottom data-v-8573fd6a">
+                <view bindtap="__e" class="tipPop-bottom-left data-v-8573fd6a" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">再等等</view>
+                <view bindtap="__e" class="tipPop-bottom-right data-v-8573fd6a" data-event-opts="{{[ [ 'tap',[ [ 'signUpPage',['$event'] ] ] ] ]}}">已知晓并继续</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

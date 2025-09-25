@@ -1,0 +1,59 @@
+<view class="yt-address-business data-v-56600cdc">
+    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-56600cdc" data-event-opts="{{[ [ '^click',[ ['handleChange'] ] ],[ '^input',[ [ '__set_model',[ '','value','$event',[] ] ] ] ] ]}}" disabled="{{true}}" inputAlign="{{inputAlign}}" placeholder="请选择" type="select" value="{{value}}" vueId="75a20faa-1" wx:if="{{!exitForm}}"></u-input>
+    <u-form bind:__l="__l" class="data-v-56600cdc" vueId="75a20faa-2" vueSlots="{{['default']}}" wx:if="{{exitForm}}">
+        <u-form-item bind:__l="__l" class="data-v-56600cdc" label="{{label}}" labelWidth="{{labelWidth}}" required="{{required}}" vueId="{{'75a20faa-3'+','+'75a20faa-2'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-56600cdc" data-event-opts="{{[ [ '^click',[ ['handleChange'] ] ],[ '^input',[ [ '__set_model',[ '','value','$event',[] ] ] ] ] ]}}" disabled="{{true}}" inputAlign="{{inputAlign}}" placeholder="请选择" value="{{value}}" vueId="{{'75a20faa-4'+','+'75a20faa-3'}}"></u-input>
+        </u-form-item>
+    </u-form>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-56600cdc" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','showAddress','$event',[] ] ] ] ] ]}}" height="1100rpx" mode="bottom" overlayStyle="{{$root.a0}}" value="{{showAddress}}" vueId="75a20faa-5" vueSlots="{{['default']}}">
+        <view class="main-tmp-content data-v-56600cdc">
+            <view class="search-box data-v-56600cdc">
+                <u-search bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-56600cdc" clearabled="{{true}}" data-event-opts="{{[ [ '^change',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','searchKeyword','$event',[] ] ] ] ] ]}}" placeholder="请输入行政区划关键字" showAction="{{false}}" value="{{searchKeyword}}" vueId="{{'75a20faa-6'+','+'75a20faa-5'}}"></u-search>
+            </view>
+            <view class="search-result data-v-56600cdc" hidden="{{!$root.g0}}">
+                <scroll-view class="result-scroll data-v-56600cdc" scrollY="{{true}}">
+                    <view bindtap="__e" class="result-item data-v-56600cdc" data-event-opts="{{[ [ 'tap',[ [ 'handleSearchSelect',['$0'],[ [ ['searchResults','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l1}}" wx:key="index">
+                        <view class="text-wrapper data-v-56600cdc">
+                            <text class="{{['data-v-56600cdc',part.highlight?'highlight':'']}}" wx:for="{{item.l0}}" wx:for-index="i" wx:for-item="part" wx:key="i">{{part.text}}</text>
+                        </view>
+                    </view>
+                </scroll-view>
+            </view>
+            <view class="tip-title data-v-56600cdc" hidden="{{!!searchKeyword}}">请选择所在地区</view>
+            <scroll-view class="tabs data-v-56600cdc" scrollIntoView="{{sivId}}" scrollX="true">
+                <label bindtap="__e" class="{{['_span','data-v-56600cdc',currentSelectedStep===1?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[1] ] ] ] ]}}" hidden="{{!(currentSelectedStep>=1)}}" id="span1">{{tabsForm.tabs1}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-56600cdc',currentSelectedStep===2?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[2] ] ] ] ]}}" hidden="{{!(currentSelectedStep>=2)}}" id="span2">{{tabsForm.tabs2}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-56600cdc',currentSelectedStep===3?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[3] ] ] ] ]}}" hidden="{{!(currentSelectedStep>=3)}}" id="span3">{{tabsForm.tabs3}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-56600cdc',currentSelectedStep===4?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[4] ] ] ] ]}}" hidden="{{!(currentSelectedStep>=4)}}" id="span4">{{tabsForm.tabs4}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-56600cdc',currentSelectedStep===5?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[5] ] ] ] ]}}" hidden="{{!(currentSelectedStep>=5)}}" id="span5">{{tabsForm.tabs5}}</label>
+            </scroll-view>
+            <view class="address-list data-v-56600cdc">
+                <scroll-view bindscroll="__e" class="cell-sv data-v-56600cdc" data-event-opts="{{[ [ 'scroll',[ [ 'scrollList',['$event'] ] ] ] ]}}" scrollTop="{{scrollTop}}" scrollY="true">
+                    <view class="{{['footer','data-v-56600cdc',currentSelectedStep===1?'rightAni':'']}}" hidden="{{!(currentSelectedStep===1)}}">
+                        <view bindtap="__e" class="{{['list-cell','data-v-56600cdc',item.selected?'cell-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleFloorSearch',['$0',index],[ [ ['proviceArr','areaid',item.areaid] ] ] ] ] ] ]}}" wx:for="{{proviceArr}}" wx:key="areaid">{{''+item.areaname+''}}</view>
+                    </view>
+                    <view class="{{['footer','data-v-56600cdc',currentSelectedStep===2?'rightAni':'']}}" hidden="{{!(currentSelectedStep===2)}}">
+                        <view bindtap="__e" class="{{['list-cell','data-v-56600cdc',item.selected?'cell-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleFloorSearch',['$0',index],[ [ ['cityArr','areaid',item.areaid] ] ] ] ] ] ]}}" wx:for="{{cityArr}}" wx:key="areaid">{{''+item.areaname+''}}</view>
+                    </view>
+                    <view class="{{['footer','data-v-56600cdc',currentSelectedStep===3?'rightAni':'']}}" hidden="{{!(currentSelectedStep===3)}}">
+                        <view bindtap="__e" class="{{['list-cell','data-v-56600cdc',item.selected?'cell-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleFloorSearch',['$0',index],[ [ ['areaArr','areaid',item.areaid] ] ] ] ] ] ]}}" wx:for="{{areaArr}}" wx:key="areaid">{{''+item.areaname+''}}</view>
+                    </view>
+                    <view class="{{['footer','data-v-56600cdc',currentSelectedStep===4?'rightAni':'']}}" hidden="{{!(currentSelectedStep===4)}}">
+                        <view bindtap="__e" class="{{['list-cell','data-v-56600cdc',item.selected?'cell-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleFloorSearch',['$0',index],[ [ ['countrArr','areaid',item.areaid] ] ] ] ] ] ]}}" wx:for="{{countrArr}}" wx:key="areaid">{{''+item.areaname+''}}</view>
+                    </view>
+                    <view class="{{['footer','data-v-56600cdc',currentSelectedStep===5?'rightAni':'']}}" hidden="{{!(currentSelectedStep===5)}}">
+                        <view bindtap="__e" class="{{['list-cell','data-v-56600cdc',item.selected?'cell-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleFloorSearch',['$0',index],[ [ ['treeArr','areaid',item.areaid] ] ] ] ] ] ]}}" wx:for="{{treeArr}}" wx:key="areaid">{{''+item.areaname+''}}</view>
+                    </view>
+                </scroll-view>
+            </view>
+            <view class="address-box data-v-56600cdc">
+                <view class="opera-btn data-v-56600cdc">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-56600cdc" data-event-opts="{{[ [ '^click',[ [ 'handleOpera',['cancel'] ] ] ] ]}}" type="default" vueId="{{'75a20faa-7'+','+'75a20faa-5'}}" vueSlots="{{['default']}}">取消</u-button>
+                </view>
+                <view class="opera-btn data-v-56600cdc">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-56600cdc" data-event-opts="{{[ [ '^click',[ [ 'handleOpera',['confirm'] ] ] ] ]}}" type="primary" vueId="{{'75a20faa-8'+','+'75a20faa-5'}}" vueSlots="{{['default']}}">确定</u-button>
+                </view>
+            </view>
+        </view>
+    </u-popup>
+</view>

@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "我的足迹",
+    "enablePullDownRefresh": true,
+    "navigationBarBackgroundColor": "#0453F5",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore"
+    }
+}

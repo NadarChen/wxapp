@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "找培训机构",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore"
+    }
+}

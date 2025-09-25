@@ -1,0 +1,24 @@
+.back-ball-box.data-v-6c777648 {
+    background-color: #cdddff;
+    border-radius: 50%;
+    bottom: 16vh;
+    color: #145eff;
+    font-size: 24rpx;
+    height: 80rpx;
+    padding: 16rpx;
+    position: fixed;
+    right: 24px;
+    width: 80rpx;
+    z-index: 99;
+}
+
+.back-top.data-v-6c777648 {
+    border-bottom: 1px solid #145eff;
+    padding-bottom: 16rpx;
+    text-align: center;
+}
+
+.back-index.data-v-6c777648 {
+    line-height: 48rpx;
+    text-align: center;
+}

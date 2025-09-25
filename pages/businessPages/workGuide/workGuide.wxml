@@ -1,0 +1,35 @@
+<view class="app data-v-767c79f3">
+    <view class="main data-v-767c79f3">
+        <view class="main-body data-v-767c79f3">
+            <view class="title-head title-common data-v-767c79f3">{{''+(guideInfo.handleItemName?guideInfo.handleItemName:'---')+''}}</view>
+            <view class="title-common data-v-767c79f3">一、服务对象</view>
+            <view class="title1-content data-v-767c79f3">{{''+(guideInfo.promiiselTimeDesc?guideInfo.promiiselTimeDesc:'---')+''}}</view>
+            <view class="title-common data-v-767c79f3">二、申请条件</view>
+            <view class="title1-content data-v-767c79f3">
+                <view class="_p data-v-767c79f3" wx:if="{{guideInfo&&guideInfo.handleCondition}}">
+                    <label class="_span data-v-767c79f3">
+                        <rich-text nodes="{{$root.g0}}"></rich-text>
+                    </label>
+                </view>
+            </view>
+            <view class="title-common data-v-767c79f3">三、申报材料</view>
+            <view class="title1-content declareFile data-v-767c79f3">
+                <view class="_p data-v-767c79f3" hidden="{{!showNone}}">--暂无--</view>
+                <view class="_p data-v-767c79f3" wx:for="{{materialsTableData}}" wx:for-item="row" wx:key="index">
+                    <label class="materials-required _span data-v-767c79f3" wx:if="{{row.isRequired=='1'}}">*</label>
+                    <label class="_span data-v-767c79f3">
+                        <label class="_span data-v-767c79f3">{{index+1+':'}}</label>{{row.serviceMaterials.materialsName+''}}</label>
+                    <label bindtap="__e" class="_span data-v-767c79f3" data-event-opts="{{[ [ 'tap',[ [ 'handleDowload',['$0','$1','$2'],[ [ ['materialsTableData','',index,'serviceMaterials.exampleFileId'] ],[ ['materialsTableData','',index,'serviceMaterials.materialsName'] ],[ ['materialsTableData','',index,'serviceMaterials'] ] ] ] ] ] ]}}" hidden="{{!row.serviceMaterials.exampleFileId}}" style="margin-left:24rpx;color:#2e82f1;">示例下载</label>
+                </view>
+            </view>
+            <view bindtap="__e" class="agreeInfo data-v-767c79f3" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}" hidden="{{!false}}">
+                <view class="agree-icon data-v-767c79f3">
+                    <label class="_span data-v-767c79f3" wx:if="{{isAgree}}">✔</label>
+                </view>
+                <view class="agree-text data-v-767c79f3">已阅读以上<label catchtap="__e" class="_span data-v-767c79f3" data-event-opts="{{[ [ 'tap',[ [ 'showAbout',['$event'] ] ] ] ]}}" style="color:#2e82f1;">《办事指南》</label>
+                </view>
+            </view>
+        </view>
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-767c79f3" data-event-opts="{{[ [ '^click',[ ['toRegistration'] ] ] ]}}" disabled="{{isAgree}}" shape="circle" type="primary" vueId="59134573-1" vueSlots="{{['default']}}">立即办理</u-button>
+    </view>
+</view>

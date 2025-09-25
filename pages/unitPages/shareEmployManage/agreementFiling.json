@@ -1,0 +1,14 @@
+{
+    "navigationBarTitleText": "用工备案",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-steps": "/uview-ui/components/u-steps/u-steps",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "mini-work-type": "/components/mini-workType/mini-workType",
+        "u-calendar": "/uview-ui/components/u-calendar/u-calendar",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-popup": "/uview-ui/components/u-popup/u-popup"
+    }
+}

@@ -1,0 +1,204 @@
+<view class="page-box data-v-19fde8dc">
+    <map class="data-v-19fde8dc" id="jobMap" includePoints="{{includePoints}}" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" scale="{{scale}}" style="width:100%;height:100vh;"></map>
+    <view class="search data-v-19fde8dc">
+        <view class="search_inner data-v-19fde8dc">
+            <view bindtap="__e" class="filter_btn data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'openModal',['$event'] ] ] ] ]}}">筛选<u-icon bind:__l="__l" class="data-v-19fde8dc" name="arrow-down-fill" size="26" vueId="25bfb3aa-1"></u-icon>
+            </view>
+            <u-search actionStyle="{{$root.a0}}" actionText="搜索" bind:__l="__l" bind:clear="__e" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-19fde8dc" data-event-opts="{{[ [ '^search',[ ['getFilterData'] ] ],[ '^custom',[ ['getFilterData'] ] ],[ '^clear',[ ['getFilterData'] ] ],[ '^input',[ [ '__set_model',[ '','keyWords','$event',[] ] ] ] ] ]}}" shape="square" style="flex:1;" value="{{keyWords}}" vueId="25bfb3aa-2"></u-search>
+        </view>
+        <view class="tab_box data-v-19fde8dc" style="{{'height:'+(showNavList?'816rpx':'0')+';'}}">
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',tabChecked===1?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[1] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{tabChecked===1?baseImgSrc+'/static/images/find/jobfair_hover.png':baseImgSrc+'/static/images/find/jobfair.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">现场</view>
+                <view class="_p data-v-19fde8dc">招聘会</view>
+            </view>
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',tabChecked===2?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[2] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{tabChecked===2?baseImgSrc+'/static/images/find/job_hover.png':baseImgSrc+'/static/images/find/job.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">招聘</view>
+                <view class="_p data-v-19fde8dc">岗位</view>
+            </view>
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',tabChecked===3?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[3] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{tabChecked===3?baseImgSrc+'/static/images/find/branch_hover.png':baseImgSrc+'/static/images/find/branch.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">服务</view>
+                <view class="_p data-v-19fde8dc">网点</view>
+            </view>
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',tabChecked===4?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[4] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{tabChecked===4?baseImgSrc+'/static/images/find/branch_hover.png':baseImgSrc+'/static/images/find/branch.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">培训</view>
+                <view class="_p data-v-19fde8dc">机构</view>
+            </view>
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',tabChecked===5?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[5] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{tabChecked===5?baseImgSrc+'/static/images/find/branch_hover.png':baseImgSrc+'/static/images/find/branch.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">评价</view>
+                <view class="_p data-v-19fde8dc">机构</view>
+            </view>
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',tabChecked===6?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[6] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{tabChecked===6?baseImgSrc+'/static/images/find/branch_hover.png':baseImgSrc+'/static/images/find/branch.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">幸福</view>
+                <view class="_p data-v-19fde8dc">里</view>
+            </view>
+            <view bindtap="__e" class="{{['tab','data-v-19fde8dc',isShowMyLoction?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleSetLocation',['$event'] ] ] ] ]}}">
+                <view class="img_box data-v-19fde8dc">
+                    <image alt class="_img data-v-19fde8dc" src="{{isShowMyLoction?baseImgSrc+'/static/images/find/position_hover.png':baseImgSrc+'/static/images/find/position.png'}}"></image>
+                </view>
+                <view class="_p data-v-19fde8dc">定位</view>
+                <view class="_p data-v-19fde8dc"></view>
+            </view>
+        </view>
+    </view>
+    <view class="btn_box data-v-19fde8dc">
+        <view bindtap="__e" class="tab data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'handleMapSize',[1] ] ] ] ]}}">
+            <view class="img_box data-v-19fde8dc">
+                <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/add.png'}}"></image>
+            </view>
+        </view>
+        <view bindtap="__e" class="tab data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'handleMapSize',[-1] ] ] ] ]}}">
+            <view class="img_box data-v-19fde8dc">
+                <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/re.png'}}"></image>
+            </view>
+        </view>
+        <view bindtap="__e" class="{{['tab','data-v-19fde8dc',isShowMyLoction?'tabChecked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleSetLocation',['$event'] ] ] ] ]}}">
+            <view class="img_box data-v-19fde8dc">
+                <image alt class="_img data-v-19fde8dc" src="{{isShowMyLoction?baseImgSrc+'/static/images/find/position_hover.png':baseImgSrc+'/static/images/find/position.png'}}"></image>
+            </view>
+        </view>
+    </view>
+    <view class="data_box data-v-19fde8dc" style="{{'top:'+(showList?'calc(100% - 130rpx)':'150rpx')+';'}}">
+        <view bindtap="__e" class="box_title data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">
+            <view class="box_inner_title data-v-19fde8dc">
+                <text class="data-v-19fde8dc" wx:if="{{tabChecked===1}}">{{'当前已找到'+totalCount+'个招聘会'}}</text>
+                <text class="data-v-19fde8dc" wx:if="{{tabChecked===2}}">{{'当前已找到'+totalCount+'个职位'}}</text>
+                <text class="data-v-19fde8dc" wx:if="{{tabChecked===3}}">{{'当前已找到'+totalCount+'个服务网点'}}</text>
+                <text class="data-v-19fde8dc" wx:if="{{tabChecked===4}}">{{'当前已找到'+totalCount+'个培训机构'}}</text>
+                <text class="data-v-19fde8dc" wx:if="{{tabChecked===5}}">{{'当前已找到'+totalCount+'个评价机构'}}</text>
+                <text class="data-v-19fde8dc" wx:if="{{tabChecked===6}}">{{'当前已找到'+totalCount+'个幸福里'}}</text>
+                <u-icon bind:__l="__l" class="data-v-19fde8dc" name="arrow-down-fill" size="36" vueId="25bfb3aa-3"></u-icon>
+            </view>
+        </view>
+        <scroll-view bindrefresherrefresh="__e" bindscrolltolower="__e" class="data-v-19fde8dc" data-event-opts="{{[ [ 'scrolltolower',[ [ 'loadMore',['$event'] ] ] ],[ 'refresherrefresh',[ [ 'refreshData',['$event'] ] ] ] ]}}" refresherEnabled="{{true}}" refresherTriggered="{{isRefreshing}}" scrollY="true" style="height:calc(100% - 120rpx);">
+            <view class="list_view data-v-19fde8dc" wx:if="{{tabChecked===1}}">
+                <yt-none bind:__l="__l" class="data-v-19fde8dc" isShow="{{$root.g0==0}}" tip="暂无相关信息" vueId="25bfb3aa-4"></yt-none>
+                <view bindtap="__e" class="jobfair-item data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'toJobfairDetail',['$0'],[ [ ['jobfairList','',index] ] ] ] ] ] ]}}" wx:for="{{jobfairList}}" wx:key="index">
+                    <view catchtap="__e" class="navigation data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0','$1'],[ [ ['jobfairList','',index,'acb303'] ],[ ['jobfairList','',index,'location'] ] ] ] ] ] ]}}">
+                        <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/navigation.png'}}"></image>
+                        <text class="data-v-19fde8dc">到这去</text>
+                    </view>
+                    <view class="jobfair-top data-v-19fde8dc">
+                        <view class="jobfair-name data-v-19fde8dc">{{''+item.acb331+''}}</view>
+                        <view class="jobfair-time data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="clock" style="color:#2847DF;" vueId="{{'25bfb3aa-5-'+index}}"></u-icon>{{''+item.acb333+'至'+item.acb334+''}}</view>
+                    </view>
+                    <view class="jobfair-bottom data-v-19fde8dc">
+                        <view class="jobfair-add data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map" style="color:#2847DF;" vueId="{{'25bfb3aa-6-'+index}}"></u-icon>{{''+item.acb303+''}}</view>
+                    </view>
+                </view>
+            </view>
+            <view class="list_view data-v-19fde8dc" wx:if="{{tabChecked===2}}">
+                <yt-none bind:__l="__l" class="data-v-19fde8dc" isShow="{{$root.g1==0}}" tip="暂无相关信息" vueId="25bfb3aa-7"></yt-none>
+                <view class="job-item data-v-19fde8dc" wx:for="{{jobList}}" wx:key="index">
+                    <view catchtap="__e" class="navigation data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0','$1'],[ [ ['jobList','',index,'acb303'] ],[ ['jobList','',index,'location'] ] ] ] ] ] ]}}">
+                        <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/navigation.png'}}"></image>
+                        <text class="data-v-19fde8dc">到这去</text>
+                    </view>
+                    <view bindtap="__e" class="job-top data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobDetail',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}">
+                        <view class="job-name data-v-19fde8dc" style="color:#2847DF;">{{''+item.acb213+''}}</view>
+                        <view class="job-money data-v-19fde8dc">{{item.slary}}</view>
+                    </view>
+                    <view class="job-bottom data-v-19fde8dc">
+                        <view class="job-company data-v-19fde8dc">
+                            <view class="ic ic-company _i data-v-19fde8dc"></view>
+                            <text class="data-v-19fde8dc">{{item.aab004}}</text>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="list_view data-v-19fde8dc" wx:if="{{tabChecked===3}}">
+                <yt-none bind:__l="__l" class="data-v-19fde8dc" isShow="{{$root.g2==0}}" tip="暂无相关信息" vueId="25bfb3aa-8"></yt-none>
+                <view class="jobfair-item data-v-19fde8dc" wx:for="{{serviceOrgList}}" wx:key="index">
+                    <view catchtap="__e" class="navigation data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0','$1'],[ [ ['serviceOrgList','',index,'aab502'] ],[ ['serviceOrgList','',index,'location'] ] ] ] ] ] ]}}">
+                        <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/navigation.png'}}"></image>
+                        <text class="data-v-19fde8dc">到这去</text>
+                    </view>
+                    <view class="jobfair-top data-v-19fde8dc">
+                        <view class="jobfair-name data-v-19fde8dc">{{''+item.bce302+'('+item.bce301Desc+')'}}</view>
+                        <view class="jobfair-time data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="clock" style="color:#2847DF;" vueId="{{'25bfb3aa-9-'+index}}"></u-icon>{{'联系电话：'+(item.aae005?item.aae005:'--')+''}}</view>
+                    </view>
+                    <view class="jobfair-bottom data-v-19fde8dc">
+                        <view class="jobfair-add data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map" style="color:#2847DF;" vueId="{{'25bfb3aa-10-'+index}}"></u-icon>{{''+item.aab502+''}}</view>
+                        <view catchtap="__e" class="jobfair-seat data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['serviceOrgList','',index] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map-fill" vueId="{{'25bfb3aa-11-'+index}}"></u-icon>距你<text class="data-v-19fde8dc">{{item.distanceKm?item.distanceKm:'--'}}</text>公里</view>
+                    </view>
+                </view>
+            </view>
+            <view class="list_view data-v-19fde8dc" wx:if="{{tabChecked===4}}">
+                <yt-none bind:__l="__l" class="data-v-19fde8dc" isShow="{{$root.g3==0}}" tip="暂无相关信息" vueId="25bfb3aa-12"></yt-none>
+                <view class="jobfair-item data-v-19fde8dc" wx:for="{{serviceOrgList}}" wx:key="index">
+                    <view catchtap="__e" class="navigation data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0','$1'],[ [ ['serviceOrgList','',index,'aab502'] ],[ ['serviceOrgList','',index,'location'] ] ] ] ] ] ]}}">
+                        <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/navigation.png'}}"></image>
+                        <text class="data-v-19fde8dc">到这去</text>
+                    </view>
+                    <view class="jobfair-top data-v-19fde8dc">
+                        <view class="jobfair-name data-v-19fde8dc">{{''+item.bce302+''}}</view>
+                    </view>
+                    <view class="jobfair-bottom data-v-19fde8dc">
+                        <view class="jobfair-add data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map" style="color:#2847DF;" vueId="{{'25bfb3aa-13-'+index}}"></u-icon>{{''+item.aab502+''}}</view>
+                        <view catchtap="__e" class="jobfair-seat data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['serviceOrgList','',index] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map-fill" vueId="{{'25bfb3aa-14-'+index}}"></u-icon>距你<text class="data-v-19fde8dc">{{item.distanceKm?item.distanceKm:'--'}}</text>公里</view>
+                    </view>
+                </view>
+            </view>
+            <view class="list_view data-v-19fde8dc" wx:if="{{tabChecked===5}}">
+                <yt-none bind:__l="__l" class="data-v-19fde8dc" isShow="{{$root.g4==0}}" tip="暂无相关信息" vueId="25bfb3aa-15"></yt-none>
+                <view class="jobfair-item data-v-19fde8dc" wx:for="{{serviceOrgList}}" wx:key="index">
+                    <view catchtap="__e" class="navigation data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0','$1'],[ [ ['serviceOrgList','',index,'aab502'] ],[ ['serviceOrgList','',index,'location'] ] ] ] ] ] ]}}">
+                        <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/navigation.png'}}"></image>
+                        <text class="data-v-19fde8dc">到这去</text>
+                    </view>
+                    <view class="jobfair-top data-v-19fde8dc">
+                        <view class="jobfair-name data-v-19fde8dc">{{''+item.bce302+''}}</view>
+                    </view>
+                    <view class="jobfair-bottom data-v-19fde8dc">
+                        <view class="jobfair-add data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map" style="color:#2847DF;" vueId="{{'25bfb3aa-16-'+index}}"></u-icon>{{''+item.aab502+''}}</view>
+                        <view catchtap="__e" class="jobfair-seat data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['serviceOrgList','',index] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map-fill" vueId="{{'25bfb3aa-17-'+index}}"></u-icon>距你<text class="data-v-19fde8dc">{{item.seat?item.seat:'--'}}</text>公里</view>
+                    </view>
+                </view>
+            </view>
+            <view class="list_view data-v-19fde8dc" wx:if="{{tabChecked===6}}">
+                <yt-none bind:__l="__l" class="data-v-19fde8dc" isShow="{{$root.g5==0}}" tip="暂无相关信息" vueId="25bfb3aa-18"></yt-none>
+                <view class="jobfair-item data-v-19fde8dc" wx:for="{{serviceOrgList}}" wx:key="index">
+                    <view catchtap="__e" class="navigation data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0','$1'],[ [ ['serviceOrgList','',index,'aab502'] ],[ ['serviceOrgList','',index,'location'] ] ] ] ] ] ]}}">
+                        <image alt class="_img data-v-19fde8dc" src="{{baseImgSrc+'/static/images/find/navigation.png'}}"></image>
+                        <text class="data-v-19fde8dc">到这去</text>
+                    </view>
+                    <view class="jobfair-top data-v-19fde8dc">
+                        <view class="jobfair-name data-v-19fde8dc">{{''+item.bce302+''}}</view>
+                    </view>
+                    <view class="jobfair-bottom data-v-19fde8dc">
+                        <view class="jobfair-add data-v-19fde8dc">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map" style="color:#2847DF;" vueId="{{'25bfb3aa-19-'+index}}"></u-icon>{{''+item.aab502+''}}</view>
+                        <view catchtap="__e" class="jobfair-seat data-v-19fde8dc" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['serviceOrgList','',index] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-19fde8dc" name="map-fill" vueId="{{'25bfb3aa-20-'+index}}"></u-icon>距你<text class="data-v-19fde8dc">{{item.seat?item.seat:'--'}}</text>公里</view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

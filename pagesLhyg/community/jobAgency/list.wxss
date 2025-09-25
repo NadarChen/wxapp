@@ -1,0 +1,85 @@
+.page-box .btn-add.data-v-5ddd4fe0 {
+    background-color: #fff;
+    border: 2rpx dashed #398efa;
+    border-radius: 16rpx;
+    color: #114faa;
+    font-size: 30rpx;
+    letter-spacing: 4rpx;
+    line-height: 88rpx;
+    margin: 24rpx;
+    text-align: center;
+}
+
+.page-box .list-box.data-v-5ddd4fe0 {
+    padding: 24rpx;
+}
+
+.page-box .list-box .list-item.data-v-5ddd4fe0 {
+    background-color: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 8rpx 16rpx 0rpx hsla(0,0%,80%,.4);
+    margin-bottom: 32rpx;
+    padding: 32rpx;
+}
+
+.page-box .list-box .list-item .item-title.data-v-5ddd4fe0 {
+    color: #333;
+    font-size: 36rpx;
+    font-weight: 600;
+    margin-bottom: 32rpx;
+}
+
+.page-box .list-box .list-item .tags-box.data-v-5ddd4fe0 {
+    margin-bottom: 10rpx;
+}
+
+.page-box .list-box .list-item .tags-box .tag.data-v-5ddd4fe0 {
+    margin-right: 10rpx;
+}
+
+.page-box .list-box .list-item .item-info.data-v-5ddd4fe0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 30rpx;
+    margin-bottom: 16rpx;
+}
+
+.page-box .list-box .list-item .item-info .label.data-v-5ddd4fe0 {
+    color: #969ba4;
+}
+
+.page-box .list-box .list-item .item-info .value.data-v-5ddd4fe0 {
+    color: #333;
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.page-box .list-box .list-item .btns-box.data-v-5ddd4fe0 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    gap: 20rpx;
+    margin-top: 40rpx;
+}
+
+.page-box .list-box .list-item .btns-box .btn.data-v-5ddd4fe0 {
+    background: #daa063;
+    border: 2rpx solid #daa063;
+    border-radius: 16rpx;
+    color: #fffefe;
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 32rpx;
+    height: 70rpx;
+    line-height: 70rpx;
+    text-align: center;
+}
+
+.page-box .list-box .list-item .btns-box .btn-delete.data-v-5ddd4fe0 {
+    background: #fff;
+    border: 2rpx solid #fa3534;
+    color: #fa3534;
+}

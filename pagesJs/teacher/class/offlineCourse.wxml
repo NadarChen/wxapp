@@ -1,0 +1,40 @@
+<view class="page-box data-v-52b560da">
+    <view class="top data-v-52b560da">
+        <view class="top-title data-v-52b560da">
+            <image class="top-icon data-v-52b560da" mode="aspectFit" src="{{courseScr01}}"></image>广南县2024年就业职业培训职业技能等级证第 126期《中式烹调师》</view>
+        <view class="top-row data-v-52b560da">培训学时：56学时</view>
+        <view class="top-row data-v-52b560da">培训时间：2024.10.15~2024.10.30</view>
+    </view>
+    <view class="cont data-v-52b560da">
+        <view class="cont-title data-v-52b560da">课程目录</view>
+        <view class="cont-tip data-v-52b560da">共7节课</view>
+        <view class="catalog data-v-52b560da">
+            <view class="catalog-item c-flex data-v-52b560da" wx:for="{{catalogList}}" wx:key="index">
+                <view class="catalog-item-left data-v-52b560da">
+                    <image class="catalog-item-left-icon data-v-52b560da" mode="aspectFit" src="{{staticSrc01}}"></image>
+                </view>
+                <view class="catalog-item-right data-v-52b560da">
+                    <view class="catalog-title c-flex data-v-52b560da">
+                        <view class="catalog-title-left data-v-52b560da">{{item.name}}</view>
+                        <u-icon bind:__l="__l" bind:click="__e" class="data-v-52b560da" data-event-opts="{{[ [ '^click',[ [ 'catalogChange',[index] ] ] ] ]}}" name="arrow-up" vueId="{{'03f73b6c-1-'+index}}" wx:if="{{item.isShow}}"></u-icon>
+                        <u-icon bind:__l="__l" bind:click="__e" class="data-v-52b560da" data-event-opts="{{[ [ '^click',[ [ 'catalogChange',[index] ] ] ] ]}}" name="arrow-down" vueId="{{'03f73b6c-2-'+index}}" wx:if="{{!item.isShow}}"></u-icon>
+                    </view>
+                    <view class="catalog-cont data-v-52b560da" wx:if="{{item.isShow}}">
+                        <view class="catalog-row c-flex data-v-52b560da">
+                            <view class="catalog-row-label data-v-52b560da">上课时间：</view>
+                            <view class="catalog-row-value c-flex-1 data-v-52b560da">2024-08-12 8:30~9:30</view>
+                        </view>
+                        <view class="catalog-row c-flex data-v-52b560da">
+                            <view class="catalog-row-label data-v-52b560da">授课老师：</view>
+                            <view class="catalog-row-value c-flex-1 data-v-52b560da">龚梓秋</view>
+                        </view>
+                        <view class="catalog-row c-flex data-v-52b560da">
+                            <view class="catalog-row-label data-v-52b560da">上课地点：</view>
+                            <view class="catalog-row-value c-flex-1 data-v-52b560da">云南省临沧市永德县大山乡 17 单元 176 室</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

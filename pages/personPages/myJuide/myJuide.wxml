@@ -1,0 +1,31 @@
+<view class="page-box data-v-5cec564e">
+    <view class="juide data-v-5cec564e">
+        <scroll-view bindscrolltolower="__e" class="juide-list data-v-5cec564e" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;">
+            <yt-none bind:__l="__l" class="data-v-5cec564e" isShow="{{showNone}}" tip="暂无相关咨询信息" vueId="409ef478-1"></yt-none>
+            <view bindtap="__e" class="juide-item data-v-5cec564e" data-event-opts="{{[ [ 'tap',[ [ 'handleChat',['$0',index],[ [ ['juideList','',index] ] ] ] ] ] ]}}" wx:for="{{juideList}}" wx:key="index">
+                <view class="juide-head data-v-5cec564e">
+                    <u-image bind:__l="__l" class="data-v-5cec564e" height="76" shape="circle" src="{{baseImgUrl+'/head1.png'}}" vueId="{{'409ef478-2-'+index}}" width="76"></u-image>
+                </view>
+                <view class="juide-info data-v-5cec564e">
+                    <view class="juide-top data-v-5cec564e">
+                        <view class="top-lt data-v-5cec564e">{{item.expert_name}}</view>
+                        <view class="chat-r-info-return data-v-5cec564e">
+                            <text class="data-v-5cec564e" style="color:#06AE56;" wx:if="{{item.answer_time}}">已回复</text>
+                            <text class="data-v-5cec564e" style="color:red;" wx:else>未回复</text>
+                        </view>
+                    </view>
+                    <view class="chat-r-info-label data-v-5cec564e">
+                        <view class="data-v-5cec564e" wx:if="{{item.answer_time}}">
+                            <view class="content data-v-5cec564e">{{item.answer_content}}</view>
+                            <view class="time data-v-5cec564e">{{item.answer_time}}</view>
+                        </view>
+                        <view class="data-v-5cec564e" wx:else>
+                            <view class="content data-v-5cec564e">{{item.question_content}}</view>
+                            <view class="time data-v-5cec564e">{{item.question_time}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

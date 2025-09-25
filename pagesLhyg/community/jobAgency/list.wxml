@@ -1,0 +1,42 @@
+<view class="page-box data-v-5ddd4fe0">
+    <view bindtap="__e" class="btn-add data-v-5ddd4fe0" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['1'] ] ] ] ]}}">新增</view>
+    <u-dropdown bind:__l="__l" bind:open="__e" class="data-v-5ddd4fe0 vue-ref" data-event-opts="{{[ [ '^open',[ ['openDropdown'] ] ] ]}}" data-ref="uDropdown" vueId="5dcd2d26-1" vueSlots="{{['default']}}">
+        <u-dropdown-item bind:__l="__l" class="data-v-5ddd4fe0" title="{{search2Title||'用工基地'}}" vueId="{{'5dcd2d26-2'+','+'5dcd2d26-1'}}"></u-dropdown-item>
+        <u-dropdown-item bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-5ddd4fe0" data-event-opts="{{[ [ '^change',[ ['searchChange'] ] ],[ '^input',[ [ '__set_model',[ '','acb2a1','$event',[] ] ] ] ] ]}}" options="{{jobListLG}}" title="{{acb2a1?$root.m0:'工种类型'}}" value="{{acb2a1}}" vueId="{{'5dcd2d26-3'+','+'5dcd2d26-1'}}"></u-dropdown-item>
+    </u-dropdown>
+    <scroll-view bindscrolltolower="__e" class="data-v-5ddd4fe0" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-5ddd4fe0" isShow="{{noData}}" tip="暂无岗位数据" vueId="5dcd2d26-4"></yt-none>
+        <view class="list-box data-v-5ddd4fe0">
+            <view bindtap="__e" class="list-item data-v-5ddd4fe0" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['3','$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="item-title data-v-5ddd4fe0">{{''+(item.$orig.acb213||'--')+''}}</view>
+                <view class="tags-box data-v-5ddd4fe0">
+                    <u-tag bind:__l="__l" class="tag data-v-5ddd4fe0" mode="light" text="{{item.$orig.acc217?item.g0:'不限'}}" vueId="{{'5dcd2d26-5-'+index}}"></u-tag>
+                    <u-tag bind:__l="__l" class="tag data-v-5ddd4fe0" mode="light" text="{{item.$orig.aac011?item.g1:'不限'}}" vueId="{{'5dcd2d26-6-'+index}}"></u-tag>
+                </view>
+                <view class="item-info data-v-5ddd4fe0">
+                    <view class="label data-v-5ddd4fe0">用工基地：</view>
+                    <view class="value data-v-5ddd4fe0">{{''+(item.$orig.bcb01c||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-5ddd4fe0">
+                    <view class="label data-v-5ddd4fe0">需求人数：</view>
+                    <view class="value data-v-5ddd4fe0">{{''+(item.$orig.acb21g||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-5ddd4fe0">
+                    <view class="label data-v-5ddd4fe0">联系人：</view>
+                    <view class="value data-v-5ddd4fe0">{{''+(item.$orig.aae004||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-5ddd4fe0">
+                    <view class="label data-v-5ddd4fe0">联系电话：</view>
+                    <view class="value data-v-5ddd4fe0">{{''+(item.$orig.aae005||'--')+''}}</view>
+                </view>
+                <view class="btns-box data-v-5ddd4fe0">
+                    <view catchtap="__e" class="btn btn-edit data-v-5ddd4fe0" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['2','$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">编辑</view>
+                    <view catchtap="__e" class="btn btn-set data-v-5ddd4fe0" data-event-opts="{{[ [ 'tap',[ [ 'handleFile',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">{{''+(item.$orig.acb01h=='0'?'回退':'归档')+''}}</view>
+                    <view catchtap="__e" class="btn btn-set data-v-5ddd4fe0" data-event-opts="{{[ [ 'tap',[ [ 'handleWork',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">派工</view>
+                    <view catchtap="__e" class="btn btn-delete data-v-5ddd4fe0" data-event-opts="{{[ [ 'tap',[ [ 'handleDelete',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">删除</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-5ddd4fe0" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','search2Show','$event',[] ] ] ] ] ]}}" disabled="{{disabledJd}}" list="{{options2}}" value="{{search2Show}}" vueId="5dcd2d26-7"></u-select>
+</view>

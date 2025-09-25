@@ -1,0 +1,50 @@
+.page-box.data-v-a69a6eb8 {
+    padding: 15rpx;
+}
+
+.right-text.data-v-a69a6eb8 {
+    background-color: #f0f2f9;
+    color: #0453f5;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    margin-bottom: 10rpx;
+    text-align: right;
+}
+
+.slot-content.data-v-a69a6eb8 {
+    color: #283e6b;
+    font-size: 28rpx;
+    font-weight: 700;
+    height: 350rpx;
+    padding-left: 30rpx;
+    text-align: center;
+}
+
+.icon_box.data-v-a69a6eb8 {
+    height: 150rpx;
+    padding-top: 60rpx;
+    text-align: center;
+}
+
+.text_box.data-v-a69a6eb8 {
+    margin-bottom: 40rpx;
+}
+
+.lhyg-pageMain.data-v-a69a6eb8 {
+    background-color: #fff;
+    height: 92vh;
+    overflow-y: scroll;
+    padding-left: 40rpx;
+}
+
+.submit-box.data-v-a69a6eb8 {
+    margin-bottom: 200rpx;
+    margin-top: 24rpx;
+}
+
+.title.data-v-a69a6eb8 {
+    color: #2979ff;
+    padding: 20rpx 0 0;
+    text-align: center;
+}

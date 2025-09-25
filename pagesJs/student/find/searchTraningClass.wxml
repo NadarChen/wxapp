@@ -1,0 +1,48 @@
+<view class="page-box data-v-1aaf536b">
+    <view class="cont data-v-1aaf536b">
+        <view class="cont-title-tip data-v-1aaf536b" wx:if="{{$root.g0>0}}">已选工种：<text class="data-v-1aaf536b">{{queryPm.bcb013[0]}}</text>
+        </view>
+        <view class="cont-null data-v-1aaf536b" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-1aaf536b" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-1aaf536b">暂无内容</view>
+        </view>
+        <view class="cont-item c-flex data-v-1aaf536b" wx:if="{{$root.g1>0}}" wx:for="{{list}}" wx:key="index">
+            <view class="cont-item-left data-v-1aaf536b">
+                <view class="{{['cont-item-state','','data-v-1aaf536b',item.status===2?'cont-item-state-plus ':'']}}" wx:if="{{item.status&&item.status!==null&&item.status!==''}}">{{''+(item.status===1?'报名中':'报名截止')+''}}</view>
+                <image class="cont-item-pic data-v-1aaf536b" mode="aspectFill" src="{{classBgSrc02}}"></image>
+                <view class="cont-item-personNum data-v-1aaf536b">
+                    <text class="data-v-1aaf536b">{{(item.count&&item.count!==''&&item.count!==null?item.count:0)+'人报名'}}</text>
+                </view>
+            </view>
+            <view class="cont-item-right data-v-1aaf536b">
+                <view class="cont-item-title data-v-1aaf536b">{{item.bdf037}}</view>
+                <view class="cont-item-tag data-v-1aaf536b">{{''+(item.bcb013&&item.bcb013!==null&&item.bcb013!==''?item.bcb013:'')+''}}<text class="data-v-1aaf536b">{{item.bcb015&&item.bcb015!==null&&item.bcb015!==''?'|':''}}</text>{{item.bcb015Name+''}}</view>
+                <view class="cont-item-time data-v-1aaf536b">{{item.bdf031+'开班'}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-1aaf536b" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="3b3b9afb-1" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-1aaf536b" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','areaShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="top" value="{{areaShow}}" vueId="3b3b9afb-2" vueSlots="{{['default']}}">
+        <view class="areaPop data-v-1aaf536b">
+            <view class="areaPop-top data-v-1aaf536b">筛选<u-icon bind:__l="__l" bind:click="__e" class="areaPop-top-icon data-v-1aaf536b" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" name="close" size="36" vueId="{{'3b3b9afb-3'+','+'3b3b9afb-2'}}"></u-icon>
+            </view>
+            <view class="areaPop-title data-v-1aaf536b">工种等级</view>
+            <view class="areaPop-cont data-v-1aaf536b">
+                <view bindtap="__e" class="{{['areaPop-cont-item','data-v-1aaf536b',selectedAddr1===item.value?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}" data-event-params="{{ { item:item } }}" wx:for="{{workTypeGradeList}}" wx:key="index">{{''+item.label+''}}</view>
+            </view>
+            <view class="areaPop-title data-v-1aaf536b">全部职业(工种)</view>
+            <view class="areaPop-search data-v-1aaf536b">
+                <u-search bgColor="#EFF2F9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-1aaf536b" color="#333333" data-event-opts="{{[ [ '^change',[ ['getWorkType'] ] ],[ '^input',[ [ '__set_model',[ '','bdz002','$event',[] ] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入工种名称" placeholderColor="#999999" searchIconColor="#999999" showAction="{{false}}" value="{{bdz002}}" vueId="{{'3b3b9afb-4'+','+'3b3b9afb-2'}}"></u-search>
+            </view>
+            <scroll-view class="areaPop-cont-view data-v-1aaf536b" scrollY="true" style="{{'height:'+scrollHeight+'rpx'+';'}}">
+                <view class="areaPop-cont data-v-1aaf536b">
+                    <view bindtap="__e" class="{{['areaPop-cont-item','data-v-1aaf536b',item.check?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'workSelect',[index] ] ] ] ]}}" wx:for="{{workTypeList}}" wx:key="index">{{''+item.bdz002+''}}</view>
+                </view>
+            </scroll-view>
+            <view class="areaPop-bottom c-flex data-v-1aaf536b">
+                <view bindtap="__e" class="areaPop-bottom-left c-flex-1 data-v-1aaf536b" data-event-opts="{{[ [ 'tap',[ [ 'resetPage',['$event'] ] ] ] ]}}">重置</view>
+                <view bindtap="__e" class="areaPop-bottom-right c-flex-2 data-v-1aaf536b" data-event-opts="{{[ [ 'tap',[ [ 'submitPage',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

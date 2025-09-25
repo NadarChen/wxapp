@@ -1,0 +1,30 @@
+<view class="tabbar data-v-9e146b38">
+    <view class="tabbar-list data-v-9e146b38">
+        <view bindtap="__e" class="{{['data-v-9e146b38',true?'tabbar-item':'',current==index?'active':'',item.isUp!=undefined?'isUp':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0',index],[ [ ['tabBarList','',index] ] ] ] ] ] ]}}" wx:for="{{tabBarList}}" wx:key="index">
+            <view bindtap="__e" class="isUp-out data-v-9e146b38" data-event-opts="{{[ [ 'tap',[ [ 'showVoice',['$event'] ] ] ] ]}}" wx:if="{{item.isUp!=undefined}}">
+                <view class="isUp-inset data-v-9e146b38">
+                    <view class="bar-icon data-v-9e146b38">
+                        <u-image bind:__l="__l" class="data-v-9e146b38" height="100%" src="{{baseImgUrl+item.icon}}" vueId="{{'6dc40322-1-'+index}}" width="100%"></u-image>
+                    </view>
+                </view>
+            </view>
+            <view class="bar-icon data-v-9e146b38" wx:else>
+                <u-image bind:__l="__l" class="data-v-9e146b38" height="100%" src="{{baseImgUrl+item.icon}}" vueId="{{'6dc40322-2-'+index}}" width="100%" wx:if="{{current!=index}}"></u-image>
+                <u-image bind:__l="__l" class="data-v-9e146b38" height="100%" src="{{baseImgUrl+item.iconHover}}" vueId="{{'6dc40322-3-'+index}}" width="100%" wx:else></u-image>
+            </view>
+            <view class="bar-text data-v-9e146b38">{{item.name}}</view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="24" class="data-v-9e146b38" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','isVoiceShow','$event',[] ] ] ] ] ]}}" height="560rpx" mode="bottom" value="{{isVoiceShow}}" vueId="6dc40322-4" vueSlots="{{['default']}}">
+        <view class="voice-box data-v-9e146b38">
+            <view class="voice-title data-v-9e146b38">{{voiceText}}</view>
+            <view class="voice-btn data-v-9e146b38">
+                <view class="voice-jumper data-v-9e146b38">
+                    <view class="voice-shadow data-v-9e146b38"></view>
+                    <view class="voice-shadow data-v-9e146b38"></view>
+                    <u-image bind:__l="__l" catch:touchend="__e" catch:touchstart="__e" class="data-v-9e146b38" data-event-opts="{{[ [ '^touchstart',[ ['touchStart'] ] ],[ '^touchend',[ ['touchEnd'] ] ] ]}}" height="180rpx" src="{{baseImgUrl+'/ic_voice_btn.png'}}" vueId="{{'6dc40322-5'+','+'6dc40322-4'}}" width="180rpx"></u-image>
+                </view>
+            </view>
+        </view>
+    </u-popup>
+</view>

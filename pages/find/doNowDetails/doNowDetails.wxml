@@ -1,0 +1,3 @@
+<view>
+    <view class="_div">{{richTxt}}</view>
+</view>

@@ -1,0 +1,10 @@
+<view class="u-tabs data-v-3b2b1a80" style="{{'background:'+bgColor+';'}}">
+    <view class="data-v-3b2b1a80" id="{{id}}">
+        <scroll-view class="u-scroll-view data-v-3b2b1a80" scrollLeft="{{scrollLeft}}" scrollWithAnimation="{{true}}" scrollX="{{true}}">
+            <view class="{{['u-scroll-box','data-v-3b2b1a80',!isScroll?'u-tabs-scorll-flex':'']}}">
+                <view bindtap="__e" class="u-tab-item u-line-1 data-v-3b2b1a80" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" id="{{'u-tab-item-'+index}}" style="{{item.s0}}" wx:for="{{$root.l0}}" wx:key="index">{{''+( item.$orig[name]||item.$orig['name'] )+''}}</view>
+                <view class="u-tab-bar data-v-3b2b1a80" style="{{$root.s1}}" wx:if="{{showBar}}"></view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

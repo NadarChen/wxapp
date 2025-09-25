@@ -1,0 +1,18 @@
+{
+    "navigationBarTitleText": "招聘会详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-tag": "/uview-ui/components/u-tag/u-tag",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "yt-address": "/components/yt-address/yt-address",
+        "u-checkbox-group": "/uview-ui/components/u-checkbox-group/u-checkbox-group",
+        "u-checkbox": "/uview-ui/components/u-checkbox/u-checkbox",
+        "slide-top": "/components/slideTop/slideTop"
+    }
+}

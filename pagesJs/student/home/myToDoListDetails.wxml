@@ -1,0 +1,64 @@
+<view class="page-box data-v-e97edaf4">
+    <view class="page-cont data-v-e97edaf4">
+        <view class="evaluate-top c-flex data-v-e97edaf4" wx:if="{{$root.m0}}">
+            <view class="evaluate-top-left data-v-e97edaf4">
+                <view class="evaluate-top-left-title data-v-e97edaf4">期待您的反馈</view>
+                <view class="evaluate-top-left-tip data-v-e97edaf4">请您对以下的创业指导进行评价！</view>
+            </view>
+            <image class="evaluate-top-right data-v-e97edaf4" mode="widthFix" src="{{evaluateIcon01}}"></image>
+        </view>
+        <view class="info-box data-v-e97edaf4">
+            <view class="info-top-name c-flex data-v-e97edaf4">
+                <view class="c-flex-1 data-v-e97edaf4">创业指导</view>
+                <view class="info-top-name-label data-v-e97edaf4">指导老师：</view>
+                <view class="info-top-name-value data-v-e97edaf4">{{''+(infoObj.aac003Tea&&infoObj.aac003Tea!==null&&infoObj.aac003Tea!==''?infoObj.aac003Tea:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e97edaf4">
+                <view class="info-row-label data-v-e97edaf4">指导内容：</view>
+                <view class="info-row-value  c-flex-1 data-v-e97edaf4">{{'指导内容：'+(infoObj.bde006&&infoObj.bde006!==null&&infoObj.bde006!==''?infoObj.bde006:'')+''}}</view>
+            </view>
+            <view class="info-line data-v-e97edaf4"></view>
+            <view class="info-row c-flex data-v-e97edaf4">
+                <view class="info-row-label data-v-e97edaf4">指导时间：</view>
+                <view class="info-row-value c-flex-1 data-v-e97edaf4">{{infoObj.bde003+' ~ '+infoObj.bde004}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e97edaf4">
+                <view class="info-row-label data-v-e97edaf4">指导地点：</view>
+                <view class="info-row-value c-flex-1 data-v-e97edaf4">{{''+(infoObj.bde005&&infoObj.bde005!==null&&infoObj.bde005!==''?infoObj.bde005:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e97edaf4" wx:if="{{$root.m1}}">
+                <view class="info-row-label data-v-e97edaf4">指导学员：</view>
+                <view class="info-row-value c-flex-1 data-v-e97edaf4">{{''+(infoObj.aac003Stu&&infoObj.aac003Stu!==null&&infoObj.aac003Stu!==''?infoObj.aac003Stu:'')+''}}</view>
+            </view>
+            <view class="info-row c-flex data-v-e97edaf4" wx:if="{{$root.m2}}">
+                <view class="info-row-label data-v-e97edaf4">处理时间：</view>
+                <view class="info-row-value c-flex-1 data-v-e97edaf4">{{''+(infoObj.bde007&&infoObj.bde007!==null&&infoObj.bde007!==''?infoObj.bde007:'')+''}}</view>
+            </view>
+        </view>
+        <view class="info-box data-v-e97edaf4">
+            <view class="info-top-name c-flex data-v-e97edaf4">
+                <view class="c-flex-1 data-v-e97edaf4">您的评价</view>
+            </view>
+            <view class="evaluate-title data-v-e97edaf4">01、您对本次创业指导的满意程度</view>
+            <view class="evaluate-star c-flex data-v-e97edaf4">
+                <view bindtap="__e" class="evaluate-star-item data-v-e97edaf4" data-event-opts="{{[ [ 'tap',[ [ 'evaluatePage',[index] ] ] ] ]}}" wx:for="{{starList}}" wx:key="index">
+                    <image class="evaluate-star-item-pic data-v-e97edaf4" mode="aspectFit" src="{{item.defaultIcon}}" wx:if="{{!item.isCheck}}"></image>
+                    <image class="evaluate-star-item-pic data-v-e97edaf4" mode="aspectFit" src="{{item.selectedIcon}}" wx:else></image>
+                </view>
+            </view>
+            <view class="evaluate-title data-v-e97edaf4">02、是否需要再次指导</view>
+            <view class="evaluate-radio c-flex data-v-e97edaf4">
+                <view bindtap="__e" class="{{['evaluate-radio-item','data-v-e97edaf4',selectRadioIndex===index?'evaluate-radio-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectRadio',[index] ] ] ] ]}}" wx:for="{{2}}" wx:key="index">{{''+(index===0?'否':'是')+''}}</view>
+            </view>
+            <view class="evaluate-title data-v-e97edaf4">03、待解决的问题</view>
+            <view class="evaluate-auto data-v-e97edaf4">
+                <view class="data-v-e97edaf4" wx:if="{{$root.m3}}">{{''+(infoObj.bde005Stu&&infoObj.bde005Stu!==null&&infoObj.bde005Stu!==''?infoObj.bde005Stu:'')+''}}</view>
+                <u-input autoHeight="{{autoHeight}}" bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-e97edaf4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','value','$event',[] ] ] ] ] ]}}" height="{{height}}" placeholder="请输入" type="{{type}}" value="{{value}}" vueId="465b8180-1" wx:if="{{$root.m4}}"></u-input>
+            </view>
+        </view>
+    </view>
+    <view class="page-bottom c-flex data-v-e97edaf4" wx:if="{{$root.m5}}">
+        <view bindtap="__e" class="page-bottom-left c-flex-1 data-v-e97edaf4" data-event-opts="{{[ [ 'tap',[ [ 'cancelPage',['$event'] ] ] ] ]}}">取消</view>
+        <view bindtap="__e" class="page-bottom-right c-flex-2 data-v-e97edaf4" data-event-opts="{{[ [ 'tap',[ [ 'submit',['$event'] ] ] ] ]}}">提交</view>
+    </view>
+</view>

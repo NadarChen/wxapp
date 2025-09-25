@@ -1,0 +1,73 @@
+.page-box .df.data-v-5d467726 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.page-box .top-box.data-v-5d467726 {
+    background: #fff;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 24rpx;
+    padding: 32rpx;
+}
+
+.page-box .top-box .top-info.data-v-5d467726 {
+    font-size: 36rpx;
+    font-weight: 600;
+    text-align: center;
+}
+
+.page-box .top-box .top-info .info-box.data-v-5d467726 {
+    margin-left: 10rpx;
+}
+
+.page-box .top-box .top-info .label.data-v-5d467726 {
+    color: #000;
+    margin-bottom: 10rpx;
+}
+
+.page-box .top-box .top-info .value.data-v-5d467726 {
+    color: #398efa;
+}
+
+.page-box .top-box .top-info .total-num.data-v-5d467726 {
+    font-size: 42rpx;
+}
+
+.page-box .points-box.data-v-5d467726 {
+    padding: 24rpx;
+}
+
+.page-box .points-box .points-item.data-v-5d467726 {
+    background-color: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 8rpx 16rpx 0rpx hsla(0,0%,80%,.4);
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 32rpx;
+    padding: 32rpx;
+}
+
+.page-box .points-box .points-item .point-name.data-v-5d467726 {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 600;
+    margin-bottom: 16rpx;
+}
+
+.page-box .points-box .points-item .point-time.data-v-5d467726 {
+    color: #969ba4;
+    font-size: 28rpx;
+}
+
+.page-box .points-box .points-item .point-num.data-v-5d467726 {
+    color: #e14141;
+    font-size: 42rpx;
+    font-weight: 600;
+}
+
+.page-box .points-box .points-item .add.data-v-5d467726 {
+    color: #42b983;
+}

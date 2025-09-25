@@ -1,0 +1,48 @@
+<view class="shieldperson page-box data-v-5a34d8d7">
+    <view class="page_title data-v-5a34d8d7">
+        <view class="title_left data-v-5a34d8d7">已屏蔽求职者</view>
+        <view bindtap="__e" class="shield_btn data-v-5a34d8d7" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">添加屏蔽</view>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="data-v-5a34d8d7" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:clac(100% - 90rpx);">
+        <yt-none bind:__l="__l" class="data-v-5a34d8d7" isShow="{{$root.g0}}" tip="暂无已屏蔽人员" vueId="273279e2-1"></yt-none>
+        <view class="out_box data-v-5a34d8d7">
+            <view class="person data-v-5a34d8d7" wx:for="{{personList}}" wx:key="index">
+                <view class="person_left data-v-5a34d8d7">
+                    <view class="name data-v-5a34d8d7">{{item.ace815}}</view>
+                    <view class="time data-v-5a34d8d7">{{'屏蔽时间:'+(item.aae036||'未知')}}</view>
+                </view>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-5a34d8d7" data-event-opts="{{[ [ '^click',[ [ 'handleCancleShield',['$0'],[ [ ['personList','',index,'ace2d0'] ] ] ] ] ] ]}}" size="mini" type="error" vueId="{{'273279e2-2-'+index}}" vueSlots="{{['default']}}">取消屏蔽</u-button>
+            </view>
+        </view>
+    </scroll-view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-5a34d8d7" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" value="{{show}}" vueId="273279e2-3" vueSlots="{{['default']}}" width="100%">
+        <view class="data-v-5a34d8d7" style="height:100%;">
+            <view class="data-v-5a34d8d7" style="height:190rpx;padding:90rpx 64rpx 0 64rpx;">
+                <u-search actionText="搜索" bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-5a34d8d7" data-event-opts="{{[ [ '^search',[ ['searchPerson'] ] ],[ '^custom',[ ['searchPerson'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入求职者全名" showAction="{{true}}" value="{{keyword}}" vueId="{{'273279e2-4'+','+'273279e2-3'}}"></u-search>
+            </view>
+            <view class="data-v-5a34d8d7" style="height:calc(100% - 190rpx);">
+                <scroll-view class="fair-list data-v-5a34d8d7" scrollY="true" style="height:100%;">
+                    <yt-none bind:__l="__l" class="data-v-5a34d8d7" isShow="{{$root.g1}}" tip="暂无相关人员信息" vueId="{{'273279e2-5'+','+'273279e2-3'}}"></yt-none>
+                    <view class="fair-item data-v-5a34d8d7" wx:for="{{SearchPersonList}}" wx:key="index">
+                        <view class="personal-info data-v-5a34d8d7">
+                            <view class="info-box data-v-5a34d8d7">
+                                <u-image bind:__l="__l" class="data-v-5a34d8d7" height="102" shape="circle" src="{{item.imgUrl}}" vueId="{{'273279e2-6-'+index+','+'273279e2-3'}}" width="102"></u-image>
+                                <view class="info-list data-v-5a34d8d7">
+                                    <view class="info-top data-v-5a34d8d7">
+                                        <view class="decr-title data-v-5a34d8d7">{{item.aac003}}</view>
+                                        <u-button bind:__l="__l" bind:click="__e" class="data-v-5a34d8d7" data-event-opts="{{[ [ '^click',[ [ 'handleSureShield',['$0'],[ [ ['SearchPersonList','',index,'aac001'] ] ] ] ] ] ]}}" size="mini" type="error" vueId="{{'273279e2-7-'+index+','+'273279e2-3'}}" vueSlots="{{['default']}}">屏蔽</u-button>
+                                    </view>
+                                    <view class="info-decr data-v-5a34d8d7">
+                                        <text class="data-v-5a34d8d7">{{(item.age?item.age:'-')+'岁'}}</text>
+                                        <text class="data-v-5a34d8d7">{{item.aac004Desc?item.aac004Desc:'性别未知'}}</text>
+                                        <text class="data-v-5a34d8d7">{{item.aac011Desc?item.aac011Desc:'学历未知'}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </view>
+        </view>
+    </u-popup>
+</view>

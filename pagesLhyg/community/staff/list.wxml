@@ -1,0 +1,48 @@
+<view class="page-box data-v-3f0d5b62">
+    <view class="search-box data-v-3f0d5b62">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-3f0d5b62" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入姓名" value="{{keyword}}" vueId="bac2dc38-1"></u-search>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="data-v-3f0d5b62" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-3f0d5b62" isShow="{{noData}}" tip="暂无人员数据" vueId="bac2dc38-2"></yt-none>
+        <view class="list-box data-v-3f0d5b62">
+            <view bindtap="__e" class="list-item data-v-3f0d5b62" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['2','$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-3f0d5b62">
+                    <text class="data-v-3f0d5b62">{{item.aac003||'--'}}</text>
+                    <u-tag bind:__l="__l" class="tag data-v-3f0d5b62" mode="light" text="{{item.isPost=='1'?'在岗':'待岗'}}" vueId="{{'bac2dc38-3-'+index}}"></u-tag>
+                </view>
+                <view class="item-info data-v-3f0d5b62">
+                    <view class="label data-v-3f0d5b62">电话号码：</view>
+                    <view class="value data-v-3f0d5b62">{{''+(item.acb501||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-3f0d5b62">
+                    <view class="label data-v-3f0d5b62">期望岗位：</view>
+                    <view class="value data-v-3f0d5b62">{{''+(item.acc3c3Desc||'--')+''}}</view>
+                </view>
+                <view class="btns-box data-v-3f0d5b62">
+                    <view catchtap="__e" class="btn btn-edit data-v-3f0d5b62" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['1','$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">编辑</view>
+                    <view catchtap="__e" class="btn btn-set data-v-3f0d5b62" data-event-opts="{{[ [ 'tap',[ [ 'toWorkInfo',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">工单信息</view>
+                    <view catchtap="__e" class="btn btn-kq data-v-3f0d5b62" data-event-opts="{{[ [ 'tap',[ [ 'toAttendance',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">考勤查询</view>
+                    <view catchtap="__e" class="btn btn-sg data-v-3f0d5b62" data-event-opts="{{[ [ 'tap',[ [ 'toPost',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">上岗</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-modal asyncClose="{{true}}" bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-3f0d5b62 vue-ref" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','modalShow','$event',[] ] ] ] ] ]}}" data-ref="uModal" showCancelButton="{{true}}" title="选择岗位" value="{{modalShow}}" vueId="bac2dc38-4" vueSlots="{{['default']}}" width="80%">
+        <view class="slot-content list-box data-v-3f0d5b62">
+            <scroll-view bindscrolltolower="__e" class="data-v-3f0d5b62" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScrollModal',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:60vh;">
+                <yt-none bind:__l="__l" class="data-v-3f0d5b62" isShow="{{noDataAll}}" tip="暂无人员数据" vueId="{{'bac2dc38-5'+','+'bac2dc38-4'}}"></yt-none>
+                <u-radio-group bind:__l="__l" class="data-v-3f0d5b62" vueId="{{'bac2dc38-6'+','+'bac2dc38-4'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-radio bind:__l="__l" bind:change="__e" class="data-v-3f0d5b62" data-event-opts="{{[ [ '^change',[ [ 'radioChange',['$0'],[ [ ['disWorkList','',index] ] ] ] ] ] ]}}" name="{{item.acb213}}" vueId="{{'bac2dc38-7-'+index+','+'bac2dc38-6'}}" vueSlots="{{['default']}}" wx:for="{{disWorkList}}" wx:key="index">
+                        <view class="list-item data-v-3f0d5b62">
+                            <view class="item-title data-v-3f0d5b62">{{''+(item.acb213||'--')+''}}</view>
+                            <view class="item-info data-v-3f0d5b62">
+                                <view class="label data-v-3f0d5b62">用工基地：</view>
+                                <view class="value data-v-3f0d5b62">{{''+(item.bcb01c||'--')+''}}</view>
+                            </view>
+                        </view>
+                    </u-radio>
+                </u-radio-group>
+            </scroll-view>
+        </view>
+    </u-modal>
+</view>

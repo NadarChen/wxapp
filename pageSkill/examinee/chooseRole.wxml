@@ -1,0 +1,19 @@
+<view class="data-v-9bec5766" wx:if="{{$root.g0>0}}">
+    <view class="title3 data-v-9bec5766">请选择签章：</view>
+    <view class="uni-padding-wrap uni-common-mt data-v-9bec5766" wx:for="{{listDate}}" wx:key="index">
+        <button bindtap="__e" class="data-v-9bec5766" data-event-opts="{{[ [ 'tap',[ [ 'signWithPin',['$0'],[ [ ['listDate','',index] ] ] ] ] ] ]}}" style="width:90%;margin-top:20px;" type="default">{{item.entName}}</button>
+    </view>
+</view>
+<view class="page-box data-v-9bec5766" wx:else>
+    <view class="title1 data-v-9bec5766">请选择您需要使用的“身份”</view>
+    <view class="title2 data-v-9bec5766">便于我们为你展示个性化服务</view>
+    <view class="data-v-9bec5766" wx:for="{{list}}" wx:key="index">
+        <view class="role-item data-v-9bec5766" wx:if="{{userType==item.type&&item.isShow}}">
+            <view class="role-left data-v-9bec5766">
+                <image class="role-img data-v-9bec5766" src="{{item.imgUrl}}"></image>
+                <view class="role-name data-v-9bec5766">{{item.roleName}}</view>
+            </view>
+            <view bindtap="__e" class="role-btn data-v-9bec5766" data-event-opts="{{[ [ 'tap',[ [ 'toRole',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">立即使用</view>
+        </view>
+    </view>
+</view>

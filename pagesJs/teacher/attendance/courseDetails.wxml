@@ -1,0 +1,63 @@
+<view class="page-box data-v-57c58dbe">
+    <view class="cont data-v-57c58dbe">
+        <view class="cont-top data-v-57c58dbe">
+            <view class="person-title data-v-57c58dbe">{{''+form.bde024+''}}</view>
+            <view class="course-cont data-v-57c58dbe">
+                <view class="course-cont-row data-v-57c58dbe">{{'上课时间：'+form.bde051+'~'+form.bde028}}</view>
+                <view class="course-cont-row data-v-57c58dbe">{{'上课地点：'+form.baf017}}</view>
+            </view>
+            <view class="cont-top-title c-flex data-v-57c58dbe">
+                <view class="cont-top-title-label c-flex-1 data-v-57c58dbe">打卡详情</view>
+            </view>
+            <view class="cont-top-search data-v-57c58dbe">
+                <u-search bgColor="#87A7F0" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-57c58dbe" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['personStatics'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['queryParams'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryParams.aac003}}" vueId="be26a9f0-1"></u-search>
+            </view>
+        </view>
+        <view class="cont-mid data-v-57c58dbe">
+            <view class="data-v-57c58dbe" wx:if="{{$root.g0>0}}">
+                <view class="cont-item data-v-57c58dbe" wx:for="{{personList}}" wx:key="index">
+                    <view class="cont-item-date data-v-57c58dbe">{{''+item.aac003+''}}<view class="cont-item-type data-v-57c58dbe" wx:if="{{index===0}}">(教师)</view>
+                        <view class="cont-item-tag data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne===1&&item.teacherCountDetailVo.statusTwo===1}}">全勤</view>
+                        <view class="cont-item-tag-plus cont-item-tag data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne===3||item.teacherCountDetailVo.statusTwo===3}}">缺卡</view>
+                    </view>
+                    <view class="cont-item-row cont-item-row-one c-flex data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne!==3||item.teacherCountDetailVo.statusTwo!==3}}">
+                        <view class="cont-item-row-left data-v-57c58dbe">
+                            <view class="cont-item-row-circle data-v-57c58dbe"></view>
+                        </view>
+                        <view class="cont-item-row-right data-v-57c58dbe">
+                            <view class="cont-item-title data-v-57c58dbe">{{''+(item.teacherCountDetailVo.statusOne!==3?'上课签到':'上课未打卡')+''}}<text class="cont-item-value data-v-57c58dbe">{{item.teacherCountDetailVo.bdc003&&item.teacherCountDetailVo.bdc003!==null&&item.teacherCountDetailVo.bdc003!==''?item.teacherCountDetailVo.bdc003:''}}</text>
+                                <text class="cont-item-tip data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne===2}}">(迟到)</text>
+                                <text class="cont-item-tip data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne===4}}">异常打卡</text>
+                            </view>
+                            <view class="cont-item-address data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.bdc004&&item.teacherCountDetailVo.bdc004!==null&&item.teacherCountDetailVo.bdc004!==''}}">
+                                <u-icon bind:__l="__l" class="cont-item-address-icon data-v-57c58dbe" color="#666666" name="map" size="30" vueId="{{'be26a9f0-2-'+index}}"></u-icon>{{item.teacherCountDetailVo.bdc004+''}}</view>
+                        </view>
+                    </view>
+                    <view class="cont-item-row c-flex data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne!==3||item.teacherCountDetailVo.statusTwo!==3}}">
+                        <view class="cont-item-row-left data-v-57c58dbe">
+                            <view class="cont-item-row-circle data-v-57c58dbe"></view>
+                        </view>
+                        <view class="cont-item-row-right data-v-57c58dbe">
+                            <view class="cont-item-title data-v-57c58dbe">{{''+(item.teacherCountDetailVo.statusTwo!==3?'下课签退':'下课未打卡')+''}}<text class="cont-item-value data-v-57c58dbe">{{item.teacherCountDetailVo.bdc008&&item.teacherCountDetailVo.bdc008!==null&&item.teacherCountDetailVo.bdc008!==''?item.teacherCountDetailVo.bdc008:''}}</text>
+                                <text class="cont-item-tip data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusTwo===2}}">(早退)</text>
+                                <text class="cont-item-tip data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusTwo===4}}">异常打卡</text>
+                            </view>
+                            <view class="cont-item-address data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.bdc009&&item.teacherCountDetailVo.bdc009!==null&&item.teacherCountDetailVo.bdc009!==''}}">
+                                <u-icon bind:__l="__l" class="cont-item-address-icon data-v-57c58dbe" color="#666666" name="map" size="30" vueId="{{'be26a9f0-3-'+index}}"></u-icon>{{item.teacherCountDetailVo.bdc009+''}}</view>
+                        </view>
+                    </view>
+                    <view class="cont-item-null data-v-57c58dbe" wx:if="{{item.teacherCountDetailVo.statusOne===3&&item.teacherCountDetailVo.statusTwo===3}}">
+                        <image class="cont-item-null-icon data-v-57c58dbe" mode="aspectFit" src="{{nullSrc01}}"></image>
+                        <view class="cont-item-null-tip data-v-57c58dbe">没有打卡记录</view>
+                    </view>
+                </view>
+            </view>
+            <view class="cont-item data-v-57c58dbe" wx:else>
+                <view class="cont-item-null data-v-57c58dbe">
+                    <image class="cont-item-null-icon data-v-57c58dbe" mode="aspectFit" src="{{nullSrc01}}"></image>
+                    <view class="cont-item-null-tip data-v-57c58dbe">没有打卡记录</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

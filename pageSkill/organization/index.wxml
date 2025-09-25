@@ -1,0 +1,17 @@
+<view class="organization-box data-v-d842679e">
+    <view class="item-header data-v-d842679e">
+        <view class="title data-v-d842679e">请选择下列筛选条件筛选机构</view>
+    </view>
+    <view class="item.content data-v-d842679e">
+        <view class="card-box data-v-d842679e">
+            <view bindtap="__e" class="card data-v-d842679e" data-event-opts="{{[ [ 'tap',[ [ 'cardClick',['$0'],[ [ ['cardList','id',item.id] ] ] ] ] ] ]}}" wx:for="{{cardList}}" wx:for-index="__i0__" wx:key="id">
+                <view class="card-left data-v-d842679e">
+                    <image mode class="data-v-d842679e" src="{{item.img}}" style="width:36px;height:36px;"></image>
+                    <view class="card-title data-v-d842679e">{{item.label}}</view>
+                </view>
+                <u-icon bind:__l="__l" class="data-v-d842679e" name="arrow-right" size="28" vueId="{{'30098a16-1-'+__i0__}}"></u-icon>
+            </view>
+        </view>
+        <view class="btn data-v-d842679e"></view>
+    </view>
+</view>

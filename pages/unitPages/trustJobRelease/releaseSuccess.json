@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "职位发布成功",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image"
+    }
+}

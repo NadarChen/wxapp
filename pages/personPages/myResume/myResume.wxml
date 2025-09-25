@@ -1,0 +1,273 @@
+<view class="page-box data-v-4b98e0f4">
+    <view class="resume-wrap data-v-4b98e0f4">
+        <view class="resume-info data-v-4b98e0f4">
+            <view class="resume-info-wrap data-v-4b98e0f4">
+                <view class="resume-lt data-v-4b98e0f4">
+                    <view class="resume-name data-v-4b98e0f4">{{current_person.acc201}}</view>
+                    <view bindtap="__e" class="ic ic-edit _i data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'modifyResumeName',['$event'] ] ] ] ]}}"></view>
+                </view>
+                <view class="resume-rt data-v-4b98e0f4">
+                    <view bindtap="__e" class="person-status data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">
+                        <text class="data-v-4b98e0f4">{{current_person.acc04t=='1'?'在职-正在找工作':current_person.acc04t=='2'?'离职-正在找工作':current_person.acc04t=='3'?'在职-看看机会':current_person.acc04t=='4'?'在职-暂不找工作':'求职状态'}}</text>
+                        <u-icon bind:__l="__l" class="status-down data-v-4b98e0f4" color="#145EFF" name="arrow-down-fill" size="16" vueId="6c3ee240-1"></u-icon>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="person-box data-v-4b98e0f4">
+            <view class="person-top data-v-4b98e0f4">
+                <view bindtap="__e" class="person-head data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'previewImage',['$event'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="data-v-4b98e0f4" height="148rpx" src="{{headImg}}" vueId="6c3ee240-2" width="148rpx"></u-image>
+                </view>
+                <view class="person-info data-v-4b98e0f4">
+                    <view class="info-lt data-v-4b98e0f4">
+                        <view class="person-name data-v-4b98e0f4">
+                            <text class="data-v-4b98e0f4">{{current_person.aac003?current_person.aac003:$root.m0}}</text>
+                        </view>
+                        <view class="person-decr data-v-4b98e0f4">
+                            <view class="decr-lt data-v-4b98e0f4">
+                                <text class="data-v-4b98e0f4">{{(current_person.age?current_person.age:'--')+'岁'}}</text>
+                                <text class="data-v-4b98e0f4">{{current_person.acc217?$root.g0:'--'}}</text>
+                                <text class="data-v-4b98e0f4">{{current_person.aac011Desc?current_person.aac011Desc:'--'}}</text>
+                            </view>
+                            <view class="decr-rt data-v-4b98e0f4">
+                                <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#cccccc" data-event-opts="{{[ [ '^click',[ ['toPageBaseInfo'] ] ] ]}}" name="arrow-right" size="28" vueId="6c3ee240-3"></u-icon>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="person-bottom data-v-4b98e0f4">
+                <view class="person-phone data-v-4b98e0f4">
+                    <view class="ic ic-yuan _i data-v-4b98e0f4">
+                        <u-icon bind:__l="__l" class="data-v-4b98e0f4" name="{{imgSrc+'/static/images/ic_p.png'}}" size="30" vueId="6c3ee240-4"></u-icon>
+                    </view>
+                    <text class="data-v-4b98e0f4">手机号码：</text>
+                    <text class="data-v-4b98e0f4">{{current_person.aac067||'--'}}</text>
+                </view>
+                <view class="person-email data-v-4b98e0f4">
+                    <view class="ic ic-yuan _i data-v-4b98e0f4">
+                        <u-icon bind:__l="__l" class="data-v-4b98e0f4" name="{{imgSrc+'/static/images/ic_email.png'}}" size="30" vueId="6c3ee240-5"></u-icon>
+                    </view>
+                    <text class="data-v-4b98e0f4">电子邮箱：</text>
+                    <text class="data-v-4b98e0f4">{{current_person.aae159?current_person.aae159:'--'}}</text>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item data-v-4b98e0f4" wx:if="{{$root.g1>0}}">
+            <view class="resume-title data-v-4b98e0f4">
+                <view class="resume-title-top data-v-4b98e0f4">
+                    <view class="title-lt data-v-4b98e0f4">求职意向</view>
+                </view>
+                <view class=" resume-title-plus data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#145EFF" data-event-opts="{{[ [ '^click',[ ['toPagePost'] ] ] ]}}" name="plus-circle" size="36" vueId="6c3ee240-6"></u-icon>
+                </view>
+            </view>
+            <view class="resume-list data-v-4b98e0f4">
+                <view class="list-box data-v-4b98e0f4" wx:for="{{current_resume}}" wx:key="index">
+                    <view class="box-lt data-v-4b98e0f4">
+                        <view class="box-title data-v-4b98e0f4">
+                            <u-image bind:__l="__l" class="box-tip data-v-4b98e0f4" height="24rpx" src="{{imgSrc+'/static/images/ic_yuan_tip.png'}}" vueId="{{'6c3ee240-7-'+index}}" width="24rpx"></u-image>
+                        </view>
+                        <view class="box-decr data-v-4b98e0f4">
+                            <view class="list-item data-v-4b98e0f4">
+                                <view class="item-decr data-v-4b98e0f4">期望职位<text class="data-v-4b98e0f4">{{item.aca112}}</text>
+                                </view>
+                                <view class="item-decr data-v-4b98e0f4">期望月薪<text class="data-v-4b98e0f4">{{item.acc034Desc}}</text>
+                                </view>
+                                <view class="item-decr data-v-4b98e0f4">期望地点<text class="data-v-4b98e0f4">{{item.acb202}}</text>
+                                </view>
+                                <view class="item-decr data-v-4b98e0f4">期望工作性质<text class="data-v-4b98e0f4">{{item.acb469Desc}}</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="box-rt data-v-4b98e0f4">
+                        <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#cccccc" data-event-opts="{{[ [ '^click',[ [ 'toPagePost',['$0'],[ [ ['current_resume','',index] ] ] ] ] ] ]}}" name="arrow-right" size="28" vueId="{{'6c3ee240-8-'+index}}"></u-icon>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item-no-wrap data-v-4b98e0f4" wx:if="{{$root.g2<1}}">
+            <view bindtap="__e" class="resume-item-no data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'toPagePost',['$event'] ] ] ] ]}}">
+                <view class="resume-lt-no data-v-4b98e0f4">
+                    <view class="resume-name data-v-4b98e0f4">求职意向<text class="data-v-4b98e0f4" style="color:#145EFF;">填了单位才能查到你哟</text>
+                    </view>
+                    <view class="resume-decr data-v-4b98e0f4">期望所从事职业的选择</view>
+                </view>
+                <view class="resume-rt-no data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" class="data-v-4b98e0f4" color="#333333" name="plus-circle" size="36" vueId="6c3ee240-9"></u-icon>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item data-v-4b98e0f4" wx:if="{{$root.g3>0}}">
+            <view class="resume-title data-v-4b98e0f4">
+                <view class="resume-title-top data-v-4b98e0f4">
+                    <view class="title-lt data-v-4b98e0f4">工作/实习经历</view>
+                </view>
+                <view class="title-rt data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#145EFF" data-event-opts="{{[ [ '^click',[ ['toPageJob'] ] ] ]}}" name="plus-circle" size="36" vueId="6c3ee240-10"></u-icon>
+                </view>
+            </view>
+            <view class="resume-list data-v-4b98e0f4">
+                <view class="list-box data-v-4b98e0f4" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="box-lt data-v-4b98e0f4">
+                        <view class="box-title data-v-4b98e0f4">
+                            <u-image bind:__l="__l" class="box-tip data-v-4b98e0f4" height="24rpx" src="{{imgSrc+'/static/images/ic_flow.png'}}" vueId="{{'6c3ee240-11-'+index}}" width="24rpx"></u-image>
+                            <text class="data-v-4b98e0f4">{{item.$orig.aab004}}</text>
+                        </view>
+                        <view class="box-decr data-v-4b98e0f4">
+                            <view class="decr-gary data-v-4b98e0f4">
+                                <text class="data-v-4b98e0f4">{{item.$orig.jobTimeLine}}</text>
+                                <text class="data-v-4b98e0f4">{{item.$orig.aca112}}</text>
+                            </view>
+                            <view class="decr-black data-v-4b98e0f4">
+                                <label class="_span data-v-4b98e0f4">{{item.g4}}</label>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="box-rt data-v-4b98e0f4">
+                        <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#cccccc" data-event-opts="{{[ [ '^click',[ [ 'toPageJob',['$0'],[ [ ['current_job','',index] ] ] ] ] ] ]}}" name="arrow-right" size="28" vueId="{{'6c3ee240-12-'+index}}"></u-icon>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item-no-wrap data-v-4b98e0f4" wx:if="{{$root.g5<1}}">
+            <view bindtap="__e" class="resume-item-no data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'toPageJob',['$event'] ] ] ] ]}}">
+                <view class="resume-lt-no data-v-4b98e0f4">
+                    <view class="resume-name data-v-4b98e0f4">工作/实习经历</view>
+                    <view class="resume-decr data-v-4b98e0f4">应聘人员真实的工作经历</view>
+                </view>
+                <view class="resume-rt-no data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" class="data-v-4b98e0f4" color="#333333" name="plus-circle" size="36" vueId="6c3ee240-13"></u-icon>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item data-v-4b98e0f4" wx:if="{{$root.g6>0}}">
+            <view bindtap="__e" class="resume-title data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'toPageEdu',['$event'] ] ] ] ]}}">
+                <view class="resume-title-top data-v-4b98e0f4">
+                    <view class="title-lt data-v-4b98e0f4">教育经历</view>
+                </view>
+                <view class="title-rt data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" class="data-v-4b98e0f4" color="#145EFF" name="plus-circle" size="36" vueId="6c3ee240-14"></u-icon>
+                </view>
+            </view>
+            <view class="resume-list data-v-4b98e0f4">
+                <view class="list-box data-v-4b98e0f4" wx:for="{{$root.l1}}" wx:key="index">
+                    <view class="box-lt data-v-4b98e0f4">
+                        <view class="box-title data-v-4b98e0f4">
+                            <u-image bind:__l="__l" class="box-tip data-v-4b98e0f4" height="24rpx" src="{{imgSrc+'/static/images/ic_flow.png'}}" vueId="{{'6c3ee240-15-'+index}}" width="24rpx"></u-image>
+                            <text class="data-v-4b98e0f4">{{item.$orig.acc261}}</text>
+                        </view>
+                        <view class="box-decr data-v-4b98e0f4">
+                            <view class="decr-gary data-v-4b98e0f4">
+                                <text class="data-v-4b98e0f4">{{(item.$orig.aae030Desc?item.g7:'未知')+'至'+(item.$orig.aae031Desc?item.g8:'未知')}}</text>
+                                <text class="data-v-4b98e0f4">{{item.$orig.acc262Desc?item.$orig.acc262Desc:'--'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="box-rt data-v-4b98e0f4">
+                        <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#cccccc" data-event-opts="{{[ [ '^click',[ [ 'toPageEdu',['$0'],[ [ ['current_edu','',index] ] ] ] ] ] ]}}" name="arrow-right" size="28" vueId="{{'6c3ee240-16-'+index}}"></u-icon>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item-no-wrap data-v-4b98e0f4" wx:if="{{$root.g9<1}}">
+            <view class="resume-item-no data-v-4b98e0f4">
+                <view class="resume-lt-no data-v-4b98e0f4">
+                    <view class="resume-name data-v-4b98e0f4">教育经历</view>
+                    <view class="resume-decr data-v-4b98e0f4">教育经历叙述在校表现</view>
+                </view>
+                <view class="resume-rt-no data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#333333" data-event-opts="{{[ [ '^click',[ ['toPageEdu'] ] ] ]}}" name="plus-circle" size="36" vueId="6c3ee240-17"></u-icon>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item data-v-4b98e0f4" wx:if="{{$root.g10>0}}">
+            <view class="resume-title data-v-4b98e0f4">
+                <view class="resume-title-top data-v-4b98e0f4">
+                    <view class="title-lt data-v-4b98e0f4">语言能力</view>
+                </view>
+                <view class="title-rt data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#145EFF" data-event-opts="{{[ [ '^click',[ ['toPageLanguage'] ] ] ]}}" name="plus-circle" size="36" vueId="6c3ee240-18"></u-icon>
+                </view>
+            </view>
+            <view class="resume-list data-v-4b98e0f4">
+                <view class="list-box data-v-4b98e0f4" wx:for="{{current_languages}}" wx:key="index">
+                    <view class="box-lt data-v-4b98e0f4">
+                        <view class="box-title data-v-4b98e0f4">
+                            <u-image bind:__l="__l" class="box-tip data-v-4b98e0f4" height="24rpx" src="{{imgSrc+'/static/images/ic_flow.png'}}" vueId="{{'6c3ee240-19-'+index}}" width="24rpx"></u-image>
+                            <text class="data-v-4b98e0f4">{{item.acc241Desc}}</text>
+                        </view>
+                        <view class="box-decr data-v-4b98e0f4">
+                            <view class="decr-item data-v-4b98e0f4">熟练程度：<text class="data-v-4b98e0f4">{{item.acc242Desc}}</text>
+                            </view>
+                            <view class="decr-item data-v-4b98e0f4">读写能力：<text class="data-v-4b98e0f4">{{item.acc243Desc}}</text>
+                            </view>
+                            <view class="decr-item data-v-4b98e0f4">听说能力：<text class="data-v-4b98e0f4">{{item.acc244Desc}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="box-rt data-v-4b98e0f4">
+                        <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#cccccc" data-event-opts="{{[ [ '^click',[ [ 'toPageLanguage',['$0'],[ [ ['current_languages','',index] ] ] ] ] ] ]}}" name="arrow-right" size="28" vueId="{{'6c3ee240-20-'+index}}"></u-icon>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item-no-wrap data-v-4b98e0f4" wx:if="{{$root.g11<1}}">
+            <view class="resume-item-no data-v-4b98e0f4">
+                <view class="resume-lt-no data-v-4b98e0f4">
+                    <view class="resume-name data-v-4b98e0f4">语言能力</view>
+                    <view class="resume-decr data-v-4b98e0f4">理论和业务经验的清晰展示</view>
+                </view>
+                <view class="resume-rt-no data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#333333" data-event-opts="{{[ [ '^click',[ ['toPageLanguage'] ] ] ]}}" name="plus-circle" size="36" vueId="6c3ee240-21"></u-icon>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item data-v-4b98e0f4" wx:if="{{current_person.acc209!=null}}">
+            <view class="resume-title data-v-4b98e0f4">
+                <view class="resume-title-top data-v-4b98e0f4">
+                    <view class="title-lt data-v-4b98e0f4">自我评价</view>
+                </view>
+                <view bindtap="__e" class="ic ic-edit _i data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'toPageEvaluation',['$event'] ] ] ] ]}}"></view>
+            </view>
+            <view class="resume-list data-v-4b98e0f4">
+                <view class="list-box data-v-4b98e0f4">
+                    <view class="box-decr data-v-4b98e0f4">
+                        <view class="decr-black _div data-v-4b98e0f4">{{$root.g12}}</view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="resume-item-no-wrap data-v-4b98e0f4" wx:if="{{current_person.acc209==null}}">
+            <view class="resume-item-no data-v-4b98e0f4">
+                <view class="resume-lt-no data-v-4b98e0f4">
+                    <view class="resume-name data-v-4b98e0f4">自我评价</view>
+                    <view class="resume-decr data-v-4b98e0f4">突出人生自我价值的描述</view>
+                </view>
+                <view class="resume-rt-no data-v-4b98e0f4">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-4b98e0f4" color="#333333" data-event-opts="{{[ [ '^click',[ ['toPageEvaluation'] ] ] ]}}" name="plus-circle" size="36" vueId="6c3ee240-22"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+    <back-index bind:__l="__l" class="data-v-4b98e0f4" vueId="6c3ee240-23"></back-index>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-4b98e0f4" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','statusShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{statusShow}}" vueId="6c3ee240-24" vueSlots="{{['default']}}">
+        <view class="apply-choice data-v-4b98e0f4">
+            <view class="choice-title data-v-4b98e0f4">选择就职状态</view>
+            <view class="choice-list data-v-4b98e0f4">
+                <u-radio-group bind:__l="__l" bind:change="__e" class="data-v-4b98e0f4" data-event-opts="{{[ [ '^change',[ ['radioGroupChange'] ] ] ]}}" value="{{choose_acc04t}}" vueId="{{'6c3ee240-25'+','+'6c3ee240-24'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-radio bind:__l="__l" class="data-v-4b98e0f4" name="1" vueId="{{'6c3ee240-26'+','+'6c3ee240-25'}}" vueSlots="{{['default']}}">在职-正在找工作</u-radio>
+                    <u-radio bind:__l="__l" class="data-v-4b98e0f4" name="2" vueId="{{'6c3ee240-27'+','+'6c3ee240-25'}}" vueSlots="{{['default']}}">离职-正在找工作</u-radio>
+                    <u-radio bind:__l="__l" class="data-v-4b98e0f4" name="3" vueId="{{'6c3ee240-28'+','+'6c3ee240-25'}}" vueSlots="{{['default']}}">在职-看看机会</u-radio>
+                    <u-radio bind:__l="__l" class="data-v-4b98e0f4" name="4" vueId="{{'6c3ee240-29'+','+'6c3ee240-25'}}" vueSlots="{{['default']}}">在职-暂不找工作</u-radio>
+                </u-radio-group>
+            </view>
+            <view class="choice-btn data-v-4b98e0f4">
+                <view bindtap="__e" class="btn-reset data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}">关闭</view>
+                <view bindtap="__e" class="btn-yes data-v-4b98e0f4" data-event-opts="{{[ [ 'tap',[ [ 'fnChoose',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

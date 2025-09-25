@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "扫码签章",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-loading": "/uview-ui/components/u-loading/u-loading"
+    }
+}

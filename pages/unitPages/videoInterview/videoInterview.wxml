@@ -1,0 +1,35 @@
+<view class="page-box data-v-3aed4b97">
+    <view class="tab-box data-v-3aed4b97">
+        <view class="tab-con data-v-3aed4b97">
+            <scroll-view bindscrolltolower="__e" class="data-v-3aed4b97" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;">
+                <yt-none bind:__l="__l" class="data-v-3aed4b97" isShow="{{showNone}}" tip="暂无视频面试信息" vueId="22bca84f-1"></yt-none>
+                <view class="invite-list data-v-3aed4b97">
+                    <view class="invite-item data-v-3aed4b97" wx:for="{{inviteList}}" wx:key="index">
+                        <view class="invite-center data-v-3aed4b97">
+                            <view class="invite-name data-v-3aed4b97">
+                                <view class="data-v-3aed4b97">您与：</view>
+                                <view class="data-v-3aed4b97">
+                                    <text class="data-v-3aed4b97">{{item.aac003}}</text>就职位:[<text class="data-v-3aed4b97">{{item.aca112}}</text>]达成面试共识</view>
+                            </view>
+                            <view class="invite-decr data-v-3aed4b97">
+                                <view class="data-v-3aed4b97">
+                                    <view class="ic ic-clock _i data-v-3aed4b97"></view>
+                                    <text class="data-v-3aed4b97">{{'面试时间：'+(item.acb222?item.acb222:'--')}}</text>
+                                </view>
+                                <view class="data-v-3aed4b97">
+                                    <text class="data-v-3aed4b97">{{'面试人联系方式：'+(item.acb224?item.acb224:'--')+'/'+(item.acb225?item.acb225:'--')}}</text>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="invite-bottom data-v-3aed4b97">
+                            <view bindtap="__e" class="btn btn-blue data-v-3aed4b97" data-event-opts="{{[ [ 'tap',[ [ 'handleChat',['$0'],[ [ ['inviteList','',index] ] ] ] ] ] ]}}">
+                                <u-icon bind:__l="__l" class="data-v-3aed4b97" color="#145EFF" name="chat-fill" size="28" vueId="{{'22bca84f-2-'+index}}"></u-icon>
+                                <text class="data-v-3aed4b97">视频面试</text>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+</view>

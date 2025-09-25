@@ -1,0 +1,65 @@
+<view class="page-box">
+    <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="40641e73-1" vueSlots="{{['default']}}">
+        <view class="bg">
+            <view class="title">申请信息</view>
+            <view wx:if="{{form.aac003}}">
+                <u-form-item bind:__l="__l" label="人员名称" labelWidth="{{labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'40641e73-2'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'40641e73-3'+','+'40641e73-2'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" label="个人联系电话" labelWidth="{{labelWidth}}" prop="aae005Gr" required="{{true}}" vueId="{{'40641e73-4'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae005Gr','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae005Gr}}" vueId="{{'40641e73-5'+','+'40641e73-4'}}"></u-input>
+                </u-form-item>
+            </view>
+            <view wx:if="{{form.aab004}}">
+                <u-form-item bind:__l="__l" label="单位名称" labelWidth="{{labelWidth}}" prop="aab004" required="{{true}}" vueId="{{'40641e73-6'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab004','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aab004}}" vueId="{{'40641e73-7'+','+'40641e73-6'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" label="单位联系电话" labelWidth="{{labelWidth}}" prop="aae005Dw" required="{{true}}" vueId="{{'40641e73-8'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae005Dw','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae005Dw}}" vueId="{{'40641e73-9'+','+'40641e73-8'}}"></u-input>
+                </u-form-item>
+            </view>
+            <u-form-item bind:__l="__l" label="职业指导类别" labelWidth="{{labelWidth}}" prop="acc690" required="{{true}}" vueId="{{'40641e73-10'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" collect="ACC690" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc690','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acc690}}" vueId="{{'40641e73-11'+','+'40641e73-10'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="申请日期" labelWidth="{{labelWidth}}" prop="adc705" required="{{true}}" vueId="{{'40641e73-12'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','adc705','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.adc705}}" vueId="{{'40641e73-13'+','+'40641e73-12'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="指导需求描述" labelPosition="top" prop="acc04y" required="{{true}}" vueId="{{'40641e73-14'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc04y','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.acc04y}}" vueId="{{'40641e73-15'+','+'40641e73-14'}}"></u-input>
+            </u-form-item>
+        </view>
+        <view class="bg" wx:if="{{form.aae571}}">
+            <view class="title">指导反馈信息</view>
+            <u-form-item bind:__l="__l" label="指导时间" labelWidth="{{labelWidth}}" prop="acc231" required="{{true}}" vueId="{{'40641e73-16'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc231','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acc231}}" vueId="{{'40641e73-17'+','+'40641e73-16'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="指导方式" labelWidth="{{labelWidth}}" prop="acc691" required="{{true}}" vueId="{{'40641e73-18'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" collect="ACC691" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc691','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acc691}}" vueId="{{'40641e73-19'+','+'40641e73-18'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="指导内容" labelWidth="{{labelWidth}}" prop="acc232" required="{{true}}" vueId="{{'40641e73-20'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc232','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acc232}}" vueId="{{'40641e73-21'+','+'40641e73-20'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="指导效果" labelWidth="{{labelWidth}}" prop="acc234" required="{{true}}" vueId="{{'40641e73-22'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" collect="ACC234" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc234','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acc234}}" vueId="{{'40641e73-23'+','+'40641e73-22'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="反馈意见" labelWidth="{{labelWidth}}" prop="aae569" required="{{true}}" vueId="{{'40641e73-24'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae569','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae569}}" vueId="{{'40641e73-25'+','+'40641e73-24'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="反馈时间" labelWidth="{{labelWidth}}" prop="aae571" required="{{true}}" vueId="{{'40641e73-26'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae571','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae571}}" vueId="{{'40641e73-27'+','+'40641e73-26'}}"></u-input>
+            </u-form-item>
+        </view>
+        <view class="bg" wx:if="{{form.acg009}}">
+            <view class="title">指导评价信息</view>
+            <u-form-item bind:__l="__l" label="评价分数" labelWidth="{{labelWidth}}" prop="aae572" required="{{true}}" vueId="{{'40641e73-28'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-rate activeColor="#FFAC00" bind:__l="__l" disabled="{{true}}" minCount="1" size="62" value="{{form.aae572}}" vueId="{{'40641e73-29'+','+'40641e73-28'}}"></u-rate>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="评价内容" labelWidth="{{labelWidth}}" prop="acg008" required="{{true}}" vueId="{{'40641e73-30'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acg008','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acg008}}" vueId="{{'40641e73-31'+','+'40641e73-30'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="评价时间" labelWidth="{{labelWidth}}" prop="acg009" required="{{true}}" vueId="{{'40641e73-32'+','+'40641e73-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acg009','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.acg009}}" vueId="{{'40641e73-33'+','+'40641e73-32'}}"></u-input>
+            </u-form-item>
+        </view>
+    </u-form>
+</view>

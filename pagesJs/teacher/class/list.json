@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "我的班级",
+    "navigationBarTextStyle": "white",
+    "onReachBottomDistance": 50,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore"
+    }
+}

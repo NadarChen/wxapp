@@ -1,0 +1,50 @@
+<view class="page-box data-v-c7cf17f2">
+    <map circles="{{circles}}" class="data-v-c7cf17f2" id="map" latitude="{{myLatitude}}" longitude="{{myLongitude}}" markers="{{markers}}" scale="{{mapScale}}" style="width:100%;height:90vh;"></map>
+    <view class="top-content data-v-c7cf17f2">
+        <view class="title-box data-v-c7cf17f2">
+            <u-image bind:__l="__l" class="data-v-c7cf17f2" height="98" src="{{userInfo.aac004==1?malePic:femalePic}}" style="display:inline-block;" vueId="3212e442-1" width="98"></u-image>
+            <view class="title-des data-v-c7cf17f2">
+                <view class="data-v-c7cf17f2">{{'用工人员：'+userInfo.aac003}}</view>
+                <view class="data-v-c7cf17f2">{{'职位名称：'+userInfo.acb213}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="middle-content data-v-c7cf17f2">
+        <view class="middle-title-box data-v-c7cf17f2">
+            <view class="data-v-c7cf17f2">{{adz223+' '+week}}</view>
+        </view>
+        <view class="middle-content-box data-v-c7cf17f2">
+            <view class="middle-common data-v-c7cf17f2">
+                <view class="des-circle data-v-c7cf17f2" style="{{'background:'+(!attendanceInfo.adz226?'#BBBBBB':attendanceInfo.adz226==1?'#17B149':'#f83669')+';'}}">
+                    <text class="data-v-c7cf17f2" wx:if="{{attendanceInfo.adz226}}">已</text>
+                    <text class="data-v-c7cf17f2">未</text>
+                </view>
+                <view class="des-right data-v-c7cf17f2">
+                    <view class="des-right-daka-line data-v-c7cf17f2" wx:if="{{attendanceInfo.adz224}}">
+                        <view class="data-v-c7cf17f2">{{attendanceInfo.adz224Str}}</view>
+                        <view class="data-v-c7cf17f2" style="{{'background:'+(attendanceInfo.adz226==1?'#17B149':'#f83669')+';'}}">{{$root.g0}}</view>
+                    </view>
+                    <view class="data-v-c7cf17f2" wx:if="{{attendanceInfo.adz224}}">
+                        <view class="ic ic-seat-gary _i data-v-c7cf17f2" style="margin-right:5rpx;"></view>{{''+attendanceInfo.adz225}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="middle-content2 data-v-c7cf17f2">
+        <view class="data-v-c7cf17f2">{{'当前位置：'+adz225}}</view>
+        <u-image bind:__l="__l" bind:click="__e" class="data-v-c7cf17f2" data-event-opts="{{[ [ '^click',[ ['initLocation'] ] ] ]}}" height="24" src="{{baseImgUrl+'attendance_shuaxin.png'}}" style="display:inline-block;" vueId="3212e442-2" width="24"></u-image>
+    </view>
+    <view bindtap="__e" class="bottom-daka data-v-c7cf17f2" data-event-opts="{{[ [ 'tap',[ ['toAttendance'] ] ] ]}}">
+        <view class="data-v-c7cf17f2">打卡</view>
+        <view class="data-v-c7cf17f2">{{adz224}}</view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="15" class="data-v-c7cf17f2" data-event-opts="{{[ [ '^close',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','popShow','$event',[] ] ] ] ] ]}}" mode="center" value="{{popShow}}" vueId="3212e442-3" vueSlots="{{['default']}}">
+        <view class="pop-class data-v-c7cf17f2">
+            <view class="now-time data-v-c7cf17f2">{{adz224}}</view>
+            <view class="pop-button data-v-c7cf17f2">
+                <view bindtap="__e" class="button-common data-v-c7cf17f2" data-event-opts="{{[ [ 'tap',[ [ 'saveAttendance',['$event'] ] ] ] ]}}">确认打卡</view>
+                <view bindtap="__e" class="button-common cancel data-v-c7cf17f2" data-event-opts="{{[ [ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}">取消打卡</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

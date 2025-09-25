@@ -1,0 +1,27 @@
+<view class="unit-group data-v-54351cc7">
+    <view class="unit-title data-v-54351cc7">
+        <text class="data-v-54351cc7">
+            <text class="data-v-54351cc7" style="color:red;">*</text>招聘联系人信息</text>
+        <u-icon bind:__l="__l" bind:click="__e" class="data-v-54351cc7" color="#2EB6FC" data-event-opts="{{[ [ '^click',[ ['addLink'] ] ] ]}}" name="plus-circle" size="32" vueId="326efd1f-1"></u-icon>
+    </view>
+    <view class="unit-list data-v-54351cc7">
+        <view class="unit-item data-v-54351cc7" wx:for="{{linkArr}}" wx:key="index">
+            <view class="info-box data-v-54351cc7">
+                <label class="tit _span data-v-54351cc7">
+                    <text class="data-v-54351cc7" style="color:red;">*</text>联系人：</label>
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-54351cc7" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb224','$event',[] ],[ [ ['linkArr','',index] ] ] ] ] ] ]}}" placeholder="请填写" type="text" value="{{item.acb224}}" vueId="{{'326efd1f-2-'+index}}"></u-input>
+            </view>
+            <view class="info-box data-v-54351cc7">
+                <label class="tit _span data-v-54351cc7">
+                    <text class="data-v-54351cc7" style="color:red;">*</text>联系方式：</label>
+                <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-54351cc7" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ [ 'isMobilePhone2',['$0'],[ [ ['linkArr','',index,'acb225'] ] ] ] ] ],[ '^input',[ [ '__set_model',[ '$0','acb225','$event',[] ],[ [ ['linkArr','',index] ] ] ] ] ] ]}}" maxlength="{{11}}" placeholder="请填写" type="number" value="{{item.acb225}}" vueId="{{'326efd1f-3-'+index}}"></u-input>
+            </view>
+            <view class="unit-del data-v-54351cc7">
+                <u-icon bind:__l="__l" bind:click="__e" class="data-v-54351cc7" color="#FA2800" data-event-opts="{{[ [ '^click',[ [ 'delLink',['$0',index],[ [ ['linkArr','',index] ] ] ] ] ] ]}}" name="close-circle" size="32" vueId="{{'326efd1f-4-'+index}}"></u-icon>
+            </view>
+            <view class="save-btn data-v-54351cc7">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-54351cc7" data-event-opts="{{[ [ '^click',[ [ 'operateSave',['$0'],[ [ ['linkArr','',index] ] ] ] ] ] ]}}" type="primary" vueId="{{'326efd1f-5-'+index}}" vueSlots="{{['default']}}">{{item.acb00p?'修改':'保存'}}</u-button>
+            </view>
+        </view>
+    </view>
+</view>

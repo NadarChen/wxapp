@@ -1,0 +1,31 @@
+<view class="page-box data-v-61216a10">
+    <scroll-view bindscrolltolower="__e" class="data-v-61216a10" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;">
+        <yt-none bind:__l="__l" class="data-v-61216a10" isShow="{{showNone}}" tip="暂无历程信息" vueId="79e74e14-1"></yt-none>
+        <view class="journey-list data-v-61216a10">
+            <view class="journey-item data-v-61216a10" wx:for="{{journeyList}}" wx:key="index">
+                <view class="journey-top data-v-61216a10">{{item.aae043}}</view>
+                <view bindtap="__e" class="journey-center data-v-61216a10" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0','$1'],[ [ ['journeyList','',index,'ywid'] ],[ ['journeyList','',index,'ywtype'] ] ] ] ] ] ]}}">
+                    <view class="journey-title data-v-61216a10">
+                        <view class="title-lt data-v-61216a10">{{item.acb213}}</view>
+                        <view class="title-rt data-v-61216a10">{{item.slary}}</view>
+                    </view>
+                    <view class="journey-decr data-v-61216a10">
+                        <text class="data-v-61216a10">{{item.acb217}}</text>
+                        <text class="data-v-61216a10">{{item.acc217_dsc}}</text>
+                        <text class="data-v-61216a10">{{item.aac001_dsc}}</text>
+                        <text class="data-v-61216a10">{{item.aca112}}</text>
+                    </view>
+                    <view class="journey-unit data-v-61216a10">
+                        <view class="ic ic-company _i data-v-61216a10"></view>
+                        <text class="data-v-61216a10">{{item.aab004}}</text>
+                    </view>
+                </view>
+                <view class="journey-bottom data-v-61216a10">
+                    <view class="bottom-lt data-v-61216a10">
+                        <text class="{{['data-v-61216a10',!item.acc312||item.acc312=='0'?'blue-text':'']}}">{{'当前状态：'+(!item.acc312||item.acc312=='0'?'等待面试':'面试完成')}}</text>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

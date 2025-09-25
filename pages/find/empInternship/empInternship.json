@@ -1,0 +1,16 @@
+{
+    "navigationBarTitleText": "就业见习",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-dropdown": "/uview-ui/components/u-dropdown/u-dropdown",
+        "u-dropdown-item": "/uview-ui/components/u-dropdown-item/u-dropdown-item",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "yt-address": "/components/yt-address/yt-address",
+        "type-of-work": "/components/typeOfWork/typeOfWork",
+        "tab-bar-index": "/components/tabBar-index/tabBar-index"
+    }
+}

@@ -1,0 +1,62 @@
+<view class="page-box data-v-57d10f50">
+    <view class="banner data-v-57d10f50">
+        <u-image bind:__l="__l" class="portrait-icon data-v-57d10f50" height="136rpx" src="{{pic}}" vueId="bb5d4894-1" width="136rpx"></u-image>
+        <view class="info data-v-57d10f50">
+            <text class="welcome data-v-57d10f50">{{(baseInfo.aac003||'Hi')+',欢迎来到零工市场'}}</text>
+            <view class="phone data-v-57d10f50">
+                <view class="ic ic-phone _i data-v-57d10f50"></view>
+                <text class="data-v-57d10f50">{{'手机号：'+(baseInfo.aae005?baseInfo.aae005:baseInfo.acb501?baseInfo.acb501:'暂无')}}</text>
+            </view>
+        </view>
+        <view bindtap="__e" class="login-btn data-v-57d10f50" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}" wx:if="{{!baseInfo}}">登录/注册</view>
+        <view bindtap="__e" class="login-btn data-v-57d10f50" data-event-opts="{{[ [ 'tap',[ [ 'fnLoginOut',['$event'] ] ] ] ]}}" wx:else>退出登录</view>
+    </view>
+    <view class="content-box data-v-57d10f50">
+        <view class="content-middle data-v-57d10f50">
+            <view class="order-section data-v-57d10f50">
+                <u-section bind:__l="__l" class="data-v-57d10f50" fontSize="30" lineColor="#0453F5" right="{{false}}" subColor="color: #666666" title="我的订单" vueId="bb5d4894-2"></u-section>
+            </view>
+            <view class="middle-content data-v-57d10f50" wx:if="{{baseInfo.userType=='UT01'}}">
+                <view class="demand-btn data-v-57d10f50">
+                    <view class="demand-left data-v-57d10f50">
+                        <label class="_span data-v-57d10f50">查看评价</label>
+                        <label class="_span data-v-57d10f50">查看所有评价信息</label>
+                    </view>
+                    <view bindtap="__e" class="demand-right data-v-57d10f50" data-event-opts="{{[ [ 'tap',[ [ 'toWdpjPerson',['$event'] ] ] ] ]}}">查看</view>
+                </view>
+                <view class="order-btn data-v-57d10f50">
+                    <view class="order-left data-v-57d10f50">
+                        <label class="_span data-v-57d10f50">我的投递</label>
+                        <label class="_span data-v-57d10f50">查看全部投递信息</label>
+                    </view>
+                    <view bindtap="__e" class="order-right data-v-57d10f50" data-event-opts="{{[ [ 'tap',[ [ 'toTdjl',['$event'] ] ] ] ]}}">查看</view>
+                </view>
+            </view>
+            <view class="middle-content data-v-57d10f50" wx:if="{{baseInfo.userType=='UT02'}}">
+                <view class="demand-btn data-v-57d10f50">
+                    <view class="demand-left data-v-57d10f50">
+                        <label class="_span data-v-57d10f50">查看评价</label>
+                        <label class="_span data-v-57d10f50">查看所有评价信息</label>
+                    </view>
+                    <view bindtap="__e" class="demand-right data-v-57d10f50" data-event-opts="{{[ [ 'tap',[ [ 'toWdpjCompany',['$event'] ] ] ] ]}}">查看</view>
+                </view>
+                <view class="order-btn data-v-57d10f50">
+                    <view class="order-left data-v-57d10f50">
+                        <label class="_span data-v-57d10f50">投递我的</label>
+                        <label class="_span data-v-57d10f50">查看全部投递信息</label>
+                    </view>
+                    <view bindtap="__e" class="order-right data-v-57d10f50" data-event-opts="{{[ [ 'tap',[ [ 'toTdwd',['$event'] ] ] ] ]}}">查看</view>
+                </view>
+            </view>
+        </view>
+        <view class="content-bottom data-v-57d10f50">
+            <u-cell-group bind:__l="__l" class="data-v-57d10f50" vueId="bb5d4894-3" vueSlots="{{['default']}}">
+                <u-cell-item bind:__l="__l" bind:click="__e" class="data-v-57d10f50" data-event-opts="{{[ [ '^click',[ [ 'cellChange',['$0',index],[ [ ['itemList','',index] ] ] ] ] ] ]}}" isLink="{{true}}" label="{{item[index]}}" vueId="{{'bb5d4894-4-'+index+','+'bb5d4894-3'}}" vueSlots="{{['title','icon']}}" wx:for="{{itemList}}" wx:key="index">
+                    <label class="item-name _span data-v-57d10f50" slot="title">{{item.itemName}}</label>
+                    <u-image bind:__l="__l" class="data-v-57d10f50" height="40" slot="icon" src="{{item.imgSrc}}" vueId="{{'bb5d4894-5-'+index+','+'bb5d4894-4-'+index}}" width="36"></u-image>
+                </u-cell-item>
+            </u-cell-group>
+        </view>
+    </view>
+    <tab-bar-lgindex barType="{{baseInfo.userType}}" bind:__l="__l" class="data-v-57d10f50 vue-ref" current_menu="{{2}}" data-ref="indexTabbar" vueId="bb5d4894-6"></tab-bar-lgindex>
+</view>

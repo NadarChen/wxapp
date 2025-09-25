@@ -1,0 +1,106 @@
+<view class="page-box data-v-26bc326a">
+    <view class="cont data-v-26bc326a">
+        <view class="cont-count-down data-v-26bc326a" wx:if="{{$root.m0}}">{{'指令倒计时：'+formattedTime}}</view>
+        <view class="cont-name c-flex data-v-26bc326a">
+            <view class="cont-name-label data-v-26bc326a">{{''+(form.bdf037&&form.bdf037!==null&&form.bdf037!==''?form.bdf037:'')+''}}</view>
+        </view>
+        <view class="cont-id data-v-26bc326a">{{'抽查类别：'+(form.bde016==='0'?'现场视频录制':form.bde016==='1'?'现场照片':'')}}</view>
+        <view class="cont-box data-v-26bc326a">
+            <view class="top-time data-v-26bc326a">
+                <view class="top-time-title c-flex data-v-26bc326a">
+                    <image class="top-time-title-icon data-v-26bc326a" mode="aspectFit" src="{{timeIconSrc01}}"></image>
+                    <view class="top-time-title-tip data-v-26bc326a">上课开始时间</view>
+                    <view class="top-time-title-line c-flex-1 data-v-26bc326a"></view>
+                    <image class="top-time-title-icon data-v-26bc326a" mode="aspectFit" src="{{timeIconSrc02}}"></image>
+                    <view class="top-time-title-tip data-v-26bc326a">上课结束时间</view>
+                </view>
+                <view class="top-time-data c-flex data-v-26bc326a">
+                    <view class="c-flex-1 data-v-26bc326a">{{''+(form.bde051&&form.bde051!==null&&form.bde051!==''?form.bde051:'')+''}}</view>
+                    <view class="data-v-26bc326a">{{''+(form.bde028&&form.bde028!==null&&form.bde028!==''?form.bde028:'')+''}}</view>
+                </view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">完成时限：</view>
+                <view class="cont-row-value cont-row-value-yellow data-v-26bc326a">{{'上课后'+(form.bde001&&form.bde001!==null&&form.bde001!==''?form.bde001:0)+'分钟以内提交'}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">指令要求描述：</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde002&&form.bde002!==null&&form.bde002!==''?form.bde002:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">备注：</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde031&&form.bde031!==null&&form.bde031!==''?form.bde031:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m1}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">提交人：</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde011&&form.bde011!==null&&form.bde011!==''?form.bde011:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m2}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">提交时间：</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde010&&form.bde010!==null&&form.bde010!==''?form.bde010:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">{{''+(form.bde016==='0'?'抽查视频':form.bde016==='1'?'抽查照片':'')+'：'}}</view>
+            </view>
+            <view class="data-v-26bc326a" wx:if="{{$root.m4}}">
+                <view class="cont-file c-flex data-v-26bc326a" wx:if="{{item.g0>0}}" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="cont-file-left data-v-26bc326a">
+                        <image class="cont-file-icon data-v-26bc326a" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                    </view>
+                    <view class="cont-file-mid c-flex-1 data-v-26bc326a">{{item.$orig.filename}}</view>
+                </view>
+                <view class="data-v-26bc326a" style="padding:10rpx 0 30rpx 0;color:#EE851F;" wx:if="{{$root.g1>0}}">请前往电脑教师端，下载预览抽查文件</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m5===3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">审核信息</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde023==='1'?'审核通过':form.bde023==='2'?'待审核':form.bde023==='0'?'审核不通过':'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m6===3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">审核意见</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde029&&form.bde029!==null&&form.bde029!==''?form.bde029:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m7===3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">审核附件：</view>
+            </view>
+            <view class="data-v-26bc326a" wx:if="{{$root.m8===3}}">
+                <view class="cont-file c-flex data-v-26bc326a" wx:if="{{item.g2>0}}" wx:for="{{$root.l1}}" wx:key="index">
+                    <view class="cont-file-left data-v-26bc326a">
+                        <image class="cont-file-icon data-v-26bc326a" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                    </view>
+                    <view class="cont-file-mid c-flex-1 data-v-26bc326a">{{item.$orig.filename}}</view>
+                </view>
+                <view class="data-v-26bc326a" style="padding:10rpx 0 30rpx 0;color:#EE851F;" wx:if="{{$root.g3>0}}">请前往电脑教师端，下载预览附件</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m9===3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">经办人</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde026&&form.bde026!==null&&form.bde026!==''?form.bde026:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m10===3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">经办单位</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde027&&form.bde027!==null&&form.bde027!==''?form.bde027:'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-26bc326a" wx:if="{{$root.m11===3}}">
+                <view class="cont-row-label c-flex-1 data-v-26bc326a">经办时间</view>
+                <view class="cont-row-value data-v-26bc326a">{{''+(form.bde030&&form.bde030!==null&&form.bde030!==''?form.bde030:'')+''}}</view>
+            </view>
+        </view>
+        <view class="file-box data-v-26bc326a" wx:if="{{$root.m12}}">
+            <view class="file-title c-flex data-v-26bc326a">
+                <view class="file-title-label data-v-26bc326a">{{''+(form.bde016==='0'?'上传视频':'上传图片')}}</view>
+                <u-icon bind:__l="__l" bind:click="__e" class="data-v-26bc326a" color="#999999" data-event-opts="{{[ [ '^click',[ ['uploadPage'] ] ] ]}}" name="plus-circle" size="60" vueId="9e6ac848-1"></u-icon>
+            </view>
+            <view class="file-tip data-v-26bc326a">{{''+(form.bde016==='0'?'要求：视频时长不超过1分钟，视频大小不超过50M, 支持 mp4格式':'要求：照片大小不超过300kb, 支持 png、 jpg格式')+''}}</view>
+            <view class="file-row c-flex data-v-26bc326a" wx:for="{{fileList}}">
+                <view class="c-flex-1 c-flex file-row-left data-v-26bc326a">
+                    <image class="file-row-left-icon data-v-26bc326a" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                    <view class="file-row-left-value c-flex-1 data-v-26bc326a">{{item.fileName}}</view>
+                </view>
+                <u-icon bind:__l="__l" bind:click="__e" class="file-row-right data-v-26bc326a" color="#ABB4D2" data-event-opts="{{[ [ '^click',[ [ 'delPage',[index] ] ] ] ]}}" name="minus-circle-fill" size="36" vueId="{{'9e6ac848-2-'+index}}"></u-icon>
+            </view>
+        </view>
+    </view>
+    <view class="page-bottom c-flex data-v-26bc326a" wx:if="{{$root.m13}}">
+        <view bindtap="__e" class="page-bottom-left c-flex-1 data-v-26bc326a" data-event-opts="{{[ [ 'tap',[ [ 'cancelPage',['$event'] ] ] ] ]}}">取消</view>
+        <view bindtap="__e" class="page-bottom-right c-flex-2 data-v-26bc326a" data-event-opts="{{[ [ 'tap',[ [ 'submit',['$event'] ] ] ] ]}}">确定</view>
+    </view>
+</view>

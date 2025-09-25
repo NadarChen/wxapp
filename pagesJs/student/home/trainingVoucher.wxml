@@ -1,0 +1,31 @@
+<view class="page-box data-v-4878a4c8">
+    <view class="top data-v-4878a4c8">
+        <view class="top-tab c-flex data-v-4878a4c8">
+            <view bindtap="__e" class="{{['top-tab-item','data-v-4878a4c8',queryPm.userCouponStatus===item.id?'top-tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0'],[ [ ['tabList','',index] ] ] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+    </view>
+    <view class="cont data-v-4878a4c8" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-4878a4c8" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-4878a4c8" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-4878a4c8">暂无内容</view>
+        </view>
+        <view class="cont-item data-v-4878a4c8" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="{{['cont-item-tag','data-v-4878a4c8',item.$orig.couponStatus===1?'cont-item-tag-blue':item.$orig.couponStatus===2?'cont-item-tag-blue':item.$orig.couponStatus===3?'cont-item-tag-green':item.$orig.couponStatus===4?'cont-item-tag-gray':'cont-item-tag-gray']}}" wx:if="{{item.$orig.couponStatus!==null&&item.$orig.couponStatus!==''}}">{{''+(item.$orig.couponStatus===1?'已发放':item.$orig.couponStatus===2?'已领取':item.$orig.couponStatus===3?'已使用':item.$orig.couponStatus===4?'已结算':item.$orig.couponStatus===5?'已作废':'')+''}}</view>
+            <view class="cont-item-title c-flex data-v-4878a4c8">
+                <view class="c-flex-1 cont-item-title-value data-v-4878a4c8">{{''+item.$orig.couponName+(item.m0===1?'抵用券':item.m1===2?'面职券':'')+''}}</view>
+            </view>
+            <view class="cont-item-row data-v-4878a4c8">
+                <view class="cont-item-row-label data-v-4878a4c8">金额：</view>
+                <view class="cont-item-row-label-money data-v-4878a4c8">{{item.$orig.couponAmount!==null?item.$orig.couponAmount:''}}</view>
+            </view>
+            <view class="cont-item-row data-v-4878a4c8">
+                <view class="cont-item-row-label data-v-4878a4c8">领取时间：</view>{{''+(item.$orig.bindDate&&item.$orig.bindDate!==null&&item.$orig.bindDate!==''?item.$orig.bindDate:'')+''}}</view>
+            <view class="cont-item-row data-v-4878a4c8" wx:if="{{item.$orig.couponStatus===3||item.$orig.couponStatus===4}}">
+                <view class="cont-item-row-label data-v-4878a4c8">使用时间：</view>{{''+(item.$orig.useDate&&item.$orig.useDate!==null&&item.$orig.useDate!==''?item.$orig.useDate:'')+''}}</view>
+            <view class="cont-item-row data-v-4878a4c8" wx:if="{{item.$orig.couponStatus===2}}">
+                <view class="cont-item-row-label data-v-4878a4c8">培训项目：</view>{{''+(item.$orig.couponProjectName&&item.$orig.couponProjectName!==null&&item.$orig.couponProjectName!==''?item.$orig.couponProjectName:'')+''}}</view>
+            <view class="cont-item-row data-v-4878a4c8">
+                <view class="cont-item-row-label data-v-4878a4c8" wx:if="{{item.$orig.couponStatus===3||item.$orig.couponStatus===4}}">使用机构：</view>{{''+(item.$orig.educationName&&item.$orig.educationName!==null&&item.$orig.educationName!==''?item.$orig.educationName:'')+''}}</view>
+        </view>
+    </view>
+</view>

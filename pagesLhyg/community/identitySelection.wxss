@@ -1,0 +1,43 @@
+.page-box.data-v-7dc18289 {
+    background: #fff;
+}
+
+.page-box .banner.data-v-7dc18289 {
+    background: #044ae3;
+    display: -webkit-flex;
+    display: flex;
+    height: 348rpx;
+    -webkit-justify-content: flex-end;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.page-box .banner .title.data-v-7dc18289 {
+    color: #fff;
+    font-size: 50rpx;
+    font-weight: 700;
+    left: 88rpx;
+    letter-spacing: 8rpx;
+    position: absolute;
+    top: 120rpx;
+}
+
+.page-box .identity-box.data-v-7dc18289 {
+    padding: 24rpx;
+}
+
+.page-box .identity-box .identity-item.data-v-7dc18289 {
+    -webkit-align-items: center;
+    align-items: center;
+    border-radius: 16rpx;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 48rpx;
+    font-weight: 600;
+    height: 220rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    letter-spacing: 4rpx;
+    margin-bottom: 20rpx;
+}

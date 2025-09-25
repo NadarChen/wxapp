@@ -1,0 +1,18 @@
+<view class="page-box">
+    <view class="content-box">
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="3adc0bea-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="基地名称" labelWidth="{{labelWidth}}" prop="bcb01c" required="{{true}}" vueId="{{'3adc0bea-2'+','+'3adc0bea-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bcb01c','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="right" value="{{form.bcb01c}}" vueId="{{'3adc0bea-3'+','+'3adc0bea-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="所属社区" labelWidth="{{labelWidth}}" prop="bcb01a" required="{{true}}" vueId="{{'3adc0bea-4'+','+'3adc0bea-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bcb01a','$event',[] ],['form'] ] ] ] ]}}" disabled="true" inputAlign="right" value="{{form.bcb01a}}" vueId="{{'3adc0bea-5'+','+'3adc0bea-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="详细地址" labelWidth="{{labelWidth}}" prop="aac041" required="{{true}}" vueId="{{'3adc0bea-6'+','+'3adc0bea-1'}}" vueSlots="{{['default']}}">
+                <yt-address-detail bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['addressChange'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac041','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="right" isQuery="{{true}}" limitFloor="3" value="{{form.aac041}}" vueId="{{'3adc0bea-7'+','+'3adc0bea-6'}}"></yt-address-detail>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="footer-box">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" type="primary" vueId="3adc0bea-8" vueSlots="{{['default']}}" wx:if="{{type=='1'||type=='2'}}">确认并保存</u-button>
+    </view>
+</view>

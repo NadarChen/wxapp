@@ -1,0 +1,127 @@
+<view class="page-box">
+    <view class="job-nav">
+        <u-tabs activeColor="#ffffff" barHeight="4" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'2px' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" class="vue-ref" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" data-ref="tabs" fontSize="30" gutter="36" height="52" inactiveColor="#ffffff" list="{{list}}" vueId="53472322-1"></u-tabs>
+    </view>
+    <view class="content-box">
+        <swiper bindanimationfinish="__e" class="swiper-box" current="{{swiperCurrent}}" data-event-opts="{{[ [ 'animationfinish',[ [ 'animationfinish',['$event'] ] ] ] ]}}">
+            <swiper-item class="swiper-item" hidden="{{!(audit_status=='0')}}">
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ ['onreachBottom'] ] ] ]}}" scrollY="{{true}}" style="height:100%;">
+                    <view class="post-list" wx:for="{{$root.l0}}" wx:key="index">
+                        <yt-none bind:__l="__l" isShow="{{showNone}}" tip="暂无相关招聘信息" vueId="{{'53472322-2-'+index}}"></yt-none>
+                        <view bindtap="__e" class="post-item" data-event-opts="{{[ [ 'tap',[ [ 'eidtPosition',['$0'],[ [ ['positionData','',index] ] ] ] ] ] ]}}">
+                            <view class="post-top">
+                                <view class="top-lt">
+                                    <view class="post-name">
+                                        <text>{{item.$orig.acb213}}</text>
+                                    </view>
+                                    <view class="top-decr">
+                                        <text>{{item.g0}}</text>
+                                        <text>{{item.g1}}</text>
+                                        <text>{{'￥'+item.m0/1000+'K - '+item.m1/1000+'K'}}</text>
+                                    </view>
+                                    <view class="top-unit" wx:if="{{item.$orig.ycb202=='3'}}">{{'用人单位：'+(item.$orig.aab004a?item.$orig.aab004a:'--')}}</view>
+                                </view>
+                                <view class="top-rt">
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{editBtn}}" data-event-opts="{{[ [ '^click',[ [ 'eidtPosition',['$0'],[ [ ['positionData','',index] ] ] ] ] ] ]}}" vueId="{{'53472322-3-'+index}}" vueSlots="{{['default']}}">编辑</u-button>
+                                </view>
+                            </view>
+                            <view class="post-decr">
+                                <view class="decr-item">
+                                    <view class="decr-name">发布时间</view>
+                                    <view class="decr-text">{{item.$orig.aae044}}</view>
+                                </view>
+                                <view class="decr-item">
+                                    <view class="decr-name">投递简历</view>
+                                    <view class="decr-text">{{item.$orig.ace755+' 人'}}</view>
+                                </view>
+                                <view class="decr-item">
+                                    <view class="decr-name">面试人数</view>
+                                    <view class="decr-text">{{(item.$orig.len?item.$orig.len:'0')+' 人'}}</view>
+                                </view>
+                            </view>
+                            <view class="post-bottom">
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{delBtn}}" data-event-opts="{{[ [ '^click',[ [ 'deletePosition',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-4-'+index}}" vueSlots="{{['default']}}">删除</u-button>
+                                <view class="line"></view>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ [ 'downPosition',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-5-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.ycb211=='0'}}">下架</u-button>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ [ 'issuePosition',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-6-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.ycb211=='1'}}">上架</u-button>
+                                <view class="line"></view>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ [ 'refreshTime',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-7-'+index}}" vueSlots="{{['default']}}">刷新</u-button>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item" hidden="{{!(audit_status=='1')}}">
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ ['onreachBottom'] ] ] ]}}" scrollY="{{true}}" style="height:100%;">
+                    <view class="post-list" wx:for="{{$root.l1}}" wx:key="index">
+                        <yt-none bind:__l="__l" isShow="{{showNone}}" tip="暂无相关招聘信息" vueId="{{'53472322-8-'+index}}"></yt-none>
+                        <view class="post-item">
+                            <view class="post-top">
+                                <view class="top-lt">
+                                    <view class="post-name">
+                                        <text>{{item.$orig.acb213}}</text>
+                                    </view>
+                                    <view class="top-decr">
+                                        <text>{{item.g2}}</text>
+                                        <text>{{item.g3}}</text>
+                                        <text>{{'￥'+item.m2/1000+'K - '+item.m3/1000+'K'}}</text>
+                                    </view>
+                                    <view class="top-unit" wx:if="{{item.$orig.ycb202=='3'}}">{{'用人单位：'+(item.$orig.aab004a?item.$orig.aab004a:'--')}}</view>
+                                </view>
+                                <view class="top-rt">
+                                    <view class="rt-name">申请时间:</view>
+                                    <view class="rt-decr">{{item.$orig.aae044}}</view>
+                                </view>
+                            </view>
+                            <view class="post-decr-no">
+                                <view class="decr-name">审核不通过原因:</view>
+                                <view class="decr-text">{{item.$orig.audit_reason}}</view>
+                            </view>
+                            <view class="post-bottom">
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{delBtn}}" data-event-opts="{{[ [ '^click',[ [ 'deletePosition',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-9-'+index}}" vueSlots="{{['default']}}">删除</u-button>
+                                <view class="line"></view>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ [ 'downPosition',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-10-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.ycb211=='0'}}">下架</u-button>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ [ 'issuePosition',['$0'],[ [ ['positionData','',index,'acb210'] ] ] ] ] ] ]}}" vueId="{{'53472322-11-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.ycb211=='1'}}">上架</u-button>
+                                <view class="line"></view>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ [ 'eidtPosition',['$0'],[ [ ['positionData','',index] ] ] ] ] ] ]}}" vueId="{{'53472322-12-'+index}}" vueSlots="{{['default']}}">编辑</u-button>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item" hidden="{{!(audit_status=='2')}}">
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ ['onreachBottom'] ] ] ]}}" scrollY="{{true}}" style="height:100%;">
+                    <view class="post-list" wx:for="{{$root.l2}}" wx:key="index">
+                        <yt-none bind:__l="__l" isShow="{{showNone}}" tip="暂无相关招聘信息" vueId="{{'53472322-13-'+index}}"></yt-none>
+                        <view class="post-item">
+                            <view class="post-top">
+                                <view class="top-lt">
+                                    <view class="post-name">
+                                        <text>{{item.$orig.acb213}}</text>
+                                    </view>
+                                    <view class="top-decr">
+                                        <text>{{item.g4}}</text>
+                                        <text>{{item.g5}}</text>
+                                        <text>{{'￥'+item.m4/1000+'K - '+item.m5/1000+'K'}}</text>
+                                    </view>
+                                    <view class="top-unit" wx:if="{{item.$orig.ycb202=='3'}}">{{'用人单位：'+(item.$orig.aab004a?item.$orig.aab004a:'--')}}</view>
+                                </view>
+                                <view class="top-rt">
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{editBtn}}" data-event-opts="{{[ [ '^click',[ ['showTip'] ] ] ]}}" vueId="{{'53472322-14-'+index}}" vueSlots="{{['default']}}">编辑</u-button>
+                                </view>
+                            </view>
+                            <view class="post-bottom">
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{delBtn}}" data-event-opts="{{[ [ '^click',[ ['showTip'] ] ] ]}}" vueId="{{'53472322-15-'+index}}" vueSlots="{{['default']}}">删除</u-button>
+                                <view class="line"></view>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ ['showTip'] ] ] ]}}" vueId="{{'53472322-16-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.ycb211=='0'}}">下架</u-button>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ ['showTip'] ] ] ]}}" vueId="{{'53472322-17-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.ycb211=='1'}}">上架</u-button>
+                                <view class="line"></view>
+                                <u-button bind:__l="__l" bind:click="__e" customStyle="{{garyBtn}}" data-event-opts="{{[ [ '^click',[ ['showTip'] ] ] ]}}" vueId="{{'53472322-18-'+index}}" vueSlots="{{['default']}}">刷新</u-button>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+        </swiper>
+    </view>
+</view>

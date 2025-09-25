@@ -1,0 +1,17 @@
+{
+    "navigationBarTitleText": "一次性创业补贴申领",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-business-top": "/components/yt-business-top/yt-business-top",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-date-picker": "/components/yt-date-picker/yt-date-picker",
+        "yt-address-business": "/components/yt-address-business/yt-address-business",
+        "u-picker": "/uview-ui/components/u-picker/u-picker",
+        "yt-upload-business": "/components/yt-upload-business/yt-upload-business",
+        "yt-business-finished": "/components/yt-business-finished/yt-business-finished",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

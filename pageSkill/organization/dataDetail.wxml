@@ -1,0 +1,70 @@
+<view class="dataDetail-box data-v-e0e15768">
+    <view class="{{['data-v-e0e15768',moreShow?'box-more':'box-header']}}">
+        <view class="header-name data-v-e0e15768">{{detailObj.bdf008}}</view>
+        <view class="{{['data-v-e0e15768',moreShow?'header-more':'header-deatil']}}" wx:if="{{detailObj.bdf028}}">
+            <scroll-view bindscrolltolower="__e" class="data-v-e0e15768" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:108px;">
+                <view class="data-v-e0e15768">{{''+(detailObj.bdf028?detailObj.bdf028:'')+''}}</view>
+            </scroll-view>
+        </view>
+    </view>
+    <view class="box-content data-v-e0e15768">
+        <view class="{{['data-v-e0e15768',moreShow?'content-more':'content-main']}}">
+            <view class="content-place data-v-e0e15768">
+                <view class="view data-v-e0e15768">
+                    <view class="view-left data-v-e0e15768">
+                        <image mode class="data-v-e0e15768" src="{{baseImgUrl}}" style="width:36px;height:36px;"></image>
+                        <view class="left-data data-v-e0e15768">
+                            <view class="left-number data-v-e0e15768">{{num?num:0}}</view>
+                            <view class="left-name data-v-e0e15768">评价工种数</view>
+                        </view>
+                    </view>
+                    <view class="view-right data-v-e0e15768">
+                        <image mode class="data-v-e0e15768" src="{{baseImgUrl1}}" style="width:36px;height:36px;"></image>
+                        <view class="left-data data-v-e0e15768">
+                            <view class="left-number data-v-e0e15768">{{detailObj.bdf311?detailObj.bdf311:0}}</view>
+                            <view class="left-name data-v-e0e15768">信用分数</view>
+                        </view>
+                    </view>
+                </view>
+                <view class="place-detail data-v-e0e15768">
+                    <view class="data data-v-e0e15768">
+                        <view class="label data-v-e0e15768">属地：</view>
+                        <view class="value data-v-e0e15768">{{detailObj.bdf029}}</view>
+                    </view>
+                    <view class="data data-v-e0e15768">
+                        <view class="label data-v-e0e15768">机构性质：</view>
+                        <view class="value data-v-e0e15768">{{detailObj.bdf015}}</view>
+                    </view>
+                    <view class="data data-v-e0e15768">
+                        <view class="label data-v-e0e15768">注册登记机关：</view>
+                        <view class="value data-v-e0e15768">{{detailObj.bdf025}}</view>
+                    </view>
+                    <view class="data data-v-e0e15768">
+                        <view class="label data-v-e0e15768">机构地址：</view>
+                        <view class="value data-v-e0e15768">{{detailObj.bdf027}}</view>
+                    </view>
+                </view>
+            </view>
+            <view class="content-phone data-v-e0e15768">
+                <view class="data data-v-e0e15768">
+                    <view class="label data-v-e0e15768">联系人姓名：</view>
+                    <view class="value data-v-e0e15768">{{detailObj.bdf016}}</view>
+                </view>
+                <view class="data1 data-v-e0e15768">
+                    <view class="data1-left data-v-e0e15768">
+                        <view class="label data-v-e0e15768">联系人电话：</view>
+                        <view class="value data-v-e0e15768">{{detailObj.bdf017}}</view>
+                    </view>
+                    <view bindtap="__e" class="data-btn data-v-e0e15768" data-event-opts="{{[ [ 'tap',[ [ 'callHei',['$0'],['detailObj.bdf017'] ] ] ] ]}}">拨打电话</view>
+                </view>
+            </view>
+            <view bindtap="__e" class="content-project data-v-e0e15768" data-event-opts="{{[ [ 'tap',[ [ 'projectClick',['$event'] ] ] ] ]}}">
+                <view class="left data-v-e0e15768">认定项目</view>
+                <view class="right data-v-e0e15768">
+                    <view class="total data-v-e0e15768">{{'共'+num+'个认定项目'}}</view>
+                    <u-icon bind:__l="__l" class="data-v-e0e15768" name="arrow-right" size="28" style="margin-top:2px;" vueId="625bb63a-1"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

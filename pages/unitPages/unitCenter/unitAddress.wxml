@@ -1,0 +1,15 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">详细地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['fnLocation'] ] ],[ '^input',[ [ '__set_model',[ '','address','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请输入详细地址进行定位" type="text" value="{{address}}" vueId="0dfd3144-1"></u-input>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="0dfd3144-2"></u-icon>
+            </view>
+        </view>
+    </view>
+</view>

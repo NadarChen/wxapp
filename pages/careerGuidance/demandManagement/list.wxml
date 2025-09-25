@@ -1,0 +1,19 @@
+<view class="page-box data-v-7a3bb7bf">
+    <view bindtap="__e" class="btn-add data-v-7a3bb7bf" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['1'] ] ] ] ]}}" wx:if="{{addBtn}}">{{''+(userInfo.aac001?'新增求职指导':'新增用工指导')+''}}</view>
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-7a3bb7bf" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="65887db2-1"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-7a3bb7bf" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-7a3bb7bf" isShow="{{noData}}" tip="暂无需求数据" vueId="65887db2-2"></yt-none>
+        <view class="list-box data-v-7a3bb7bf">
+            <view class="list-item data-v-7a3bb7bf" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-7a3bb7bf">{{''+item.acc04y+''}}</view>
+                <view class="item-info data-v-7a3bb7bf">
+                    <view class="label data-v-7a3bb7bf">申请日期：</view>
+                    <view class="value data-v-7a3bb7bf">{{''+item.adc705+''}}</view>
+                </view>
+                <view class="btns-box data-v-7a3bb7bf" wx:if="{{current==2&&!item.aae572}}">
+                    <view bindtap="__e" class="btn data-v-7a3bb7bf" data-event-opts="{{[ [ 'tap',[ [ 'toEvaluate',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">指导评价</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

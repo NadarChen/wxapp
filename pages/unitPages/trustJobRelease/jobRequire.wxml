@@ -1,0 +1,57 @@
+<view class="job-require data-v-f3c6e046">
+    <view class="step-box data-v-f3c6e046">
+        <view class="step-title data-v-f3c6e046">岗位要求</view>
+        <view class="step-form data-v-f3c6e046">
+            <view class="job-box data-v-f3c6e046">
+                <view class="info-box data-v-f3c6e046">
+                    <view class="tit data-v-f3c6e046">
+                        <text class="data-v-f3c6e046" style="color:red;">*</text>最低学历要求</view>
+                    <view class="input-box data-v-f3c6e046">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-f3c6e046" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','aac011_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择学历" type="text" value="{{aac011_dsc}}" vueId="3d75ecc9-1"></u-input>
+                        <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-f3c6e046" data-event-opts="{{[ [ '^confirm',[ ['confirmAac011'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac011','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g0}}" value="{{showObj.aac011}}" vueId="3d75ecc9-2"></u-select>
+                    </view>
+                </view>
+                <view class="icon-box data-v-f3c6e046">
+                    <u-icon bind:__l="__l" class="data-v-f3c6e046" color="#AAAAAA" name="arrow-right" vueId="3d75ecc9-3"></u-icon>
+                </view>
+            </view>
+            <view class="job-box data-v-f3c6e046">
+                <view class="info-box data-v-f3c6e046">
+                    <view class="tit data-v-f3c6e046">年龄下限（岁）</view>
+                    <view class="input-box data-v-f3c6e046">
+                        <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-f3c6e046" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['validateNum'] ] ],[ '^input',[ [ '__set_model',[ '','acb253','$event',[] ] ] ] ] ]}}" placeholder="年龄下限（岁)" type="number" value="{{acb253}}" vueId="3d75ecc9-4"></u-input>
+                    </view>
+                </view>
+            </view>
+            <view class="job-box data-v-f3c6e046">
+                <view class="info-box data-v-f3c6e046">
+                    <view class="tit data-v-f3c6e046">年龄上限（岁）</view>
+                    <view class="input-box data-v-f3c6e046">
+                        <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-f3c6e046" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['acb254Validate'] ] ],[ '^input',[ [ '__set_model',[ '','acb254','$event',[] ] ] ] ] ]}}" placeholder="年龄上限（元）" type="number" value="{{acb254}}" vueId="3d75ecc9-5"></u-input>
+                    </view>
+                </view>
+            </view>
+            <view class="job-box data-v-f3c6e046">
+                <view class="info-box data-v-f3c6e046">
+                    <view class="tit data-v-f3c6e046">
+                        <text class="data-v-f3c6e046" style="color:red;">*</text>工作年限</view>
+                    <view class="input-box data-v-f3c6e046">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-f3c6e046" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','acc217_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择工作年限" type="text" value="{{acc217_dsc}}" vueId="3d75ecc9-6"></u-input>
+                        <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-f3c6e046" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc217'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc217','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g1}}" value="{{showObj.acc217}}" vueId="3d75ecc9-7"></u-select>
+                    </view>
+                </view>
+                <view class="icon-box data-v-f3c6e046">
+                    <u-icon bind:__l="__l" class="data-v-f3c6e046" color="#AAAAAA" name="arrow-right" vueId="3d75ecc9-8"></u-icon>
+                </view>
+            </view>
+            <view class="job-box data-v-f3c6e046">
+                <view class="info-box cloumn data-v-f3c6e046">
+                    <view class="tit data-v-f3c6e046">岗位描述</view>
+                    <view class="input-box data-v-f3c6e046">
+                        <u-input bind:__l="__l" bind:input="__e" border="{{true}}" class="data-v-f3c6e046" customStyle="{{feedbackTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb216','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入岗位详细描述…" type="textarea" value="{{acb216}}" vueId="3d75ecc9-9"></u-input>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

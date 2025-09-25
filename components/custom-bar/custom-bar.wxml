@@ -1,0 +1,6 @@
+<cover-view class="tab-bar">
+    <cover-view bindtap="__e" class="{{[selected==index?'ctab-bar-item':'tab-bar-item']}}" data-event-opts="{{[ [ 'tap',[ [ 'switchTab',['$0',index],[ [ ['list','',index,'pagePath'] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+        <cover-image class="tabbar-img" src="{{selected==index?item.CimageUrl:item.imageUrl}}"></cover-image>
+        <cover-view style="{{'color:'+(selected==index?selectedColor:color)+';'}}">{{item.text}}</cover-view>
+    </cover-view>
+</cover-view>

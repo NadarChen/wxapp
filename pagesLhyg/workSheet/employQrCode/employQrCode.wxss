@@ -1,0 +1,113 @@
+.page-box.data-v-12dafc22 {
+    background-image: linear-gradient(180deg,#2094ff,#0453f5),linear-gradient(180deg,#4487ff,#4f3cea);
+    position: relative;
+}
+
+.bg-img.data-v-12dafc22 {
+    bottom: 20rpx;
+    left: 0;
+    position: absolute;
+    z-index: 22;
+}
+
+.code-box.data-v-12dafc22 {
+    background: #fff;
+    border-radius: 10rpx;
+    height: 1030rpx;
+    left: 50%;
+    margin-left: -340rpx;
+    padding: 50rpx 35rpx;
+    position: absolute;
+    top: 30rpx;
+    width: 680rpx;
+    z-index: 99;
+}
+
+.code-box-top.data-v-12dafc22 {
+    border-bottom: 1rpx solid #eee;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.code-box-top .person-top.data-v-12dafc22 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-bottom: 30rpx;
+    text-align: left;
+}
+
+.code-box-top .person-top .info_base.data-v-12dafc22 {
+    padding-left: 20rpx;
+}
+
+.code-box-top .person-top .info_base view.data-v-12dafc22:first-child {
+    color: #333;
+    font-family: PingFangSC-Semibold;
+    font-size: 36rpx;
+    font-weight: 600;
+    margin-bottom: 15rpx;
+}
+
+.code-box-top .code-desc.data-v-12dafc22 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    margin: 40rpx 0;
+    text-align: center;
+}
+
+.code-box-bottom.data-v-12dafc22 {
+    margin-top: 40rpx;
+    position: relative;
+}
+
+.code-box-bottom .circle-left.data-v-12dafc22 {
+    clip: rect(0rpx 50rpx 50rpx 25rpx);
+    left: -60rpx;
+}
+
+.code-box-bottom .circle-left.data-v-12dafc22,.code-box-bottom .circle-right.data-v-12dafc22 {
+    background: #0f6cf9;
+    border-radius: 50%;
+    height: 50rpx;
+    position: absolute;
+    top: -65rpx;
+    width: 50rpx;
+    z-index: 10000;
+}
+
+.code-box-bottom .circle-right.data-v-12dafc22 {
+    clip: rect(0rpx 25rpx 50rpx 0);
+    right: -60rpx;
+}
+
+.code-box-bottom .flex-item.data-v-12dafc22 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Medium;
+    font-size: 28rpx;
+    font-weight: 600;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 20rpx;
+    text-align: center;
+}
+
+.code-box-bottom .flex-item text.data-v-12dafc22:first-child {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+}

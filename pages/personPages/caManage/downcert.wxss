@@ -1,0 +1,8 @@
+.imageBox {
+    height: 120px;
+    margin: 20px auto;
+}
+
+.imageBox,.viewImage {
+    width: 120px;
+}

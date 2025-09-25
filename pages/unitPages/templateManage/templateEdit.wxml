@@ -1,0 +1,67 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>模板类型</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','acb22m_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择模板类型" type="text" value="{{acb22m_dsc}}" vueId="3964d52c-1"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmacb22m'] ] ],[ '^input',[ [ '__set_model',[ '$0','acb22m','$event',[] ],['showObj'] ] ] ] ]}}" list="{{[ {label:'邀请模板',value:'0'},{label:'拒绝模板',value:'1'} ]}}" value="{{showObj.acb22m}}" vueId="3964d52c-2"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="3964d52c-3"></u-icon>
+            </view>
+        </view>
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>模板名称</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb227','$event',[] ] ] ] ] ]}}" placeholder="请填写模板名称" type="text" value="{{acb227}}" vueId="3964d52c-4"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box" wx:if="{{acb22m=='0'}}">
+            <view class="info-box">
+                <view class="tit">联系人</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb224','$event',[] ] ] ] ] ]}}" placeholder="请输入联系人" type="text" value="{{acb224}}" vueId="3964d52c-5"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box" wx:if="{{acb22m=='0'}}">
+            <view class="info-box">
+                <view class="tit">联系电话</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb225','$event',[] ] ] ] ] ]}}" placeholder="请输入联系电话" type="text" value="{{acb225}}" vueId="3964d52c-6"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box" wx:if="{{acb22m=='0'}}">
+            <view class="info-box">
+                <view class="tit">地址详情</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb223','$event',[] ] ] ] ] ]}}" placeholder="请输入地址详情" type="text" value="{{acb223}}" vueId="3964d52c-7"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="industry-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>{{acb22m==0?'邀请说明':'拒绝说明'}}</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb221','$event',[] ] ] ] ] ]}}" maxlength="160" placeholder="如:尊敬的先生(女士),很高兴..." type="textarea" value="{{acb221}}" vueId="3964d52c-8"></u-input>
+                </view>
+            </view>
+        </view>
+        <view wx:if="{{acb220}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['delTemplate'] ] ] ]}}" style="width:30%;" vueId="3964d52c-9" vueSlots="{{['default']}}">删除</u-button>
+            <view class="_div" style="width:10%;"></view>
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEventEdit'] ] ] ]}}" style="width:60%;" type="primary" vueId="3964d52c-10" vueSlots="{{['default']}}">确认并保存</u-button>
+        </view>
+        <view wx:else>
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="3964d52c-11" vueSlots="{{['default']}}">确认并保存</u-button>
+        </view>
+    </view>
+</view>

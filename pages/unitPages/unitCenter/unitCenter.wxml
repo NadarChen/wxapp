@@ -1,0 +1,60 @@
+<view class="page-box">
+    <view class="banner">
+        <u-image bind:__l="__l" height="100%" src="{{imgSrc+'bg_img.png'}}" vueId="ca6244a2-1" width="100%"></u-image>
+    </view>
+    <view bindtap="__e" class="top-box" data-event-opts="{{[ [ 'tap',[ [ 'toUnitBaseInfoPage',['$event'] ] ] ] ]}}">
+        <view class="centerBox">
+            <view class="headImg">
+                <u-image bind:__l="__l" height="94" shape="circle" src="{{headImg}}" vueId="ca6244a2-2" width="94"></u-image>
+            </view>
+        </view>
+        <view class="bottomBox">
+            <view class="unitName">{{(baseInfo.aab004?baseInfo.aab004:'--')+''}}<view bindtap="__e" class="msgBox" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['chatIM'] ] ] ] ]}}">
+                    <u-icon bind:__l="__l" color="#FFFFFF" name="bell" size="36rpx" vueId="ca6244a2-3"></u-icon>
+                    <u-badge bind:__l="__l" count="{{unreadNum}}" isCenter="{{true}}" type="error" vueId="ca6244a2-4"></u-badge>
+                </view>
+            </view>
+            <view class="unitInfo">{{(baseInfo.aab022?baseInfo.aab022:'--')+' |\n                    '+(baseInfo.aab019?baseInfo.aab019:'--')+' |\n                    '+(baseInfo.aab056?baseInfo.aab056:'--')+''}}</view>
+        </view>
+    </view>
+    <view class="content-box">
+        <view class="myBusiness">
+            <view class="title">
+                <view class="left-box">我的业务</view>
+                <view class="right-box" style="width:50%;">
+                    <u-notice-bar bind:__l="__l" color="#333333" duration="{{3000}}" list="{{notices}}" mode="vertical" padding="0" style="text-align:right;" type="none" volumeIcon="{{false}}" vueId="ca6244a2-5"></u-notice-bar>
+                </view>
+            </view>
+            <view class="action-box">
+                <view bindtap="__e" class="action-item" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pages/unitPages/unitCenter/myJobFair'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="action-img" height="54" src="{{imgSrc+'myJobFair.png'}}" vueId="ca6244a2-6" width="50"></u-image>
+                    <view>招聘会信息</view>
+                </view>
+                <view bindtap="__e" class="action-item" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pagesLhyg/pagesZg/orderManage/gdManage'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="action-img" height="52" src="{{imgSrc+'Interview_time.png'}}" vueId="ca6244a2-7" width="46"></u-image>
+                    <view>找零工</view>
+                </view>
+                <view bindtap="__e" class="action-item" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pages/unitPages/unitCollection/unitCollection'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="action-img" height="50" src="{{imgSrc+'myCollection.png'}}" vueId="ca6244a2-8" width="48"></u-image>
+                    <view>我的收藏</view>
+                </view>
+                <view bindtap="__e" class="action-item" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['/pagesLhyg/community/dwWorkInfo/dwGdManage'] ] ] ] ]}}">
+                    <u-image bind:__l="__l" class="action-img" height="50" src="{{imgSrc+'my_lhyg.png'}}" vueId="ca6244a2-9" width="48"></u-image>
+                    <view>幸福里社区</view>
+                </view>
+            </view>
+        </view>
+        <view class="otherAction">
+            <view bindtap="__e" class="item-box" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0'],[ [ ['navList','',index,'pageUrl'] ] ] ] ] ] ]}}" wx:for="{{navList}}" wx:key="index">
+                <view class="left-box">
+                    <u-image bind:__l="__l" height="36" src="{{imgSrc+item.imgUrl}}" vueId="{{'ca6244a2-10-'+index}}" width="36"></u-image>
+                    <text class="left-box-name" style="margin-left:10rpx;">{{item.name}}</text>
+                </view>
+                <view class="right-box">
+                    <u-icon bind:__l="__l" color="#ddd" name="arrow-right" size="26rpx" vueId="{{'ca6244a2-11-'+index}}"></u-icon>
+                </view>
+            </view>
+        </view>
+        <tab-bar-index barType="1" bind:__l="__l" class="vue-ref" current_menu="{{4}}" data-ref="indexTabbar" vueId="ca6244a2-12"></tab-bar-index>
+    </view>
+</view>

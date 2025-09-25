@@ -1,0 +1,219 @@
+<view class="page-box data-v-2651ce90">
+    <back-index bind:__l="__l" class="data-v-2651ce90" types="{{false}}" vueId="a3e70164-1" wx:if="{{!isScan}}"></back-index>
+    <view class="fair-top-cont data-v-2651ce90">
+        <view class="fair-top data-v-2651ce90">
+            <view class="top-lt data-v-2651ce90">
+                <view class="top-lt-title data-v-2651ce90">{{fairInfo.acb331?fairInfo.acb331:''}}</view>
+                <view class="top-lt-decr data-v-2651ce90">
+                    <view class="data-v-2651ce90">
+                        <text class="data-v-2651ce90">{{(fairInfo.acb481_desc||'--')+'/'+(fairInfo.acb487_desc||'--')}}</text>
+                    </view>
+                    <view class="data-v-2651ce90">
+                        <text class="data-v-2651ce90">{{fairInfo.acb303&&fairInfo.acb303!='null'?fairInfo.acb303:''}}</text>
+                    </view>
+                    <view class="data-v-2651ce90">
+                        <text class="data-v-2651ce90">{{fairInfo.jobfair_date}}</text>
+                    </view>
+                </view>
+            </view>
+            <view class="top-rt data-v-2651ce90">
+                <u-image bind:__l="__l" borderRadius="4" class="data-v-2651ce90" height="184" mode="scaleToFill" src="{{fairInfo.imgUrl}}" vueId="a3e70164-2" width="210"></u-image>
+            </view>
+        </view>
+        <view class="fair-decr data-v-2651ce90">
+            <view class="grid-item data-v-2651ce90" wx:for="{{decrList}}" wx:for-index="listIndex" wx:for-item="listItem" wx:key="listIndex">
+                <view class="grid-num data-v-2651ce90">{{(listItem.number&&listItem.number!='null'?listItem.number:'0')+''}}</view>
+                <view class="grid-text data-v-2651ce90">{{listItem.title}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="fair-detail data-v-2651ce90">
+        <view class="detail-tab data-v-2651ce90">
+            <block wx:if="{{isUnitOrPerson==0||isUnitOrPerson==1}}">
+                <view bindtap="__e" class="{{['data-v-2651ce90',true?'tab-nav':'',current==0?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[0] ] ] ] ]}}">
+                    <view class="ic ic-jianjie _i data-v-2651ce90"></view>
+                    <text class="data-v-2651ce90">招聘会详情</text>
+                </view>
+                <view bindtap="__e" class="{{['data-v-2651ce90',true?'tab-nav':'',current==1?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[1] ] ] ] ]}}">
+                    <view class="ic wh30 ic-company _i data-v-2651ce90"></view>
+                    <text class="data-v-2651ce90">招聘会大厅</text>
+                </view>
+            </block>
+            <block wx:if="{{isUnitOrPerson==2&&fairInfo.acb481!=2}}">
+                <view bindtap="__e" class="{{['data-v-2651ce90',true?'tab-nav':'',current==0?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[0] ] ] ] ]}}">
+                    <view class="ic ic-jianjie _i data-v-2651ce90"></view>
+                    <text class="data-v-2651ce90">招聘会详情</text>
+                </view>
+                <view bindtap="__e" class="{{['data-v-2651ce90',true?'tab-nav':'',current==1?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[1] ] ] ] ]}}">
+                    <view class="ic wh30 ic-company _i data-v-2651ce90"></view>
+                    <text class="data-v-2651ce90">求职大厅</text>
+                </view>
+            </block>
+        </view>
+        <view class="detail-tab-con data-v-2651ce90" hidden="{{!(current=='0')}}">
+            <view class="zph-time-address data-v-2651ce90" style="border-bottom:1px solid #eee;">
+                <view class="zph-item-tit data-v-2651ce90">
+                    <text class="zph-item-tit-icon data-v-2651ce90"></text>时间及地点</view>
+                <view class="zph-time-address-item data-v-2651ce90">
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.acb331}}">{{'名称：'+fairInfo.acb331}}</view>
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.acb333}}">{{'时间：'+fairInfo.acb333}}</view>
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.acb303}}">{{'地点：'+fairInfo.acb303}}</view>
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.aae004}}">{{'联系人：'+fairInfo.aae004}}</view>
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.aae005}}">{{'联系电话：'+fairInfo.aae005}}</view>
+                </view>
+            </view>
+            <view class="zph-unit zph-time-address data-v-2651ce90" wx:if="{{fairInfo.acb484&&fairInfo.acb485}}">
+                <view class="zph-item-tit data-v-2651ce90">
+                    <text class="zph-item-tit-icon data-v-2651ce90"></text>主办单位/承办单位</view>
+                <view class="zph-time-address-item data-v-2651ce90">
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.acb484}}">{{'主办单位：'+fairInfo.acb484}}</view>
+                    <view class="data-v-2651ce90" wx:if="{{fairInfo.acb485}}">{{'承办单位：'+fairInfo.acb485}}</view>
+                </view>
+            </view>
+            <view class="zph-time-address data-v-2651ce90" wx:if="{{fairInfo.acb486}}">
+                <view class="zph-item-tit data-v-2651ce90">
+                    <text class="zph-item-tit-icon data-v-2651ce90"></text>招聘会简介</view>
+                <view class="zph-desc data-v-2651ce90">{{fairInfo.acb486}}</view>
+            </view>
+            <view class="online-preview-msg zph-time-address data-v-2651ce90" wx:if="{{fairInfo.acb481==2&&isUnitOrPerson==2}}">
+                <block wx:if="{{previewInfo.aae016==='0'||previewInfo.aae016==='1'||previewInfo.aae016==='99'}}">
+                    <view class="zph-item-tit data-v-2651ce90">
+                        <text class="zph-item-tit-icon data-v-2651ce90"></text>预约详情</view>
+                    <view class="zph-time-address-item data-v-2651ce90">
+                        <view class="data-v-2651ce90" wx:if="{{previewInfo.aae016==1}}">审核状态：<u-tag bind:__l="__l" class="data-v-2651ce90" size="mini" text="已通过" type="success" vueId="a3e70164-3"></u-tag>
+                        </view>
+                        <view class="data-v-2651ce90" wx:if="{{previewInfo.aae016==0}}">审核状态：<u-tag bind:__l="__l" class="data-v-2651ce90" size="mini" text="未通过" type="error" vueId="a3e70164-4"></u-tag>
+                        </view>
+                        <view class="data-v-2651ce90" wx:if="{{previewInfo.aae016==99}}">审核状态：<u-tag bind:__l="__l" class="data-v-2651ce90" size="mini" text="审核中" type="warning" vueId="a3e70164-5"></u-tag>
+                        </view>
+                        <view class="data-v-2651ce90" wx:if="{{previewInfo.acb345}}">{{'招聘职位：'+previewInfo.acb345}}</view>
+                        <view class="data-v-2651ce90" wx:if="{{previewInfo.acb240}}">{{'招聘人数：'+previewInfo.acb240}}</view>
+                        <view class="no-pass-reason data-v-2651ce90" wx:if="{{previewInfo.aae016==='0'}}">{{'原因：'+previewInfo.aae360+''}}</view>
+                    </view>
+                </block>
+            </view>
+            <view class="online-preview-msg zph-time-address data-v-2651ce90" wx:if="{{fairInfo.acb481==1&&isUnitOrPerson==2&&previewInfo.aae016==='0'}}">
+                <view class="zph-item-tit data-v-2651ce90">
+                    <text class="zph-item-tit-icon data-v-2651ce90"></text>报名详情</view>
+                <view class="zph-time-address-item data-v-2651ce90">
+                    <view class="data-v-2651ce90">审核状态：<u-tag bind:__l="__l" class="data-v-2651ce90" size="mini" text="未通过" type="error" vueId="a3e70164-6"></u-tag>
+                    </view>
+                    <view class="no-pass-reason data-v-2651ce90">{{'原因：'+previewInfo.aae360}}</view>
+                </view>
+            </view>
+            <view class="join-write data-v-2651ce90" wx:if="{{(isUnitOrPerson==0||isUnitOrPerson==1)&&fairInfo.acb481==1}}">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^click',[ ['toLogin'] ] ] ]}}" type="primary" vueId="a3e70164-7" vueSlots="{{['default']}}" wx:if="{{!end_flag&&is_apply&&isUnitOrPerson==0}}">报名</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^click',[ ['fnApplyPerson'] ] ] ]}}" disabled="{{is_apply}}" type="primary" vueId="a3e70164-8" vueSlots="{{['default']}}" wx:if="{{isUnitOrPerson==1&&!person_end_flag}}">{{''+(is_apply?'本人已签到':'签到')+''}}</u-button>
+                <u-button bind:__l="__l" class="data-v-2651ce90" disableds="{{true}}" type="primary" vueId="a3e70164-9" vueSlots="{{['default']}}" wx:if="{{person_end_flag}}">招聘已经结束</u-button>
+            </view>
+            <view class="join-write data-v-2651ce90" wx:if="{{isUnitOrPerson==0||isUnitOrPerson==2}}">
+                <u-button bind:__l="__l" class="data-v-2651ce90" disabled="{{true}}" type="primary" vueId="a3e70164-10" vueSlots="{{['default']}}" wx:if="{{end_flag&&!is_apply}}">报名终止</u-button>
+                <block wx:else>
+                    <block wx:if="{{isUnitOrPerson==0}}">
+                        <u-button bind:__l="__l" bind:click="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^click',[ ['toLogin'] ] ] ]}}" type="primary" vueId="a3e70164-11" vueSlots="{{['default']}}" wx:if="{{fairInfo.acb481==2}}">报名</u-button>
+                    </block>
+                    <block wx:else>
+                        <u-button bind:__l="__l" bind:click="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^click',[ ['fnApply'] ] ] ]}}" type="primary" vueId="a3e70164-12" vueSlots="{{['default']}}" wx:if="{{fairInfo.acb481=='1'}}">{{''+(is_apply?'查看报名':previewInfo.aae016==='0'?'重新报名':'报名')+''}}</u-button>
+                        <u-button bind:__l="__l" bind:click="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^click',[ ['fnApply'] ] ] ]}}" disabled="{{is_apply}}" type="primary" vueId="a3e70164-13" vueSlots="{{['default']}}" wx:if="{{fairInfo.acb481=='2'}}">{{''+(is_apply?'本企业已报名':previewInfo.aae016==='0'?'重新报名':'报名')+''}}</u-button>
+                    </block>
+                </block>
+            </view>
+        </view>
+        <view class="detail-tab-con data-v-2651ce90" hidden="{{!(current=='1')}}" wx:if="{{isUnitOrPerson==0||isUnitOrPerson==1}}">
+            <view class="search-condition data-v-2651ce90" wx:if="{{$root.m0>0}}">
+                <u-search bgColor="#fff" bind:__l="__l" bind:input="__e" bind:search="__e" class="search-ipt data-v-2651ce90" data-event-opts="{{[ [ '^search',[ ['searchCompany'] ] ],[ '^input',[ [ '__set_model',[ '','key_words','$event',[] ] ] ] ] ]}}" placeholder="请输入职位或公司关键词" shape="square" showAction="{{false}}" value="{{key_words}}" vueId="a3e70164-14"></u-search>
+            </view>
+            <view class="recurit-company-list data-v-2651ce90" wx:if="{{$root.g0>0}}">
+                <view bindtap="__e" class="recurit-company-list-item data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ [ 'toCompanyDetail',['$0'],[ [ ['comList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l2}}" wx:key="index">
+                    <view class="company-logo data-v-2651ce90">
+                        <u-image mode bind:__l="__l" class="data-v-2651ce90" height="124rpx" src="{{item.$orig.unitLogo}}" vueId="{{'a3e70164-15-'+index}}" width="124rpx"></u-image>
+                    </view>
+                    <view class="company-name data-v-2651ce90">
+                        <u-icon bind:__l="__l" class="data-v-2651ce90" name="{{baseImgSrc+'/static/images/ic_xy.png'}}" vueId="{{'a3e70164-16-'+index}}"></u-icon>
+                        <text class="data-v-2651ce90">{{item.$orig.aab004}}</text>
+                    </view>
+                    <view class="company-fl data-v-2651ce90" wx:if="{{item.$orig.acb00sList}}">
+                        <block wx:if="{{item.g1<3}}">
+                            <text class="data-v-2651ce90" wx:for="{{item.$orig.acb00sList}}" wx:for-index="key" wx:for-item="val" wx:key="key">{{val}}</text>
+                        </block>
+                        <block wx:else>
+                            <text class="data-v-2651ce90" wx:for="{{item.l0}}" wx:for-index="key" wx:for-item="val" wx:key="key">{{val}}</text>
+                            <text class="data-v-2651ce90">···</text>
+                        </block>
+                    </view>
+                    <view class="company-fl data-v-2651ce90" wx:else>
+                        <text class="data-v-2651ce90">福利面谈</text>
+                    </view>
+                    <view class="{{['company-job-need','data-v-2651ce90',item.g2?'company-job-need-h1':'company-job-need-h2']}}">
+                        <block wx:if="{{item.g3}}">
+                            <view class="company-job-need-name data-v-2651ce90" wx:for="{{item.$orig.cb21List}}" wx:for-index="key" wx:for-item="val" wx:key="key">
+                                <text class="data-v-2651ce90">{{val.acb213}}</text>
+                            </view>
+                        </block>
+                        <block wx:if="{{item.g4}}">
+                            <view class="company-job-need-name data-v-2651ce90" wx:for="{{item.l1}}" wx:for-index="key" wx:for-item="val" wx:key="key">
+                                <text class="data-v-2651ce90">{{val.acb213}}</text>
+                            </view>
+                        </block>
+                    </view>
+                    <view class="company-recurit-num data-v-2651ce90">{{'共有'+item.g5+'个在招职位'}}</view>
+                    <view catchtap="__e" class="company-operate data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ [ 'fnApplyOpen',['$0'],[ [ ['comList','',index] ] ] ] ] ] ]}}">职位投递</view>
+                </view>
+            </view>
+            <view class="no-recurite-company data-v-2651ce90" wx:else>暂无在招企业</view>
+            <view class="load-more data-v-2651ce90" wx:if="{{$root.g6>0}}">
+                <u-loadmore bind:__l="__l" class="load-more-data data-v-2651ce90" status="{{status}}" vueId="a3e70164-17"></u-loadmore>
+            </view>
+        </view>
+        <block wx:if="{{isUnitOrPerson==2}}">
+            <view class="detail-tab-con data-v-2651ce90" hidden="{{!(current=='1')}}">
+                <view class="search-condition data-v-2651ce90"></view>
+                <view class="recurit-company-list recurit-person-list data-v-2651ce90" wx:if="{{$root.g7>0}}">
+                    <view bindtap="__e" class="recurit-company-list-item recurit-person-list-item data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ [ 'toResumeDetail',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l3}}" wx:key="index">
+                        <view class="company-logo person-logo data-v-2651ce90">
+                            <u-image mode bind:__l="__l" class="data-v-2651ce90" height="124rpx" src="{{item.$orig.personLogo}}" vueId="{{'a3e70164-18-'+index}}" width="124rpx"></u-image>
+                        </view>
+                        <view class="company-name person-name data-v-2651ce90">
+                            <text class="data-v-2651ce90">{{item.$orig.aac003}}</text>
+                        </view>
+                        <view class="person-baseifno bs1 data-v-2651ce90">{{''+(item.$orig.aac004Desc||'')+(item.$orig.aac004Desc&&item.$orig.age?'/':'')+(item.$orig.age||'')+''}}</view>
+                        <view class="person-baseifno bs2 data-v-2651ce90">{{''+(item.$orig.aac011Desc||'')+''}}</view>
+                        <view class="company-job-need person-job data-v-2651ce90">
+                            <view class="data-v-2651ce90">
+                                <text class="data-v-2651ce90" style="width:100%;">{{item.$orig.aca112||''}}</text>
+                            </view>
+                        </view>
+                        <view class="person-baseifno bs3 data-v-2651ce90" wx:if="{{item.g8}}">{{''+item.$orig.expectArea+''}}</view>
+                        <view catchtap="__e" class="company-operate data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ [ 'toWebView',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}">立即沟通</view>
+                    </view>
+                </view>
+                <view class="no-recurite-company data-v-2651ce90" wx:else>暂无在求职人员</view>
+            </view>
+            <view class="data-v-2651ce90"></view>
+        </block>
+    </view>
+    <u-popup bind:__l="__l" borderRadius="14" class="data-v-2651ce90 vue-ref" data-ref="job" mode="center" vueId="a3e70164-19" vueSlots="{{['default']}}" width="90%">
+        <view class="modal-box data-v-2651ce90">
+            <view class="data-v-2651ce90">
+                <view class="data-v-2651ce90" style="display:flex;justify-content:space-between;">
+                    <view class="data-v-2651ce90">岗位筛选</view>
+                    <view bindtap="__e" class="data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobAddPage',['$event'] ] ] ] ]}}">没有岗位？去新增></view>
+                </view>
+                <yt-address bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ],[ '^input',[ [ '__set_model',[ '','acb217','$event',[] ] ] ] ] ]}}" exitForm="{{true}}" label="工作地点:" labelWidth="{{150}}" maskClose="{{false}}" showButton="{{true}}" showIcon="{{true}}" value="{{acb217}}" vueId="{{'a3e70164-20'+','+'a3e70164-19'}}"></yt-address>
+            </view>
+            <view class="jobName-box data-v-2651ce90">
+                <view class="tit data-v-2651ce90">岗位信息</view>
+                <view class="input-box data-v-2651ce90">
+                    <u-checkbox-group bind:__l="__l" bind:change="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^change',[ ['checkboxGroupChange'] ] ] ]}}" vueId="{{'a3e70164-21'+','+'a3e70164-19'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                        <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-2651ce90" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['cb21List','',index] ] ] ] ] ] ]}}" name="{{item.name}}" value="{{item.checked}}" vueId="{{'a3e70164-22-'+index+','+'a3e70164-21'}}" vueSlots="{{['default']}}" wx:for="{{cb21List}}" wx:key="index">{{item.name+''}}</u-checkbox>
+                    </u-checkbox-group>
+                </view>
+            </view>
+        </view>
+        <view class="modal-fixed data-v-2651ce90">
+            <view bindtap="__e" class="modal-btn data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ ['closeReappointment'] ] ] ]}}">取消</view>
+            <view bindtap="__e" class="modal-btn active data-v-2651ce90" data-event-opts="{{[ [ 'tap',[ ['doReappointment'] ] ] ]}}">确 定</view>
+        </view>
+    </u-popup>
+    <slide-top aab004="{{chooseCompanyName}}" bind:__l="__l" bind:closeWin="__e" bind:fnToJobDetail="__e" class="data-v-2651ce90 vue-ref" data-event-opts="{{[ [ '^fnToJobDetail',[ ['fnToJobDetail'] ] ],[ '^closeWin',[ ['closeWin'] ] ] ]}}" data-ref="slideTop" list="{{jobList}}" noTab="{{true}}" status="{{status}}" vueId="a3e70164-23" wx:if="{{isChooseCompany}}"></slide-top>
+</view>

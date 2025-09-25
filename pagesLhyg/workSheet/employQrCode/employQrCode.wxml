@@ -1,0 +1,31 @@
+<view class="page-box data-v-12dafc22">
+    <view class="bg-img data-v-12dafc22">
+        <u-image bind:__l="__l" class="data-v-12dafc22" height="512" src="{{employQrCodeBg}}" style="display:inline-block;" vueId="48838612-1" width="750"></u-image>
+    </view>
+    <view class="code-box data-v-12dafc22">
+        <view class="code-box-top data-v-12dafc22">
+            <view class="person-top data-v-12dafc22">
+                <u-image bind:__l="__l" class="data-v-12dafc22" height="110" shape="circle" src="{{personList.aae707}}" style="display:inline-block;" vueId="48838612-2" width="110"></u-image>
+                <view class="info_base data-v-12dafc22">
+                    <view class="data-v-12dafc22">零工市场用工二维码</view>
+                    <view class="data-v-12dafc22">早上好！赵先生</view>
+                </view>
+            </view>
+            <u-image bind:__l="__l" class="data-v-12dafc22" height="410" src="{{codeSrc}}" style="display:inline-block;" vueId="48838612-3" width="394"></u-image>
+            <view class="code-desc data-v-12dafc22">每30秒自动更新，目前暂不支持代人扫描</view>
+        </view>
+        <view class="code-box-bottom data-v-12dafc22">
+            <view class="circle-left data-v-12dafc22"></view>
+            <view class="circle-right data-v-12dafc22"></view>
+            <view class="flex-item data-v-12dafc22">
+                <text class="data-v-12dafc22">服务事项</text>
+                <text class="data-v-12dafc22">零食称重日结超市工人</text>
+            </view>
+            <view class="flex-item data-v-12dafc22">
+                <text class="data-v-12dafc22">当前时间</text>
+                <text class="data-v-12dafc22">{{$root.m0}}</text>
+            </view>
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-12dafc22" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['refresh'] ] ] ]}}" type="primary" vueId="48838612-4" vueSlots="{{['default']}}">刷新二维码</u-button>
+        </view>
+    </view>
+</view>

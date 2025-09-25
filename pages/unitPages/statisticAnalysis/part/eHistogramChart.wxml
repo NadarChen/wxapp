@@ -1,0 +1,1 @@
+<qiun-data-charts bind:__l="__l" chartData="{{chartData}}" class="data-v-c2fe82a4" opts="{{opts}}" type="pie" vueId="31979818-1"></qiun-data-charts>

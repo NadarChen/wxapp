@@ -1,0 +1,103 @@
+<view class="page-box data-v-4c5aeb31">
+    <view class="{{['page-tip','page-tip-red','data-v-4c5aeb31',$root.m0===1?'page-tip-green':$root.m1?'page-tip-red':'page-tip-blue']}}" wx:if="{{info.status&&info.status!==null&&info.status!==''}}">{{''+info.status+''}}</view>
+    <view class="info-box data-v-4c5aeb31">
+        <view class="info-top-title data-v-4c5aeb31">{{''+(form.bdf037&&form.bdf037!==null&&form.bdf037!==''?form.bdf037:'')+'补贴申请'}}</view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">所属机构：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(info.bdf002&&info.bdf002!==null&&info.bdf002!==''?info.bdf002:'')+''}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">补贴分类：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(info.subType&&info.subType!==null&&info.subType!==''?info.subType:'')+''}}</view>
+        </view>
+    </view>
+    <view class="info-box data-v-4c5aeb31">
+        <view class="info-top-name c-flex-1 data-v-4c5aeb31">班级信息</view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">培训班级名称：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(form.bdf037&&form.bdf037!==null&&form.bdf037!==''?form.bdf037:'')+''}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">培训班级编号：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(form.bdf040&&form.bdf040!==null&&form.bdf040!==''?form.bdf040:'')+''}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">培训类型：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{form.bdf009Name}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">培训时间：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(form.trainTime&&form.trainTime!==null&&form.trainTime!==''?form.trainTime:'')+''}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">培训项目名称(工种名称)：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{form.bcb013}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">培训项目等级(工种等级)：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{form.bcb015Name}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">补贴标准：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+form.bdd002+' 元/人'}}</view>
+        </view>
+    </view>
+    <view class="info-box data-v-4c5aeb31">
+        <view class="info-top-name c-flex-1 data-v-4c5aeb31">申报信息</view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">补贴申报人员姓名：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(form.aac003&&form.aac003!==null&&form.aac003!==''?form.aac003:'')+''}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='评价补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">申请评价补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m2}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m3}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='培训补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">申请培训补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m4}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m5}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='培训补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">申请生活补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m6}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m7}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='培训补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">申请交通补贴补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m8}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m9}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">补贴申请日期：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(form.applyTime&&form.applyTime!==null&&form.applyTime!==''?form.applyTime:'')+''}}</view>
+        </view>
+    </view>
+    <view class="info-box data-v-4c5aeb31" wx:if="{{$root.m10}}">
+        <view class="info-top-name c-flex-1 data-v-4c5aeb31">发放信息</view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='评价补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">发放评价补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m11}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m12}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='培训补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">发放培训补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m13}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m14}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='培训补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">发放生活补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m15}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m16}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31" wx:if="{{info.subType&&info.subType==='培训补贴'}}">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">发放交通补贴补贴金额（元）：</view>
+            <view class="info-row-num data-v-4c5aeb31">{{$root.m17}}</view>
+            <view class="info-row-unit data-v-4c5aeb31">{{$root.m18}}</view>
+        </view>
+        <view class="info-row c-flex data-v-4c5aeb31">
+            <view class="info-row-label c-flex-1 data-v-4c5aeb31">发放日期：</view>
+            <view class="info-row-value data-v-4c5aeb31">{{''+(form.grantTime&&form.grantTime!==null&&form.grantTime!==''?form.grantTime:'')+''}}</view>
+        </view>
+    </view>
+</view>

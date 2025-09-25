@@ -1,0 +1,52 @@
+.page-box .banner.data-v-7ec5652a {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #044ae3;
+    display: -webkit-flex;
+    display: flex;
+    padding: 60rpx 32rpx 80rpx;
+}
+
+.page-box .banner .base-info.data-v-7ec5652a {
+    margin-left: 30rpx;
+}
+
+.page-box .banner .base-info .name.data-v-7ec5652a {
+    color: #fff;
+    font-size: 36rpx;
+    font-weight: 600;
+    margin-bottom: 20rpx;
+}
+
+.page-box .banner .base-info .phone.data-v-7ec5652a {
+    color: #999;
+    font-size: 28rpx;
+}
+
+.page-box .bg.data-v-7ec5652a {
+    background-color: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 8rpx 16rpx 0rpx hsla(0,0%,80%,.4);
+    color: #666;
+    font-size: 28rpx;
+    margin: 0 32rpx 32rpx;
+    padding: 32rpx;
+    -webkit-transform: translateY(-40rpx);
+    transform: translateY(-40rpx);
+}
+
+.page-box .bg .cell.data-v-7ec5652a {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    height: 120rpx;
+}
+
+.page-box .bg .cell .title.data-v-7ec5652a {
+    color: #333;
+    -webkit-flex: 1;
+    flex: 1;
+    font-size: 32rpx;
+    margin: 0 20rpx;
+}

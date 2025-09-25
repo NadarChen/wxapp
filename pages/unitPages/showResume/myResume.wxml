@@ -1,0 +1,232 @@
+<view class="page-box data-v-d0bbba74">
+    <scroll-view class="data-v-d0bbba74" scrollY="{{true}}" style="height:calc(100vh - 150rpx);">
+        <view class="resume-wrap data-v-d0bbba74">
+            <view class="person-box data-v-d0bbba74">
+                <view class="person-top data-v-d0bbba74">
+                    <view class="person-head data-v-d0bbba74">
+                        <u-image bind:__l="__l" bind:click="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['previewImage'] ] ] ]}}" height="148rpx" src="{{resumeInfo.imgUrl}}" vueId="5ca2b700-1" width="148rpx"></u-image>
+                    </view>
+                    <view class="person-info data-v-d0bbba74">
+                        <view class="info-lt data-v-d0bbba74">
+                            <view class="person-name data-v-d0bbba74">
+                                <text class="data-v-d0bbba74">{{resumeInfo.aac003}}</text>
+                            </view>
+                            <view class="person-decr data-v-d0bbba74">
+                                <view class="decr-lt data-v-d0bbba74">
+                                    <text class="data-v-d0bbba74">{{resumeInfo.age}}</text>
+                                    <text class="data-v-d0bbba74">{{resumeInfo.aac011_desc}}</text>
+                                    <text class="data-v-d0bbba74">{{resumeInfo.acc217_desc}}</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                <view class="person-bottom data-v-d0bbba74">
+                    <view class="person-phone data-v-d0bbba74">
+                        <view class="ic ic-yuan _i data-v-d0bbba74">
+                            <u-icon bind:__l="__l" class="data-v-d0bbba74" color="#aaaaaa" name="phone" size="16" vueId="5ca2b700-2"></u-icon>
+                        </view>
+                        <text class="data-v-d0bbba74">{{resumeInfo.acb225}}</text>
+                    </view>
+                    <view class="person-email data-v-d0bbba74">
+                        <view class="ic ic-yuan _i data-v-d0bbba74">
+                            <u-icon bind:__l="__l" class="data-v-d0bbba74" color="#aaaaaa" name="email" size="16" vueId="5ca2b700-3"></u-icon>
+                        </view>
+                        <text class="data-v-d0bbba74">{{resumeInfo.aae159}}</text>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item data-v-d0bbba74" wx:if="{{$root.g0}}">
+                <view class="resume-title data-v-d0bbba74">
+                    <view class="title-lt data-v-d0bbba74">求职意向</view>
+                </view>
+                <view class="resume-list data-v-d0bbba74">
+                    <view class="list-box data-v-d0bbba74" wx:for="{{$root.l0}}">
+                        <view class="box-lt data-v-d0bbba74">
+                            <view class="box-title data-v-d0bbba74">
+                                <u-image bind:__l="__l" class="box-tip data-v-d0bbba74" height="24rpx" src="{{imgSrc+'/static/images/ic_yuan_tip.png'}}" vueId="{{'5ca2b700-4-'+index}}" width="24rpx"></u-image>
+                            </view>
+                            <view class="box-decr data-v-d0bbba74">
+                                <view class="list-item data-v-d0bbba74">
+                                    <view class="item-decr data-v-d0bbba74">期望职位<text class="data-v-d0bbba74">{{item.$orig.aca112?item.$orig.aca112:'---'}}</text>
+                                    </view>
+                                    <view class="item-decr data-v-d0bbba74">期望月薪<text class="data-v-d0bbba74">{{item.$orig.acc034?item.g1:'---'}}</text>
+                                    </view>
+                                    <view class="item-decr data-v-d0bbba74">期望地点<text class="data-v-d0bbba74">{{item.$orig.acb202?item.$orig.acb202:'---'}}</text>
+                                    </view>
+                                    <view class="item-decr data-v-d0bbba74">期望工作性质<text class="data-v-d0bbba74">{{item.$orig.acb469Desc?item.$orig.acb469Desc:'---'}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item-no-wrap data-v-d0bbba74" wx:if="{{$root.g2}}">
+                <view class="resume-item-no data-v-d0bbba74">
+                    <view class="resume-lt-no data-v-d0bbba74">
+                        <view class="resume-name data-v-d0bbba74">求职意向</view>
+                        <view class="resume-decr data-v-d0bbba74">期望所从事职业的选择</view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item data-v-d0bbba74" wx:if="{{$root.g3}}">
+                <view class="resume-title data-v-d0bbba74">
+                    <view class="title-lt data-v-d0bbba74">工作/实习经历</view>
+                </view>
+                <view class="resume-list data-v-d0bbba74">
+                    <view class="list-box data-v-d0bbba74" wx:for="{{$root.l1}}" wx:key="index">
+                        <view class="box-lt data-v-d0bbba74">
+                            <view class="box-title data-v-d0bbba74">
+                                <u-image bind:__l="__l" class="box-tip data-v-d0bbba74" height="24rpx" src="{{imgSrc+'/static/images/ic_yuan_tip.png'}}" vueId="{{'5ca2b700-5-'+index}}" width="24rpx"></u-image>
+                                <text class="data-v-d0bbba74">{{item.$orig.aab004}}</text>
+                            </view>
+                            <view class="box-decr data-v-d0bbba74">
+                                <view class="decr-gary data-v-d0bbba74">
+                                    <text class="data-v-d0bbba74">{{(item.$orig.aae030Desc?item.$orig.aae030Desc:'--')+'至'+(item.$orig.aae031Desc?item.$orig.aae031Desc:'--')}}</text>
+                                    <text class="data-v-d0bbba74">{{item.$orig.aca112}}</text>
+                                </view>
+                                <view class="decr-black data-v-d0bbba74">
+                                    <label class="_span data-v-d0bbba74">{{item.g4}}</label>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item-no-wrap data-v-d0bbba74" wx:if="{{$root.g5}}">
+                <view class="resume-item-no data-v-d0bbba74">
+                    <view class="resume-lt-no data-v-d0bbba74">
+                        <view class="resume-name data-v-d0bbba74">工作/实习经历</view>
+                        <view class="resume-decr data-v-d0bbba74">应聘人员真实的工作经历</view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item data-v-d0bbba74" wx:if="{{$root.g6}}">
+                <view class="resume-title data-v-d0bbba74">
+                    <view class="title-lt data-v-d0bbba74">教育经历</view>
+                </view>
+                <view class="resume-list data-v-d0bbba74">
+                    <view class="list-box data-v-d0bbba74" wx:for="{{resumeInfo.cc26List}}" wx:key="index">
+                        <view class="box-lt data-v-d0bbba74">
+                            <view class="box-title data-v-d0bbba74">
+                                <u-image bind:__l="__l" class="box-tip data-v-d0bbba74" height="24rpx" src="{{imgSrc+'/static/images/ic_yuan_tip.png'}}" vueId="{{'5ca2b700-6-'+index}}" width="24rpx"></u-image>
+                                <text class="data-v-d0bbba74">{{item.acc261}}</text>
+                            </view>
+                            <view class="box-decr data-v-d0bbba74">
+                                <view class="decr-gary data-v-d0bbba74">
+                                    <text class="data-v-d0bbba74">{{item.aae030Desc+'->'+item.aae030Desc}}</text>
+                                    <text class="data-v-d0bbba74">{{item.acc262Desc?item.acc262Desc:'--'}}</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item-no-wrap data-v-d0bbba74" wx:if="{{$root.g7}}">
+                <view class="resume-item-no data-v-d0bbba74">
+                    <view class="resume-lt-no data-v-d0bbba74">
+                        <view class="resume-name data-v-d0bbba74">教育经历</view>
+                        <view class="resume-decr data-v-d0bbba74">教育经历叙述在校表现</view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item data-v-d0bbba74" wx:if="{{$root.g8}}">
+                <view class="resume-title data-v-d0bbba74">
+                    <view class="title-lt data-v-d0bbba74">语言能力</view>
+                </view>
+                <view class="resume-list data-v-d0bbba74">
+                    <view class="list-box data-v-d0bbba74" wx:for="{{$root.l2}}" wx:key="index">
+                        <view class="box-lt data-v-d0bbba74">
+                            <view class="box-title data-v-d0bbba74">
+                                <u-image bind:__l="__l" class="box-tip data-v-d0bbba74" height="24rpx" src="{{imgSrc+'/static/images/ic_yuan_tip.png'}}" vueId="{{'5ca2b700-7-'+index}}" width="24rpx"></u-image>
+                                <text class="data-v-d0bbba74">{{item.g9}}</text>
+                            </view>
+                            <view class="box-decr data-v-d0bbba74">
+                                <view class="decr-item data-v-d0bbba74">熟练程度：<text class="data-v-d0bbba74">{{item.g10}}</text>
+                                </view>
+                                <view class="decr-item data-v-d0bbba74">读写能力：<text class="data-v-d0bbba74">{{item.g11}}</text>
+                                </view>
+                                <view class="decr-item data-v-d0bbba74">听说能力：<text class="data-v-d0bbba74">{{item.g12}}</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item-no-wrap data-v-d0bbba74" wx:if="{{$root.g13}}">
+                <view class="resume-item-no data-v-d0bbba74">
+                    <view class="resume-lt-no data-v-d0bbba74">
+                        <view class="resume-name data-v-d0bbba74">语言能力</view>
+                        <view class="resume-decr data-v-d0bbba74">理论和业务经验的清晰展示</view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item data-v-d0bbba74" wx:if="{{resumeInfo.acc209!=null}}">
+                <view class="resume-title data-v-d0bbba74">
+                    <view class="title-lt data-v-d0bbba74">自我评价</view>
+                </view>
+                <view class="resume-list data-v-d0bbba74">
+                    <view class="list-box data-v-d0bbba74">
+                        <view class="box-decr data-v-d0bbba74">
+                            <view class="decr-black data-v-d0bbba74">{{$root.g14}}</view>
+                            <view class="data-v-d0bbba74" style="height:80rpx;"></view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="resume-item-no-wrap data-v-d0bbba74" wx:if="{{resumeInfo.acc209==null}}">
+                <view class="resume-item-no data-v-d0bbba74">
+                    <view class="resume-lt-no data-v-d0bbba74">
+                        <view class="resume-name data-v-d0bbba74">自我评价</view>
+                        <view class="resume-decr data-v-d0bbba74">突出人生自我价值的描述</view>
+                    </view>
+                    <view class="data-v-d0bbba74" style="height:140rpx;"></view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <view class="detail-bottom data-v-d0bbba74" wx:if="{{showButtom!='0'}}">
+        <view class="bottom-lt data-v-d0bbba74">
+            <view bindtap="__e" class="bottom-btn data-v-d0bbba74" data-event-opts="{{[ [ 'tap',[ ['fnCollect'] ] ] ]}}">
+                <u-icon bind:__l="__l" class="data-v-d0bbba74" color="{{acb230?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="5ca2b700-8"></u-icon>
+                <text class="data-v-d0bbba74" style="{{'color:'+(acb230?'#145EFF':'#999999')+';'}}">{{acb230?'已收藏':'收藏'}}</text>
+            </view>
+        </view>
+        <view class="bottom-rt data-v-d0bbba74">
+            <view class="data-v-d0bbba74" style="width:35%;" wx:if="{{acc300}}">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['openRefuse'] ] ] ]}}" type="primary" vueId="5ca2b700-9" vueSlots="{{['default']}}" wx:if="{{acc300}}">拒绝</u-button>
+            </view>
+            <view class="data-v-d0bbba74" style="width:55%;" wx:if="{{acc300}}">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['open'] ] ] ]}}" type="primary" vueId="5ca2b700-10" vueSlots="{{['default']}}">邀请面试</u-button>
+            </view>
+            <view class="data-v-d0bbba74" style="width:100%;" wx:if="{{!acc300}}">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['open'] ] ] ]}}" type="primary" vueId="5ca2b700-11" vueSlots="{{['default']}}">邀请面试</u-button>
+            </view>
+        </view>
+    </view>
+    <view class="detail-bottom data-v-d0bbba74" wx:else>
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['showCollectionWin'] ] ] ]}}" style="width:100%;" type="primary" vueId="5ca2b700-12" vueSlots="{{['default']}}" wx:if="{{!acb230}}">收藏简历</u-button>
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['delCollection'] ] ] ]}}" style="width:100%;" type="primary" vueId="5ca2b700-13" vueSlots="{{['default']}}" wx:else>取消收藏</u-button>
+    </view>
+    <send-invited-modal aab001="{{$root.m0}}" bind:__l="__l" bind:confirm="__e" class="data-v-d0bbba74 vue-ref" data-event-opts="{{[ [ '^confirm',[ ['doSendInvited'] ] ] ]}}" data-ref="modal" resume="{{resumeInfo}}" type="0" vueId="5ca2b700-14"></send-invited-modal>
+    <send-invited-modal aab001="{{$root.m1}}" bind:__l="__l" bind:confirm="__e" class="data-v-d0bbba74 vue-ref" data-event-opts="{{[ [ '^confirm',[ ['doSendRefuse'] ] ] ]}}" data-ref="refuse" resume="{{resumeInfo}}" type="1" vueId="5ca2b700-15"></send-invited-modal>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-d0bbba74" data-event-opts="{{[ [ '^close',[ ['closeCollectionWin'] ] ],[ '^input',[ [ '__set_model',[ '','showCollection','$event',[] ] ] ] ] ]}}" mode="center" value="{{showCollection}}" vueId="5ca2b700-16" vueSlots="{{['default']}}" width="686rpx">
+        <view class="collection-box data-v-d0bbba74">
+            <view class="collection-title data-v-d0bbba74">
+                <view class="title-lt data-v-d0bbba74">
+                    <text class="data-v-d0bbba74">收藏备注</text>
+                </view>
+            </view>
+            <view class="collection-center data-v-d0bbba74">
+                <view class="collection-item data-v-d0bbba74">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-d0bbba74" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb231','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入收藏备注..." type="textarea" value="{{acb231}}" vueId="{{'5ca2b700-17'+','+'5ca2b700-16'}}"></u-input>
+                </view>
+            </view>
+            <view class="collection-bottom data-v-d0bbba74">
+                <u-button bind:__l="__l" bind:click="__e" class="collection-btn data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['collectionCancel'] ] ] ]}}" vueId="{{'5ca2b700-18'+','+'5ca2b700-16'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="collection-btn data-v-d0bbba74" data-event-opts="{{[ [ '^click',[ ['collection'] ] ] ]}}" type="primary" vueId="{{'5ca2b700-19'+','+'5ca2b700-16'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

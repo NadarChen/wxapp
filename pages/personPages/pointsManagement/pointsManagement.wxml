@@ -1,0 +1,23 @@
+<view class="page-box data-v-5d467726">
+    <view class="top-box df data-v-5d467726">
+        <view class="top-info df data-v-5d467726">
+            <u-image bind:__l="__l" class="data-v-5d467726" height="40" slot="icon" src="{{baseImgUrl+'/static/images/personCenter/icon_point.png'}}" vueId="4b88eea0-1" width="50"></u-image>
+            <view class="info-box data-v-5d467726">
+                <view class="label data-v-5d467726">您当前的积分</view>
+                <view class="value total-num data-v-5d467726">{{total}}</view>
+            </view>
+        </view>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="data-v-5d467726" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-5d467726" isShow="{{noData}}" tip="暂无积分获取记录" vueId="4b88eea0-2"></yt-none>
+        <view class="points-box data-v-5d467726">
+            <view class="points-item df data-v-5d467726" wx:for="{{poinsList}}" wx:key="index">
+                <view class="points-info data-v-5d467726">
+                    <view class="point-name data-v-5d467726">{{''+item.ace836+''}}</view>
+                    <view class="point-time data-v-5d467726">{{''+item.aae163+''}}</view>
+                </view>
+                <view class="{{['point-num','data-v-5d467726',item.ace834=='1'?'add':'']}}">{{''+(item.ace834=='1'?'+':'-')+item.ace832+''}}</view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

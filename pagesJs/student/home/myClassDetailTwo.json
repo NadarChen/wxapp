@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "班级详情",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-popup": "/uview-ui/components/u-popup/u-popup"
+    }
+}

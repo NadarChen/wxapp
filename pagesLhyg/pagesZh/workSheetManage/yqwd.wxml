@@ -1,0 +1,47 @@
+<view class="lhyg-page data-v-f84b79e6">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-f84b79e6" count="cate_count" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabsList}}" name="cate_name" vueId="1122c0ce-1"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-f84b79e6" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:92vh;">
+        <yt-none bind:__l="__l" class="data-v-f84b79e6" isShow="{{showGdlist}}" tip="暂无邀请我的" vueId="1122c0ce-2"></yt-none>
+        <view bindtap="__e" class="job-li data-v-f84b79e6" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],[ [ ['zgList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="job-title data-v-f84b79e6">
+                <view class="job-name data-v-f84b79e6">{{''+item.$orig.acb213+''}}<label class="ddState _span data-v-f84b79e6" wx:if="{{current==0}}">{{item.f0}}</label>
+                </view>
+                <view class="job-price data-v-f84b79e6">薪资：<label class="price-num _span data-v-f84b79e6">{{item.$orig.acb2a3+'元'}}</label>{{(item.$orig.acb2a4_desc?'-'+item.$orig.acb2a4_desc:'')+''}}</view>
+            </view>
+            <view class="p-info  data-v-f84b79e6">
+                <label class="s-sex _span data-v-f84b79e6">性别不限</label>|<label class="s-num _span data-v-f84b79e6">{{(item.$orig.acb21g?item.$orig.acb21g:'1')+'人'}}</label>
+            </view>
+            <view class="p-info  data-v-f84b79e6">邀请信息：<label class="_span data-v-f84b79e6">{{item.$orig.acc3b1||'暂无'}}</label>
+            </view>
+            <view class="p-info data-v-f84b79e6">
+                <view class="ic ic_company _i data-v-f84b79e6" style="margin-right:8rpx;"></view>
+                <label class="_span data-v-f84b79e6" hidden="{{!item.$orig.aab004}}">
+                    <text class="data-v-f84b79e6" style="color:#999999;">用工单位：</text>{{item.$orig.aab004}}</label>
+                <label class="_span data-v-f84b79e6" hidden="{{!item.$orig.aac003}}">
+                    <text class="data-v-f84b79e6" style="color:#999999;">用工个体：</text>{{item.$orig.aac003}}</label>
+            </view>
+            <view class="p-info data-v-f84b79e6">
+                <view class="ic ic-seat-gary _i data-v-f84b79e6" style="margin-right:8rpx;"></view>地址信息：<label class="_span data-v-f84b79e6">{{item.$orig.acb303?item.$orig.acb303:item.$orig.acb217}}</label>
+            </view>
+            <view class="p-info wjReason data-v-f84b79e6" wx:if="{{item.$orig.acc3b2==='2'}}">婉拒原因：<label class="_span data-v-f84b79e6">{{item.$orig.acc3b3||'暂无'}}</label>
+            </view>
+            <view class="opera-box data-v-f84b79e6">
+                <view catchtap="__e" class="opera-btn opera-btn-change data-v-f84b79e6" data-event-opts="{{[ [ 'tap',[ [ 'handleInvited',['$0',1],[ [ ['zgList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3b2=='0'}}">在线接单</view>
+                <view catchtap="__e" class="opera-btn opera-btn-refause data-v-f84b79e6" data-event-opts="{{[ [ 'tap',[ [ 'handleInvited',['$0',2],[ [ ['zgList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3b2=='0'}}">工单婉拒</view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-popup bind:__l="__l" class="data-v-f84b79e6 vue-ref" data-ref="popup" mode="center" vueId="1122c0ce-3" vueSlots="{{['default']}}" width="80%">
+        <view class="bg-style data-v-f84b79e6">
+            <view class="img-style data-v-f84b79e6">
+                <u-image bind:__l="__l" class="data-v-f84b79e6" height="202rpx" src="{{imgIcon}}" vueId="{{'1122c0ce-4'+','+'1122c0ce-3'}}" width="292rpx"></u-image>
+            </view>
+            <view class="popup-invitation data-v-f84b79e6">
+                <view class="popup-invitation-title data-v-f84b79e6">工单婉拒</view>
+                <textarea bindinput="__e" class="data-v-f84b79e6" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','refuse','$event',[] ] ] ] ] ]}}" placeholder="请填写工单婉拒原因…" value="{{refuse}}"></textarea>
+                <view bindtap="__e" class="popup-btn data-v-f84b79e6" data-event-opts="{{[ [ 'tap',[ [ 'handleSureRefuse',['$event'] ] ] ] ]}}">发送婉拒通知</view>
+            </view>
+        </view>
+    </u-popup>
+    <employment-agreement bind:__l="__l" bind:closePop="__e" bind:fnApplyPop="__e" class="data-v-f84b79e6" data-event-opts="{{[ [ '^closePop',[ ['e0'] ] ],[ '^fnApplyPop',[ ['fnApplyPop'] ] ] ]}}" info="{{info}}" showPop="{{showPop}}" vueId="1122c0ce-5"></employment-agreement>
+</view>

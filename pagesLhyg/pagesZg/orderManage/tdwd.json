@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "投递我的",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "employment-agreement": "/components/employment-agreement/employment-agreement"
+    }
+}

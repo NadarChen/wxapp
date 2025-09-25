@@ -1,0 +1,39 @@
+.page-box {
+    padding: 32rpx;
+}
+
+.page-box .bg {
+    background-color: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 8rpx 16rpx 0rpx hsla(0,0%,80%,.4);
+    color: #666;
+    font-size: 28rpx;
+    margin-bottom: 32rpx;
+    padding: 32rpx;
+}
+
+.page-box .bg .title {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #000;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 36rpx;
+    font-weight: 600;
+}
+
+.page-box .bg .title::before {
+    background: #007cff;
+    content: "";
+    height: 40rpx;
+    margin-right: 20rpx;
+    width: 8rpx;
+}
+
+.page-box .bg .title .tag {
+    margin-left: 40rpx;
+}
+
+.page-box .footer-box {
+    padding: 24rpx;
+}

@@ -1,0 +1,19 @@
+<view class="tabbar data-v-5fef5b78">
+    <view class="tabbar-list data-v-5fef5b78">
+        <view bindtap="__e" class="{{['data-v-5fef5b78',true?'tabbar-item':'',current==index?'active':'',item.isUp!=undefined?'isUp':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0',index],[ [ ['tabBarList','',index] ] ] ] ] ] ]}}" wx:for="{{tabBarList}}" wx:key="index">
+            <view class="isUp-out data-v-5fef5b78" wx:if="{{barType=='UT02'&&index==1}}">
+                <view class="isUp-inset data-v-5fef5b78">
+                    <text class="insert-text1 data-v-5fef5b78">云南</text>
+                    <view class="insert-box data-v-5fef5b78">
+                        <text class="insert-text2 data-v-5fef5b78">工单信息发布</text>
+                    </view>
+                </view>
+            </view>
+            <view class="bar-icon data-v-5fef5b78" wx:else>
+                <u-image bind:__l="__l" class="data-v-5fef5b78" height="100%" src="{{baseImgUrl+item.icon}}" vueId="{{'31027742-1-'+index}}" width="100%" wx:if="{{current!=index}}"></u-image>
+                <u-image bind:__l="__l" class="data-v-5fef5b78" height="100%" src="{{baseImgUrl+item.iconHover}}" vueId="{{'31027742-2-'+index}}" width="100%" wx:else></u-image>
+            </view>
+            <view class="bar-text data-v-5fef5b78">{{item.name}}</view>
+        </view>
+    </view>
+</view>

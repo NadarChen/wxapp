@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "线下零工管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image"
+    }
+}

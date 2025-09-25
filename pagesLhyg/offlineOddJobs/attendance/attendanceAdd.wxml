@@ -1,0 +1,86 @@
+<view class="page-box data-v-425bdac0">
+    <map circles="{{circles}}" class="data-v-425bdac0" id="map" latitude="{{myLatitude}}" longitude="{{myLongitude}}" markers="{{markers}}" scale="{{mapScale}}" style="width:100%;height:80vh;"></map>
+    <view class="top-content data-v-425bdac0">
+        <view class="title-box data-v-425bdac0">
+            <u-image bind:__l="__l" class="data-v-425bdac0" height="98" src="{{userInfo.aac004==1?malePic:femalePic}}" style="display:inline-block;" vueId="091ffe46-1" width="98"></u-image>
+            <view class="title-des data-v-425bdac0">
+                <view class="data-v-425bdac0">{{'用工人员：'+userInfo.aac003}}</view>
+                <view class="data-v-425bdac0">职位名称：计算机软件-前端开发工程师</view>
+            </view>
+        </view>
+        <view class="content-box data-v-425bdac0">
+            <view class="common-style data-v-425bdac0">
+                <view class="data-v-425bdac0">出勤(天)</view>
+                <view class="chu data-v-425bdac0">{{statistics.chu}}</view>
+            </view>
+            <view class="common-style data-v-425bdac0">
+                <view class="data-v-425bdac0">迟到/早退(次)</view>
+                <view class="chi data-v-425bdac0">{{statistics.chi}}</view>
+            </view>
+            <view class="common-style data-v-425bdac0">
+                <view class="data-v-425bdac0">缺卡(次)</view>
+                <view class="que data-v-425bdac0">{{statistics.que}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="middle-content data-v-425bdac0">
+        <view class="middle-title-box data-v-425bdac0">
+            <view class="data-v-425bdac0">{{adz223+' '+week}}</view>
+        </view>
+        <view class="middle-content-box data-v-425bdac0">
+            <view class="middle-common data-v-425bdac0" wx:for="{{$root.l0}}">
+                <view class="des-circle data-v-425bdac0" style="{{'background:'+(!item.$orig.adz226?'#BBBBBB':item.$orig.adz226==1?'#17B149':'#f83669')+';'}}">
+                    <text class="data-v-425bdac0" wx:if="{{item.$orig.adz222==1}}">上</text>
+                    <text class="data-v-425bdac0" wx:if="{{item.$orig.adz222==2}}">下</text>
+                </view>
+                <view class="des-right data-v-425bdac0">
+                    <view class="des-right-daka-line data-v-425bdac0" wx:if="{{item.$orig.adz224}}">
+                        <view class="data-v-425bdac0">{{item.$orig.adz224}}</view>
+                        <view class="data-v-425bdac0" wx:if="{{item.$orig.adz222=='1'}}">{{'(上班时间：'+unitInfo.adz248+')'}}</view>
+                        <view class="data-v-425bdac0" wx:if="{{item.$orig.adz222=='2'}}">{{'(下班时间：'+unitInfo.adz249+')'}}</view>
+                        <view class="data-v-425bdac0" style="{{'background:'+(item.$orig.adz226==1?'#17B149':'#f83669')+';'}}">{{item.g0}}</view>
+                    </view>
+                    <view class="data-v-425bdac0" wx:if="{{item.$orig.adz224}}">
+                        <view class="ic ic-seat-gary _i data-v-425bdac0" style="margin-right:5rpx;"></view>{{''+item.$orig.adz225}}</view>
+                    <view class="des-right-line data-v-425bdac0" wx:if="{{!item.$orig.adz224&&item.$orig.adz222=='1'}}">
+                        <view class="data-v-425bdac0">{{'上班时间：'+unitInfo.adz248}}</view>
+                        <view class="des-right-line-adz226 data-v-425bdac0" wx:if="{{item.$orig.adz226=='3'}}">{{item.g1}}</view>
+                    </view>
+                    <view class="des-right-line data-v-425bdac0" wx:if="{{!item.$orig.adz224&&item.$orig.adz222=='2'}}">
+                        <view class="data-v-425bdac0">{{'下班时间：'+unitInfo.adz249}}</view>
+                        <view class="des-right-line-adz226 data-v-425bdac0" wx:if="{{item.$orig.adz226=='3'}}">{{item.g2}}</view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="middle-content2 data-v-425bdac0">
+        <view class="data-v-425bdac0">{{'当前位置：'+adz225}}</view>
+        <u-image bind:__l="__l" bind:click="__e" class="data-v-425bdac0" data-event-opts="{{[ [ '^click',[ ['initLocation'] ] ] ]}}" height="24" src="{{baseImgUrl+'attendance_shuaxin.png'}}" style="display:inline-block;" vueId="091ffe46-2" width="24"></u-image>
+    </view>
+    <view bindtap="__e" class="bottom-daka data-v-425bdac0" data-event-opts="{{[ [ 'tap',[ ['toAttendance'] ] ] ]}}">
+        <view class="data-v-425bdac0">{{adz222=='1'?'上班打卡':'下班打卡'}}</view>
+        <view class="data-v-425bdac0">{{adz224}}</view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="15" class="data-v-425bdac0" data-event-opts="{{[ [ '^close',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','popShow','$event',[] ] ] ] ] ]}}" mode="center" value="{{popShow}}" vueId="091ffe46-3" vueSlots="{{['default']}}">
+        <view class="pop-class data-v-425bdac0">
+            <view class="first-style data-v-425bdac0" wx:if="{{adz222=='1'}}">{{'上班时间：'+unitInfo.adz248}}</view>
+            <view class="first-style data-v-425bdac0" wx:if="{{adz222=='2'}}">{{'下班时间：'+unitInfo.adz249}}</view>
+            <view class="now-time data-v-425bdac0">{{adz224}}</view>
+            <view class="pop-button data-v-425bdac0">
+                <view bindtap="__e" class="button-common data-v-425bdac0" data-event-opts="{{[ [ 'tap',[ [ 'saveAttendance',['$event'] ] ] ] ]}}">确认打卡</view>
+                <view bindtap="__e" class="button-common cancel data-v-425bdac0" data-event-opts="{{[ [ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}">取消打卡</view>
+            </view>
+            <view class="wei-dao data-v-425bdac0" wx:if="{{tiqian}}">
+                <view class="ic ic-tip _i data-v-425bdac0"></view>当前未到打卡时间，是否确认提前打卡？</view>
+            <view class="wei-dao data-v-425bdac0" wx:if="{{chidao}}">
+                <view class="ic ic-tip _i data-v-425bdac0"></view>当前已迟到，是否确认打卡？</view>
+        </view>
+    </u-popup>
+    <u-modal bind:__l="__l" bind:input="__e" class="data-v-425bdac0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','agreeShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{true}}" showConfirmButton="{{false}}" title="备注" titleStyle="{{ { fontSize:'32rpx',color:'#333333',fontWeight:'bold' } }}" value="{{agreeShow}}" vueId="091ffe46-4" vueSlots="{{['default']}}">
+        <view class="agree-con data-v-425bdac0">
+            <u-input autoHeight="{{true}}" bind:__l="__l" bind:input="__e" class="data-v-425bdac0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aae013','$event',[] ] ] ] ] ]}}" height="150" maxlength="200" placeholder="请填写备注信息" required="{{true}}" type="textarea" value="{{aae013}}" vueId="{{'091ffe46-5'+','+'091ffe46-4'}}"></u-input>
+            <view bindtap="__e" class="agree-btn data-v-425bdac0" data-event-opts="{{[ [ 'tap',[ [ 'saveEvent',['$event'] ] ] ] ]}}">保存</view>
+        </view>
+    </u-modal>
+</view>

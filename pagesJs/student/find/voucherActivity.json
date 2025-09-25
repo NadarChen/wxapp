@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "培训券活动",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-icon": "/uview-ui/components/u-icon/u-icon"
+    }
+}

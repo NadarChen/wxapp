@@ -1,0 +1,54 @@
+<view class="lhyg-page data-v-5d3f2aa4">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-5d3f2aa4" count="cate_count" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabsList}}" name="cate_name" vueId="5aad6c18-1"></u-tabs>
+    <view class="invite-box data-v-5d3f2aa4">
+        <scroll-view bindscrolltolower="__e" class="data-v-5d3f2aa4" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" scrollY="true" style="height:92vh;">
+            <yt-none bind:__l="__l" class="data-v-5d3f2aa4" isShow="{{showGdlist}}" tip="暂无邀请信息" vueId="5aad6c18-2"></yt-none>
+            <view class="invite-li data-v-5d3f2aa4" wx:for="{{$root.l0}}" wx:key="index">
+                <view catchtap="__e" class="invite-title data-v-5d3f2aa4" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],[ [ ['zgList','',index] ] ] ] ] ] ]}}">
+                    <view class="person-name data-v-5d3f2aa4">
+                        <u-image bind:__l="__l" class="data-v-5d3f2aa4" height="98" shape="circle" src="{{femalePic}}" style="display:inline-block;" vueId="{{'5aad6c18-3-'+index}}" width="98" wx:if="{{item.$orig.aac004==2}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-5d3f2aa4" height="98" shape="circle" src="{{malePic}}" style="display:inline-block;" vueId="{{'5aad6c18-4-'+index}}" width="98" wx:if="{{item.$orig.aac004==1}}"></u-image>
+                        <view class="data-v-5d3f2aa4">
+                            <view class="data-v-5d3f2aa4">{{item.$orig.aac003}}</view>
+                            <view class="data-v-5d3f2aa4" style="margin:0 10rpx;">
+                                <view class="ic ic-female _i data-v-5d3f2aa4" wx:if="{{item.$orig.aac004==2}}"></view>
+                                <view class="ic ic-male _i data-v-5d3f2aa4" wx:if="{{item.$orig.aac004==1}}"></view>
+                            </view>
+                            <view class="data-v-5d3f2aa4">{{(item.$orig.age||'--')+'岁'}}</view>
+                            <label class="ddState _span data-v-5d3f2aa4" wx:if="{{current==0}}">{{item.f0}}</label>
+                        </view>
+                    </view>
+                </view>
+                <view class="first-li flexStyle data-v-5d3f2aa4">
+                    <view class="data-v-5d3f2aa4">工单名称：<text class="data-v-5d3f2aa4">{{item.$orig.acb213||'暂无'}}</text>
+                    </view>
+                    <view class="data-v-5d3f2aa4" wx:if="{{item.$orig.acb2a3}}">薪资：<label class="_span data-v-5d3f2aa4">{{item.$orig.acb2a3+'元'}}</label>{{'-'+(item.$orig.acb2a4_desc?item.$orig.acb2a4_desc:'暂无')}}</view>
+                </view>
+                <view class="first-li data-v-5d3f2aa4">工作地址：<text class="data-v-5d3f2aa4">{{item.$orig.acb303?item.$orig.acb303:item.$orig.acb217||'暂无'}}</text>
+                </view>
+                <view class="first-li data-v-5d3f2aa4">邀请时间：<text class="data-v-5d3f2aa4">{{item.$orig.aae036||'暂无'}}</text>
+                </view>
+                <view class="first-li data-v-5d3f2aa4">邀请信息：<text class="data-v-5d3f2aa4">{{item.$orig.acc3b1||'暂无'}}</text>
+                </view>
+                <view class="wjReason data-v-5d3f2aa4" wx:if="{{item.$orig.acc3b2==='2'}}">拒绝原因：<text class="data-v-5d3f2aa4">{{item.$orig.acc3b3||'暂无'}}</text>
+                </view>
+                <view class="data-v-5d3f2aa4" style="display:flex;justify-content:flex-end;">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-5d3f2aa4" customStyle="{{customStyleCancel}}" data-event-opts="{{[ [ '^click',[ [ 'handleCancel',['$0'],[ [ ['zgList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'5aad6c18-5-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acc3b2==0}}">取消邀请</u-button>
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-5d3f2aa4" customStyle="{{customStyleActive}}" data-event-opts="{{[ [ '^click',[ [ 'open',['$0',index],[ [ ['zgList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'5aad6c18-6-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acc3b2==3}}">再次邀请</u-button>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <u-popup bind:__l="__l" class="data-v-5d3f2aa4 vue-ref" data-ref="popup" mode="center" vueId="5aad6c18-7" vueSlots="{{['default']}}" width="80%">
+        <view class="bg-style data-v-5d3f2aa4">
+            <view class="img-style data-v-5d3f2aa4">
+                <u-image bind:__l="__l" class="data-v-5d3f2aa4" height="202rpx" src="{{imgIcon}}" vueId="{{'5aad6c18-8'+','+'5aad6c18-7'}}" width="292rpx"></u-image>
+            </view>
+            <view class="popup-invitation data-v-5d3f2aa4">
+                <view class="popup-invitation-title data-v-5d3f2aa4">邀请信息通知</view>
+                <textarea bindinput="__e" class="data-v-5d3f2aa4" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','invitation','$event',[] ] ] ] ] ]}}" placeholder="请输入您想说的邀请信息…" value="{{invitation}}"></textarea>
+                <view bindtap="__e" class="popup-btn data-v-5d3f2aa4" data-event-opts="{{[ [ 'tap',[ [ 'handleSureInvitation',['$event'] ] ] ] ]}}">发送通知</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

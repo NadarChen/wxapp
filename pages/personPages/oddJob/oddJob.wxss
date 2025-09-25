@@ -1,0 +1,383 @@
+.tab-list.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #044ae3;
+    border-bottom: 1px solid #282c35;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    padding-bottom: 10rpx;
+}
+
+.tab-list .tab-item.data-v-6c5f1a34 {
+    color: #eee;
+    font-family: PingFangSC-Regular;
+    font-size: 34rpx;
+    height: 84rpx;
+    line-height: 84rpx;
+    position: relative;
+}
+
+.tab-list .tab-item.active.data-v-6c5f1a34 {
+    color: #eee;
+    font-family: PingFangSC-Medium;
+    font-size: 34rpx;
+    font-weight: 500;
+}
+
+.tab-list .tab-item.active.data-v-6c5f1a34:after {
+    background: #eee;
+    border-radius: 2rpx;
+    bottom: 0;
+    content: "";
+    height: 4rpx;
+    left: 50%;
+    position: absolute;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 100%;
+}
+
+.job-fair .fair-nav.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #044ae3;
+    display: -webkit-flex;
+    display: flex;
+    height: 70rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.fair-tags.data-v-6c5f1a34 {
+    padding: 0 0 16rpx 32rpx;
+}
+
+.fair-list .fair-item.data-v-6c5f1a34 {
+    background: #fff;
+    margin-bottom: 12rpx;
+    padding: 36rpx 32rpx 24rpx;
+}
+
+.fair-list .fair-item .fair-img.data-v-6c5f1a34 {
+    height: 274rpx;
+    margin-bottom: 24rpx;
+    position: relative;
+    width: 686rpx;
+}
+
+.fair-list .fair-item .fair-img .fair-status.data-v-6c5f1a34 {
+    height: 40rpx;
+    left: 0;
+    position: absolute;
+    top: -4rpx;
+    width: 94rpx;
+}
+
+.fair-list .fair-item .fair-info .fair-title.data-v-6c5f1a34 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+    line-height: 40rpx;
+    margin-bottom: 8rpx;
+}
+
+.fair-list .fair-item .fair-info .fair-time.data-v-6c5f1a34 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+}
+
+.fair-list .fair-item .fair-info .fair-time text.data-v-6c5f1a34 {
+    padding-right: 12rpx;
+}
+
+.fixed-box.data-v-6c5f1a34 {
+    background: #f0f2f9;
+    height: 215rpx;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+.placeholder-class.data-v-6c5f1a34 {
+    color: #999;
+}
+
+.search-box.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 32rpx;
+    padding: 24rpx 32rpx;
+    position: relative;
+}
+
+.search-icon.data-v-6c5f1a34 {
+    left: 56rpx;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.search-input.data-v-6c5f1a34 {
+    border: 1px solid #eee;
+    border-radius: 4rpx;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    height: 60rpx;
+    line-height: 60rpx;
+    padding: 0 24rpx 0 70rpx;
+    width: 614rpx;
+}
+
+.search-text.data-v-6c5f1a34 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+}
+
+.search-result.data-v-6c5f1a34 {
+    padding: 20rpx 32rpx 0;
+}
+
+.job-nav.data-v-6c5f1a34 {
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 0 32rpx;
+}
+
+.job-nav.data-v-6c5f1a34,.tab.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.tab.data-v-6c5f1a34 {
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+}
+
+.tab-item.data-v-6c5f1a34 {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    height: 42rpx;
+    line-height: 42rpx;
+    margin-right: 42rpx;
+    position: relative;
+}
+
+.tab-item.active.data-v-6c5f1a34 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+}
+
+.tab-item.active.data-v-6c5f1a34:after {
+    background: #2855df;
+    border-radius: 3rpx;
+    bottom: -9rpx;
+    content: "";
+    height: 5rpx;
+    left: 50%;
+    position: absolute;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 42rpx;
+}
+
+.nav-rt.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.screen.data-v-6c5f1a34 {
+    padding-left: 24rpx;
+}
+
+.screen text.data-v-6c5f1a34 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    padding-right: 8rpx;
+}
+
+.job-item.data-v-6c5f1a34 {
+    background: #fff;
+    border-radius: 6rpx;
+    box-shadow: 0rpx 4rpx 12rpx 0rpx #ebebf0;
+    margin-bottom: 24rpx;
+    padding: 0 32rpx;
+}
+
+.job-info.data-v-6c5f1a34 {
+    padding: 24rpx 0 12rpx;
+}
+
+.job-top.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 8rpx;
+}
+
+.job-name.data-v-6c5f1a34 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+    line-height: 45rpx;
+}
+
+.job-money.data-v-6c5f1a34 {
+    color: #f92b2a;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+    line-height: 42rpx;
+}
+
+.job-decr.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 12rpx;
+}
+
+.job-decr .decr-list.data-v-6c5f1a34 {
+    width: 400rpx;
+}
+
+.job-decr .decr-list .decr-img.data-v-6c5f1a34,.job-decr .decr-list text.data-v-6c5f1a34 {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.job-decr .decr-list text.data-v-6c5f1a34 {
+    color: #aaa;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    padding: 0 16rpx;
+    position: relative;
+}
+
+.job-decr .decr-list text.data-v-6c5f1a34:first-child {
+    padding-left: 0;
+}
+
+.job-decr .decr-list text.data-v-6c5f1a34:after {
+    background: #aaa;
+    content: "";
+    height: 26rpx;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    width: 1px;
+}
+
+.job-decr .decr-list text.data-v-6c5f1a34:last-child:after {
+    display: none;
+}
+
+.job-decr .decr-num text.data-v-6c5f1a34 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    padding-left: 8rpx;
+}
+
+.job-decr .decr-num text .blue-text.data-v-6c5f1a34 {
+    color: #145eff;
+    padding: 0;
+}
+
+.job-tags.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+}
+
+.tag-item.data-v-6c5f1a34 {
+    background: #e7efff;
+    border-radius: 6rpx;
+    color: #2847df;
+    display: inline-block;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    height: 42rpx;
+    line-height: 42rpx;
+    margin-bottom: 12rpx;
+    margin-right: 8rpx;
+    padding: 0 18rpx;
+}
+
+.company-item.data-v-6c5f1a34 {
+    border-top: 1px solid #eee;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 24rpx 0;
+}
+
+.company-item.data-v-6c5f1a34,.company-lt.data-v-6c5f1a34 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.company-lt.data-v-6c5f1a34 {
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+}
+
+.company-icon.data-v-6c5f1a34 {
+    display: inline-block;
+}
+
+.info-decr.data-v-6c5f1a34 {
+    padding-left: 16rpx;
+}
+
+.company-name.data-v-6c5f1a34 {
+    color: #333;
+}
+
+.company-decr.data-v-6c5f1a34,.company-name.data-v-6c5f1a34 {
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    line-height: 34rpx;
+}
+
+.company-decr.data-v-6c5f1a34 {
+    color: #999;
+}

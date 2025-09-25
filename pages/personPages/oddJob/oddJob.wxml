@@ -1,0 +1,96 @@
+<view class="page-box data-v-6c5f1a34">
+    <view class="tab-list data-v-6c5f1a34">
+        <view bindtap="__e" class="{{['data-v-6c5f1a34',true?'tab-item':'',currentTab==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+    <view class="job-fair data-v-6c5f1a34" wx:if="{{page_type=='1'}}">
+        <view class="fair-nav data-v-6c5f1a34">
+            <u-tabs activeColor="#ffffff" barHeight="5" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'3rpx' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" class="data-v-6c5f1a34" current="{{currentNav}}" data-event-opts="{{[ [ '^change',[ ['clickNav'] ] ] ]}}" gutter="24" height="42" inactiveColor="#ffffff" list="{{fairNav}}" vueId="703e6ae0-1"></u-tabs>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="fair-list data-v-6c5f1a34" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 160rpx);">
+            <yt-none bind:__l="__l" class="data-v-6c5f1a34" isShow="{{showNone}}" tip="暂无相关招聘会信息" vueId="703e6ae0-2"></yt-none>
+            <view bindtap="__e" class="fair-item data-v-6c5f1a34" data-event-opts="{{[ [ 'tap',[ [ 'fnJobFairDetal',['$0','$1'],[ [ ['fairList','',index,'acb330'] ],[ ['fairList','',index,'ycb336'] ] ] ] ] ] ]}}" wx:for="{{fairList}}" wx:key="index">
+                <view class="fair-img data-v-6c5f1a34">
+                    <u-image bind:__l="__l" borderRadius="6" class="data-v-6c5f1a34" height="100%" mode="scaleToFill" src="{{item.imgUrl}}" vueId="{{'703e6ae0-3-'+index}}" width="100%"></u-image>
+                    <view class="fair-status data-v-6c5f1a34">
+                        <u-image bind:__l="__l" class="data-v-6c5f1a34" height="40rpx" mode="scaleToFill" src="{{baseImgUrl+'/static/images/fair_ing.png'}}" vueId="{{'703e6ae0-4-'+index}}" width="94rpx" wx:if="{{item.showPic=='1'}}"></u-image>
+                        <u-image bind:__l="__l" class="data-v-6c5f1a34" height="40rpx" mode="scaleToFill" src="{{baseImgUrl+'/static/images/fair_end.png'}}" vueId="{{'703e6ae0-5-'+index}}" width="94rpx" wx:if="{{item.showPic=='2'}}"></u-image>
+                    </view>
+                </view>
+                <view class="fair-info data-v-6c5f1a34">
+                    <view class="fair-title data-v-6c5f1a34">{{item.acb331}}</view>
+                    <view class="fair-time data-v-6c5f1a34">
+                        <text class="data-v-6c5f1a34">{{item.ycb336=='1'?'现场招聘':item.ycb336=='2'?'网络招聘':'未知招聘类型'}}</text>
+                        <text class="data-v-6c5f1a34">{{item.jobfair_date}}</text>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <block wx:else>
+        <view class="page-box data-v-6c5f1a34" wx:if="{{page_type=='2'}}">
+            <view class="search-box data-v-6c5f1a34">
+                <u-icon bind:__l="__l" class="search-icon data-v-6c5f1a34" color="#979797" name="search" size="30" vueId="703e6ae0-6"></u-icon>
+                <input bindinput="__e" class="search-input data-v-6c5f1a34" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入关键词文字" placeholderClass="placeholder-class" type="text" value="{{keyword}}"></input>
+                <text bindtap="__e" class="search-text data-v-6c5f1a34" data-event-opts="{{[ [ 'tap',[ ['fnQuery'] ] ] ]}}">查询</text>
+            </view>
+            <view class="job-nav data-v-6c5f1a34">
+                <view class="nav-lt data-v-6c5f1a34">
+                    <view class="tab data-v-6c5f1a34">
+                        <view bindtap="__e" class="{{['data-v-6c5f1a34',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickJobTab',[index] ] ] ] ]}}" wx:for="{{jobTabList}}" wx:key="index">{{''+item.name+''}}</view>
+                    </view>
+                </view>
+                <view class="nav-rt data-v-6c5f1a34">
+                    <view bindtap="__e" class="screen data-v-6c5f1a34" data-event-opts="{{[ [ 'tap',[ [ 'openScreen',['$event'] ] ] ] ]}}">
+                        <text class="data-v-6c5f1a34">条件筛选</text>
+                        <u-icon bind:__l="__l" class="data-v-6c5f1a34" color="#aaaaaa" name="arrow-down-fill" size="18" vueId="703e6ae0-7"></u-icon>
+                    </view>
+                </view>
+            </view>
+            <view class="search-result data-v-6c5f1a34">
+                <scroll-view bindscrolltolower="__e" class="job-list data-v-6c5f1a34" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 382rpx);">
+                    <yt-none bind:__l="__l" class="data-v-6c5f1a34" isShow="{{showNone}}" tip="暂无相关岗位信息" vueId="703e6ae0-8"></yt-none>
+                    <view class="job-item data-v-6c5f1a34" wx:for="{{jobList}}" wx:key="index">
+                        <view bindtap="__e" class="job-info data-v-6c5f1a34" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}">
+                            <view class="job-top data-v-6c5f1a34">
+                                <view class="job-name data-v-6c5f1a34">{{item.acb213}}</view>
+                                <view class="job-money data-v-6c5f1a34">{{item.slary}}</view>
+                            </view>
+                            <view class="job-decr data-v-6c5f1a34">
+                                <view class="decr-list data-v-6c5f1a34">
+                                    <text class="data-v-6c5f1a34">{{item.acc217_dsc?item.acc217_dsc:'经验不限'}}</text>
+                                    <text class="data-v-6c5f1a34">{{item.aac011_dsc?item.aac011_dsc:'学历不限'}}</text>
+                                </view>
+                                <view class="decr-num data-v-6c5f1a34">
+                                    <view class="ic ic-eye _i data-v-6c5f1a34"></view>
+                                    <text class="data-v-6c5f1a34">查看<text class="blue-text data-v-6c5f1a34">{{item.acb212}}</text>次</text>
+                                </view>
+                            </view>
+                            <view class="job-tags data-v-6c5f1a34">
+                                <view class="tag-item data-v-6c5f1a34" wx:for="{{item.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{item1+''}}</view>
+                            </view>
+                            <view class="job-decr data-v-6c5f1a34">
+                                <view class="decr-list data-v-6c5f1a34">
+                                    <u-image bind:__l="__l" class="decr-img data-v-6c5f1a34" height="30rpx" src="{{baseImgSrc+'/static/images/ic_job_seat.png'}}" vueId="{{'703e6ae0-9-'+index}}" width="24rpx"></u-image>
+                                    <text class="data-v-6c5f1a34">{{item.acb217?item.acb217:'工作地面议'}}</text>
+                                </view>
+                            </view>
+                        </view>
+                        <view bindtap="__e" class="company-item data-v-6c5f1a34" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['jobList','',index,'aab001'] ] ] ] ] ] ]}}">
+                            <view class="company-lt data-v-6c5f1a34">
+                                <u-image bind:__l="__l" class="company-icon data-v-6c5f1a34" height="68rpx" slot="icon" src="{{item.companyLogo}}" vueId="{{'703e6ae0-10-'+index}}" width="68rpx"></u-image>
+                                <view class="info-decr data-v-6c5f1a34">
+                                    <view class="company-name data-v-6c5f1a34">{{item.aab004}}</view>
+                                    <view class="company-decr data-v-6c5f1a34">{{''+item.aab022_dsc+'/'+item.aab056_dsc+'/'+item.aab019_dsc+''}}</view>
+                                </view>
+                            </view>
+                            <view class="company-rt data-v-6c5f1a34">
+                                <u-icon bind:__l="__l" class="data-v-6c5f1a34" color="#CCCCCC" name="arrow-right" size="20" vueId="{{'703e6ae0-11-'+index}}"></u-icon>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </view>
+            <screen bind:__l="__l" bind:close="__e" bind:define="__e" class="data-v-6c5f1a34 vue-ref" data-event-opts="{{[ [ '^define',[ ['closeScreen'] ] ],[ '^close',[ ['e0'] ] ] ]}}" data-ref="screen" screenCodeList="{{screenCodeList}}" show="{{showScreen}}" vueId="703e6ae0-12"></screen>
+        </view>
+    </block>
+</view>

@@ -1,0 +1,61 @@
+<view class="page-box data-v-51962efb">
+    <view class="page-cont data-v-51962efb">
+        <u-form bind:__l="__l" class="data-v-51962efb vue-ref" data-ref="uForm" model="{{form}}" vueId="3d9f9d2a-1" vueSlots="{{['default']}}">
+            <view class="page-cont-tip data-v-51962efb">* 请假生效期间无法进行考勤打卡，望知悉​</view>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-51962efb" label="培训班级" labelPosition="top" labelStyle="{{$root.a0}}" prop="bdf036" required="{{true}}" vueId="{{'3d9f9d2a-2'+','+'3d9f9d2a-1'}}" vueSlots="{{['default']}}">
+                <view bindtap="__e" class="c-flex row data-v-51962efb" data-event-opts="{{[ [ 'tap',[ [ 'openClass',['$event'] ] ] ] ]}}">
+                    <view class="{{['row-left','data-v-51962efb',form.bdf036&&form.bdf036!==null&&form.bdf036!==''?'row-left-plus':'']}}">{{''+(form.bdf036&&form.bdf036!==null&&form.bdf036!==''?form.bdf037:'请选择')+''}}</view>
+                    <u-icon bind:__l="__l" class="row-right data-v-51962efb" color="#999999" name="arrow-right" vueId="{{'3d9f9d2a-3'+','+'3d9f9d2a-2'}}"></u-icon>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-51962efb" label="请假学员" labelPosition="top" labelStyle="{{$root.a1}}" prop="aac003" required="{{true}}" vueId="{{'3d9f9d2a-4'+','+'3d9f9d2a-1'}}" vueSlots="{{['default']}}">
+                <view bindtap="__e" class="c-flex row data-v-51962efb" data-event-opts="{{[ [ 'tap',[ [ 'openStudent',['$event'] ] ] ] ]}}">
+                    <view class="{{['row-left','data-v-51962efb',form.aac003&&form.aac003!==null&&form.aac003!==''?'row-left-plus':'']}}">{{''+(form.aac003&&form.aac003!==null&&form.aac003!==''?form.aac003:'请选择')+''}}</view>
+                    <u-icon bind:__l="__l" class="row-right data-v-51962efb" color="#999999" name="arrow-right" vueId="{{'3d9f9d2a-5'+','+'3d9f9d2a-4'}}"></u-icon>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-51962efb" label="开始时间" labelPosition="top" labelStyle="{{$root.a2}}" prop="bdc001" required="{{true}}" vueId="{{'3d9f9d2a-6'+','+'3d9f9d2a-1'}}" vueSlots="{{['default']}}">
+                <view bindtap="__e" class="c-flex row data-v-51962efb" data-event-opts="{{[ [ 'tap',[ [ 'openDate',[0] ] ] ] ]}}">
+                    <view class="{{['row-left','data-v-51962efb',form.bdc001&&form.bdc001!==null&&form.bdc001!==''?'row-left-plus':'']}}">{{''+(form.bdc001&&form.bdc001!==null&&form.bdc001!==''?form.bdc001:'请选择')+''}}</view>
+                    <u-icon bind:__l="__l" class="row-right data-v-51962efb" color="#999999" name="arrow-right" vueId="{{'3d9f9d2a-7'+','+'3d9f9d2a-6'}}"></u-icon>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item data-v-51962efb" label="结束时间" labelPosition="top" labelStyle="{{$root.a3}}" prop="bdc002" required="{{true}}" vueId="{{'3d9f9d2a-8'+','+'3d9f9d2a-1'}}" vueSlots="{{['default']}}">
+                <view bindtap="__e" class="c-flex row data-v-51962efb" data-event-opts="{{[ [ 'tap',[ [ 'openDate',[1] ] ] ] ]}}">
+                    <view class="{{['row-left','data-v-51962efb',form.bdc002&&form.bdc002!==null&&form.bdc002!==''?'row-left-plus':'']}}">{{''+(form.bdc002&&form.bdc002!==null&&form.bdc002!==''?form.bdc002:'请选择')+''}}</view>
+                    <u-icon bind:__l="__l" class="row-right data-v-51962efb" color="#999999" name="arrow-right" vueId="{{'3d9f9d2a-9'+','+'3d9f9d2a-8'}}"></u-icon>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-51962efb" label="请假课程" labelPosition="top" labelStyle="{{$root.a4}}" required="{{true}}" vueId="{{'3d9f9d2a-10'+','+'3d9f9d2a-1'}}" vueSlots="{{['default']}}">
+                <view class="c-flex row-tip data-v-51962efb" wx:if="{{$root.g0===0}}">选择请假时间后带出</view>
+                <view class="course-box data-v-51962efb">
+                    <view class="course-row data-v-51962efb" wx:for="{{courseList}}" wx:key="index">{{''+item+''}}</view>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-51962efb" label="请假原因" labelPosition="top" labelStyle="{{$root.a5}}" prop="bdc003" required="{{true}}" vueId="{{'3d9f9d2a-11'+','+'3d9f9d2a-1'}}" vueSlots="{{['default']}}">
+                <u-input autoHeight="{{autoHeight}}" bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-51962efb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdc003','$event',[] ],['form'] ] ] ] ]}}" height="{{height}}" placeholder="请输入" type="{{type}}" value="{{form.bdc003}}" vueId="{{'3d9f9d2a-12'+','+'3d9f9d2a-11'}}"></u-input>
+            </u-form-item>
+            <view class="file-box data-v-51962efb">
+                <view class="file-title c-flex data-v-51962efb">
+                    <view class="file-title-label data-v-51962efb">附件</view>
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-51962efb" color="#999999" data-event-opts="{{[ [ '^click',[ ['uploadPage'] ] ] ]}}" name="plus-circle" size="60" vueId="{{'3d9f9d2a-13'+','+'3d9f9d2a-1'}}"></u-icon>
+                </view>
+                <view class="file-tip data-v-51962efb">小于5M，支持jpg、png、pdf、word等格式</view>
+                <view class="file-row c-flex data-v-51962efb" wx:for="{{fileList}}">
+                    <view class="c-flex-1 c-flex file-row-left data-v-51962efb">
+                        <image class="file-row-left-icon data-v-51962efb" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                        <view class="file-row-left-value c-flex-1 data-v-51962efb">{{item.fileName}}</view>
+                    </view>
+                    <u-icon bind:__l="__l" bind:click="__e" class="file-row-right data-v-51962efb" color="#ABB4D2" data-event-opts="{{[ [ '^click',[ [ 'delPage',[index] ] ] ] ]}}" name="minus-circle-fill" size="36" vueId="{{'3d9f9d2a-14-'+index+','+'3d9f9d2a-1'}}"></u-icon>
+                </view>
+            </view>
+        </u-form>
+    </view>
+    <view class="page-bottom c-flex data-v-51962efb">
+        <view bindtap="__e" class="page-bottom-left c-flex-1 data-v-51962efb" data-event-opts="{{[ [ 'tap',[ [ 'cancelPage',['$event'] ] ] ] ]}}">取消</view>
+        <view bindtap="__e" class="page-bottom-right c-flex-2 data-v-51962efb" data-event-opts="{{[ [ 'tap',[ [ 'submit',['$event'] ] ] ] ]}}">确定</view>
+    </view>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-51962efb" data-event-opts="{{[ [ '^confirm',[ ['classConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','classShow','$event',[] ] ] ] ] ]}}" labelName="bdf037" list="{{classList}}" value="{{classShow}}" valueName="bdf036" vueId="3d9f9d2a-15"></u-select>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-51962efb" data-event-opts="{{[ [ '^confirm',[ ['studentConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','studentShow','$event',[] ] ] ] ] ]}}" labelName="aac003" list="{{studentList}}" value="{{studentShow}}" valueName="bae111" vueId="3d9f9d2a-16"></u-select>
+    <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-51962efb" data-event-opts="{{[ [ '^confirm',[ ['timeConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','timeShow','$event',[] ] ] ] ] ]}}" mode="time" params="{{params}}" value="{{timeShow}}" vueId="3d9f9d2a-17"></u-picker>
+</view>

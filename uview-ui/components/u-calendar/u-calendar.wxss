@@ -1,0 +1,178 @@
+.u-calendar.data-v-5b667d40 {
+    color: #606266;
+}
+
+.u-calendar__header.data-v-5b667d40 {
+    background-color: #fff;
+    box-sizing: border-box;
+    color: #303133;
+    font-size: 30rpx;
+    width: 100%;
+}
+
+.u-calendar__header__text.data-v-5b667d40 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-top: 30rpx;
+    padding: 0 60rpx;
+}
+
+.u-calendar__action.data-v-5b667d40 {
+    padding: 40rpx 0;
+}
+
+.u-calendar__action__icon.data-v-5b667d40 {
+    margin: 0 16rpx;
+}
+
+.u-calendar__action__text.data-v-5b667d40 {
+    color: #303133;
+    font-size: 32rpx;
+    font-weight: 700;
+    line-height: 32rpx;
+    padding: 0 16rpx;
+}
+
+.u-calendar__week-day.data-v-5b667d40 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 6px 0;
+}
+
+.u-calendar__week-day__text.data-v-5b667d40 {
+    -webkit-flex: 1;
+    flex: 1;
+    text-align: center;
+}
+
+.u-calendar__content.data-v-5b667d40 {
+    background-color: #fff;
+    box-sizing: border-box;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding: 6px 0;
+    position: relative;
+    width: 100%;
+}
+
+.u-calendar__content--end-date.data-v-5b667d40 {
+    border-bottom-right-radius: 8rpx;
+    border-top-right-radius: 8rpx;
+}
+
+.u-calendar__content--start-date.data-v-5b667d40 {
+    border-bottom-left-radius: 8rpx;
+    border-top-left-radius: 8rpx;
+}
+
+.u-calendar__content__item.data-v-5b667d40 {
+    overflow: hidden;
+    padding: 6px 0;
+    width: 14.2857%;
+    z-index: 2;
+}
+
+.u-calendar__content__item.data-v-5b667d40,.u-calendar__content__item__inner.data-v-5b667d40 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+    position: relative;
+}
+
+.u-calendar__content__item__inner.data-v-5b667d40 {
+    border-radius: 50%;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 32rpx;
+    height: 84rpx;
+}
+
+.u-calendar__content__item__inner__desc.data-v-5b667d40 {
+    bottom: 2rpx;
+    font-size: 24rpx;
+    left: 0;
+    line-height: 24rpx;
+    position: absolute;
+    text-align: center;
+    -webkit-transform: scale(.75);
+    transform: scale(.75);
+    -webkit-transform-origin: center center;
+    transform-origin: center center;
+    width: 100%;
+}
+
+.u-calendar__content__item__tips.data-v-5b667d40 {
+    bottom: 8rpx;
+    font-size: 24rpx;
+    left: 0;
+    line-height: 24rpx;
+    position: absolute;
+    text-align: center;
+    -webkit-transform: scale(.8);
+    transform: scale(.8);
+    -webkit-transform-origin: center center;
+    transform-origin: center center;
+    width: 100%;
+    z-index: 2;
+}
+
+.u-calendar__content__bg-month.data-v-5b667d40 {
+    color: #e4e7ed;
+    font-size: 130px;
+    left: 50%;
+    line-height: 130px;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(-50%,-50%);
+    transform: translate(-50%,-50%);
+    z-index: 1;
+}
+
+.u-calendar__bottom.data-v-5b667d40 {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #fff;
+    box-sizing: border-box;
+    color: #909399;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    font-size: 24rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 0 40rpx 30rpx;
+    width: 100%;
+}
+
+.u-calendar__bottom__choose.data-v-5b667d40 {
+    height: 50rpx;
+}
+
+.u-calendar__bottom__btn.data-v-5b667d40 {
+    width: 100%;
+}

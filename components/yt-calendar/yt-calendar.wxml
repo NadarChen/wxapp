@@ -1,0 +1,4 @@
+<view class="yt-calendar data-v-4d3715e6">
+    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-4d3715e6" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','value','$event',[] ] ] ] ] ]}}" disabled="{{disabled}}" inputAlign="{{inputAlign}}" placeholder="{{placeholder}}" type="select" value="{{value}}" vueId="59ac27e0-1"></u-input>
+    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-4d3715e6" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '','calendarShow','$event',[] ] ] ] ] ]}}" maxDate="{{maxDate}}" minDate="{{minDate}}" toolTip="{{toolTip}}" value="{{calendarShow}}" vueId="59ac27e0-2"></u-calendar>
+</view>

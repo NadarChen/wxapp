@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "学员打卡",
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#054AE3",
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-popup": "/uview-ui/components/u-popup/u-popup"
+    }
+}

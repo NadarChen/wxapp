@@ -1,0 +1,116 @@
+<view class="page-box data-v-2edc815c">
+    <view class="top data-v-2edc815c">
+        <view class="top-head c-flex data-v-2edc815c">
+            <view class="top-head-left data-v-2edc815c">
+                <view class="top-head-name data-v-2edc815c">{{form.aac003+''}}<image class="top-head-sex data-v-2edc815c" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{form.aac004==='2'}}"></image>
+                    <image class="top-head-sex data-v-2edc815c" mode="aspectFit" src="{{sexSrc03}}" wx:if="{{form.aac004==='1'}}"></image>
+                </view>
+                <view class="top-head-id data-v-2edc815c">{{'教师类别： '+($root.m0===1?'创业教师':$root.m1===2?'技能培训教师':'班主任')+''}}</view>
+            </view>
+            <view class="top-head-right data-v-2edc815c">
+                <image class="top-head-head data-v-2edc815c" mode="aspectFill" src="{{headScr02}}" wx:if="{{form.aac004==='2'}}"></image>
+                <image class="top-head-head data-v-2edc815c" mode="aspectFill" src="{{headScr03}}" wx:if="{{form.aac004==='1'}}"></image>
+            </view>
+        </view>
+        <view class="info-box data-v-2edc815c">
+            <view class="info-top-name c-flex-1 data-v-2edc815c">基础信息</view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">证件类型：</view>
+                <view class="info-row-value data-v-2edc815c">{{form.aac043Name}}</view>
+            </view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">证件号码：</view>
+                <view class="info-row-value data-v-2edc815c">{{form.aac044}}</view>
+                <u-icon bind:__l="__l" class="info-row-icon data-v-2edc815c" color="#333333" name="eye" size="30" vueId="a697a9ac-1"></u-icon>
+            </view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">联系电话：</view>
+                <view class="info-row-value data-v-2edc815c">{{form.aac067}}</view>
+                <u-icon bind:__l="__l" class="info-row-icon data-v-2edc815c" color="#333333" name="eye" size="30" vueId="a697a9ac-2"></u-icon>
+            </view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">机构名称：</view>
+                <view class="info-row-value data-v-2edc815c">{{form.bdc030}}</view>
+            </view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">同意社会代码：</view>
+                <view class="info-row-value data-v-2edc815c">{{''+form.bdc038+''}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="cont data-v-2edc815c">
+        <view class="pic-box data-v-2edc815c">
+            <view class="info-top-name c-flex-1 data-v-2edc815c">证件照片</view>
+            <view class="info-pic c-flex data-v-2edc815c">
+                <view class="info-pic-item data-v-2edc815c" wx:for="{{2}}" wx:key="index">
+                    <image class="info-pic-value data-v-2edc815c" mode="aspectFit" src="{{bgScr}}"></image>
+                </view>
+            </view>
+        </view>
+        <view class="info-box data-v-2edc815c">
+            <view class="info-top-name c-flex-1 data-v-2edc815c">离职原因</view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">违反签订劳动合同，未经机构同意在多个机构授课</view>
+            </view>
+        </view>
+        <view class="info-box data-v-2edc815c">
+            <view class="info-top-name c-flex-1 data-v-2edc815c">附件</view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">劳动合同证明材料：：</view>
+            </view>
+            <view class="cont-file c-flex data-v-2edc815c">
+                <view class="cont-file-left data-v-2edc815c">
+                    <image class="cont-file-icon data-v-2edc815c" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                </view>
+                <view class="cont-file-mid c-flex-1 data-v-2edc815c">完成数据库维护清相关说明.pdf</view>
+                <view class="cont-file-right data-v-2edc815c">查看</view>
+            </view>
+            <view class="info-row c-flex data-v-2edc815c">
+                <view class="info-row-label c-flex-1 data-v-2edc815c">社保证明材料：</view>
+            </view>
+            <view class="cont-file c-flex data-v-2edc815c">
+                <view class="cont-file-left data-v-2edc815c">
+                    <image class="cont-file-icon data-v-2edc815c" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                </view>
+                <view class="cont-file-mid c-flex-1 data-v-2edc815c">完成数据库维护清相关说明.pdf</view>
+                <view class="cont-file-right data-v-2edc815c">查看</view>
+            </view>
+        </view>
+    </view>
+    <view class="news-bottom data-v-2edc815c">
+        <view class="news-bottom-box c-flex data-v-2edc815c">
+            <view bindtap="__e" class="news-bottom-item-left data-v-2edc815c" data-event-opts="{{[ [ 'tap',[ [ 'auditOpen',[0] ] ] ] ]}}">同意离职</view>
+            <view bindtap="__e" class="news-bottom-item-right data-v-2edc815c" data-event-opts="{{[ [ 'tap',[ [ 'auditOpen',[1] ] ] ] ]}}">拒绝离职</view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="40" class="data-v-2edc815c" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','auditShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{auditShow}}" vueId="a697a9ac-3" vueSlots="{{['default']}}">
+        <view class="auditPopup data-v-2edc815c">
+            <view class="auditPopup-top data-v-2edc815c">离职确认<u-icon bind:__l="__l" bind:click="__e" class="auditPopup-top-icon data-v-2edc815c" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" name="close" size="36" vueId="{{'a697a9ac-4'+','+'a697a9ac-3'}}"></u-icon>
+            </view>
+            <view class="auditPopup-cont data-v-2edc815c">
+                <view class="auditPopup-cont-title data-v-2edc815c">确认结果<text class="data-v-2edc815c">*</text>
+                </view>
+                <view class="auditPopup-select c-flex data-v-2edc815c">
+                    <view bindtap="__e" class="{{['auditPopup-select-item','auditPopup-select-item-plus','data-v-2edc815c',auditStatus===0?'auditPopup-select-audit':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'auditPopupSelect',[0] ] ] ] ]}}">
+                        <view class="data-v-2edc815c">同意离职</view>
+                        <image class="auditPopup-select-item-icon data-v-2edc815c" mode="aspectFit" src="{{auditSrc03}}" wx:if="{{auditStatus===0}}"></image>
+                        <image class="auditPopup-select-item-icon data-v-2edc815c" mode="aspectFit" src="{{auditSrc04}}" wx:if="{{auditStatus!==0}}"></image>
+                    </view>
+                    <view bindtap="__e" class="{{['auditPopup-select-item','data-v-2edc815c',auditStatus===1?'auditPopup-select-audit':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'auditPopupSelect',[1] ] ] ] ]}}">
+                        <view class="data-v-2edc815c">拒绝离职</view>
+                        <image class="auditPopup-select-item-icon data-v-2edc815c" mode="aspectFit" src="{{auditSrc05}}" wx:if="{{auditStatus===1}}"></image>
+                        <image class="auditPopup-select-item-icon data-v-2edc815c" mode="aspectFit" src="{{auditSrc06}}" wx:if="{{auditStatus!==1}}"></image>
+                    </view>
+                </view>
+                <view class="auditPopup-cont-title auditPopup-cont-title-plus data-v-2edc815c">确认意见<text class="data-v-2edc815c">*</text>
+                </view>
+                <view class="auditPopup-cont-details data-v-2edc815c">
+                    <u-input autoHeight="{{true}}" bind:__l="__l" bind:input="__e" class="data-v-2edc815c" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','value','$event',[] ] ] ] ] ]}}" height="200" type="textarea" value="{{value}}" vueId="{{'a697a9ac-5'+','+'a697a9ac-3'}}"></u-input>
+                </view>
+            </view>
+            <view class="auditPopup-bottom data-v-2edc815c">
+                <view class="auditPopup-bottom-botton data-v-2edc815c">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

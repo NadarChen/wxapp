@@ -1,0 +1,13 @@
+<view class="message-detail data-v-a6dc9378">
+    <back-index bind:__l="__l" class="data-v-a6dc9378" types="{{false}}" vueId="34b4d97c-1"></back-index>
+    <view class="message-detail-head data-v-a6dc9378">
+        <view class="message-title data-v-a6dc9378">{{messageDetail.acz02q}}</view>
+        <view class="message-date data-v-a6dc9378">{{'发布时间：'+(messageDetail.acc645?$root.g0:'未知')+''}}</view>
+    </view>
+    <view class="message-detail-content data-v-a6dc9378">
+        <rich-text class="data-v-a6dc9378" nodes="{{messageDetail.acz02s}}"></rich-text>
+    </view>
+    <view class="downMessage data-v-a6dc9378">
+        <view catchtap="__e" class="message-item data-v-a6dc9378" data-event-opts="{{[ [ 'tap',[ [ 'downMessage',['$0'],[ [ ['messageDetail.cz33VOList','',index] ] ] ] ] ] ]}}" wx:for="{{messageDetail.cz33VOList}}">{{''+item.acz02y+''}}</view>
+    </view>
+</view>

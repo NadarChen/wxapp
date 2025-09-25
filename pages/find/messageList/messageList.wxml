@@ -1,0 +1,14 @@
+<view class="data-v-9211c4c4" id="message-list-page">
+    <back-index bind:__l="__l" class="data-v-9211c4c4" vueId="27ed1728-1"></back-index>
+    <u-search actionStyle="{{ { borderRadius:'0 12rpx 12rpx 0',background:'#145eff',color:'#fff',height:'100%',height:'68rpx',lineHeight:'68rpx',marginLeft:0 } }}" bgColor="#fff" bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-9211c4c4" data-event-opts="{{[ [ '^search',[ ['queryNotice'] ] ],[ '^custom',[ ['queryNotice'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入关键字搜索" shape="square" value="{{keyword}}" vueId="27ed1728-2"></u-search>
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-9211c4c4" current="{{active}}" data-event-opts="{{[ [ '^change',[ ['changeType'] ] ] ]}}" fontSize="14rpx" isScroll="{{false}}" list="{{messageClassifyList}}" vueId="27ed1728-3"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-9211c4c4" data-event-opts="{{[ [ 'scrolltolower',[ [ 'queryNotice',[true] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 220rpx);">
+        <yt-none bind:__l="__l" class="data-v-9211c4c4" isShow="{{$root.g0==0}}" tip="{{messageClassifyList[active].emptyTip}}" vueId="27ed1728-4"></yt-none>
+        <view bindtap="__e" class="message-list data-v-9211c4c4" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0'],[ [ ['messageList','',index] ] ] ] ] ] ]}}" wx:for="{{messageList}}" wx:key="index">
+            <view class="message-list-tit data-v-9211c4c4">{{item.acz02q}}</view>
+            <view class="message-list-desc data-v-9211c4c4">
+                <view class="message-list-time data-v-9211c4c4">{{'发布时间：'+item.acc645+''}}</view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

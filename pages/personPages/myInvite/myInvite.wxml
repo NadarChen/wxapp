@@ -1,0 +1,136 @@
+<view class="page-box data-v-75c871f4">
+    <back-index bind:__l="__l" class="data-v-75c871f4" vueId="4344ca80-1"></back-index>
+    <view class="tab-list data-v-75c871f4">
+        <view bindtap="__e" class="{{['data-v-75c871f4',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+    <view class="tab-box data-v-75c871f4">
+        <view class="tab-con data-v-75c871f4">
+            <scroll-view bindscrolltolower="__e" class="data-v-75c871f4" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;" wx:if="{{page_type=='0'}}">
+                <yt-none bind:__l="__l" class="data-v-75c871f4" isShow="{{showNone}}" tip="暂无面试邀请信息" vueId="4344ca80-2"></yt-none>
+                <view class="invite-list data-v-75c871f4">
+                    <view class="invite-item data-v-75c871f4" wx:for="{{$root.l0}}" wx:key="index">
+                        <view class="invite-top data-v-75c871f4">
+                            <view class="top-lt data-v-75c871f4">{{'邀请时间：'+(item.$orig.aae043?item.$orig.aae043:'--')}}</view>
+                            <view class="top-rt data-v-75c871f4">
+                                <text class="gary-bg data-v-75c871f4" wx:if="{{item.$orig.acc04z=='0'}}">待处理</text>
+                                <text class="blue-bg data-v-75c871f4" wx:if="{{item.$orig.acc04z=='1'}}">已接受</text>
+                                <text class="red-bg data-v-75c871f4" wx:if="{{item.$orig.acc04z=='2'}}">已拒绝</text>
+                            </view>
+                        </view>
+                        <view bindtap="__e" class="invite-center data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnToDetail',['$0'],[ [ ['inviteList','',index] ] ] ] ] ] ]}}">
+                            <view class="invite-name data-v-75c871f4">
+                                <view class="data-v-75c871f4">您收到来自：</view>
+                                <view class="data-v-75c871f4">
+                                    <text catchtap="__e" class="data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnToComPage',['$0'],[ [ ['inviteList','',index,'aab001'] ] ] ] ] ] ]}}">{{item.$orig.aab004}}</text>的面试邀请</view>
+                            </view>
+                            <view class="invite-decr data-v-75c871f4">
+                                <view class="data-v-75c871f4">
+                                    <u-icon bind:__l="__l" class="data-v-75c871f4" name="man-add-fill" vueId="{{'4344ca80-3-'+index}}"></u-icon>
+                                    <text class="data-v-75c871f4">{{'面试岗位：'+item.$orig.acb213}}</text>
+                                </view>
+                                <view class="data-v-75c871f4">
+                                    <u-icon bind:__l="__l" class="data-v-75c871f4" name="clock-fill" vueId="{{'4344ca80-4-'+index}}"></u-icon>
+                                    <text class="data-v-75c871f4">{{'面试时间：'+(item.$orig.acb222?item.$orig.acb222:'--')}}</text>
+                                </view>
+                                <view class="data-v-75c871f4">
+                                    <u-icon bind:__l="__l" class="data-v-75c871f4" name="phone-fill" vueId="{{'4344ca80-5-'+index}}"></u-icon>
+                                    <text class="data-v-75c871f4">{{'联系方式：'+(item.$orig.acb224?item.$orig.acb224:'--')+'-'+(item.$orig.acb225?item.$orig.acb225:'--')}}</text>
+                                </view>
+                                <view class="data-v-75c871f4">
+                                    <u-icon bind:__l="__l" class="data-v-75c871f4" name="map-fill" vueId="{{'4344ca80-6-'+index}}"></u-icon>
+                                    <text class="data-v-75c871f4">{{'面试地点：'+(item.$orig.acb223?item.$orig.acb223:'--')}}</text>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="invite-bottom data-v-75c871f4">
+                            <view bindtap="__e" class="btn btn-blue data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0'],[ [ ['inviteList','',index] ] ] ] ] ] ]}}" wx:if="{{item.g0}}">
+                                <text class="data-v-75c871f4">面试评价</text>
+                            </view>
+                            <text catchtap="__e" class="data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0',1],[ [ ['inviteList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc04z=='1'&&item.$orig.acc301=='1'}}">查看评价</text>
+                            <view class="btn-line data-v-75c871f4" wx:if="{{item.$orig.acc04z=='1'}}"></view>
+                            <view bindtap="__e" class="btn btn-black data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnModify',['$0','1','$1','$2'],[ [ ['inviteList','',index,'acc310'] ],[ ['inviteList','',index,'acb210'] ],[ ['inviteList','',index,'acb213'] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}">接受邀请</view>
+                            <view class="btn-line data-v-75c871f4" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}"></view>
+                            <view bindtap="__e" class="btn btn-gary data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnRefuse',['$0','$1','$2'],[ [ ['inviteList','',index,'acc310'] ],[ ['inviteList','',index,'acb210'] ],[ ['inviteList','',index,'acb213'] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}">拒绝邀请</view>
+                            <view class="btn-line data-v-75c871f4" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}"></view>
+                            <view bindtap="__e" class="btn btn-gary data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnInviteResult',['$0','$1'],[ [ ['inviteList','',index,'acc312'] ],[ ['inviteList','',index,'acc313'] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc312!='0'&&item.$orig.acc04z!='2'}}">{{''+(item.$orig.acc312=='1'?'面试成功':'面试失败')+''}}</view>
+                            <view class="refuse-regard data-v-75c871f4" wx:if="{{item.$orig.acc04z=='2'}}">
+                                <u-image bind:__l="__l" class="imgBlank data-v-75c871f4" height="24rpx" src="{{baseImgSrc+'/static/images/ic_refuse_tip.png'}}" vueId="{{'4344ca80-7-'+index}}" width="24rpx"></u-image>
+                                <text class="label data-v-75c871f4">拒绝理由：</text>{{(item.$orig.acc05a?item.$orig.acc05a:'--')+''}}</view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+            <scroll-view bindscrolltolower="__e" class="data-v-75c871f4" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;" wx:if="{{page_type=='1'}}">
+                <yt-none bind:__l="__l" class="data-v-75c871f4" isShow="{{showNone}}" tip="暂无面试邀请信息" vueId="4344ca80-8"></yt-none>
+                <view class="invite-list data-v-75c871f4">
+                    <view class="invite-item data-v-75c871f4" wx:for="{{$root.l1}}" wx:key="index">
+                        <view class="invite-top data-v-75c871f4">
+                            <view class="top-lt data-v-75c871f4">{{'邀请时间：'+(item.$orig.aae043?item.g1:'--')}}</view>
+                            <view class="top-rt data-v-75c871f4">
+                                <text class="gary-bg data-v-75c871f4" wx:if="{{item.$orig.acc04z=='0'}}">待处理</text>
+                                <text class="blue-bg data-v-75c871f4" wx:if="{{item.$orig.acc04z=='1'}}">已接受</text>
+                                <text class="red-bg data-v-75c871f4" wx:if="{{item.$orig.acc04z=='2'}}">已拒绝</text>
+                            </view>
+                        </view>
+                        <view bindtap="__e" class="invite-center data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnToDetail',['$0'],[ [ ['inviteList','',index] ] ] ] ] ] ]}}">
+                            <view class="invite-name data-v-75c871f4">
+                                <view class="data-v-75c871f4">您收到来自：</view>
+                                <view class="data-v-75c871f4">
+                                    <text catchtap="__e" class="data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnToComPage',['$0'],[ [ ['inviteList','',index,'aab001'] ] ] ] ] ] ]}}">{{item.$orig.aab004}}</text>的面试邀请</view>
+                            </view>
+                            <view class="invite-decr data-v-75c871f4">
+                                <view class="data-v-75c871f4">
+                                    <u-icon bind:__l="__l" class="data-v-75c871f4" name="man-add-fill" vueId="{{'4344ca80-9-'+index}}"></u-icon>
+                                    <text class="data-v-75c871f4">{{'面试岗位：'+item.$orig.acb213}}</text>
+                                </view>
+                                <view class="data-v-75c871f4">
+                                    <u-icon bind:__l="__l" class="data-v-75c871f4" name="clock-fill" vueId="{{'4344ca80-10-'+index}}"></u-icon>
+                                    <text class="data-v-75c871f4">{{'面试时间：'+(item.$orig.acb222?item.$orig.acb222:'--')}}</text>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="invite-bottom data-v-75c871f4">
+                            <view bindtap="__e" class="btn btn-blue data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'handleChat',['$0'],[ [ ['inviteList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc04z=='1'}}">
+                                <u-icon bind:__l="__l" class="data-v-75c871f4" color="#145EFF" name="chat-fill" size="28" vueId="{{'4344ca80-11-'+index}}"></u-icon>
+                                <text class="data-v-75c871f4">在线沟通</text>
+                            </view>
+                            <view bindtap="__e" class="btn btn-blue data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0'],[ [ ['inviteList','',index] ] ] ] ] ] ]}}" wx:if="{{item.g2}}">面试评价</view>
+                            <text catchtap="__e" class="data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'toAssess',['$0',1],[ [ ['inviteList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc04z=='1'&&item.$orig.acc301=='1'}}">查看评价</text>
+                            <view class="btn-line data-v-75c871f4" wx:if="{{item.$orig.acc04z=='1'}}"></view>
+                            <view bindtap="__e" class="btn btn-black data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnModify',['$0','1','$1','$2'],[ [ ['inviteList','',index,'acc310'] ],[ ['inviteList','',index,'acb210'] ],[ ['inviteList','',index,'acb213'] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}">接受邀请</view>
+                            <view class="btn-line data-v-75c871f4" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}"></view>
+                            <view bindtap="__e" class="btn btn-gary data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnRefuse',['$0','$1','$2'],[ [ ['inviteList','',index,'acc310'] ],[ ['inviteList','',index,'acb210'] ],[ ['inviteList','',index,'acb213'] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}">拒绝邀请</view>
+                            <view class="btn-line data-v-75c871f4" wx:if="{{item.$orig.acc312=='0'&&item.$orig.acc04z=='0'}}"></view>
+                            <view bindtap="__e" class="btn btn-gary data-v-75c871f4" data-event-opts="{{[ [ 'tap',[ [ 'fnInviteResult',['$0','$1'],[ [ ['inviteList','',index,'acc312'] ],[ ['inviteList','',index,'acc313'] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc312!='0'&&item.$orig.acc04z!='2'}}">{{''+(item.$orig.acc312=='1'?'面试成功':'面试失败')+''}}</view>
+                            <view class="refuse-regard data-v-75c871f4" wx:if="{{item.$orig.acc04z=='2'}}">
+                                <u-image bind:__l="__l" class="imgBlank data-v-75c871f4" height="24rpx" src="{{baseImgSrc+'/static/images/ic_refuse_tip.png'}}" vueId="{{'4344ca80-12-'+index}}" width="24rpx"></u-image>
+                                <text class="label data-v-75c871f4">拒绝理由：</text>{{(item.$orig.acc05a?item.$orig.acc05a:'--')+''}}</view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="12" class="data-v-75c871f4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','isRefuse','$event',[] ] ] ] ] ]}}" mode="center" value="{{isRefuse}}" vueId="4344ca80-13" vueSlots="{{['default']}}" width="686rpx">
+        <view class="refuse-box data-v-75c871f4">
+            <view class="refuse-title data-v-75c871f4">
+                <view class="title-lt data-v-75c871f4">
+                    <u-image bind:__l="__l" class="data-v-75c871f4" height="44rpx" src="{{baseImgSrc+'/static/images/ic_refuse_title.png'}}" vueId="{{'4344ca80-14'+','+'4344ca80-13'}}" width="44rpx"></u-image>
+                    <text class="data-v-75c871f4">
+                        <text class="data-v-75c871f4" style="color:red;">*</text>拒绝邀请原因</text>
+                </view>
+            </view>
+            <view class="refuse-center data-v-75c871f4">
+                <view class="refuse-item data-v-75c871f4">
+                    <u-form bind:__l="__l" class="data-v-75c871f4 vue-ref" data-ref="uForm" vueId="{{'4344ca80-15'+','+'4344ca80-13'}}" vueSlots="{{['default']}}">
+                        <u-input bind:__l="__l" bind:input="__e" class="data-v-75c871f4" customStyle="{{refuseTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','resonText','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入拒绝邀请的原因…" type="textarea" value="{{resonText}}" vueId="{{'4344ca80-16'+','+'4344ca80-15'}}"></u-input>
+                    </u-form>
+                </view>
+            </view>
+            <view class="refuse-bottom data-v-75c871f4">
+                <u-button bind:__l="__l" bind:click="__e" class="refuse-btn data-v-75c871f4" data-event-opts="{{[ [ '^click',[ ['refuseCancel'] ] ] ]}}" vueId="{{'4344ca80-17'+','+'4344ca80-13'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="refuse-btn data-v-75c871f4" data-event-opts="{{[ [ '^click',[ ['refuseOk'] ] ] ]}}" type="primary" vueId="{{'4344ca80-18'+','+'4344ca80-13'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

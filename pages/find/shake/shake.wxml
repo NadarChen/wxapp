@@ -1,0 +1,31 @@
+<view class="page-box data-v-2a06fc60">
+    <view class="shake data-v-2a06fc60">
+        <view class="shake-bg data-v-2a06fc60">
+            <u-image bind:__l="__l" class="data-v-2a06fc60" height="100%" src="{{baseImgSrc+'/static/images/ic_y1y_bg.png'}}" vueId="16d910a6-1" width="100%"></u-image>
+        </view>
+        <view class="shake-top data-v-2a06fc60">
+            <view class="shake-logo data-v-2a06fc60"></view>
+            <view class="shake-title data-v-2a06fc60">求职位请摇一摇</view>
+            <view class="shake-decr data-v-2a06fc60">
+                <text class="data-v-2a06fc60">好薪领航 实现人生</text>
+                <text class="text-yellow data-v-2a06fc60">梦想价值</text>
+            </view>
+        </view>
+        <view bindtap="__e" class="shake-click data-v-2a06fc60" data-event-opts="{{[ [ 'tap',[ [ 'clickShake',['$event'] ] ] ] ]}}"></view>
+        <view class="shake-bottom data-v-2a06fc60">
+            <view class="shake-rule-title data-v-2a06fc60">
+                <text class="data-v-2a06fc60">详细规则</text>
+            </view>
+            <view class="shake-rule data-v-2a06fc60">
+                <view class="rule-decr data-v-2a06fc60">
+                    <view class="ic ic-num _i data-v-2a06fc60">1</view>
+                    <view class="rule-text data-v-2a06fc60">通过摇一摇方式的就业求职人员，通过默认方式查询本人相关的就业岗位推荐信息，通过大数据分析匹配对应相关求职岗位；</view>
+                </view>
+                <view class="rule-decr data-v-2a06fc60">
+                    <view class="ic ic-num _i data-v-2a06fc60">2</view>
+                    <view class="rule-text data-v-2a06fc60">开始摇一摇找工作以后用户可在有效时间内完成工作岗位查看，若未成功找到合适就业岗位，可重新摇一摇查看更新岗位信息。</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "一次性求职补贴申领(增补材料)",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-business-top": "/components/yt-business-top/yt-business-top",
+        "yt-none": "/components/yt-none/yt-none",
+        "yt-upload-business": "/components/yt-upload-business/yt-upload-business",
+        "yt-business-finished": "/components/yt-business-finished/yt-business-finished",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

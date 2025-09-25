@@ -1,0 +1,75 @@
+<view class="data-v-383e4e2a" id="doNow">
+    <map bindlabeltap="__e" bindmarkertap="__e" bindregionchange="__e" class="data-v-383e4e2a" data-event-opts="{{[ [ 'labeltap',[ [ 'labeltap',['$event'] ] ] ],[ 'markertap',[ [ 'markertap',['$event'] ] ] ],[ 'regionchange',[ [ 'mapUpdated',['$event'] ] ] ] ]}}" id="jobMap" includePoints="{{includePoints}}" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" maxScale="20" minScale="6" scale="{{scale}}" style="width:100%;height:100vh;"></map>
+    <view bindtap="__e" class="btn_box data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['handleSetFlag'] ] ] ]}}">
+        <view bindtap="__e" class="tab data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ [ 'handleMapSize',[1] ] ] ] ]}}">
+            <view class="img_box data-v-383e4e2a">
+                <image alt class="_img data-v-383e4e2a" src="{{baseImgSrc+'/static/images/find/add.png'}}"></image>
+            </view>
+        </view>
+        <view bindtap="__e" class="tab data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ [ 'handleMapSize',[-1] ] ] ] ]}}">
+            <view class="img_box data-v-383e4e2a">
+                <image alt class="_img data-v-383e4e2a" src="{{baseImgSrc+'/static/images/find/re.png'}}"></image>
+            </view>
+        </view>
+        <view bindtap="__e" class="tab data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['setLocation'] ] ] ]}}" hidden="{{!(active==0||active==1)}}">
+            <view class="img_box data-v-383e4e2a">
+                <image alt class="_img data-v-383e4e2a" src="{{baseImgSrc+'/static/images/find/position.png'}}"></image>
+            </view>
+        </view>
+        <view bindtap="__e" class="tab data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['showFilterDistance'] ] ] ]}}" hidden="{{!(active==0)}}">
+            <view class="img_box data-v-383e4e2a">距离</view>
+        </view>
+        <view bindtap="__e" class="tab data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['showSearch'] ] ] ]}}">
+            <view class="img_box data-v-383e4e2a">搜索</view>
+        </view>
+    </view>
+    <view bindtap="__e" class="nav-box data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['handleSetFlag'] ] ] ]}}">
+        <view class="nav-img data-v-383e4e2a">
+            <view class="img-li data-v-383e4e2a" wx:for="{{navList}}" wx:key="index">
+                <view class="{{['data-v-383e4e2a',true?'default-icon':'',item.id===active?'img-li-active':'']}}">//<u-image bind:__l="__l" bind:click="__e" class="data-v-383e4e2a" data-event-opts="{{[ [ '^click',[ [ 'changeType',['$0','$1'],[ [ ['navList','',index,'id'] ],[ ['navList','',index,'name'] ] ] ] ] ] ]}}" mode="widthFix" src="{{item.img}}" vueId="{{'60e80fc8-1-'+index}}"></u-image>
+                </view>
+            </view>
+        </view>
+        <view class="msgList data-v-383e4e2a" hidden="{{!showPop}}">
+            <scroll-view class="data-v-383e4e2a" scrollY="true" style="height:100%;">
+                <yt-none bind:__l="__l" class="data-v-383e4e2a" isShow="{{isShow}}" vueId="60e80fc8-2"></yt-none>
+                <view bindtap="__e" class="msg-li data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ [ 'handleDetails',['$0'],[ [ ['msgList','',index] ] ] ] ] ] ]}}" wx:for="{{msgList}}" wx:key="index">
+                    <text class="msg-title data-v-383e4e2a">{{item.name}}</text>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="10" class="data-v-383e4e2a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','showFilterPop','$event',[] ] ] ] ] ]}}" mode="center" value="{{showFilterPop}}" vueId="60e80fc8-3" vueSlots="{{['default']}}" width="90%">
+        <view bindtap="__e" class="filter-box data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['handleSetFlag'] ] ] ]}}">
+            <view class="filter-li data-v-383e4e2a" wx:for="{{filterArr}}" wx:key="index">
+                <view class="filter-title data-v-383e4e2a">{{item.title+'：'}}</view>
+                <view bindtap="__e" class="{{['data-v-383e4e2a',true?'filter-label':'',item2.active?'filter-label-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleFilterLi',[index,index2] ] ] ] ]}}" wx:for="{{item.filterList}}" wx:for-index="index2" wx:for-item="item2" wx:key="index2">{{item2.label}}</view>
+            </view>
+        </view>
+        <view class="filter-opera data-v-383e4e2a">
+            <view class="opera-btn data-v-383e4e2a">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-383e4e2a" data-event-opts="{{[ [ '^click',[ ['handleConfirm'] ] ] ]}}" type="primary" vueId="{{'60e80fc8-4'+','+'60e80fc8-3'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+            <view class="opera-btn data-v-383e4e2a">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-383e4e2a" data-event-opts="{{[ [ '^click',[ ['e0'] ] ] ]}}" type="default" vueId="{{'60e80fc8-5'+','+'60e80fc8-3'}}" vueSlots="{{['default']}}">关闭</u-button>
+            </view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="10" class="data-v-383e4e2a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','showSearchPop','$event',[] ] ] ] ] ]}}" mode="center" value="{{showSearchPop}}" vueId="60e80fc8-6" vueSlots="{{['default']}}" width="90%">
+        <view bindtap="__e" class="search-pop data-v-383e4e2a" data-event-opts="{{[ [ 'tap',[ ['handleSetFlag'] ] ] ]}}">
+            <view class="search-title data-v-383e4e2a" hidden="{{!(active!=2)}}">{{'请输入'+titleMsg+'名称进行搜索'}}</view>
+            <u-search actionStyle="{{actionStyle}}" bgColor="#fff" bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-383e4e2a" data-custom-hidden="{{!(active!=2)}}" data-event-opts="{{[ [ '^search',[ ['querySearch2'] ] ],[ '^custom',[ ['querySearch2'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入关键字搜索" shape="square" value="{{keyword}}" vueId="{{'60e80fc8-7'+','+'60e80fc8-6'}}"></u-search>
+            <view class="data-v-383e4e2a" hidden="{{!(active==2)}}">
+                <view bindtap="__e" class="{{['data-v-383e4e2a',true?'filter-label':'',item.active?'filter-label-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleCityLi',[index] ] ] ] ]}}" wx:for="{{cityList}}" wx:key="value">{{item.label}}</view>
+            </view>
+            <view class="filter-opera data-v-383e4e2a" hidden="{{!(active==2)}}">
+                <view class="opera-btn data-v-383e4e2a">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-383e4e2a" data-event-opts="{{[ [ '^click',[ ['handleConfirm'] ] ] ]}}" type="primary" vueId="{{'60e80fc8-8'+','+'60e80fc8-6'}}" vueSlots="{{['default']}}">确定</u-button>
+                </view>
+                <view class="opera-btn data-v-383e4e2a">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-383e4e2a" data-event-opts="{{[ [ '^click',[ ['e1'] ] ] ]}}" type="default" vueId="{{'60e80fc8-9'+','+'60e80fc8-6'}}" vueSlots="{{['default']}}">关闭</u-button>
+                </view>
+            </view>
+        </view>
+    </u-popup>
+</view>

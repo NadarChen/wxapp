@@ -1,0 +1,47 @@
+<view class="businessProgress data-v-490cb8fb">
+    <view class="common-title data-v-490cb8fb">业务信息</view>
+    <u-form bind:__l="__l" class="data-v-490cb8fb vue-ref" data-ref="uForm" model="{{form}}" vueId="4eea312a-1" vueSlots="{{['default']}}">
+        <u-form-item bind:__l="__l" class="data-v-490cb8fb" label="业务名称" labelWidth="{{labelWidth}}" prop="aae058" vueId="{{'4eea312a-2'+','+'4eea312a-1'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:input="__e" class="data-v-490cb8fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae058','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae058}}" vueId="{{'4eea312a-3'+','+'4eea312a-2'}}"></u-input>
+        </u-form-item>
+        <u-form-item bind:__l="__l" class="data-v-490cb8fb" label="申报时间" labelWidth="{{labelWidth}}" prop="aae003" vueId="{{'4eea312a-4'+','+'4eea312a-1'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:input="__e" class="data-v-490cb8fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae003}}" vueId="{{'4eea312a-5'+','+'4eea312a-4'}}"></u-input>
+        </u-form-item>
+    </u-form>
+    <view class="common-title data-v-490cb8fb">申报信息</view>
+    <u-form bind:__l="__l" class="data-v-490cb8fb vue-ref" data-ref="uForm2" model="{{form2}}" vueId="4eea312a-6" vueSlots="{{['default']}}">
+        <u-form-item bind:__l="__l" class="data-v-490cb8fb" label="申报人" labelWidth="{{labelWidth}}" prop="aac003" vueId="{{'4eea312a-7'+','+'4eea312a-6'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:input="__e" class="data-v-490cb8fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form2'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form2.aac003}}" vueId="{{'4eea312a-8'+','+'4eea312a-7'}}"></u-input>
+        </u-form-item>
+        <u-form-item bind:__l="__l" class="data-v-490cb8fb" label="身份证号" labelWidth="{{labelWidth}}" prop="yac002" vueId="{{'4eea312a-9'+','+'4eea312a-6'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:input="__e" class="data-v-490cb8fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','yac002','$event',[] ],['form2'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form2.yac002}}" vueId="{{'4eea312a-10'+','+'4eea312a-9'}}"></u-input>
+        </u-form-item>
+        <u-form-item bind:__l="__l" class="data-v-490cb8fb" label="户籍地址" labelWidth="{{labelWidth}}" prop="aab301" vueId="{{'4eea312a-11'+','+'4eea312a-6'}}" vueSlots="{{['default']}}">
+            <u-input bind:__l="__l" bind:input="__e" class="data-v-490cb8fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab301','$event',[] ],['form2'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form2.aab301}}" vueId="{{'4eea312a-12'+','+'4eea312a-11'}}"></u-input>
+        </u-form-item>
+    </u-form>
+    <view class="common-title data-v-490cb8fb">业务进度</view>
+    <view class="progress-box data-v-490cb8fb">
+        <view class="progress-li data-v-490cb8fb" wx:for="{{stepList}}" wx:key="index">
+            <view class="time-step data-v-490cb8fb">
+                <view class="data-v-490cb8fb">2020.10.23</view>
+                <view class="sq-time data-v-490cb8fb">17:41:23</view>
+            </view>
+            <view class="icon-step data-v-490cb8fb">
+                <image alt class="_img data-v-490cb8fb" hidden="{{!item.isPass}}" src="{{rightIcon}}"></image>
+                <image alt class="_img data-v-490cb8fb" hidden="{{!!item.isPass}}" src="{{errorIcon}}"></image>
+                <view class="progress-line data-v-490cb8fb" hidden="{{!(index!=$root.g0-1)}}"></view>
+            </view>
+            <view class="info-step data-v-490cb8fb">
+                <view class="{{['data-v-490cb8fb',true?'info-title':'',!item.isPass?'info-title-active':'']}}">{{item.title}}</view>
+                <view class="data-v-490cb8fb" hidden="{{!(index==0)}}">
+                    <view class="info-per-p data-v-490cb8fb">姓名： 江洋</view>
+                    <view class="info-per-p data-v-490cb8fb">身份证号码： 511***********4518</view>
+                </view>
+                <view class="data-v-490cb8fb" hidden="{{!(index!=0)}}">
+                    <view class="info-per-p data-v-490cb8fb">{{item.infoP}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

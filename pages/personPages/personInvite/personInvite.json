@@ -1,0 +1,8 @@
+{
+    "navigationBarTitleText": "视频面试",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-none": "/components/yt-none/yt-none",
+        "u-icon": "/uview-ui/components/u-icon/u-icon"
+    }
+}

@@ -1,0 +1,151 @@
+.gdList.data-v-565e994a {
+    margin: 20rpx;
+}
+
+.person-item.data-v-565e994a {
+    background: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 2rpx 4rpx 0rpx #ebebf0;
+    margin-bottom: 20rpx;
+    padding: 25rpx;
+}
+
+.person-item.data-v-565e994a:last-child {
+    margin-bottom: 0rpx;
+}
+
+.job-title.data-v-565e994a {
+    line-height: 50rpx;
+    margin-bottom: 10rpx;
+    overflow: hidden;
+}
+
+.job-title .job-name.data-v-565e994a {
+    color: #333;
+    float: left;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 600;
+}
+
+.job-title .job-name .ddState.data-v-565e994a {
+    border: 1rpx solid #1579fe;
+    border-radius: 24rpx;
+    color: #1579ff;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 48rpx;
+    letter-spacing: 0;
+    margin-left: 4rpx;
+    padding: 0 12rpx;
+}
+
+.job-title .job-price.data-v-565e994a {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    text-align: right;
+}
+
+.job-title .job-price .price-num.data-v-565e994a {
+    color: red;
+}
+
+.mid-info.data-v-565e994a {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 37rpx;
+}
+
+.mid-info text.data-v-565e994a {
+    color: #666;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 500rpx;
+}
+
+.last.data-v-565e994a {
+    margin: 10rpx 0 20rpx;
+}
+
+.time.data-v-565e994a {
+    background: #f9fafb;
+    border-radius: 8rpx;
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    letter-spacing: 0;
+    margin-bottom: 30rpx;
+    padding: 20rpx;
+}
+
+.time text.data-v-565e994a {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-left: 30rpx;
+}
+
+.jcReason text.data-v-565e994a {
+    color: red;
+}
+
+.bottom-info.data-v-565e994a .u-dropdown__menu__item {
+    -webkit-justify-content: normal;
+    justify-content: normal;
+}
+
+.bottom-info.data-v-565e994a .u-dropdown__content {
+    bottom: auto;
+    left: -30rpx;
+}
+
+.bottom-info.data-v-565e994a .u-dropdown__content__mask {
+    position: relative;
+}
+
+.bottom-info.data-v-565e994a {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.bottom-info .slot-content.data-v-565e994a {
+    background-color: #fff;
+    text-align: center;
+    width: 150rpx;
+}
+
+.bottom-info .slot-content view.data-v-565e994a {
+    border-bottom: 1rpx solid #f5f5f5;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 27rpx;
+    font-weight: 400;
+    padding: 10rpx;
+}
+
+.bottom-info view.data-v-565e994a {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+}

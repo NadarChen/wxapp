@@ -1,0 +1,23 @@
+<view class="page-box data-v-5de365a7">
+    <u-cell-group bind:__l="__l" class="data-v-5de365a7" vueId="5e89d03f-1" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="姓名" value="{{info.userName||'--'}}" vueId="{{'5e89d03f-2'+','+'5e89d03f-1'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="性别" value="{{info.sex||'--'}}" vueId="{{'5e89d03f-3'+','+'5e89d03f-1'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="出生日期" value="{{info.birthday||'--'}}" vueId="{{'5e89d03f-4'+','+'5e89d03f-1'}}"></u-cell-item>
+    </u-cell-group>
+    <view class="cell-box _div data-v-5de365a7"></view>
+    <u-cell-group bind:__l="__l" class="data-v-5de365a7" vueId="5e89d03f-5" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="证件类型" value="{{info.idType||'--'}}" vueId="{{'5e89d03f-6'+','+'5e89d03f-5'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="证件号码" value="{{info.aac044||'--'}}" vueId="{{'5e89d03f-7'+','+'5e89d03f-5'}}"></u-cell-item>
+    </u-cell-group>
+    <view class="cell-box _div data-v-5de365a7"></view>
+    <u-cell-group bind:__l="__l" class="data-v-5de365a7" vueId="5e89d03f-8" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="联系方式" value="{{info.tel||'--'}}" vueId="{{'5e89d03f-9'+','+'5e89d03f-8'}}"></u-cell-item>
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="所在单位" value="{{info.unitName||'--'}}" vueId="{{'5e89d03f-10'+','+'5e89d03f-8'}}"></u-cell-item>
+    </u-cell-group>
+    <view class="cell-box _div data-v-5de365a7"></view>
+    <u-cell-group bind:__l="__l" class="data-v-5de365a7" vueId="5e89d03f-11" vueSlots="{{['default']}}">
+        <u-cell-item arrow="{{false}}" bind:__l="__l" borderBottom="{{false}}" class="data-v-5de365a7" title="个人照片" vueId="{{'5e89d03f-12'+','+'5e89d03f-11'}}" vueSlots="{{['right-icon']}}">
+            <image class="data-v-5de365a7" mode="heightFix" slot="right-icon" src="{{avatar}}" style="height:114rpx;"></image>
+        </u-cell-item>
+    </u-cell-group>
+</view>

@@ -1,0 +1,53 @@
+<view class="page-box data-v-6b506c54">
+    <picker bindchange="__e" class="data-v-6b506c54" data-event-opts="{{[ [ 'change',[ [ 'changeSearch',['$event'] ] ] ] ]}}" fields="month" mode="date" style="border:none;" value="{{yearMonth}}">
+        <view class="uni-input data-v-6b506c54">
+            <text class="data-v-6b506c54">选择考勤年月：</text>{{''+yearMonth}}</view>
+    </picker>
+    <view class="content-box-top data-v-6b506c54">
+        <view class="common-style has-line data-v-6b506c54">
+            <view class="data-v-6b506c54">出勤（天）</view>
+            <view class="data-v-6b506c54">{{statistics.chu}}</view>
+        </view>
+        <view class="common-style has-line data-v-6b506c54">
+            <view class="data-v-6b506c54">迟到/早退（次）</view>
+            <view class="data-v-6b506c54">{{statistics.chi}}</view>
+        </view>
+        <view class="common-style  data-v-6b506c54">
+            <view class="data-v-6b506c54">缺卡（次）</view>
+            <view class="data-v-6b506c54">{{statistics.que}}</view>
+        </view>
+    </view>
+    <view class="middle-content data-v-6b506c54">
+        <view class="middle-icon data-v-6b506c54"></view>
+        <view class="middle-content-right data-v-6b506c54">
+            <view class="data-v-6b506c54">迟到</view>
+            <view class="item-des data-v-6b506c54" wx:for="{{chidaoList}}" wx:for-index="__i0__">{{''+item.ADZ223+'（'+item.DAY+'） '+item.ADZ224+''}}</view>
+        </view>
+    </view>
+    <view class="middle-content data-v-6b506c54">
+        <view class="middle-icon2 data-v-6b506c54"></view>
+        <view class="middle-content-right data-v-6b506c54">
+            <view class="data-v-6b506c54">早退</view>
+            <view class="item-des data-v-6b506c54" wx:for="{{zaotuiList}}" wx:for-index="__i1__">{{''+item.ADZ223+'（'+item.DAY+'） '+item.ADZ224+''}}</view>
+        </view>
+    </view>
+    <view class="middle-content data-v-6b506c54">
+        <view class="middle-icon3 data-v-6b506c54"></view>
+        <view class="middle-content-right data-v-6b506c54">
+            <view class="data-v-6b506c54">缺卡</view>
+            <view class="item-des data-v-6b506c54" wx:for="{{quekaList}}" wx:for-index="__i2__">{{''+item.ADZ223+'（'+item.DAY+'）'}}</view>
+        </view>
+    </view>
+    <view class="bottom-content data-v-6b506c54">
+        <view class="common-title data-v-6b506c54">考勤轨迹</view>
+        <view class="bottom-content-item data-v-6b506c54" wx:for="{{$root.l1}}" wx:for-index="__i3__">
+            <view class="item-time data-v-6b506c54">{{item.$orig.adz223}}</view>
+            <view class="item-box data-v-6b506c54" wx:for="{{item.l0}}" wx:for-index="__i4__" wx:for-item="item1">
+                <view class="data-v-6b506c54">打卡时间：<text class="data-v-6b506c54">{{item1.$orig.adz224?item1.g0:'--'}}</text>
+                </view>
+                <view class="data-v-6b506c54">打卡地点：<text class="data-v-6b506c54">{{item1.$orig.adz225}}</text>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

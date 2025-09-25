@@ -1,0 +1,88 @@
+<view class="page-box">
+    <view class="job-nav" wx:if="{{company.aab095=='1'}}">
+        <u-tabs activeColor="#ffffff" barHeight="4" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'2px' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" current="{{navCur}}" data-event-opts="{{[ [ '^change',[ ['clickTab'] ] ] ]}}" fontSize="30" gutter="36" height="52" inactiveColor="#ffffff" list="{{navList}}" vueId="78fe2562-1"></u-tabs>
+    </view>
+    <view class="search-box">
+        <view style="width:76%;">
+            <u-search bind:__l="__l" bind:blur="__e" bind:clear="__e" bind:input="__e" bind:search="__e" data-event-opts="{{[ [ '^search',[ ['search'] ] ],[ '^blur',[ ['search'] ] ],[ '^clear',[ ['search'] ] ],[ '^input',[ [ '__set_model',[ '','acb213','$event',[] ] ] ] ] ]}}" placeholder="请输入关键词文字" showAction="{{false}}" value="{{acb213}}" vueId="78fe2562-2"></u-search>
+        </view>
+        <view bindtap="__e" class="releaseJob" data-event-opts="{{[ [ 'tap',[ [ 'releaseJob',['$event'] ] ] ] ]}}">
+            <u-icon bind:__l="__l" color="#315CE0" name="plus" size="28" vueId="78fe2562-3"></u-icon>
+            <text class="fb">发布职位</text>
+        </view>
+    </view>
+    <view class="content-box">
+        <view class="headerBox">
+            <u-tabs-swiper activeColor="#2855DF" activeItemStyle="{{ { fontFamily:'PingFangSC-Medium',color:'#333333' } }}" barHeight="6" barWidth="{{barWidth}}" bgColor="#F0F2F9" bind:__l="__l" bind:change="__e" class="vue-ref" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" data-ref="tabs" gutter="64" height="70" list="{{list}}" vueId="78fe2562-4"></u-tabs-swiper>
+        </view>
+        <swiper class="swiper-box">
+            <swiper-item class="swiper-item">
+                <scroll-view bindscrolltolower="__e" data-event-opts="{{[ [ 'scrolltolower',[ ['onreachBottom'] ] ] ]}}" scrollY="{{true}}" style="height:100%;">
+                    <yt-none bind:__l="__l" isShow="{{showNone}}" tip="暂无相关招聘信息" vueId="78fe2562-5"></yt-none>
+                    <view class="post-list" wx:for="{{$root.l0}}" wx:key="index">
+                        <view class="post-item">
+                            <view class="post-top">
+                                <view class="top-lt">
+                                    <view class="post-name">
+                                        <text>{{item.$orig.acb213}}</text>
+                                    </view>
+                                    <view class="top-decr">
+                                        <text>{{'经验要求：'+(item.$orig.acc217?item.g0:'无经验要求')}}</text>
+                                        <text>{{'学历要求：'+item.g1}}</text>
+                                        <text>{{'薪资范围：'+(item.$orig.slary||'--')}}</text>
+                                    </view>
+                                    <view class="top-unit" wx:if="{{item.$orig.ycb202=='3'}}">{{'用人单位：'+(item.$orig.aab004a?item.$orig.aab004a:'--')}}</view>
+                                </view>
+                                <view class="top-rt">
+                                    <view class="feedback-result">
+                                        <view class="active1" wx:if="{{item.$orig.acb211=='1'}}">正在招聘</view>
+                                        <view class="active2" wx:if="{{item.$orig.acb211=='2'}}">招聘满员归档</view>
+                                        <view class="active2" wx:if="{{item.$orig.acb211=='3'}}">过期自动归档</view>
+                                        <view class="active2" wx:if="{{item.$orig.acb211=='4'}}">手工强制归档</view>
+                                        <view class="active2" wx:if="{{item.$orig.acb211=='5'}}">手工暂停招聘</view>
+                                    </view>
+                                    <view class="feedback-result">
+                                        <view class="active1" wx:if="{{item.$orig.aae016=='0'}}">审核不通过</view>
+                                        <view class="active2" wx:if="{{item.$orig.aae016=='1'}}">审核通过</view>
+                                        <view class="active2" wx:if="{{item.$orig.aae016=='99'}}">待审核</view>
+                                    </view>
+                                    <text style="color:#145EFF;" wx:if="{{item.$orig.acb211&&item.$orig.acb211!=1}}">{{item.$orig.acb211==2?'招聘满员归档':item.$orig.acb211==3?'过期自动归档':item.$orig.acb211==4?'手动强制归档':item.$orig.acb211==5?'手动暂停招聘':''}}</text>
+                                </view>
+                            </view>
+                            <view class="post-bottom-yae422" wx:if="{{current==4}}">
+                                <view>{{'未通过原因：'+(item.$orig.aae360?item.$orig.aae360:'--')}}</view>
+                            </view>
+                            <block wx:else>
+                                <view class="post-decr">
+                                    <view class="decr-item">
+                                        <view class="decr-name">招聘截止时间</view>
+                                        <view class="{{['decr-text',current==1&&item.$orig.aae045_type==1?'decr-text-time-ing':'',current==2&&item.$orig.aae045_type==0?'decr-text-time-ed':'']}}">{{''+item.g2[0]+''}}</view>
+                                    </view>
+                                    <view class="decr-item">
+                                        <view class="decr-name">投递简历</view>
+                                        <view class="decr-text">{{(item.$orig.ace755?item.$orig.ace755:'0')+' 人'}}</view>
+                                    </view>
+                                    <view class="decr-item">
+                                        <view class="decr-name">面试人数</view>
+                                        <view class="decr-text">{{(item.$orig.len?item.$orig.len:'0')+' 人'}}</view>
+                                    </view>
+                                </view>
+                                <view class="post-bottom">
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{tmpBtn}}" data-event-opts="{{[ [ '^click',[ [ 'changeAcb211',['$0','$1'],[ [ ['dataList','',index,'acb210'] ],[ ['dataList','',index,'aca111'] ] ] ] ] ] ]}}" vueId="{{'78fe2562-6-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acb211=='1'&&item.$orig.aae016=='1'}}">归档</u-button>
+                                    <view class="line" wx:if="{{item.$orig.acb211=='1'&&item.$orig.aae016=='1'}}"></view>
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{tmpBtn}}" data-event-opts="{{[ [ '^click',[ [ 'downPosition',['$0','$1'],[ [ ['dataList','',index,'acb210'] ],[ ['dataList','',index,'aca111'] ] ] ] ] ] ]}}" vueId="{{'78fe2562-7-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acb468=='1'&&item.$orig.acb211=='1'&&item.$orig.aae016=='1'}}">下线</u-button>
+                                    <view class="line" wx:if="{{item.$orig.acb468=='1'&&item.$orig.acb211=='1'&&item.$orig.aae016=='1'}}"></view>
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{tmpBtn}}" data-event-opts="{{[ [ '^click',[ [ 'issuePosition',['$0','$1'],[ [ ['dataList','',index,'acb210'] ],[ ['dataList','',index,'aca111'] ] ] ] ] ] ]}}" vueId="{{'78fe2562-8-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acb468=='0'&&item.$orig.acb211=='1'&&item.$orig.aae016=='1'}}">上线</u-button>
+                                    <view class="line" wx:if="{{item.$orig.acb468=='0'&&item.$orig.acb211=='1'&&item.$orig.aae016=='1'}}"></view>
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{tmpBtn}}" data-event-opts="{{[ [ '^click',[ [ 'eidtPosition',['$0'],[ [ ['dataList','',index] ] ] ] ] ] ]}}" vueId="{{'78fe2562-9-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.g3}}">编辑</u-button>
+                                    <u-button bind:__l="__l" bind:click="__e" customStyle="{{delBtn}}" data-event-opts="{{[ [ '^click',[ [ 'deletePosition',['$0','$1'],[ [ ['dataList','',index,'acb210'] ],[ ['dataList','',index,'aca11'] ] ] ] ] ] ]}}" vueId="{{'78fe2562-10-'+index}}" vueSlots="{{['default']}}">删除</u-button>
+                                </view>
+                            </block>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+        </swiper>
+    </view>
+    <tab-bar-index barType="1" bind:__l="__l" class="vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="78fe2562-11"></tab-bar-index>
+</view>

@@ -1,0 +1,33 @@
+<view class="page-box data-v-661d868c">
+    <view class="fixed-box data-v-661d868c">
+        <view class="fair-company data-v-661d868c">
+            <view class="ic ic-company _i data-v-661d868c"></view>
+            <text class="data-v-661d868c">当前有：<text class="fair-company-number data-v-661d868c">{{pageTotal}}</text>家就创服务中心</text>
+        </view>
+    </view>
+    <view class="search-result data-v-661d868c">
+        <scroll-view bindscrolltolower="__e" class="data-v-661d868c" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 280rpx);">
+            <view class="search-result-item data-v-661d868c" wx:for="{{itemList}}" wx:key="index">
+                <view class="item-left data-v-661d868c">
+                    <view class="data-v-661d868c">{{item.point_dsc}}</view>
+                    <view class="data-v-661d868c">{{item.adress}}</view>
+                    <view class="data-v-661d868c">{{item.qh_dsc}}</view>
+                    <view class="item-tel data-v-661d868c">
+                        <u-image bind:__l="__l" class="data-v-661d868c" height="24rpx" mode="widthFix" src="{{imgSrc+'membershipInterests/service_icon_tel.png'}}" vueId="{{'5d9248e8-1-'+index}}" width="24rpx"></u-image>
+                        <text class="data-v-661d868c">{{'联系电话：'+item.telphone}}</text>
+                    </view>
+                </view>
+                <view class="item-right data-v-661d868c">
+                    <view bindtap="__e" class="data-v-661d868c" data-event-opts="{{[ [ 'tap',[ [ 'phoneCall',['$0'],[ [ ['itemList','',index,'telphone'] ] ] ] ] ] ]}}" style="margin-right:42rpx;">
+                        <u-image bind:__l="__l" class="data-v-661d868c" height="46rpx" mode="widthFix" src="{{imgSrc+'membershipInterests/service_icon_tel.png'}}" vueId="{{'5d9248e8-2-'+index}}" width="46rpx"></u-image>
+                        <text class="data-v-661d868c">电话</text>
+                    </view>
+                    <view bindtap="__e" class="data-v-661d868c" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$0'],[ [ ['itemList','',index,'adress'] ] ] ] ] ] ]}}">
+                        <u-image bind:__l="__l" class="data-v-661d868c" height="46rpx" mode="widthFix" src="{{imgSrc+'membershipInterests/service_icon_route.png'}}" vueId="{{'5d9248e8-3-'+index}}" width="46rpx"></u-image>
+                        <text class="data-v-661d868c">路线</text>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

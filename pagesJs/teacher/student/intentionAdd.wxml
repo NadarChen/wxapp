@@ -1,0 +1,53 @@
+<view class="page-box data-v-cf8d10b4">
+    <view class="page-cont data-v-cf8d10b4">
+        <u-form bind:__l="__l" class="data-v-cf8d10b4 vue-ref" data-ref="uForm" model="{{form}}" vueId="6ef5fe20-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="姓名" labelPosition="top" labelStyle="{{$root.a0}}" prop="de002" required="{{true}}" vueId="{{'6ef5fe20-2'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','de002','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入" type="text" value="{{form.de002}}" vueId="{{'6ef5fe20-3'+','+'6ef5fe20-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="证件号码" labelPosition="top" labelStyle="{{$root.a1}}" prop="de003" required="{{true}}" vueId="{{'6ef5fe20-4'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','de003','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入" type="text" value="{{form.de003}}" vueId="{{'6ef5fe20-5'+','+'6ef5fe20-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="联系电话" labelPosition="top" labelStyle="{{$root.a2}}" prop="de004" required="{{true}}" vueId="{{'6ef5fe20-6'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','de004','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入" type="number" value="{{form.de004}}" vueId="{{'6ef5fe20-7'+','+'6ef5fe20-6'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="学历" labelPosition="top" labelStyle="{{$root.a3}}" prop="de005" required="{{true}}" vueId="{{'6ef5fe20-8'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <view bindtap="__e" class="c-flex row data-v-cf8d10b4" data-event-opts="{{[ [ 'tap',[ [ 'openEducation',['$event'] ] ] ] ]}}">
+                    <view class="{{['row-left','data-v-cf8d10b4',form.de005&&form.de005!==null&&form.de005!==''?'row-left-plus':'']}}">{{''+(form.de005&&form.de005!==null&&form.de005!==''?form.de005Name:'请选择')+''}}</view>
+                    <u-icon bind:__l="__l" class="row-right data-v-cf8d10b4" color="#999999" name="arrow-right" vueId="{{'6ef5fe20-9'+','+'6ef5fe20-8'}}"></u-icon>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="联系地址" labelPosition="top" labelStyle="{{$root.a4}}" prop="de008" required="{{true}}" vueId="{{'6ef5fe20-10'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <view bindtap="__e" class="c-flex row data-v-cf8d10b4" data-event-opts="{{[ [ 'tap',[ [ 'openRegion',['$event'] ] ] ] ]}}">
+                    <view class="{{['row-left','data-v-cf8d10b4',form.de008&&form.de008!==null&&form.de008!==''?'row-left-plus':'']}}">{{''+(form.de008&&form.de008!==null&&form.de008!==''?form.de006Name+'/'+form.de007Name+'/'+form.de008Name:'请选择')+''}}</view>
+                    <u-icon bind:__l="__l" class="row-right data-v-cf8d10b4" color="#999999" name="arrow-right" vueId="{{'6ef5fe20-11'+','+'6ef5fe20-10'}}"></u-icon>
+                </view>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="详细地址" labelPosition="top" labelStyle="{{$root.a5}}" prop="de009" required="{{true}}" vueId="{{'6ef5fe20-12'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <u-input autoHeight="{{autoHeight}}" bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','de009','$event',[] ],['form'] ] ] ] ]}}" height="{{height}}" placeholder="请输入" type="{{type}}" value="{{form.de009}}" vueId="{{'6ef5fe20-13'+','+'6ef5fe20-12'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="page-cont-item page-cont-item-plus data-v-cf8d10b4" label="培训意愿" labelPosition="top" labelStyle="{{$root.a6}}" prop="de010" required="{{true}}" vueId="{{'6ef5fe20-14'+','+'6ef5fe20-1'}}" vueSlots="{{['default']}}">
+                <u-input autoHeight="{{autoHeight}}" bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','de010','$event',[] ],['form'] ] ] ] ]}}" height="{{height}}" placeholder="请输入" type="{{type}}" value="{{form.de010}}" vueId="{{'6ef5fe20-15'+','+'6ef5fe20-14'}}"></u-input>
+            </u-form-item>
+            <view class="file-box data-v-cf8d10b4">
+                <view class="file-title c-flex data-v-cf8d10b4">
+                    <view class="file-title-label data-v-cf8d10b4">附件</view>
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-cf8d10b4" color="#999999" data-event-opts="{{[ [ '^click',[ ['uploadPage'] ] ] ]}}" name="plus-circle" size="60" vueId="{{'6ef5fe20-16'+','+'6ef5fe20-1'}}"></u-icon>
+                </view>
+                <view class="file-tip data-v-cf8d10b4">小于5M，支持jpg、png、pdf、word等格式</view>
+                <view class="file-row c-flex data-v-cf8d10b4" wx:for="{{fileList}}">
+                    <view class="c-flex-1 c-flex file-row-left data-v-cf8d10b4">
+                        <image class="file-row-left-icon data-v-cf8d10b4" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+                        <view class="file-row-left-value c-flex-1 data-v-cf8d10b4">{{item.fileName}}</view>
+                    </view>
+                    <u-icon bind:__l="__l" bind:click="__e" class="file-row-right data-v-cf8d10b4" color="#ABB4D2" data-event-opts="{{[ [ '^click',[ [ 'delPage',[index] ] ] ] ]}}" name="minus-circle-fill" size="36" vueId="{{'6ef5fe20-17-'+index+','+'6ef5fe20-1'}}"></u-icon>
+                </view>
+            </view>
+        </u-form>
+    </view>
+    <view class="page-bottom c-flex data-v-cf8d10b4">
+        <view bindtap="__e" class="page-bottom-left c-flex-1 data-v-cf8d10b4" data-event-opts="{{[ [ 'tap',[ [ 'cancelPage',['$event'] ] ] ] ]}}">取消</view>
+        <view bindtap="__e" class="page-bottom-right c-flex-2 data-v-cf8d10b4" data-event-opts="{{[ [ 'tap',[ [ 'submit',['$event'] ] ] ] ]}}">确定</view>
+    </view>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^confirm',[ ['educationConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','educationShow','$event',[] ] ] ] ] ]}}" list="{{educationList}}" value="{{educationShow}}" vueId="6ef5fe20-18"></u-select>
+    <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-cf8d10b4" data-event-opts="{{[ [ '^confirm',[ ['regionConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','regionShow','$event',[] ] ] ] ] ]}}" mode="region" value="{{regionShow}}" vueId="6ef5fe20-19"></u-picker>
+</view>

@@ -1,0 +1,41 @@
+<view class="page-box data-v-70a6e137">
+    <view class="login-banner data-v-70a6e137">
+        <view class="banner0 _div data-v-70a6e137">
+            <u-image bind:__l="__l" class="data-v-70a6e137" height="320" mode="scaleToFill" src="{{baseImgSrc+'/static/images/login/banner0.png'}}" vueId="b79472a2-1" width="100%"></u-image>
+        </view>
+    </view>
+    <view class="login-type data-v-70a6e137">
+        <view class="login-box data-v-70a6e137">
+            <view class="choice-title data-v-70a6e137">
+                <u-image bind:__l="__l" class="data-v-70a6e137" height="100%" mode="scaleToFill" src="{{baseImgSrc+'/static/images/login/login_title.png'}}" vueId="b79472a2-2" width="100%"></u-image>
+            </view>
+            <view class="choice-list data-v-70a6e137">
+                <view class="choice-item data-v-70a6e137" wx:for="{{choiceList}}" wx:key="index">
+                    <view class="choice-lt data-v-70a6e137">
+                        <u-image bind:__l="__l" class="data-v-70a6e137" height="120rpx" src="{{item.iconSrc}}" vueId="{{'b79472a2-3-'+index}}" width="120rpx"></u-image>
+                    </view>
+                    <view class="choice-rt data-v-70a6e137">
+                        <view class="type-title data-v-70a6e137">{{item.title}}</view>
+                        <view class="type-box data-v-70a6e137">
+                            <view class="type-lt data-v-70a6e137">{{item.decr}}</view>
+                            <view class="type-rt data-v-70a6e137" wx:if="{{item.type==1}}">
+                                <u-button bind:__l="__l" bind:getphonenumber="__e" class="data-v-70a6e137" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^getphonenumber',[ ['getPhoneNumber'] ] ] ]}}" disabled="{{isLoading}}" openType="getPhoneNumber" vueId="{{'b79472a2-4-'+index}}" vueSlots="{{['default']}}">立即登录</u-button>
+                            </view>
+                            <view class="type-rt data-v-70a6e137" wx:if="{{item.type==2}}">
+                                <u-button bind:__l="__l" bind:getphonenumber="__e" class="data-v-70a6e137" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^getphonenumber',[ ['getPhoneNumberDW'] ] ] ]}}" disabled="{{isLoading}}" openType="getPhoneNumber" vueId="{{'b79472a2-5-'+index}}" vueSlots="{{['default']}}">立即登录</u-button>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="data-v-70a6e137">
+        <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-70a6e137" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','popupShow','$event',[] ] ] ] ] ]}}" height="108px" mode="bottom" value="{{popupShow}}" vueId="b79472a2-6" vueSlots="{{['default']}}">
+            <view class="popup-content data-v-70a6e137">
+                <u-button bind:__l="__l" bind:getphonenumber="__e" class="data-v-70a6e137" data-event-opts="{{[ [ '^getphonenumber',[ ['getPhoneNumberDW'] ] ] ]}}" disabled="{{isLoading}}" openType="getPhoneNumber" type="primary" vueId="{{'b79472a2-7'+','+'b79472a2-6'}}" vueSlots="{{['default']}}">经办人手机号登录(ca登录)</u-button>
+            </view>
+        </u-popup>
+    </view>
+    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-70a6e137" confirmDisabled="{{isLoading}}" data-event-opts="{{[ [ '^confirm',[ ['unitsConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','selectorShow','$event',[] ] ] ] ] ]}}" labelName="legalName" list="{{unitsList}}" mode="single-column" title="以下是您身份证号绑定的单位信息，请选择您要登录的单位" value="{{selectorShow}}" valueName="legalCode" vueId="b79472a2-8"></u-select>
+</view>

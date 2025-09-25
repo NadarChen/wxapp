@@ -1,0 +1,71 @@
+<view class="page-box data-v-bbc9a506">
+    <view class="fixed-box data-v-bbc9a506">
+        <view class="search-box data-v-bbc9a506">
+            <u-icon bind:__l="__l" class="search-icon data-v-bbc9a506" color="#979797" name="search" size="30" vueId="bd69f9ae-1"></u-icon>
+            <input bindinput="__e" class="search-input data-v-bbc9a506" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入学校/学历/工种/职位" placeholderClass="placeholder-class" type="text" value="{{keyword}}"></input>
+            <text bindtap="__e" class="search-text data-v-bbc9a506" data-event-opts="{{[ [ 'tap',[ ['query'] ] ] ]}}">查询</text>
+        </view>
+        <view class="job-nav data-v-bbc9a506">
+            <view class="nav-lt data-v-bbc9a506">
+                <view class="tab data-v-bbc9a506">
+                    <view bindtap="__e" class="{{['data-v-bbc9a506',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+                </view>
+            </view>
+            <view class="nav-rt data-v-bbc9a506">
+                <view bindtap="__e" class="screen data-v-bbc9a506" data-event-opts="{{[ [ 'tap',[ [ 'openScreen',['$event'] ] ] ] ]}}">
+                    <text class="data-v-bbc9a506">条件筛选</text>
+                    <u-icon bind:__l="__l" class="data-v-bbc9a506" color="#aaaaaa" name="arrow-down-fill" size="18" vueId="bd69f9ae-2"></u-icon>
+                </view>
+                <screen bind:__l="__l" bind:close="__e" bind:define="__e" class="data-v-bbc9a506 vue-ref" data-event-opts="{{[ [ '^define',[ ['closeScreen'] ] ],[ '^close',[ ['e0'] ] ] ]}}" data-ref="screen" screenCodeList="{{screenCodeList}}" show="{{showScreen}}" vueId="bd69f9ae-3"></screen>
+            </view>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="fair-list data-v-bbc9a506" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:86vh;">
+            <yt-none bind:__l="__l" class="data-v-bbc9a506" isShow="{{showNone}}" tip="暂无相关人员推荐" vueId="bd69f9ae-4"></yt-none>
+            <view bindtap="__e" class="fair-item data-v-bbc9a506" data-event-opts="{{[ [ 'tap',[ [ 'fnToShowResumePage',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}" wx:if="{{!showNone}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="personal-info data-v-bbc9a506">
+                    <view class="info-box data-v-bbc9a506">
+                        <u-image bind:__l="__l" class="data-v-bbc9a506" height="102" shape="circle" src="{{item.$orig.imgUrl}}" vueId="{{'bd69f9ae-5-'+index}}" width="102"></u-image>
+                        <view class="info-list data-v-bbc9a506">
+                            <view class="info-top data-v-bbc9a506">
+                                <view class="decr-title data-v-bbc9a506">{{(item.$orig.aac003?item.g0+'**':'-')+''}}</view>
+                                <view catchtap="__e" class="collection-resume data-v-bbc9a506" data-event-opts="{{[ [ 'tap',[ [ 'fnCollect',['$0',index],[ [ ['personList','',index] ] ] ] ] ] ]}}">
+                                    <u-icon bind:__l="__l" class="data-v-bbc9a506" color="{{item.$orig.acb230?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="{{'bd69f9ae-6-'+index}}"></u-icon>
+                                    <text class="data-v-bbc9a506" style="{{'color:'+(item.$orig.acb230?'#145EFF':'#999999')+';'}}">{{item.$orig.acb230?'已收藏':'收藏'}}</text>
+                                </view>
+                            </view>
+                            <view class="info-decr data-v-bbc9a506">
+                                <text class="data-v-bbc9a506">{{item.$orig.aac004?item.g1:'性别未知'}}</text>
+                                <text class="data-v-bbc9a506">{{(item.$orig.age?item.$orig.age:'-')+'岁'}}</text>
+                                <text class="data-v-bbc9a506">{{item.$orig.aac011?item.g2:'学历未知'}}</text>
+                                <text class="data-v-bbc9a506">{{item.$orig.acc217?item.g3:'经历未知'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="info-wish data-v-bbc9a506" wx:if="{{item.$orig.acc034_dsc}}">{{'期望薪资：'+item.$orig.acc034_dsc}}</view>
+                </view>
+                <view class="personal-time data-v-bbc9a506">
+                    <text class="data-v-bbc9a506">{{'工种/职位：'+(item.$orig.aca112?item.$orig.aca112:'工种不限')}}</text>
+                    <u-icon bind:__l="__l" class="data-v-bbc9a506" color="#cccccc" name="arrow-right" size="20" vueId="{{'bd69f9ae-7-'+index}}"></u-icon>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-bbc9a506" data-event-opts="{{[ [ '^close',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','showCollection','$event',[] ] ] ] ] ]}}" mode="center" value="{{showCollection}}" vueId="bd69f9ae-8" vueSlots="{{['default']}}" width="686rpx">
+        <view class="collection-box data-v-bbc9a506">
+            <view class="collection-title data-v-bbc9a506">
+                <view class="title-lt data-v-bbc9a506">
+                    <text class="data-v-bbc9a506">收藏备注</text>
+                </view>
+            </view>
+            <view class="collection-center data-v-bbc9a506">
+                <view class="collection-item data-v-bbc9a506">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-bbc9a506" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb231','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入收藏备注..." type="textarea" value="{{acb231}}" vueId="{{'bd69f9ae-9'+','+'bd69f9ae-8'}}"></u-input>
+                </view>
+            </view>
+            <view class="collection-bottom data-v-bbc9a506">
+                <u-button bind:__l="__l" bind:click="__e" class="collection-btn data-v-bbc9a506" data-event-opts="{{[ [ '^click',[ ['e2'] ] ] ]}}" vueId="{{'bd69f9ae-10'+','+'bd69f9ae-8'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="collection-btn data-v-bbc9a506" data-event-opts="{{[ [ '^click',[ ['collection'] ] ] ]}}" type="primary" vueId="{{'bd69f9ae-11'+','+'bd69f9ae-8'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

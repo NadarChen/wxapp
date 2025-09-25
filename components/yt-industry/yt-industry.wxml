@@ -1,0 +1,17 @@
+<view class="yt-industry data-v-053c1326">
+    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-053c1326" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','valueReset','$event',[] ] ] ] ] ]}}" disabled="{{true}}" inputAlign="{{inputAlign}}" placeholder="请选择" value="{{valueReset}}" vueId="bb725ac0-1"></u-input>
+    <view class="{{['industry-wrap','data-v-053c1326',showIndustry?'bottomAni':'']}}" hidden="{{!showIndustry}}" style="{{'height:'+styleObj.height+';'+'width:'+styleObj.width+';'}}">
+        <view class="change-tips data-v-053c1326">— 请选择行业 —</view>
+        <view class="industry-list data-v-053c1326">
+            <scroll-view class="data-v-053c1326" scrollY="true" style="height:100%;">
+                <block wx:for="{{industryList}}" wx:key="index">
+                    <view class="industry-title data-v-053c1326">
+                        <view class="icon-circle data-v-053c1326" style="{{'border:'+'6rpx solid '+colorBorder[index]+';'}}"></view>{{''+item.aca112+''}}</view>
+                    <view bindtap="__e" class="{{['data-v-053c1326',true?'industry-li':'',itemChild.checked?'industry-li-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleChange',['$0',index,'$1',indexChild],[ [ ['industryList','',index] ],[ ['industryList','',index],['children','aca111',itemChild.aca111] ] ] ] ] ] ]}}" wx:for="{{item.children}}" wx:for-index="indexChild" wx:for-item="itemChild" wx:key="aca111">{{''+itemChild.aca112+''}}</view>
+                </block>
+            </scroll-view>
+        </view>
+        <view bindtap="__e" class="opera-confirm data-v-053c1326" data-event-opts="{{[ [ 'tap',[ [ 'handleConfirm',['$event'] ] ] ] ]}}">确定</view>
+        <view bindtap="__e" class="opera-cancel data-v-053c1326" data-event-opts="{{[ [ 'tap',[ [ 'handleCancel',['$event'] ] ] ] ]}}">×</view>
+    </view>
+</view>

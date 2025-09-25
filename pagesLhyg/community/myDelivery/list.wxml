@@ -1,0 +1,43 @@
+<view class="page-box data-v-36a9fe30">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-36a9fe30" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="9e94c5c4-1"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-36a9fe30" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-36a9fe30" isShow="{{noData}}" tip="暂无投递信息" vueId="9e94c5c4-2"></yt-none>
+        <view class="list-box data-v-36a9fe30">
+            <view bindtap="__e" class="list-item data-v-36a9fe30" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="item-title data-v-36a9fe30">
+                    <text class="data-v-36a9fe30">{{item.$orig.acb213||'--'}}</text>
+                    <u-tag bind:__l="__l" class="tag data-v-36a9fe30" mode="light" text="{{item.g0.name}}" vueId="{{'9e94c5c4-3-'+index}}"></u-tag>
+                </view>
+                <view class="item-info data-v-36a9fe30">
+                    <view class="label data-v-36a9fe30">薪资：</view>
+                    <view class="value data-v-36a9fe30">
+                        <label class="price-num _span data-v-36a9fe30">{{item.$orig.acb2a3||'--'}}</label>{{'元-'+(item.$orig.acb2a4Desc||'无')+''}}</view>
+                </view>
+                <view class="item-info data-v-36a9fe30" wx:if="{{item.$orig.aab004}}">
+                    <view class="label data-v-36a9fe30">用工机构：</view>
+                    <view class="value data-v-36a9fe30">{{''+(item.$orig.aab004||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-36a9fe30" wx:if="{{item.$orig.aac003}}">
+                    <view class="label data-v-36a9fe30">用工个人：</view>
+                    <view class="value data-v-36a9fe30">{{''+(item.$orig.aac003||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-36a9fe30">
+                    <view class="label data-v-36a9fe30">地址信息：</view>
+                    <view class="value data-v-36a9fe30">{{''+(item.$orig.acb303||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-36a9fe30">
+                    <view class="label data-v-36a9fe30">投递时间：</view>
+                    <view class="value data-v-36a9fe30">{{''+(item.$orig.aae036||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-36a9fe30" wx:if="{{item.$orig.acc3a1==2}}">
+                    <view class="label data-v-36a9fe30">被婉拒原因：</view>
+                    <view class="value data-v-36a9fe30">{{''+(item.$orig.acc3b3||'--')+''}}</view>
+                </view>
+                <view class="btns-box data-v-36a9fe30">
+                    <view catchtap="__e" class="btn btn-delete data-v-36a9fe30" data-event-opts="{{[ [ 'tap',[ [ 'handleCancel',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3a1==0}}">取消投递</view>
+                    <view catchtap="__e" class="btn data-v-36a9fe30" data-event-opts="{{[ [ 'tap',[ [ 'handleOk',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3a1==3}}">再次投递</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

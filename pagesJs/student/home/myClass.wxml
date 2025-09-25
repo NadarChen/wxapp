@@ -1,0 +1,28 @@
+<view class="page-box data-v-18960780">
+    <view class="top data-v-18960780">
+        <view class="top-search data-v-18960780">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-18960780" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','bdf037','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入班级名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.bdf037}}" vueId="0ba92cf4-1"></u-search>
+        </view>
+        <view class="top-tab c-flex data-v-18960780">
+            <view bindtap="__e" class="{{['top-tab-item','data-v-18960780',tabIndex===item.id?'top-tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0'],[ [ ['tabList','',index] ] ] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+    </view>
+    <view class="cont data-v-18960780" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-18960780" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-18960780" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-18960780">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item c-flex data-v-18960780" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="cont-item-left data-v-18960780">
+                <view class="{{['cont-item-state','','data-v-18960780',item.$orig.status===2?'cont-item-state-plus ':'']}}">{{''+(item.$orig.status===1?'培训上课':'培训结束')+''}}</view>
+                <image class="cont-item-pic data-v-18960780" mode="aspectFill" src="{{classBgSrc02}}"></image>
+            </view>
+            <view class="cont-item-right data-v-18960780">
+                <view class="cont-item-title data-v-18960780">{{item.$orig.bdf037}}</view>
+                <view class="cont-item-tag data-v-18960780">{{''+item.$orig.bcb013+''}}<text class="data-v-18960780">{{item.$orig.bcb015&&item.$orig.bcb015!==null&&item.$orig.bcb015!==''?'|':''}}</text>{{item.$orig.bcb015Name+''}}</view>
+                <view class="cont-item-time data-v-18960780">{{item.m0+' ~ '+item.m1+' 培训'}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-18960780" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="0ba92cf4-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

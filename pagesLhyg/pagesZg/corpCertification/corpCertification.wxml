@@ -1,0 +1,55 @@
+<view class="corp-certification data-v-1143ba54">
+    <view class="corp-page data-v-1143ba54" hidden="{{!(type=='1')}}">
+        <view class="title_box data-v-1143ba54">请上传企业营业执照</view>
+        <view class="text_box data-v-1143ba54">点击图片上传营业执照，仅用于身份核实！</view>
+        <view class="item data-v-1143ba54">
+            <view class="item-content1 data-v-1143ba54">
+                <view bindtap="__e" class="pic-box data-v-1143ba54" data-event-opts="{{[ [ 'tap',[ ['picUpload'] ] ] ]}}">
+                    <view class="pic-tips data-v-1143ba54" hidden="{{!(picItem.upImgsrc=='')}}">
+                        <image class="pic data-v-1143ba54" src="{{picItem.uploadsrc}}"></image>
+                    </view>
+                    <image class="pic-box1 data-v-1143ba54" hidden="{{!(picItem.upImgsrc!='')}}" src="{{picItem.upImgsrc}}"></image>
+                </view>
+            </view>
+        </view>
+        <view class="page-body data-v-1143ba54">
+            <u-form bind:__l="__l" class="data-v-1143ba54 vue-ref" data-ref="uForm" model="{{form}}" vueId="17341132-1" vueSlots="{{['default']}}">
+                <u-form-item bind:__l="__l" class="data-v-1143ba54" label="联系人" labelPosition="top" prop="aac003" required="{{true}}" vueId="{{'17341132-2'+','+'17341132-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-1143ba54" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" placeholder="{{rules.aac003[0].message}}" value="{{form.aac003}}" vueId="{{'17341132-3'+','+'17341132-2'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" class="data-v-1143ba54" label="联系电话" labelPosition="top" prop="aac002" required="{{true}}" vueId="{{'17341132-4'+','+'17341132-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-1143ba54" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" placeholder="{{rules.aac002[0].message}}" value="{{form.aac002}}" vueId="{{'17341132-5'+','+'17341132-4'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" class="data-v-1143ba54" label="公司简介" labelPosition="top" prop="aab004" required="{{true}}" vueId="{{'17341132-6'+','+'17341132-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-1143ba54" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aab004','$event',[] ],['form'] ] ] ] ]}}" placeholder="{{rules.aab004[0].message}}" value="{{form.aab004}}" vueId="{{'17341132-7'+','+'17341132-6'}}"></u-input>
+                </u-form-item>
+            </u-form>
+            <view class="upload_box data-v-1143ba54">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-1143ba54" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="17341132-8" vueSlots="{{['default']}}">提交</u-button>
+            </view>
+        </view>
+    </view>
+    <view class="revie-background data-v-1143ba54" wx:if="{{type=='2'}}">
+        <view class="review data-v-1143ba54">
+            <view class="data-v-1143ba54">
+                <u-icon bind:__l="__l" class="data-v-1143ba54" color="#2979ff" name="clock-fill" size="168" vueId="17341132-9"></u-icon>
+                <view class="text data-v-1143ba54" style="color:#2979ff;">审核中</view>
+            </view>
+            <view class="data-v-1143ba54">
+                <view class="data-v-1143ba54">我们将在5个工作日内完成核实认证信息</view>
+                <view class="data-v-1143ba54">请留意当前页面的改动</view>
+            </view>
+        </view>
+    </view>
+    <view class="revie-background data-v-1143ba54" wx:if="{{type=='3'}}">
+        <view class="review data-v-1143ba54">
+            <view class="data-v-1143ba54">
+                <u-icon bind:__l="__l" class="data-v-1143ba54" color="#19be6b" name="checkmark-circle-fill" size="168" vueId="17341132-10"></u-icon>
+                <view class="text data-v-1143ba54" style="color:#19be6b;">已认证</view>
+            </view>
+            <view class="data-v-1143ba54">
+                <view class="data-v-1143ba54">您的企业已经通过认证</view>
+            </view>
+        </view>
+    </view>
+</view>

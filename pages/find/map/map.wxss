@@ -1,0 +1,503 @@
+.map-fixed.data-v-c5ec1168 {
+    height: 100%;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.map-fixed .map-search.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0 4rpx 8rpx 8rpx rgba(0,0,0,.08);
+    box-sizing: border-box;
+    left: 50%;
+    padding: 10rpx 24rpx 0;
+    position: absolute;
+    top: 20rpx;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 700rpx;
+}
+
+.map-fixed .map-search .search-box.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    height: 85rpx;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+}
+
+.map-fixed .map-search .search-box .search-pre.data-v-c5ec1168 {
+    margin-right: 16rpx;
+}
+
+.map-fixed .map-search .search-box .search-center.data-v-c5ec1168 {
+    width: 300px;
+}
+
+.map-fixed .map-search .search-bottom.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 18rpx 96rpx;
+}
+
+.map-fixed .map-search .search-bottom .search-sort.data-v-c5ec1168 {
+    line-height: 30rpx;
+}
+
+.map-fixed .map-search .search-bottom .search-sort text.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 22rpx;
+    margin-right: 6rpx;
+}
+
+.map-fixed .search-type.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 8rpx;
+    bottom: -68rpx;
+    box-sizing: border-box;
+    left: 50%;
+    padding: 36rpx 24rpx 24rpx;
+    position: absolute;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 700rpx;
+    z-index: 9999999;
+}
+
+.map-fixed .search-type .type-list.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 24rpx;
+}
+
+.map-fixed .search-type .type-list .type-item.data-v-c5ec1168 {
+    background: #f5f5f5;
+    border-radius: 36rpx;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    height: 54rpx;
+    line-height: 54rpx;
+    margin-right: 84rpx;
+    text-align: center;
+    width: 158rpx;
+}
+
+.map-fixed .search-type .type-list .type-item.active.data-v-c5ec1168 {
+    background: #145eff;
+    color: #fff;
+}
+
+.map-fixed .search-type .type-list .type-item.data-v-c5ec1168:last-child {
+    margin-right: 0;
+}
+
+.map-fixed .search-type .type-list .job-decr.data-v-c5ec1168 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    text-align: center;
+}
+
+.map-fixed .search-type .type-list .job-decr text.data-v-c5ec1168 {
+    color: #2a48df;
+}
+
+#list-box.data-v-c5ec1168 {
+    position: relative;
+    top: 41vh;
+}
+
+#list-box .dist-tabs-title.data-v-c5ec1168 {
+    background-color: #fff;
+    border-bottom: 2px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+}
+
+#list-box .dist-tabs-title .dist-tab-desc.data-v-c5ec1168 {
+    color: gray;
+    font-size: 2px;
+    margin: auto;
+    text-align: center;
+    width: 80rpx;
+}
+
+#list-box .dist-tabs-title .dist-tabs.data-v-c5ec1168 {
+    width: 620rpx;
+}
+
+.job-list .jobfair-item.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.job-list .jobfair-item .jobfair-top.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 16rpx;
+}
+
+.job-list .jobfair-item .jobfair-top .jobfair-name.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.job-list .jobfair-item .jobfair-top .jobfair-time.data-v-c5ec1168 {
+    color: #a5a5a5;
+    font-size: 26rpx;
+    margin-top: 10rpx;
+}
+
+.job-list .jobfair-item .jobfair-bottom.data-v-c5ec1168 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.job-list .jobfair-item .jobfair-bottom .jobfair-add.data-v-c5ec1168 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    max-width: 480rpx;
+}
+
+.job-list .jobfair-item .jobfair-bottom .jobfair-add text.data-v-c5ec1168 {
+    padding-left: 8rpx;
+}
+
+.job-list .jobfair-item .jobfair-bottom .jobfair-seat.data-v-c5ec1168 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    max-width: 210rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.job-list .jobfair-item .jobfair-bottom .jobfair-seat text.data-v-c5ec1168 {
+    color: #2847df;
+}
+
+.job-list .job-item.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.job-list .job-item .job-top.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-bottom: 16rpx;
+}
+
+.job-list .job-item .job-top .job-name.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.job-list .job-item .job-top .job-money.data-v-c5ec1168 {
+    color: #f92b2a;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+}
+
+.job-list .job-item .job-bottom.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.job-list .job-item .job-bottom .job-company.data-v-c5ec1168 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    max-width: 480rpx;
+}
+
+.job-list .job-item .job-bottom .job-company text.data-v-c5ec1168 {
+    padding-left: 8rpx;
+}
+
+.job-list .job-item .job-bottom .job-seat.data-v-c5ec1168 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    max-width: 210rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.job-list .job-item .job-bottom .job-seat text.data-v-c5ec1168 {
+    color: #2847df;
+}
+
+.map-operation.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 8rpx;
+    box-shadow: 0 4rpx 8rpx 8rpx rgba(0,0,0,.08);
+    box-sizing: border-box;
+    left: 32rpx;
+    padding: 12rpx 8rpx;
+    position: fixed;
+    top: 200rpx;
+    width: 100rpx;
+}
+
+.map-operation .oper-item-active.data-v-c5ec1168 {
+    padding: 8rpx 0;
+    text-align: center;
+}
+
+.map-operation .oper-item-active .oper-text.data-v-c5ec1168 {
+    color: #0af;
+    font-family: PingFangSC-Regular;
+    font-size: 18rpx;
+}
+
+.map-operation .oper-item.data-v-c5ec1168 {
+    padding: 8rpx 0;
+    text-align: center;
+}
+
+.map-operation .oper-item.active.data-v-c5ec1168 {
+    outline-color: #0af;
+}
+
+.map-operation .oper-item .oper-icon.data-v-c5ec1168 {
+    margin-bottom: 4rpx;
+}
+
+.map-operation .oper-item .oper-text.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 18rpx;
+}
+
+.job-search.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 16rpx;
+    bottom: 80rpx;
+    box-shadow: 0 4rpx 8rpx 8rpx rgba(0,0,0,.08);
+    box-sizing: border-box;
+    left: 50%;
+    padding: 24rpx;
+    position: fixed;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 700rpx;
+}
+
+.job-search .search-box.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #f3f4f6;
+    border-radius: 8rpx;
+    display: -webkit-flex;
+    display: flex;
+    height: 85rpx;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+    padding: 0 24rpx;
+}
+
+.job-search .search-box .search-pre.data-v-c5ec1168 {
+    margin-right: 16rpx;
+}
+
+.job-search .search-box .search-center.data-v-c5ec1168 {
+    width: 440rpx;
+}
+
+.job-search .search-box .search-next .ic.data-v-c5ec1168:last-child {
+    margin-left: 24rpx;
+}
+
+.job-search .nav .nav-list.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+    padding: 32rpx 0 24rpx;
+}
+
+.job-search .nav .nav-list .nav-item.data-v-c5ec1168 {
+    text-align: center;
+    width: 33%;
+}
+
+.job-search .nav .nav-list .nav-item .nav-text.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 22rpx;
+    font-weight: 500;
+    margin-top: -10rpx;
+    text-align: center;
+}
+
+.job-search .nav .nav-list .nav-item.active .nav-text.data-v-c5ec1168 {
+    color: #2a48df;
+}
+
+.job-search .job-decr.data-v-c5ec1168 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    text-align: center;
+}
+
+.job-search .job-decr text.data-v-c5ec1168 {
+    color: #2a48df;
+}
+
+.company-item.data-v-c5ec1168 {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.company-item .company-top.data-v-c5ec1168 {
+    margin-bottom: 16rpx;
+}
+
+.company-item .company-top .company-name.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 500;
+}
+
+.company-item .company-bottom.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.company-item .company-bottom .company-addr.data-v-c5ec1168 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    line-height: 38rpx;
+    max-width: 480rpx;
+}
+
+.company-item .company-bottom .company-addr text.data-v-c5ec1168 {
+    padding-left: 8rpx;
+}
+
+.company-item .company-bottom .job-seat.data-v-c5ec1168 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+}
+
+.company-item .company-bottom .job-seat text.data-v-c5ec1168 {
+    color: #2847df;
+}
+
+.voice-box.data-v-c5ec1168 {
+    height: 100%;
+    padding: 120rpx 80rpx 50rpx;
+    position: relative;
+}
+
+.voice-box .voice-title.data-v-c5ec1168 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+    line-height: 50rpx;
+    margin-bottom: 60rpx;
+    text-align: center;
+}
+
+.voice-box .voice-decr.data-v-c5ec1168 {
+    margin-bottom: 60rpx;
+    text-align: center;
+}
+
+.voice-box .voice-decr text.data-v-c5ec1168 {
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    line-height: 38rpx;
+}
+
+.voice-box .voice-decr text.decr-label.data-v-c5ec1168 {
+    color: #333;
+}
+
+.voice-box .voice-decr text.decr-span.data-v-c5ec1168 {
+    color: #666;
+}
+
+.voice-box .voice-btn.data-v-c5ec1168 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.voice-box .voice-show.data-v-c5ec1168 {
+    background: #fff;
+    bottom: 0;
+    height: 48rpx;
+    left: 0;
+    position: absolute;
+    width: 100%;
+}
+
+.voice-box .voice-show .show-box.data-v-c5ec1168 {
+    background: #bbb;
+    border-radius: 100rpx;
+    bottom: 18rpx;
+    height: 6rpx;
+    left: 50%;
+    position: absolute;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    width: 134rpx;
+}

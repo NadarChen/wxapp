@@ -1,0 +1,152 @@
+<view class="data-v-4485f314" style="width:100%;">
+    <view class="plan-item data-v-4485f314">
+        <view class="plan-title data-v-4485f314">
+            <view class="plan-center data-v-4485f314">
+                <image class="tag-img data-v-4485f314" src="{{plan1}}" wx:if="{{item.bdz050=='1'}}"></image>
+                <image class="tag-img data-v-4485f314" src="{{plan2}}" wx:if="{{item.bdz050=='2'}}"></image>
+                <image class="tag-img data-v-4485f314" src="{{plan3}}" wx:if="{{item.bdz050=='3'}}"></image>
+                <view class="plan-item-ti data-v-4485f314">{{item.bdz011}}</view>
+            </view>
+            <view class="data-v-4485f314" style="width:40rpx;height:40rpx;">
+                <u-icon bind:__l="__l" bind:click="__e" class="data-v-4485f314" data-event-opts="{{[ [ '^click',[ [ 'onExpand',[false] ] ] ] ]}}" name="arrow-up" vueId="4c376d60-1" wx:if="{{item.expand}}"></u-icon>
+                <u-icon bind:__l="__l" bind:click="__e" class="data-v-4485f314" data-event-opts="{{[ [ '^click',[ [ 'onExpand',[true] ] ] ] ]}}" name="arrow-down" vueId="4c376d60-2" wx:else></u-icon>
+            </view>
+        </view>
+        <view class="plan-desc data-v-4485f314">
+            <view class="plan-left data-v-4485f314">评价类型：</view>
+            <view class="plan-right data-v-4485f314">{{item.appraiseType}}</view>
+        </view>
+        <view class="data-v-4485f314" hidden="{{!item.expand}}">
+            <block wx:if="{{item.bdz050=='1'}}">
+                <view class="plan-desc data-v-4485f314" wx:for="{{itemObj0}}" wx:for-index="label" wx:for-item="key" wx:key="*this">
+                    <view class="plan-left data-v-4485f314">{{key+'：'}}</view>
+                    <view class="plan-right data-v-4485f314">{{item[label]||'--'}}</view>
+                </view>
+            </block>
+            <block wx:if="{{item.bdz050=='2'}}">
+                <view class="plan-desc data-v-4485f314" wx:for="{{itemObj1}}" wx:for-index="label" wx:for-item="key" wx:key="*this">
+                    <view class="plan-left data-v-4485f314">{{key+'：'}}</view>
+                    <view class="plan-right data-v-4485f314">{{item[label]||'--'}}</view>
+                </view>
+            </block>
+            <block wx:if="{{item.bdz050=='3'}}">
+                <view class="plan-desc data-v-4485f314" wx:for="{{itemObj2}}" wx:for-index="label" wx:for-item="key" wx:key="*this">
+                    <view class="plan-left data-v-4485f314">{{key+'：'}}</view>
+                    <view class="plan-right data-v-4485f314">{{item[label]||'--'}}</view>
+                </view>
+            </block>
+            <view class="plan-desc-bottom data-v-4485f314"></view>
+            <view class="data-v-4485f314" wx:for="{{$root.l0}}" wx:for-index="i" wx:for-item="v" wx:key="i">
+                <view class="plan-examType data-v-4485f314">
+                    <view class="plan-examType-text data-v-4485f314">{{v.$orig.examType}}</view>
+                    <view class="data-v-4485f314" wx:if="{{from==0||from==1||from==3}}">
+                        <view class="data-v-4485f314" style="color:#0B9D79;" wx:if="{{v.$orig.signIn}}">已签到</view>
+                        <view class="data-v-4485f314" style="color:#EB2B2A;" wx:else>未签到</view>
+                    </view>
+                </view>
+                <view class="plan-exam data-v-4485f314">
+                    <view class="data-v-4485f314">
+                        <view class="plan-center data-v-4485f314">
+                            <image class="plan-exam-img data-v-4485f314" src="{{time1}}"></image>
+                            <view class="plan-exam-timetxt data-v-4485f314">考试开始时间</view>
+                        </view>
+                        <view class="plan-exam-time data-v-4485f314">{{v.$orig.bdz048}}</view>
+                    </view>
+                    <view class="data-v-4485f314">
+                        <view class="plan-center data-v-4485f314">
+                            <image class="plan-exam-img data-v-4485f314" src="{{time2}}"></image>
+                            <view class="plan-exam-timetxt data-v-4485f314">考试结束时间</view>
+                        </view>
+                        <view class="plan-exam-time data-v-4485f314">{{v.$orig.bdz049}}</view>
+                    </view>
+                </view>
+                <view class="plan-desc data-v-4485f314">
+                    <view class="plan-left data-v-4485f314">考场名称：</view>
+                    <view class="plan-right data-v-4485f314">{{v.$orig.bdz040||'--'}}</view>
+                </view>
+                <view class="plan-desc data-v-4485f314">
+                    <view class="plan-left data-v-4485f314">考场地址：</view>
+                    <view class="plan-right data-v-4485f314">{{v.m0}}</view>
+                </view>
+                <view class="data-v-4485f314" wx:if="{{from==0}}">
+                    <view class="showTime data-v-4485f314" wx:if="{{examActive==0&&!v.$orig.signIn&&!v.$orig.anIsSign}}">
+                        <text class="data-v-4485f314">{{'服务器时间：'+v.$orig.time0}}</text>
+                        <view class="_br data-v-4485f314"></view>
+                        <text class="data-v-4485f314">{{'开考时间：'+v.$orig.time1}}</text>
+                        <view class="_br data-v-4485f314"></view>
+                        <text class="data-v-4485f314">{{'设备时间：'+v.$orig.time2}}</text>
+                    </view>
+                    <view bindtap="__e" class="plan-sign data-v-4485f314" data-event-opts="{{[ [ 'tap',[ [ 'toSign1',['$0','$1',i],[ 'item',[ ['item.dz78RespVOList','',i] ] ] ] ] ] ]}}" wx:if="{{examActive==0&&!v.$orig.signIn&&!v.$orig.anIsSign}}">
+                        <view class="{{['data-v-4485f314','plan-sign-text',v.$orig.isSign?'':'displan-sign-text']}}">{{''+(v.$orig.isSign?'距离签到关闭时间 ≤ 1小时':'已开考超过30分钟')+''}}</view>
+                        <view class="{{['data-v-4485f314','plan-sign-btn',!v.$orig.isSign?'displan-sign-btn':'']}}">
+                            <image class="data-v-4485f314" src="{{sign}}"></image>签到</view>
+                    </view>
+                </view>
+                <view class="data-v-4485f314" wx:if="{{from==1}}">
+                    <view class="showTime data-v-4485f314" wx:if="{{workActive==1&&!v.$orig.signIn&&!v.$orig.anIsSign}}">
+                        <text class="data-v-4485f314">{{'服务器时间：'+v.$orig.time0}}</text>
+                        <view class="_br data-v-4485f314"></view>
+                        <text class="data-v-4485f314">{{'开考时间：'+v.$orig.time1}}</text>
+                        <view class="_br data-v-4485f314"></view>
+                        <text class="data-v-4485f314">{{'设备时间：'+v.$orig.time2}}</text>
+                    </view>
+                    <view bindtap="__e" class="plan-sign data-v-4485f314" data-event-opts="{{[ [ 'tap',[ [ 'toSign2',['$0','$1',i],[ 'item',[ ['item.dz78RespVOList','',i] ] ] ] ] ] ]}}" wx:if="{{workActive==1&&!v.$orig.signIn&&!v.$orig.anIsSign}}">
+                        <view class="{{['data-v-4485f314','plan-sign-text',v.$orig.isSign?'':'displan-sign-text']}}">{{''+(v.$orig.isSign?'距离签到关闭时间 ≤ 1小时':'已开考超过30分钟')+''}}</view>
+                        <view class="{{['data-v-4485f314','plan-sign-btn',!v.$orig.isSign?'displan-sign-btn':'']}}">
+                            <image class="data-v-4485f314" src="{{sign}}"></image>签到</view>
+                    </view>
+                </view>
+                <view class="data-v-4485f314" wx:if="{{from==2}}">
+                    <view class="plan-sign data-v-4485f314" wx:if="{{flatsActive==0}}">
+                        <view class="['plan-sign-text'] data-v-4485f314">考勤记录</view>
+                        <view bindtap="__e" class="{{['data-v-4485f314','plan-sign-btn']}}" data-event-opts="{{[ [ 'tap',[ [ 'toAttendanceRecord',['$0','$1'],[ 'item',[ ['item.dz78RespVOList','',i] ] ] ] ] ] ]}}">
+                            <image class="data-v-4485f314" src="{{eye}}"></image>查看考勤</view>
+                    </view>
+                </view>
+                <view class="data-v-4485f314" wx:if="{{from==3}}">
+                    <view class="showTime data-v-4485f314" wx:if="{{InvigilatorActive==0&&!v.$orig.signIn&&!v.$orig.anIsSign}}">
+                        <text class="data-v-4485f314">{{'服务器时间：'+v.$orig.time0}}</text>
+                        <view class="_br data-v-4485f314"></view>
+                        <text class="data-v-4485f314">{{'开考时间：'+v.$orig.time1}}</text>
+                        <view class="_br data-v-4485f314"></view>
+                        <text class="data-v-4485f314">{{'设备时间：'+v.$orig.time2}}</text>
+                    </view>
+                    <view bindtap="__e" class="plan-sign data-v-4485f314" data-event-opts="{{[ [ 'tap',[ [ 'toSign3',['$0','$1',i],[ 'item',[ ['item.dz78RespVOList','',i] ] ] ] ] ] ]}}" wx:if="{{InvigilatorActive==0&&!v.$orig.signIn&&!v.$orig.anIsSign}}">
+                        <view class="{{['data-v-4485f314','plan-sign-text',v.$orig.isSign?'':'displan-sign-text']}}">{{''+(v.$orig.isSign?'距离签到关闭时间 ≤ 1小时':'已开考超过30分钟')+''}}</view>
+                        <view class="{{['data-v-4485f314','plan-sign-btn',!v.$orig.isSign?'displan-sign-btn':'']}}">
+                            <image class="data-v-4485f314" src="{{sign}}"></image>签到</view>
+                    </view>
+                </view>
+                <view class="plan-desc-bottom data-v-4485f314"></view>
+            </view>
+            <view class="data-v-4485f314" wx:if="{{from==0}}">
+                <view class="plan-sign data-v-4485f314" wx:if="{{examActive==1}}">
+                    <view class="plan-sign-text data-v-4485f314" style="{{'color:'+(item.feedBack?'#0B9D79':'#EB2B2A')+';'}}">{{''+(item.feedBack?'已评价':'未评价')+''}}</view>
+                    <view bindtap="__e" class="{{['data-v-4485f314','plan-sign-btn']}}" data-event-opts="{{[ [ 'tap',[ [ 'toEaxmineeAppraise1',['$0'],['item'] ] ] ] ]}}">
+                        <image class="data-v-4485f314" src="{{item.feedBack?check:star}}"></image>{{(item.feedBack?'查看评价':'评价反馈')+''}}</view>
+                </view>
+            </view>
+            <view class="data-v-4485f314" wx:if="{{from==2}}">
+                <view class="plan-sign data-v-4485f314" wx:if="{{flatsActive==1}}">
+                    <view class="plan-sign-text data-v-4485f314" style="{{'color:'+(item.feedBack?'#0B9D79':'#EB2B2A')+';'}}">{{''+(item.feedBack?'已评价':'未评价')+''}}</view>
+                    <view bindtap="__e" class="data-v-4485f314" data-event-opts="{{[ [ 'tap',[ [ 'toEaxmineeAppraise2',['$0'],['item'] ] ] ] ]}}" style="display:flex;">
+                        <view class="{{['data-v-4485f314','plan-sign-btn']}}">
+                            <image class="data-v-4485f314" src="{{item.feedBack?check:star}}"></image>{{(item.feedBack?'查看评价':'评价反馈')+''}}</view>
+                    </view>
+                </view>
+            </view>
+            <view class="data-v-4485f314" wx:if="{{from==1}}">
+                <view class="plan-sign data-v-4485f314" wx:if="{{workActive==0}}">
+                    <view class="['plan-sign-text'] data-v-4485f314" style="{{'color:'+(item.confirmed==1?'#0B9D79':'#EB2B2A')+';'}}">{{''+(item.confirmed==0?'待确认':item.confirmed==2?'已拒绝':'已确认')+''}}</view>
+                    <view class="data-v-4485f314" style="display:flex;" wx:if="{{item.confirmed==0}}">
+                        <view bindtap="__e" class="{{['data-v-4485f314','plan-sign-btn','plan-sign-btn-receive']}}" data-event-opts="{{[ [ 'tap',[ [ 'recevieOrRefuse',['1'] ] ] ] ]}}">
+                            <image class="data-v-4485f314" src="{{recevie}}"></image>接受</view>
+                        <view bindtap="__e" class="{{['data-v-4485f314','plan-sign-btn','plan-sign-btn-refuse']}}" data-event-opts="{{[ [ 'tap',[ [ 'recevieOrRefuse',['2'] ] ] ] ]}}">
+                            <image class="data-v-4485f314" src="{{refuse}}"></image>拒绝</view>
+                    </view>
+                </view>
+            </view>
+            <view bindtap="__e" class="data-v-4485f314" data-event-opts="{{[ [ 'tap',[ [ 'onExpand',[false] ] ] ] ]}}" style="text-align:center;margin-top:30rpx;">收起</view>
+        </view>
+    </view>
+</view>

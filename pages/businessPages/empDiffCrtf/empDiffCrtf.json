@@ -1,0 +1,18 @@
+{
+    "navigationBarTitleText": "就业困难人员认定",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-business-top": "/components/yt-business-top/yt-business-top",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select",
+        "yt-address-business": "/components/yt-address-business/yt-address-business",
+        "u-radio-group": "/uview-ui/components/u-radio-group/u-radio-group",
+        "u-radio": "/uview-ui/components/u-radio/u-radio",
+        "yt-date-picker": "/components/yt-date-picker/yt-date-picker",
+        "yt-upload-business": "/components/yt-upload-business/yt-upload-business",
+        "yt-business-finished": "/components/yt-business-finished/yt-business-finished",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

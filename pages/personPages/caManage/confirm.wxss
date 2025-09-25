@@ -1,0 +1,10 @@
+.page-box .form-box.data-v-464844a6 {
+    padding: 32rpx;
+}
+
+.page-box .login-des.data-v-464844a6 {
+    font-size: 40rpx;
+    font-weight: 700;
+    margin: 50rpx;
+    text-align: center;
+}

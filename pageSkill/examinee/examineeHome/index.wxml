@@ -1,0 +1,13 @@
+<view class="page-box data-v-34a616f4">
+    <view class="banner data-v-34a616f4"></view>
+    <view class="plan-box data-v-34a616f4">
+        <view bindtap="__e" class="plan-item data-v-34a616f4" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+            <image class="plan-img data-v-34a616f4" src="{{item.imgUrl}}"></image>
+            <view class="paln-right data-v-34a616f4">
+                <view class="plan-name data-v-34a616f4">{{item.palnName}}</view>
+                <view class="plan-text data-v-34a616f4">{{item.text}}</view>
+            </view>
+        </view>
+    </view>
+    <custom-bar bind:__l="__l" class="data-v-34a616f4" from="{{1}}" selected="{{0}}" vueId="601bc580-1"></custom-bar>
+</view>

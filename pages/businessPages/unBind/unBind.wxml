@@ -1,0 +1,25 @@
+<view class="page-box">
+    <view class="form-box">
+        <view class="common-title">个人基本信息</view>
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="573d01ea-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="证件号" labelWidth="{{labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'573d01ea-2'+','+'573d01ea-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'573d01ea-3'+','+'573d01ea-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="姓名" labelWidth="{{labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'573d01ea-4'+','+'573d01ea-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'573d01ea-5'+','+'573d01ea-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="实名认证" labelWidth="{{labelWidth}}" prop="realFlag" required="{{true}}" vueId="{{'573d01ea-6'+','+'573d01ea-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','realFlag','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" range="{{statusArr}}" value="{{form.realFlag}}" vueId="{{'573d01ea-7'+','+'573d01ea-6'}}"></yt-select>
+            </u-form-item>
+        </u-form>
+        <view class="tips-info" hidden="{{!disabledApplyCancel}}">{{'*已申请解绑,24小时后自动解绑；上次解绑申请时间：'+unBindInfo.APPLYTIME}}</view>
+        <view class="opera-box">
+            <view class="opera-btn" hidden="{{!disabledApply}}">
+                <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ [ 'handleSubmit',[1] ] ] ] ]}}" type="primary" vueId="573d01ea-8" vueSlots="{{['default']}}">申请解绑</u-button>
+            </view>
+            <view class="opera-btn" hidden="{{!disabledApplyCancel}}">
+                <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ [ 'handleSubmit',[0] ] ] ] ]}}" type="primary" vueId="573d01ea-9" vueSlots="{{['default']}}">取消解绑申请</u-button>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,87 @@
+<view class="page-box data-v-2a4013e6">
+    <view class="tab-list data-v-2a4013e6">
+        <view bindtap="__e" class="{{['data-v-2a4013e6',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+    <view class="tab-box data-v-2a4013e6">
+        <view class="tab-con data-v-2a4013e6">
+            <scroll-view bindscrolltolower="__e" class="data-v-2a4013e6" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;" wx:if="{{page_type=='1'}}">
+                <yt-none bind:__l="__l" class="data-v-2a4013e6" isShow="{{showNone}}" tip="暂无个人求职指导咨询问题" vueId="1dc2e9e0-1"></yt-none>
+                <view class="invite-list data-v-2a4013e6">
+                    <view class="invite-item data-v-2a4013e6" wx:for="{{inviteList}}" wx:key="index">
+                        <view class="invite-top data-v-2a4013e6">
+                            <view class="top-lt data-v-2a4013e6">
+                                <view class="ic ic-clock _i data-v-2a4013e6"></view>{{'咨询时间：'+(item.adc705?item.adc705:'--')}}</view>
+                            <view class="top-rt data-v-2a4013e6">
+                                <text class="gary-bg data-v-2a4013e6" wx:if="{{item.acc692=='1'||item.acc692=='2'}}">待回复</text>
+                                <text class="blue-bg data-v-2a4013e6" wx:if="{{item.acc692=='3'}}">已回复</text>
+                            </view>
+                        </view>
+                        <view class="invite-center data-v-2a4013e6">
+                            <view class="invite-name data-v-2a4013e6">
+                                <view class="data-v-2a4013e6">您收到来自：</view>
+                                <view class="data-v-2a4013e6">
+                                    <text class="data-v-2a4013e6">{{item.aac003}}</text>咨询求职指导</view>
+                            </view>
+                            <view class="invite-decr data-v-2a4013e6">
+                                <view class="tit data-v-2a4013e6">问题概述：</view>{{''+item.acc04y}}</view>
+                        </view>
+                        <view class="invite-bottom data-v-2a4013e6">
+                            <view bindtap="__e" class="btn btn-gary data-v-2a4013e6" data-event-opts="{{[ [ 'tap',[ [ 'fnRefuse',['$0'],[ [ ['inviteList','',index,'acc370'] ] ] ] ] ] ]}}" wx:if="{{item.acc692=='1'||item.acc692=='2'}}">咨询解答</view>
+                            <view class="btn data-v-2a4013e6" wx:if="{{item.acc692=='3'&&item.aae572=='00'}}">暂未反馈</view>
+                            <view bindtap="__e" class="btn btn-gary data-v-2a4013e6" data-event-opts="{{[ [ 'tap',[ [ 'fnInviteResult',['$0','$1'],[ [ ['inviteList','',index,'aaf249'] ],[ ['inviteList','',index,'aaf24a'] ] ] ] ] ] ]}}" wx:if="{{item.aae572=='01'}}">{{'反馈结果：'+(item.aaf249=='00'?'很好':item.aaf249=='01'?'较好':item.aaf249=='02'?'一般':'较差')+''}}</view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+            <scroll-view bindscrolltolower="__e" class="data-v-2a4013e6" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;" wx:if="{{page_type=='2'}}">
+                <yt-none bind:__l="__l" class="data-v-2a4013e6" isShow="{{showNone}}" tip="暂无企业用工指导咨询问题" vueId="1dc2e9e0-2"></yt-none>
+                <view class="invite-list data-v-2a4013e6">
+                    <view class="invite-item data-v-2a4013e6" wx:for="{{inviteList}}" wx:key="index">
+                        <view class="invite-top data-v-2a4013e6">
+                            <view class="top-lt data-v-2a4013e6">
+                                <view class="ic ic-clock _i data-v-2a4013e6"></view>{{'咨询时间：'+(item.adc705?item.adc705:'--')}}</view>
+                            <view class="top-rt data-v-2a4013e6">
+                                <text class="gary-bg data-v-2a4013e6" wx:if="{{item.acc692=='1'||item.acc692=='2'}}">待回复</text>
+                                <text class="blue-bg data-v-2a4013e6" wx:if="{{item.acc692=='3'}}">已回复</text>
+                            </view>
+                        </view>
+                        <view class="invite-center data-v-2a4013e6">
+                            <view class="invite-name data-v-2a4013e6">
+                                <view class="data-v-2a4013e6">您收到来自：</view>
+                                <view class="data-v-2a4013e6">
+                                    <text class="data-v-2a4013e6">{{item.aab004}}</text>咨询用工指导</view>
+                            </view>
+                            <view class="invite-decr data-v-2a4013e6">
+                                <view class="tit data-v-2a4013e6">问题概述：</view>{{''+item.acc04y}}</view>
+                        </view>
+                        <view class="invite-bottom data-v-2a4013e6">
+                            <view bindtap="__e" class="btn btn-gary data-v-2a4013e6" data-event-opts="{{[ [ 'tap',[ [ 'fnRefuse',['$0'],[ [ ['inviteList','',index,'acc370'] ] ] ] ] ] ]}}" wx:if="{{item.acc692=='1'||item.acc692=='2'}}">咨询解答</view>
+                            <view class="btn data-v-2a4013e6" wx:if="{{item.acc692=='3'&&item.aae572=='00'}}">暂未反馈</view>
+                            <view bindtap="__e" class="btn btn-gary data-v-2a4013e6" data-event-opts="{{[ [ 'tap',[ [ 'fnInviteResult',['$0','$1'],[ [ ['inviteList','',index,'aaf249'] ],[ ['inviteList','',index,'aaf24a'] ] ] ] ] ] ]}}" wx:if="{{item.aae572=='01'}}">{{'反馈结果：'+(item.aaf249=='00'?'很好':item.aaf249=='01'?'较好':item.aaf249=='02'?'一般':'较差')+''}}</view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="12" class="data-v-2a4013e6" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','isRefuse','$event',[] ] ] ] ] ]}}" mode="center" value="{{isRefuse}}" vueId="1dc2e9e0-3" vueSlots="{{['default']}}" width="686rpx">
+        <view class="refuse-box data-v-2a4013e6">
+            <view class="refuse-title data-v-2a4013e6">
+                <view class="title-lt data-v-2a4013e6">
+                    <u-image bind:__l="__l" class="data-v-2a4013e6" height="44rpx" src="{{baseImgSrc+'/static/images/ic_refuse_title.png'}}" vueId="{{'1dc2e9e0-4'+','+'1dc2e9e0-3'}}" width="44rpx"></u-image>
+                    <text class="data-v-2a4013e6">咨询解答</text>
+                    <text class="data-v-2a4013e6">-填写解答内容</text>
+                </view>
+            </view>
+            <view class="refuse-center data-v-2a4013e6">
+                <view class="refuse-item data-v-2a4013e6">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-2a4013e6" customStyle="{{refuseTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc232','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入咨询解答的内容…" type="textarea" value="{{acc232}}" vueId="{{'1dc2e9e0-5'+','+'1dc2e9e0-3'}}"></u-input>
+                </view>
+            </view>
+            <view class="refuse-bottom data-v-2a4013e6">
+                <u-button bind:__l="__l" bind:click="__e" class="refuse-btn data-v-2a4013e6" data-event-opts="{{[ [ '^click',[ ['refuseCancel'] ] ] ]}}" vueId="{{'1dc2e9e0-6'+','+'1dc2e9e0-3'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="refuse-btn data-v-2a4013e6" data-event-opts="{{[ [ '^click',[ ['refuseOk'] ] ] ]}}" type="primary" vueId="{{'1dc2e9e0-7'+','+'1dc2e9e0-3'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

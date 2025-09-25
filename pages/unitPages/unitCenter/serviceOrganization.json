@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "服务中心",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image"
+    }
+}

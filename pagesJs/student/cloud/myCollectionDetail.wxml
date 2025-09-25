@@ -1,0 +1,129 @@
+<view class="page-box data-v-1ce8490e">
+    <view class="top data-v-1ce8490e">
+        <image class="top-pic data-v-1ce8490e" mode="aspectFill" src="{{bgScr}}"></image>
+    </view>
+    <view class="cont data-v-1ce8490e">
+        <view class="cont-title data-v-1ce8490e">{{''+(form.bde024&&form.bde024!==null&&form.bde024!==''?form.bde024:'')+''}}</view>
+        <view class="cont-tag c-flex data-v-1ce8490e">
+            <view class="cont-tag-item data-v-1ce8490e" wx:if="{{form.bcb013&&form.bcb013!==null&&form.bcb013!==''}}">{{''+form.bcb013+''}}</view>
+            <view class="cont-tag-item data-v-1ce8490e" wx:if="{{form.bde045&&form.bde045!==null&&form.bde045!==''}}">{{''+form.bde045+''}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-1ce8490e">
+            <view class="cont-row-label c-flex-1 data-v-1ce8490e">培训班级名称：</view>
+            <view class="cont-row-value data-v-1ce8490e">{{bdf037&&bdf037!==null&&bdf037!==''?bdf037:''}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-1ce8490e">
+            <view class="cont-row-label c-flex-1 data-v-1ce8490e">培训学时：</view>
+            <view class="cont-row-value data-v-1ce8490e">{{''+(form.bde028&&form.bde028!==null&&form.bde028!==''?form.bde028:'')+' 学时'}}</view>
+        </view>
+    </view>
+    <view class="tab c-flex data-v-1ce8490e">
+        <view bindtap="__e" class="{{['tab-item','data-v-1ce8490e',item.id==currentIndex?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0',index],[ [ ['tabList','',index] ] ] ] ] ] ]}}" data-id="{{index}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+    <scroll-view class="data-v-1ce8490e" scrollIntoView="{{toViewId}}" scrollTop="{{scrollTop}}" scrollWithAnimation="{{true}}" scrollY="{{true}}" style="height:100%;">
+        <view class="tab-one data-v-1ce8490e" id="item0">
+            <view class="tab-one-title data-v-1ce8490e">课程简介</view>
+            <view class="tab-one-details data-v-1ce8490e">{{''+(form.bde047&&form.bde047!==null&&form.bde047!==''?form.bde047:'')+''}}</view>
+        </view>
+        <view class="tab-two data-v-1ce8490e" id="item1">
+            <view class="tab-two-title data-v-1ce8490e">课程目录</view>
+            <view class="cont-null data-v-1ce8490e" wx:if="{{$root.g0===0}}">
+                <image class="cont-null-icon data-v-1ce8490e" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-1ce8490e">暂无内容</view>
+            </view>
+            <view class="catalog data-v-1ce8490e" wx:if="{{$root.g1>0}}">
+                <view class="catalog-item catalog-item-plus c-flex data-v-1ce8490e" wx:for="{{$root.l3}}" wx:key="index">
+                    <view class="catalog-item-left data-v-1ce8490e">
+                        <image class="catalog-item-left-icon data-v-1ce8490e" mode="aspectFit" src="{{staticSrc01}}"></image>
+                    </view>
+                    <view class="catalog-item-right data-v-1ce8490e">
+                        <view class="catalog-title c-flex data-v-1ce8490e">
+                            <view class="catalog-title-left data-v-1ce8490e">{{item.$orig.bde029}}</view>
+                            <view class="data-v-1ce8490e" wx:if="{{item.g2}}">
+                                <u-icon bind:__l="__l" bind:click="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^click',[ [ 'catalogChange',[index] ] ] ] ]}}" name="arrow-up" vueId="{{'3ff014ad-1-'+index}}" wx:if="{{item.$orig.isShow}}"></u-icon>
+                                <u-icon bind:__l="__l" bind:click="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^click',[ [ 'catalogChange',[index] ] ] ] ]}}" name="arrow-down" vueId="{{'3ff014ad-2-'+index}}" wx:if="{{!item.$orig.isShow}}"></u-icon>
+                            </view>
+                        </view>
+                        <view class="catalog-cont data-v-1ce8490e" wx:if="{{item.g3}}" wx:for="{{item.l2}}" wx:for-index="indexs" wx:for-item="items" wx:key="indexs">
+                            <view class="catalog-item c-flex data-v-1ce8490e">
+                                <view class="catalog-item-left-plus data-v-1ce8490e">
+                                    <image class="catalog-item-left-icon data-v-1ce8490e" mode="aspectFit" src="{{staticSrc01}}"></image>
+                                </view>
+                                <view class="catalog-item-right data-v-1ce8490e">
+                                    <view class="catalog-title c-flex data-v-1ce8490e">
+                                        <view class="catalog-title-left data-v-1ce8490e">{{items.$orig.bde029}}</view>
+                                        <view class="data-v-1ce8490e" wx:if="{{items.g4}}">
+                                            <u-icon bind:__l="__l" bind:click="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^click',[ [ 'catalogChangeTwo',[index,indexs] ] ] ] ]}}" name="arrow-up" vueId="{{'3ff014ad-3-'+index+'-'+indexs}}" wx:if="{{items.$orig.isShow}}"></u-icon>
+                                            <u-icon bind:__l="__l" bind:click="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^click',[ [ 'catalogChangeTwo',[index,indexs] ] ] ] ]}}" name="arrow-down" vueId="{{'3ff014ad-4-'+index+'-'+indexs}}" wx:if="{{!items.$orig.isShow}}"></u-icon>
+                                        </view>
+                                    </view>
+                                </view>
+                            </view>
+                            <view class="data-v-1ce8490e" wx:if="{{itemss.g5}}" wx:for="{{items.l1}}" wx:for-index="indexss" wx:for-item="itemss" wx:key="indexss">
+                                <view class="catalog-item c-flex data-v-1ce8490e">
+                                    <view class="catalog-item-left-plus data-v-1ce8490e">
+                                        <image class="catalog-item-left-icon data-v-1ce8490e" mode="aspectFit" src="{{staticSrc01}}"></image>
+                                    </view>
+                                    <view class="catalog-item-right data-v-1ce8490e">
+                                        <view class="catalog-title c-flex data-v-1ce8490e">
+                                            <view class="catalog-title-left data-v-1ce8490e">{{itemss.$orig.bde029}}</view>
+                                            <view class="data-v-1ce8490e" wx:if="{{itemss.g6}}">
+                                                <u-icon bind:__l="__l" bind:click="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^click',[ [ 'catalogChangeThree',[index,indexs,indexss] ] ] ] ]}}" name="arrow-up" vueId="{{'3ff014ad-5-'+index+'-'+indexs+'-'+indexss}}" wx:if="{{itemss.$orig.isShow}}"></u-icon>
+                                                <u-icon bind:__l="__l" bind:click="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^click',[ [ 'catalogChangeThree',[index,indexs,indexss] ] ] ] ]}}" name="arrow-down" vueId="{{'3ff014ad-6-'+index+'-'+indexs+'-'+indexss}}" wx:if="{{!itemss.$orig.isShow}}"></u-icon>
+                                            </view>
+                                        </view>
+                                    </view>
+                                </view>
+                                <view class="data-v-1ce8490e" wx:if="{{itemsss.g7}}" wx:for="{{itemss.l0}}" wx:for-index="indexsss" wx:for-item="itemsss" wx:key="indexsss">
+                                    <view class="catalog-item c-flex data-v-1ce8490e">
+                                        <view class="catalog-item-left-plus data-v-1ce8490e">
+                                            <image class="catalog-item-left-icon data-v-1ce8490e" mode="aspectFit" src="{{staticSrc01}}"></image>
+                                        </view>
+                                        <view class="catalog-item-right data-v-1ce8490e">
+                                            <view class="catalog-title c-flex data-v-1ce8490e">
+                                                <view class="catalog-title-left data-v-1ce8490e">{{itemsss.$orig.bde029}}</view>
+                                            </view>
+                                        </view>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="tab-three data-v-1ce8490e" id="item2">
+            <view class="tab-two-title data-v-1ce8490e">课程互动</view>
+            <view class="cont-null data-v-1ce8490e" wx:if="{{$root.g8===0}}">
+                <image class="cont-null-icon data-v-1ce8490e" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-1ce8490e">暂无留言</view>
+            </view>
+            <view class="tab-three-item c-flex data-v-1ce8490e" wx:for="{{list}}" wx:key="index">
+                <view class="tab-three-item-left data-v-1ce8490e">
+                    <image class="tab-three-item-head data-v-1ce8490e" mode="aspectFill" src="{{headScr02}}"></image>
+                </view>
+                <view class="tab-three-item-right  data-v-1ce8490e">
+                    <view class="tab-three-item-name c-flex data-v-1ce8490e">
+                        <view class="tab-three-item-value data-v-1ce8490e">{{item.bae001}}</view>
+                        <view class="tab-three-item-time c-flex-1 data-v-1ce8490e">{{item.bae003}}</view>
+                        <view bindtap="__e" class="tab-three-item-button-del data-v-1ce8490e" data-event-opts="{{[ [ 'tap',[ [ 'delPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">删除</view>
+                    </view>
+                    <view class="tab-three-item-row data-v-1ce8490e">{{item.bde001}}</view>
+                </view>
+            </view>
+            <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="3ff014ad-7" wx:if="{{isLoad}}"></u-loadmore>
+        </view>
+    </scroll-view>
+    <view class="apply-bottom-null data-v-1ce8490e"></view>
+    <view class="apply-bottom  data-v-1ce8490e">
+        <view class="apply-bottom-cont c-flex data-v-1ce8490e">
+            <view class="c-flex apply-bottom-box c-flex-1 data-v-1ce8490e">
+                <image class="bottom-icon data-v-1ce8490e" mode="aspectFit" src="{{commentScr01}}"></image>
+                <view class="bottom-right data-v-1ce8490e">
+                    <u-input autoHeight="{{autoHeight}}" bind:__l="__l" bind:input="__e" class="data-v-1ce8490e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','applyVlue','$event',[] ] ] ] ] ]}}" height="{{height}}" placeholder="{{placeholder}}" type="textarea" value="{{applyVlue}}" vueId="3ff014ad-8"></u-input>
+                </view>
+            </view>
+            <view bindtap="__e" class="{{['apply-bottom-right','data-v-1ce8490e',applyVlue!==''?'apply-bottom-right-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'applySubmitPage',['$event'] ] ] ] ]}}">发布</view>
+        </view>
+    </view>
+</view>

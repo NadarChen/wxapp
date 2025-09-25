@@ -1,0 +1,49 @@
+<view class="data-v-3cd001f8">
+    <view class="common-title data-v-3cd001f8">已下载证书</view>
+    <block wx:if="{{$root.g0}}">
+        <view bindtap="__e" class="dynamic _div data-v-3cd001f8" data-event-opts="{{[ [ 'tap',[ [ 'setCertDefault',['$0','$1'],[ [ ['issuedList','accountUId',item.accountUId,'accountUId'] ],[ ['issuedList','accountUId',item.accountUId,'defaultCert'] ] ] ] ] ] ]}}" wx:for="{{issuedList}}" wx:for-index="__i0__" wx:key="accountUId">
+            <view class="topTitleGeren _div data-v-3cd001f8" wx:if="{{item.defaultCert=='1'}}">默认证书</view>
+            <view class="text-content _div data-v-3cd001f8">
+                <view class="text-content-title _div data-v-3cd001f8">ID</view>
+                <view class="text-content-content _div data-v-3cd001f8">{{item.entCode}}</view>
+            </view>
+            <view class="text-content _div data-v-3cd001f8">
+                <view class="text-content-title _div data-v-3cd001f8">名称</view>
+                <view class="text-content-content _div data-v-3cd001f8">{{item.entName}}</view>
+            </view>
+            <view class="text-content _div data-v-3cd001f8">
+                <view class="text-content-title _div data-v-3cd001f8">签发时间</view>
+                <view class="text-content-content _div data-v-3cd001f8">{{item.not_before}}</view>
+            </view>
+            <view class="text-content _div data-v-3cd001f8">
+                <view class="text-content-title _div data-v-3cd001f8">到期时间</view>
+                <view class="text-content-content _div data-v-3cd001f8">{{item.not_after}}</view>
+            </view>
+        </view>
+    </block>
+    <view class="imageBox data-v-3cd001f8" wx:if="{{$root.g1==0}}">
+        <text class="textCertificate data-v-3cd001f8">暂无证书~</text>
+    </view>
+    <view class="ca-down data-v-3cd001f8">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-3cd001f8" data-event-opts="{{[ [ '^click',[ ['openDownloadPopup'] ] ] ]}}" type="primary" vueId="51686282-1" vueSlots="{{['default']}}">下载新证书</u-button>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="14" class="data-v-3cd001f8" closeable="{{true}}" data-event-opts="{{[ [ '^close',[ ['resetCodeButton'] ] ],[ '^input',[ [ '__set_model',[ '','showDownloadPopup','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{showDownloadPopup}}" vueId="51686282-2" vueSlots="{{['default']}}">
+        <view class="popup-content data-v-3cd001f8">
+            <view class="popup-title data-v-3cd001f8">下载新证书</view>
+            <u-form bind:__l="__l" class="data-v-3cd001f8 vue-ref" data-ref="downloadFormRef" labelWidth="150rpx" model="{{downloadForm}}" vueId="{{'51686282-3'+','+'51686282-2'}}" vueSlots="{{['default']}}">
+                <text class="data-v-3cd001f8" style="font-size:24rpx;color:#fa3534;">{{'请输入'+infoText+'申请数字证书时填写的手机号'}}</text>
+                <u-form-item bind:__l="__l" class="data-v-3cd001f8" label="手机号" prop="phone" required="{{true}}" vueId="{{'51686282-4'+','+'51686282-3'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-3cd001f8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','phone','$event',[] ],['downloadForm'] ] ] ] ]}}" placeholder="请输入手机号" type="number" value="{{downloadForm.phone}}" vueId="{{'51686282-5'+','+'51686282-4'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" class="data-v-3cd001f8" label="验证码" prop="code" required="{{true}}" vueId="{{'51686282-6'+','+'51686282-3'}}" vueSlots="{{['default','right']}}">
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-3cd001f8" data-event-opts="{{[ [ '^click',[ ['sendDownloadCode'] ] ] ]}}" disabled="{{codeBtnDisabled}}" size="mini" slot="right" type="primary" vueId="{{'51686282-7'+','+'51686282-6'}}" vueSlots="{{['default']}}">{{''+codeBtnText+''}}</u-button>
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-3cd001f8 vue-ref" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','code','$event',[] ],['downloadForm'] ] ] ] ]}}" data-ref="codeInput" placeholder="请输入验证码" type="number" value="{{downloadForm.code}}" vueId="{{'51686282-8'+','+'51686282-6'}}"></u-input>
+                </u-form-item>
+            </u-form>
+            <view class="popup-confirm-btn data-v-3cd001f8">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-3cd001f8" data-event-opts="{{[ [ '^click',[ ['confirmDownloadCert'] ] ] ]}}" type="primary" vueId="{{'51686282-9'+','+'51686282-2'}}" vueSlots="{{['default']}}">确认</u-button>
+            </view>
+        </view>
+    </u-popup>
+    <t-captcha appId="{{captchaAppId}}" bind:__l="__l" bind:close="__e" bind:error="__e" bind:ready="__e" bind:verify="__e" class="data-v-3cd001f8" data-com-type="wx" data-event-opts="{{[ [ '^verify',[ ['handlerVerify'] ] ],[ '^ready',[ ['handlerReady'] ] ],[ '^close',[ ['handlerClose'] ] ],[ '^error',[ ['handlerError'] ] ] ]}}" id="captcha" vueId="51686282-10"></t-captcha>
+</view>

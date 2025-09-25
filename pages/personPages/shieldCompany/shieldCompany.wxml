@@ -1,0 +1,41 @@
+<view class="shieldCompany page-box data-v-6af7b150">
+    <view class="page_title data-v-6af7b150">
+        <view class="title_left data-v-6af7b150">已屏蔽单位</view>
+        <view bindtap="__e" class="shield_btn data-v-6af7b150" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">添加屏蔽</view>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="data-v-6af7b150" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:clac(100% - 90rpx);">
+        <yt-none bind:__l="__l" class="data-v-6af7b150" isShow="{{$root.g0}}" tip="暂无已屏蔽单位" vueId="18020c94-1"></yt-none>
+        <view class="out_box data-v-6af7b150">
+            <view class="person data-v-6af7b150" wx:for="{{companyList}}" wx:key="index">
+                <view class="person_left data-v-6af7b150">
+                    <view class="name data-v-6af7b150">{{item.ace815}}</view>
+                    <view class="time data-v-6af7b150">{{'屏蔽时间:'+(item.aae036||'未知')}}</view>
+                </view>
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-6af7b150" data-event-opts="{{[ [ '^click',[ [ 'handleCancleShield',['$0'],[ [ ['companyList','',index,'ace2d0'] ] ] ] ] ] ]}}" size="mini" type="error" vueId="{{'18020c94-2-'+index}}" vueSlots="{{['default']}}">取消屏蔽</u-button>
+            </view>
+        </view>
+    </scroll-view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-6af7b150" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" value="{{show}}" vueId="18020c94-3" vueSlots="{{['default']}}" width="100%">
+        <u-search actionText="搜索" bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-6af7b150" data-event-opts="{{[ [ '^search',[ ['searchCompany'] ] ],[ '^custom',[ ['searchCompany'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入单位名称" showAction="{{true}}" value="{{keyword}}" vueId="{{'18020c94-4'+','+'18020c94-3'}}"></u-search>
+        <scroll-view class="fair-list data-v-6af7b150" scrollY="true" style="height:clac(100% - 90rpx);">
+            <yt-none bind:__l="__l" class="data-v-6af7b150" isShow="{{$root.g1}}" tip="暂无相关单位信息" vueId="{{'18020c94-5'+','+'18020c94-3'}}"></yt-none>
+            <view class="fair-item data-v-6af7b150" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="personal-info data-v-6af7b150">
+                    <view class="info-box data-v-6af7b150">
+                        <view class="info-list data-v-6af7b150">
+                            <view class="info-top data-v-6af7b150">
+                                <view class="decr-title data-v-6af7b150">{{item.$orig.aab004}}</view>
+                                <u-button bind:__l="__l" bind:click="__e" class="data-v-6af7b150" data-event-opts="{{[ [ '^click',[ [ 'handleSureShield',['$0'],[ [ ['SearchcompanyList','',index,'aab001'] ] ] ] ] ] ]}}" size="mini" type="error" vueId="{{'18020c94-6-'+index+','+'18020c94-3'}}" vueSlots="{{['default']}}">屏蔽</u-button>
+                            </view>
+                            <view class="info-decr data-v-6af7b150">
+                                <text class="data-v-6af7b150">{{item.$orig.aab019?item.g2:'类型未知'}}</text>
+                                <text class="data-v-6af7b150">{{item.$orig.aab021?item.g3:'行业未知'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="info-wish data-v-6af7b150">{{item.$orig.aae006}}</view>
+                </view>
+            </view>
+        </scroll-view>
+    </u-popup>
+</view>

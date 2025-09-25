@@ -1,0 +1,91 @@
+<view class="page-box data-v-08cd4f66">
+    <view class="tab-list data-v-08cd4f66">
+        <view bindtap="__e" class="{{['data-v-08cd4f66',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTab',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+    <view class="tab-box data-v-08cd4f66">
+        <view class="tab-con data-v-08cd4f66">
+            <scroll-view bindscrolltolower="__e" class="data-v-08cd4f66" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;" wx:if="{{page_type=='1'}}">
+                <yt-none bind:__l="__l" class="data-v-08cd4f66" isShow="{{showNone}}" tip="暂无职业指导师信息" vueId="10dd1e60-1"></yt-none>
+                <view bindtap="__e" class="fair-item data-v-08cd4f66" data-event-opts="{{[ [ 'tap',[ [ 'fnToShowResumePage',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}" hidden="{{!!showNone}}" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="personal-info data-v-08cd4f66">
+                        <view class="info-box data-v-08cd4f66">
+                            <u-image bind:__l="__l" class="data-v-08cd4f66" height="102" shape="circle" src="{{item.$orig.imgUrl}}" vueId="{{'10dd1e60-2-'+index}}" width="102"></u-image>
+                            <view class="info-list data-v-08cd4f66">
+                                <view class="info-top data-v-08cd4f66">
+                                    <view class="decr-title data-v-08cd4f66">{{item.g0+'**'}}</view>
+                                    <text class="data-v-08cd4f66">{{item.$orig.aac004?item.g1:'未知'}}</text>
+                                    <text class="data-v-08cd4f66">{{(item.$orig.age?item.$orig.age:'-')+'岁'}}</text>
+                                    <text class="data-v-08cd4f66">{{item.$orig.aac011?item.g2:'学历未知'}}</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="personal-time data-v-08cd4f66">
+                        <text class="data-v-08cd4f66">{{'认证时间：'+(item.$orig.yae414?item.$orig.yae414:'暂未认证')}}</text>
+                        <u-icon bind:__l="__l" class="data-v-08cd4f66" color="#cccccc" name="arrow-right" size="20" vueId="{{'10dd1e60-3-'+index}}"></u-icon>
+                    </view>
+                </view>
+            </scroll-view>
+            <scroll-view bindscrolltolower="__e" class="data-v-08cd4f66" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100%;" wx:if="{{page_type=='2'}}">
+                <yt-none bind:__l="__l" class="data-v-08cd4f66" isShow="{{showNone}}" tip="暂无个人求职指导咨询问题" vueId="10dd1e60-4"></yt-none>
+                <view class="invite-list data-v-08cd4f66">
+                    <view class="invite-item data-v-08cd4f66" wx:for="{{quesList}}" wx:key="index">
+                        <view class="invite-top data-v-08cd4f66">
+                            <view class="top-lt data-v-08cd4f66">{{'咨询时间：'+item.adc705}}</view>
+                            <view class="top-rt data-v-08cd4f66">
+                                <text class="gary-bg data-v-08cd4f66" wx:if="{{item.acc692=='1'||item.acc692=='2'}}">待回复</text>
+                                <text class="blue-bg data-v-08cd4f66" wx:if="{{item.acc692=='3'}}">已回复</text>
+                            </view>
+                        </view>
+                        <view class="invite-center data-v-08cd4f66">
+                            <view class="invite-decr data-v-08cd4f66">
+                                <view class="tit data-v-08cd4f66">问题概述</view>{{''+item.acc04y+''}}</view>
+                        </view>
+                        <view class="invite-bottom data-v-08cd4f66">
+                            <view class="btn btn-gary data-v-08cd4f66" wx:if="{{item.acc692=='1'||item.acc692=='2'}}">暂未回复</view>
+                            <view bindtap="__e" class="btn btn-gary data-v-08cd4f66" data-event-opts="{{[ [ 'tap',[ [ 'showReplyWin',['$0','$1'],[ [ ['quesList','',index,'acc370'] ],[ ['quesList','',index,'acc692'] ] ] ] ] ] ]}}" wx:else>查看回复</view>
+                            <view bindtap="__e" class="btn btn-gary data-v-08cd4f66" data-event-opts="{{[ [ 'tap',[ [ 'showFeedBackWin',['$0','$1'],[ [ ['quesList','',index,'acc370'] ],[ ['quesList','',index,'acc692'] ] ] ] ] ] ]}}" wx:if="{{item.aaf248=='00'}}">进行反馈</view>
+                            <view class="btn btn-gary data-v-08cd4f66" wx:else>已反馈</view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-08cd4f66" data-event-opts="{{[ [ '^close',[ ['closeReplyWin'] ] ],[ '^input',[ [ '__set_model',[ '','showReply','$event',[] ] ] ] ] ]}}" mode="center" value="{{showReply}}" vueId="10dd1e60-5" vueSlots="{{['default']}}" width="686rpx">
+        <view class="askquestion-box data-v-08cd4f66">
+            <view class="askquestion-title data-v-08cd4f66">
+                <view class="title-lt data-v-08cd4f66">
+                    <text class="data-v-08cd4f66">问题回复</text>
+                </view>
+            </view>
+            <view class="askquestion-center data-v-08cd4f66">
+                <view class="askquestion-item data-v-08cd4f66">{{''+quesObj.acc232+''}}</view>
+            </view>
+            <view class="askquestion-bottom data-v-08cd4f66">
+                <u-button bind:__l="__l" bind:click="__e" class="askquestion-btn data-v-08cd4f66" data-event-opts="{{[ [ '^click',[ ['replyOk'] ] ] ]}}" type="primary" vueId="{{'10dd1e60-6'+','+'10dd1e60-5'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-08cd4f66" data-event-opts="{{[ [ '^close',[ ['closeFeedBackWin'] ] ],[ '^input',[ [ '__set_model',[ '','showFeedBack','$event',[] ] ] ] ] ]}}" mode="center" value="{{showFeedBack}}" vueId="10dd1e60-7" vueSlots="{{['default']}}" width="686rpx">
+        <view class="askquestion-box data-v-08cd4f66">
+            <view class="askquestion-title data-v-08cd4f66">
+                <view class="title-lt data-v-08cd4f66">
+                    <text class="data-v-08cd4f66">问题反馈</text>
+                </view>
+            </view>
+            <view class="askquestion-center data-v-08cd4f66">
+                <view class="askquestion-item data-v-08cd4f66">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-08cd4f66" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aaf24a','$event',[] ] ] ] ] ]}}" height="200" placeholder="请输入反馈的内容..." type="textarea" value="{{aaf24a}}" vueId="{{'10dd1e60-8'+','+'10dd1e60-7'}}"></u-input>
+                    <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-08cd4f66" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aaf249','$event',[] ] ] ] ] ]}}" value="{{aaf249}}" vueId="{{'10dd1e60-9'+','+'10dd1e60-7'}}" vueSlots="{{['default']}}">
+                        <u-radio bind:__l="__l" class="data-v-08cd4f66" name="{{item.name}}" value="{{item.value}}" vueId="{{'10dd1e60-10-'+index+','+'10dd1e60-9'}}" vueSlots="{{['default']}}" wx:for="{{feedbackType}}" wx:key="index">{{''+item.name+''}}</u-radio>
+                    </u-radio-group>
+                </view>
+            </view>
+            <view class="askquestion-bottom data-v-08cd4f66">
+                <u-button bind:__l="__l" bind:click="__e" class="askquestion-btn2 data-v-08cd4f66" data-event-opts="{{[ [ '^click',[ ['feedbackCancel'] ] ] ]}}" vueId="{{'10dd1e60-11'+','+'10dd1e60-7'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="askquestion-btn2 data-v-08cd4f66" data-event-opts="{{[ [ '^click',[ [ 'feedbackOk',['$0','$1'],['quesObj.acc370','quesObj.acc692'] ] ] ] ]}}" type="primary" vueId="{{'10dd1e60-12'+','+'10dd1e60-7'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

@@ -1,0 +1,31 @@
+<view class="page-box data-v-3b369a71">
+    <view class="success-box data-v-3b369a71">
+        <view class="success-top data-v-3b369a71">
+            <view class="success-icon data-v-3b369a71">
+                <u-image bind:__l="__l" class="data-v-3b369a71" height="100%" mode="scaleToFill" src="{{this[$baseImgSrc]+'/static/images/human_success.png'}}" vueId="2b9d34b5-1" width="100%"></u-image>
+            </view>
+            <view class="success-text data-v-3b369a71">职位发布成功</view>
+        </view>
+        <view class="success-info data-v-3b369a71">
+            <view class="info-item data-v-3b369a71">
+                <text class="suc-label data-v-3b369a71">职位名称：</text>
+                <text class="suc-decr data-v-3b369a71">{{releaseInfo.name}}</text>
+            </view>
+            <view class="info-item data-v-3b369a71">
+                <text class="suc-label data-v-3b369a71">职位详情：</text>
+                <text class="suc-decr data-v-3b369a71">{{releaseInfo.addr+' | '+releaseInfo.experience+' | '+releaseInfo.record+' | '+releaseInfo.type}}</text>
+            </view>
+            <view class="info-item data-v-3b369a71">
+                <text class="suc-label data-v-3b369a71">薪资待遇：</text>
+                <text class="suc-decr red data-v-3b369a71">{{releaseInfo.money}}</text>
+            </view>
+            <view class="info-item data-v-3b369a71">
+                <text class="suc-label data-v-3b369a71">委托公司：</text>
+                <text class="suc-decr data-v-3b369a71">{{releaseInfo.company}}</text>
+            </view>
+        </view>
+        <view class="success-bottom data-v-3b369a71">
+            <view class="success-btn data-v-3b369a71">返回首页</view>
+        </view>
+    </view>
+</view>

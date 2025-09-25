@@ -1,0 +1,79 @@
+<view class="page-box data-v-3a7200a4">
+    <view class="{{['diy-nav','','data-v-3a7200a4',isNavChange===1?'diy-nav-plus':'']}}">
+        <view class="statusBar data-v-3a7200a4" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+        <view class="c-flex diy-nav-box data-v-3a7200a4">
+            <view class="diy-nav-left c-flex-1 data-v-3a7200a4">
+                <image bindtap="__e" class="diy-nav-icon data-v-3a7200a4" data-event-opts="{{[ [ 'tap',[ [ 'homePage',['$event'] ] ] ] ]}}" mode="aspectFit" src="{{navIcon}}"></image>
+            </view>
+            <view class="diy-nav-mid data-v-3a7200a4">云课堂</view>
+            <view class="diy-nav-right c-flex-1 data-v-3a7200a4"></view>
+        </view>
+    </view>
+    <view class="cont data-v-3a7200a4">
+        <view class="cont-bg data-v-3a7200a4"></view>
+        <view class="data-v-3a7200a4" style="{{'padding-top:'+navHeight+'px'+';'}}"></view>
+        <view class="title-one c-flex data-v-3a7200a4">
+            <view class="title-left c-flex-1 data-v-3a7200a4">我的课程</view>
+            <view bindtap="__e" class="title-right data-v-3a7200a4" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',[1] ] ] ] ]}}">更多 +</view>
+        </view>
+        <view class="class data-v-3a7200a4">
+            <view class="class-cont data-v-3a7200a4">
+                <view class="cont-null data-v-3a7200a4" wx:if="{{$root.g0===0}}">
+                    <image class="cont-null-icon data-v-3a7200a4" mode="widthFix" src="{{nullSrc02}}"></image>
+                    <view class="cont-null-tip data-v-3a7200a4">暂无课程</view>
+                </view>
+                <view bindtap="__e" class="class-row c-flex data-v-3a7200a4" data-event-opts="{{[ [ 'tap',[ [ 'lookCoursePage',['$0'],['classList.__$n0'] ] ] ] ]}}" wx:if="{{$root.g1>0}}">
+                    <view class="class-left data-v-3a7200a4">
+                        <image class="class-pic data-v-3a7200a4" mode="aspectFill" src="{{classBgIcon01}}"></image>
+                        <view class="class-personNum data-v-3a7200a4">
+                            <text class="data-v-3a7200a4">{{'共'+classList[0].bde025+'课时'}}</text>
+                        </view>
+                    </view>
+                    <view class="class-right c-flex-1 data-v-3a7200a4">
+                        <view class="class-title data-v-3a7200a4">{{''+(classList[0].bde024&&classList[0].bde024!==null&&classList[0].bde024!==''?classList[0].bde024:'')+''}}</view>
+                        <view class="class-tag c-flex data-v-3a7200a4">
+                            <view class="class-tag-item data-v-3a7200a4">{{''+(classList[0].bdf037&&classList[0].bdf037!==null&&classList[0].bdf037!==''?classList[0].bdf037:'')+''}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="title-two c-flex data-v-3a7200a4" wx:if="{{$root.g2>0}}">
+            <view class="title-left c-flex-1 data-v-3a7200a4">推荐课程</view>
+        </view>
+        <view class="course c-flex-1 data-v-3a7200a4" wx:if="{{$root.g3>0}}">
+            <view bindtap="__e" class="course-row data-v-3a7200a4" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['recommendList','',index] ] ] ] ] ] ]}}" wx:for="{{recommendList}}" wx:key="index">
+                <image class="course-pic data-v-3a7200a4" mode="aspectFill" src="{{classBgIcon02}}" wx:if="{{item.bde009Url===''}}"></image>
+                <image class="course-pic data-v-3a7200a4" mode="aspectFill" src="{{item.bde009Url}}" wx:if="{{item.bde009Url!==''}}"></image>
+                <view class="course-title data-v-3a7200a4">{{''+(item.bde003&&item.bde003!==null&&item.bde003!==''?item.bde003:'')+''}}</view>
+                <view class="course-tip data-v-3a7200a4">{{'共'+(item.hours!==null?item.hours:0)+'课时'}}</view>
+            </view>
+        </view>
+        <view class="title-two c-flex data-v-3a7200a4">
+            <view class="title-left c-flex-1 data-v-3a7200a4">教学资源</view>
+            <view bindtap="__e" class="title-right data-v-3a7200a4" data-event-opts="{{[ [ 'tap',[ [ 'resourcesMore',['$event'] ] ] ] ]}}">更多 +</view>
+        </view>
+        <view class="class-box data-v-3a7200a4">
+            <view class="cont-null data-v-3a7200a4" wx:if="{{$root.g4===0}}">
+                <image class="cont-null-icon data-v-3a7200a4" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-3a7200a4">暂无内容</view>
+            </view>
+            <view bindtap="__e" class="class-row class-row-bottom c-flex data-v-3a7200a4" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['resourcesList','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g5>0}}" wx:for="{{resourcesList}}" wx:key="index">
+                <view class="class-left data-v-3a7200a4">
+                    <image class="class-pic data-v-3a7200a4" mode="aspectFill" src="{{classBgIcon02}}" wx:if="{{item.bde009Url===''}}"></image>
+                    <image class="class-pic data-v-3a7200a4" mode="aspectFill" src="{{item.bde009Url}}" wx:if="{{item.bde009Url!==''}}"></image>
+                    <view class="class-personNum data-v-3a7200a4">
+                        <text class="data-v-3a7200a4">{{'共'+(item.hours!==null?item.hours:0)+'课时'}}</text>
+                    </view>
+                </view>
+                <view class="class-right c-flex-1 data-v-3a7200a4">
+                    <view class="class-title data-v-3a7200a4">{{''+(item.bde003&&item.bde003!==null&&item.bde003!==''?item.bde003:'')+''}}</view>
+                    <view class="class-tag c-flex data-v-3a7200a4">
+                        <view class="class-tag-item data-v-3a7200a4" wx:if="{{item.bcb013&&item.bcb013!==null&&item.bcb013!==''}}">{{''+(item.bcb013&&item.bcb013!==null&&item.bcb013!==''?item.bcb013:'')+''}}</view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <student-bar-index bind:__l="__l" class="data-v-3a7200a4 vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="13ce94e2-1"></student-bar-index>
+</view>

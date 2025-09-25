@@ -1,0 +1,23 @@
+<view class="unit-group data-v-0756431c">
+    <view class="unit-title data-v-0756431c">
+        <text class="data-v-0756431c">
+            <text class="data-v-0756431c" style="color:red;">*</text>单位招聘地址信息</text>
+        <u-icon bind:__l="__l" bind:click="__e" class="data-v-0756431c" color="#2EB6FC" data-event-opts="{{[ [ '^click',[ ['addPlace'] ] ] ]}}" name="plus-circle" size="32" vueId="e3711e58-1"></u-icon>
+    </view>
+    <view class="unit-list data-v-0756431c">
+        <view class="unit-item data-v-0756431c" wx:for="{{placeArr}}" wx:key="index">
+            <view class="info-box data-v-0756431c">
+                <view class="tit data-v-0756431c">招聘地址</view>
+                <view class="input-box data-v-0756431c">
+                    <u-input autoHeight="{{false}}" bind:__l="__l" bind:input="__e" class="data-v-0756431c" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb261','$event',[] ],[ [ ['placeArr','',index] ] ] ] ] ] ]}}" maxlength="200" placeholder="请填写" type="textarea" value="{{item.acb261}}" vueId="{{'e3711e58-2-'+index}}"></u-input>
+                </view>
+            </view>
+            <view class="unit-del data-v-0756431c">
+                <u-icon bind:__l="__l" bind:click="__e" class="data-v-0756431c" color="#FA2800" data-event-opts="{{[ [ '^click',[ [ 'delPlace',['$0',index],[ [ ['placeArr','',index] ] ] ] ] ] ]}}" name="close-circle" size="32" vueId="{{'e3711e58-3-'+index}}"></u-icon>
+            </view>
+            <view class="save-btn data-v-0756431c">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-0756431c" data-event-opts="{{[ [ '^click',[ [ 'operateSave',['$0'],[ [ ['placeArr','',index] ] ] ] ] ] ]}}" type="primary" vueId="{{'e3711e58-4-'+index}}" vueSlots="{{['default']}}">{{item.acb00q?'修改':'保存'}}</u-button>
+            </view>
+        </view>
+    </view>
+</view>

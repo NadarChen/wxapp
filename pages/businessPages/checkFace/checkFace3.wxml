@@ -1,0 +1,24 @@
+<view class="page-box">
+    <view class="form-box">
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="2a7bc06a-1" vueSlots="{{['default']}}">
+            <view class="common-title">认证信息</view>
+            <view class="item-box">
+                <u-form-item bind:__l="__l" label="身份证号码" labelWidth="{{labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'2a7bc06a-2'+','+'2a7bc06a-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请输入身份证号码" value="{{form.aac002}}" vueId="{{'2a7bc06a-3'+','+'2a7bc06a-2'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" label="姓名" labelWidth="{{labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'2a7bc06a-4'+','+'2a7bc06a-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" placeholder="请输入姓名" value="{{form.aac003}}" vueId="{{'2a7bc06a-5'+','+'2a7bc06a-4'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" label="证件类型" labelWidth="{{labelWidth}}" prop="aac058" required="{{true}}" vueId="{{'2a7bc06a-6'+','+'2a7bc06a-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac058_display','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac058_display}}" vueId="{{'2a7bc06a-7'+','+'2a7bc06a-6'}}"></u-input>
+                </u-form-item>
+                <u-form-item bind:__l="__l" data-custom-hidden="{{!false}}" label="手机号码" labelWidth="{{labelWidth}}" prop="aac067" required="{{true}}" vueId="{{'2a7bc06a-8'+','+'2a7bc06a-1'}}" vueSlots="{{['default']}}">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac067','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" maxlength="{{11}}" value="{{form.aac067}}" vueId="{{'2a7bc06a-9'+','+'2a7bc06a-8'}}"></u-input>
+                </u-form-item>
+            </view>
+            <view class="opera-box">
+                <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleCheckFace'] ] ] ]}}" style="width:100%;" type="primary" vueId="{{'2a7bc06a-10'+','+'2a7bc06a-1'}}" vueSlots="{{['default']}}">刷脸认证</u-button>
+            </view>
+        </u-form>
+    </view>
+</view>

@@ -1,0 +1,15 @@
+<view class="page-box data-v-c5b7cd8e">
+    <view class="row-box data-v-c5b7cd8e">
+        <view class="row row-plus c-flex data-v-c5b7cd8e">
+            <view class="row-label c-flex-1 data-v-c5b7cd8e">姓名</view>
+            <view class="row-value data-v-c5b7cd8e">{{roleObj.userName}}</view>
+        </view>
+        <view class="row c-flex data-v-c5b7cd8e">
+            <view class="row-label c-flex-1 data-v-c5b7cd8e">证件号码</view>
+            <view class="row-value data-v-c5b7cd8e">{{roleObj.userAccount}}</view>
+        </view>
+    </view>
+    <view class="bottom data-v-c5b7cd8e">
+        <view bindtap="__e" class="bottom-button data-v-c5b7cd8e" data-event-opts="{{[ [ 'tap',[ ['changePage'] ] ] ]}}">切换用户</view>
+    </view>
+</view>

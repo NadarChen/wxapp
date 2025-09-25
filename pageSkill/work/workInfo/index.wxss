@@ -1,0 +1,97 @@
+.page-box.data-v-0b690c35 {
+    background: #fff;
+    height: 100%;
+    width: 100%;
+}
+
+.bg.data-v-0b690c35 {
+    background: url("http://47.108.167.239:9000/rsces/plan/mybg.png") 50%/cover no-repeat;
+    height: 400rpx;
+    width: 100%;
+}
+
+.avatar-box.data-v-0b690c35 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    left: 30rpx;
+    position: absolute;
+    top: 60rpx;
+}
+
+.avatar-box image.data-v-0b690c35 {
+    height: 120rpx;
+    margin-right: 20rpx;
+    width: 120rpx;
+}
+
+.avatar-box .avatar-name.data-v-0b690c35 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    font-size: 40rpx;
+    margin-bottom: 15rpx;
+}
+
+.avatar-box .avatar-name image.data-v-0b690c35 {
+    height: 35rpx;
+    margin-left: 15rpx;
+}
+
+.avatar-box .avatar-card.data-v-0b690c35 {
+    color: #ffffff99;
+    font-size: 24rpx;
+}
+
+.page-main.data-v-0b690c35 {
+    background: #fff;
+    border-radius: 30rpx;
+    height: 100%;
+    margin-top: -180rpx;
+    padding: 30rpx;
+    width: 100%;
+    z-index: 999;
+}
+
+.my-item.data-v-0b690c35 {
+    font-weight: 700;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-top: 30rpx;
+}
+
+.my-item-right.data-v-0b690c35,.my-item.data-v-0b690c35 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.my-item-right image.data-v-0b690c35 {
+    height: 48rpx;
+    margin-right: 30rpx;
+    width: 48rpx;
+}
+
+.footer.data-v-0b690c35 {
+    position: relative;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-btn.data-v-0b690c35 {
+    background: #d6dae1;
+    height: 72rpx;
+    left: 50%;
+    line-height: 72rpx;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(-50%,-50%);
+    transform: translate(-50%,-50%);
+    width: 400rpx;
+}

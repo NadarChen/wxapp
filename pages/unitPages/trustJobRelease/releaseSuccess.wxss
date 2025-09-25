@@ -1,0 +1,62 @@
+.success-box.data-v-3b369a71 {
+    padding: 0 32rpx;
+}
+
+.success-box .success-top.data-v-3b369a71 {
+    margin-bottom: 90rpx;
+    text-align: center;
+}
+
+.success-box .success-top .success-icon.data-v-3b369a71 {
+    display: inline-block;
+    height: 160rpx;
+    margin-bottom: 32rpx;
+    width: 190rpx;
+}
+
+.success-box .success-top .success-text.data-v-3b369a71 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+}
+
+.success-box .success-info.data-v-3b369a71 {
+    margin-bottom: 60rpx;
+}
+
+.success-box .success-info .info-item.data-v-3b369a71 {
+    margin-bottom: 16rpx;
+}
+
+.success-box .success-info .info-item text.data-v-3b369a71 {
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+}
+
+.success-box .success-info .info-item text.suc-label.data-v-3b369a71 {
+    color: #666;
+}
+
+.success-box .success-info .info-item text.suc-decr.data-v-3b369a71 {
+    color: #333;
+}
+
+.success-box .success-info .info-item text.suc-decr.red.data-v-3b369a71 {
+    color: #fb7575;
+    font-family: PingFangSC-Medium;
+    font-weight: 500;
+}
+
+.success-box .success-bottom .success-btn.data-v-3b369a71 {
+    background: #145eff;
+    border-radius: 6px;
+    box-shadow: 0 8px 8px 0 rgba(20,94,255,.5);
+    color: #fff;
+    font-family: PingFangSC-Semibold;
+    font-size: 36rpx;
+    font-weight: 600;
+    height: 100rpx;
+    line-height: 100rpx;
+    text-align: center;
+}

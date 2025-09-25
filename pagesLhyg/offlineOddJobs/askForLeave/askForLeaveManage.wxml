@@ -1,0 +1,35 @@
+<view class="page-box data-v-634cc874">
+    <view class="search-box data-v-634cc874">
+        <view class="data-v-634cc874" style="width:76%;">
+            <u-search bind:__l="__l" bind:input="__e" bind:search="__e" class="data-v-634cc874" data-event-opts="{{[ [ '^search',[ ['search'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入请假类型进行搜索" showAction="{{false}}" value="{{keyword}}" vueId="064b4400-1"></u-search>
+        </view>
+        <view bindtap="__e" class="add-qingjia data-v-634cc874" data-event-opts="{{[ [ 'tap',[ [ 'ToAskForLeaveAdd',['$event'] ] ] ] ]}}">
+            <u-icon bind:__l="__l" class="data-v-634cc874" color="#315CE0" name="plus" size="28" vueId="064b4400-2"></u-icon>
+            <text class="fb data-v-634cc874">请假申请</text>
+        </view>
+    </view>
+    <view class="content-box data-v-634cc874">
+        <view class="headerBox data-v-634cc874">
+            <u-tabs-swiper activeColor="#2855DF" activeItemStyle="{{ { fontFamily:'PingFangSC-Medium',color:'#333333' } }}" barHeight="6" barWidth="120" bgColor="#F0F2F9" bind:__l="__l" bind:change="__e" class="data-v-634cc874 vue-ref" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" data-ref="tabs" gutter="64" height="70" list="{{list}}" vueId="064b4400-3"></u-tabs-swiper>
+        </view>
+        <view class="swiper-box data-v-634cc874">
+            <scroll-view bindscrolltolower="__e" class="data-v-634cc874" data-event-opts="{{[ [ 'scrolltolower',[ [ 'askForLeaveList',[true] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+                <yt-none bind:__l="__l" class="data-v-634cc874" isShow="{{dataListSize}}" tip="暂无相关请假信息" vueId="064b4400-4"></yt-none>
+                <view class="list-item data-v-634cc874" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="item-title data-v-634cc874">
+                        <view class="data-v-634cc874">{{item.g0}}</view>
+                        <view class="{{['data-v-634cc874',true?'right-style':'',item.$orig.adz242==0?'wait':'',item.$orig.adz242==1?'pass':'',item.$orig.adz242==2?'not-pass':'']}}">{{''+(item.$orig.adz242==0?'待审核':item.$orig.adz242==1?'审核通过':item.$orig.adz242==2?'审核不通过':'--')+''}}</view>
+                    </view>
+                    <view class="left-row1 data-v-634cc874">请假原因:<text class="data-v-634cc874">{{item.$orig.aae013}}</text>
+                    </view>
+                    <view class="left-row2 data-v-634cc874">
+                        <view class="left-row  data-v-634cc874">请假天数：<text class="data-v-634cc874">{{(item.$orig.adz245?item.$orig.adz245:'暂无')+'天'}}</text>
+                        </view>
+                        <view class="left-row  data-v-634cc874">请假时间：<text class="data-v-634cc874">{{item.g1+'~'+item.g2}}</text>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+</view>

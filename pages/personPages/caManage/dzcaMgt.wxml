@@ -1,0 +1,13 @@
+<view class="data-v-a1febc1a">
+    <view class="loading-content data-v-a1febc1a" wx:if="{{showLoading}}">
+        <u-loading bind:__l="__l" class="data-v-a1febc1a" color="#145eff" size="64" vueId="31141d73-1"></u-loading>
+        <view class="loading-content-txt data-v-a1febc1a">加载中</view>
+    </view>
+    <view class="uni-padding-wrap uni-common-mt data-v-a1febc1a" wx:if="{{$root.g0}}" wx:for="{{listDate}}" wx:key="index">
+        <button bindtap="__e" class="data-v-a1febc1a" data-event-opts="{{[ [ 'tap',[ [ 'signWithPin',['$0'],[ [ ['listDate','',index] ] ] ] ] ] ]}}" style="width:90%;margin-top:20px;" type="default">{{item.entName}}</button>
+    </view>
+    <view class="loading-content data-v-a1febc1a" wx:if="{{isShowResult}}">
+        <u-loading bind:__l="__l" class="data-v-a1febc1a" color="#145eff" size="64" vueId="31141d73-2"></u-loading>
+        <view class="loading-content-txt data-v-a1febc1a">请稍后,正在签章...</view>
+    </view>
+</view>

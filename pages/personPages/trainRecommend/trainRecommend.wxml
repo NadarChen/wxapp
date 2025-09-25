@@ -1,0 +1,77 @@
+<view class="page-box">
+    <view class="topBox">
+        <view class="headImg">
+            <u-image bind:__l="__l" height="100" src="{{imgSrc+data.headImg}}" vueId="e017c2c0-1" width="100"></u-image>
+        </view>
+        <view class="info">
+            <view class="nameBox">
+                <text>{{data.name}}</text>
+                <view class="iconBox1" wx:if="{{data.sex=='1'}}">
+                    <u-icon bind:__l="__l" color="#fff" name="man" size="28" vueId="e017c2c0-2"></u-icon>
+                </view>
+                <view class="iconBox2" wx:else>
+                    <u-icon bind:__l="__l" color="#fff" name="woman" size="28" vueId="e017c2c0-3"></u-icon>
+                </view>
+            </view>
+            <view class="personInfo">{{''+data.age+'岁 I '+data.education+' I '+data.workYears+''}}</view>
+            <view class="hope">{{'期望职业：'+data.hopeJob+''}}</view>
+        </view>
+    </view>
+    <view class="centerBox">
+        <view style="background:#fff;padding:0 32rpx;">
+            <u-checkbox-group bind:__l="__l" bind:change="__e" data-event-opts="{{[ [ '^change',[ ['checkCourseChange'] ] ] ]}}" vueId="e017c2c0-4" vueSlots="{{['default']}}" wrap="{{true}}">
+                <view class="title">培训课程</view>
+                <u-line bind:__l="__l" vueId="{{'e017c2c0-5'+','+'e017c2c0-4'}}"></u-line>
+                <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['checkboxChange1'] ] ],[ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['list','',index] ] ] ] ] ] ]}}" labelDisabled="{{true}}" value="{{item.checked}}" vueId="{{'e017c2c0-6-'+index+','+'e017c2c0-4'}}" vueSlots="{{['default']}}" wx:for="{{list}}" wx:key="index">
+                    <view class="list-item">
+                        <view class="courseName">{{item.courseName}}</view>
+                        <view class="timeBox">
+                            <u-image bind:__l="__l" height="24" src="{{imgSrc+'time.png'}}" vueId="{{'e017c2c0-7-'+index+','+'e017c2c0-6-'+index}}" width="24"></u-image>
+                            <text>{{'开班时间：'+item.time}}</text>
+                        </view>
+                        <view class="unitBox">
+                            <u-image bind:__l="__l" height="24" src="{{imgSrc+'unit.png'}}" vueId="{{'e017c2c0-8-'+index+','+'e017c2c0-6-'+index}}" width="24"></u-image>
+                            <text>{{'培训机构：'+item.unit}}</text>
+                        </view>
+                        <view class="numberBox">最近有<text>{{item.number}}</text>人报名</view>
+                    </view>
+                    <u-line bind:__l="__l" class="line" length="686" vueId="{{'e017c2c0-9-'+index+','+'e017c2c0-6-'+index}}"></u-line>
+                </u-checkbox>
+            </u-checkbox-group>
+            <u-checkbox-group bind:__l="__l" bind:change="__e" data-event-opts="{{[ [ '^change',[ ['checkVideoChange'] ] ] ]}}" vueId="e017c2c0-10" vueSlots="{{['default']}}" wrap="{{true}}">
+                <view class="title">视频培训</view>
+                <u-line bind:__l="__l" vueId="{{'e017c2c0-11'+','+'e017c2c0-10'}}"></u-line>
+                <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['checkboxChange2'] ] ],[ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['videoTrain','',index] ] ] ] ] ] ]}}" labelDisabled="{{true}}" value="{{item.checked}}" vueId="{{'e017c2c0-12-'+index+','+'e017c2c0-10'}}" vueSlots="{{['default']}}" wx:for="{{videoTrain}}" wx:key="index">
+                    <view class="video-item">
+                        <view class="box1">
+                            <view class="leftBox">
+                                <u-image bind:__l="__l" height="160" src="{{imgSrc+item.imgSrc}}" vueId="{{'e017c2c0-13-'+index+','+'e017c2c0-12-'+index}}" width="288"></u-image>
+                            </view>
+                            <view class="rightBox">
+                                <view class="videoName">{{item.courseName}}</view>
+                                <view class="describe">{{item.describe}}</view>
+                            </view>
+                        </view>
+                        <view class="box2">
+                            <view class="playTimes">
+                                <view>
+                                    <u-image bind:__l="__l" height="30" src="{{imgSrc+'ic_hot.png'}}" vueId="{{'e017c2c0-14-'+index+','+'e017c2c0-12-'+index}}" width="24"></u-image>
+                                </view>
+                                <view>最近播放<text>{{item.playTimes}}</text>次</view>
+                            </view>
+                            <view bindtap="__e" class="playBtn" data-event-opts="{{[ [ 'tap',[ [ 'playEvent',['$event'] ] ] ] ]}}">播放</view>
+                        </view>
+                    </view>
+                    <u-line bind:__l="__l" class="line" data-custom-hidden="{{!($root.g0!=index+1)}}" length="686" vueId="{{'e017c2c0-15-'+index+','+'e017c2c0-12-'+index}}"></u-line>
+                </u-checkbox>
+            </u-checkbox-group>
+        </view>
+    </view>
+    <view class="bottomBox">
+        <view class="leftBox">
+            <u-checkbox bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['checkAll'] ] ],[ '^input',[ [ '__set_model',[ '','checkedAll','$event',[] ] ] ] ] ]}}" value="{{checkedAll}}" vueId="e017c2c0-16" vueSlots="{{['default']}}">全选</u-checkbox>
+            <view class="selectNum">已选：<text>{{checkedNumber}}</text>个培训推荐</view>
+        </view>
+        <view bindtap="__e" class="recommendBtn" data-event-opts="{{[ [ 'tap',[ [ 'recommendEvent',['$event'] ] ] ] ]}}">推荐</view>
+    </view>
+</view>

@@ -1,0 +1,147 @@
+<view class="page-box data-v-9410a952">
+    <view class="job-info data-v-9410a952">
+        <view class="info-lt data-v-9410a952">
+            <u-image bind:__l="__l" borderRadius="6" class="data-v-9410a952" height="168rpx" mode="scaleToFill" src="{{jobfair.imgUrl}}" vueId="08fe408f-1" width="100%"></u-image>
+        </view>
+        <view class="info-rt data-v-9410a952">
+            <view class="info-title data-v-9410a952">{{jobfair.ycb331}}</view>
+            <view class="info-decr data-v-9410a952">
+                <view class="ic ic-clock _i data-v-9410a952"></view>
+                <text class="data-v-9410a952">{{jobfair.acb333+'至'+jobfair.acb334}}</text>
+            </view>
+            <view class="info-decr data-v-9410a952">
+                <view class="ic ic-company _i data-v-9410a952"></view>
+                <text class="data-v-9410a952">{{jobfair.acb303}}</text>
+            </view>
+            <view class="info-decr data-v-9410a952">
+                <view class="ic ic-zw-num _i data-v-9410a952"></view>
+                <text class="data-v-9410a952">{{'展位数量：'+(jobfair.acb473?jobfair.acb473:'--')+'个'}}</text>
+            </view>
+            <view class="info-decr data-v-9410a952" style="display:flex;align-items:center;margin-right:8rpx;" wx:if="{{orderInfo.yae421}}">
+                <view class="data-v-9410a952" wx:if="{{orderInfo.yae421==1}}">审核状态：<u-tag bind:__l="__l" class="data-v-9410a952" size="mini" text="已通过" type="success" vueId="08fe408f-2"></u-tag>
+                </view>
+                <view class="data-v-9410a952" wx:if="{{orderInfo.yae421==0}}">审核状态：<u-tag bind:__l="__l" class="data-v-9410a952" size="mini" text="未通过" type="error" vueId="08fe408f-3"></u-tag>
+                </view>
+                <view class="data-v-9410a952" wx:if="{{orderInfo.yae421==99}}">审核状态：<u-tag bind:__l="__l" class="data-v-9410a952" size="mini" text="审核中" type="warning" vueId="08fe408f-4"></u-tag>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="seat-img-preview data-v-9410a952" wx:if="{{seatImg}}">
+        <view class="calendar-title data-v-9410a952">现场展位图：</view>
+        <view bindtap="__e" class="see-preview-box data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">
+            <image alt class="seat-img-small _img data-v-9410a952" src="{{seatImg}}"></image>
+            <view class="see-preview data-v-9410a952">点击查看现场展位图</view>
+        </view>
+        <view class="preview-big data-v-9410a952" hidden="{{!previewImg}}">
+            <view bindtap="__e" class="preview-mask data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'e1',['$event'] ] ] ] ]}}"></view>
+            <image alt class="seat-img-big _img data-v-9410a952" src="{{seatImg}}"></image>
+        </view>
+    </view>
+    <view class="data-v-9410a952" wx:if="{{jobfair.acb307==0&&!unApply}}">
+        <view class="choice-calendar data-v-9410a952">
+            <text class="calendar-title data-v-9410a952">已选择职位：</text>
+            <text class="calendar-item data-v-9410a952" wx:if="{{item.checked}}" wx:for="{{cb21List}}" wx:key="index">{{item.name}}</text>
+            <u-icon bind:__l="__l" bind:click="__e" class="data-v-9410a952" color="#145EFF" data-event-opts="{{[ [ '^click',[ ['e2'] ] ] ]}}" name="plus-circle-fill" size="40" vueId="08fe408f-5" wx:if="{{!unApply}}"></u-icon>
+        </view>
+    </view>
+    <block wx:else>
+        <view class="data-v-9410a952" wx:if="{{jobfair.acb307==1&&!unApply}}">
+            <view class="booth-choice data-v-9410a952">
+                <view class="choice-title data-v-9410a952">
+                    <view class="choice-lt data-v-9410a952">预约展位数</view>
+                    <view class="choice-rt data-v-9410a952">
+                        <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" border="{{border}}" class="data-v-9410a952" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['validateNum'] ] ],[ '^input',[ [ '__set_model',[ '','acb347','$event',[] ] ] ] ] ]}}" type="number" value="{{acb347}}" vueId="08fe408f-6"></u-input>
+                    </view>
+                </view>
+            </view>
+            <view class="no-sure-place data-v-9410a952">
+                <view class="data-v-9410a952" id="place-tit">
+                    <text class="place-tit-left data-v-9410a952">请选择职位</text>
+                </view>
+                <view class="no-sure-place data-v-9410a952">
+                    <view bindtap="__e" class="no-sure-place-item data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'changeChecked',['$0'],[ [ ['cb21List','',index] ] ] ] ] ] ]}}" wx:for="{{cb21List}}" wx:key="index">{{''+item.name+''}}<u-image bind:__l="__l" class="choose-position data-v-9410a952" data-custom-hidden="{{!item.checked}}" height="32" src="{{baseImgSrc+'/static/images/ic_screen_active.png'}}" vueId="{{'08fe408f-7-'+index}}" width="36"></u-image>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <block wx:else>
+            <view class="data-v-9410a952" wx:if="{{unApply}}">
+                <view class="choice-calendar data-v-9410a952">
+                    <text class="calendar-title data-v-9410a952">展位号：</text>
+                    <block wx:if="{{$root.g0>0}}">
+                        <text class="calendar-item data-v-9410a952" wx:for="{{currentSelect}}" wx:key="index">{{'编号'+item.acb32b}}</text>
+                    </block>
+                    <text class="no-give-zw data-v-9410a952" wx:else>尚未分配展位</text>
+                </view>
+                <view class="choice-calendar data-v-9410a952">
+                    <text class="calendar-title data-v-9410a952">招聘职位：</text>
+                    <text class="calendar-item data-v-9410a952" wx:if="{{orderInfo.acb345}}" wx:for="{{orderInfo.acb345Arr}}" wx:key="index">{{item}}</text>
+                </view>
+                <view class="sure-place data-v-9410a952" style="margin-top:32rpx;">
+                    <view class="data-v-9410a952" id="place-tit">
+                        <text class="place-tit-left data-v-9410a952">展位预约情况</text>
+                        <view class="place-tit-right data-v-9410a952">
+                            <view class="choose-item data-v-9410a952">
+                                <u-image bind:__l="__l" class="data-v-9410a952" height="32" src="{{baseImgSrc+'/static/images/ic_checked.png'}}" vueId="08fe408f-8" width="42"></u-image>
+                                <text class="data-v-9410a952">其他</text>
+                            </view>
+                            <view class="choose-item data-v-9410a952">
+                                <view class="no-choose my-company-preview data-v-9410a952"></view>
+                                <text class="data-v-9410a952">本企业</text>
+                            </view>
+                            <view class="choose-item data-v-9410a952">
+                                <view class="no-choose data-v-9410a952"></view>
+                                <text class="data-v-9410a952">未预约</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="display-place has-preview-info data-v-9410a952">
+                        <view class="display-place-item data-v-9410a952" wx:for="{{booths}}" wx:key="index">
+                            <u-image bind:__l="__l" class="other-checked-pic data-v-9410a952" height="100%" src="{{baseImgSrc+'/static/images/ic_checked.png'}}" vueId="{{'08fe408f-9-'+index}}" width="100%" wx:if="{{item.selected&&!item.isSelectMe}}"></u-image>
+                            <view class="display-place-name has-preview data-v-9410a952" wx:if="{{item.selected&&item.isSelectMe}}">{{'已约'+item.acb32b}}</view>
+                            <view class="display-place-name data-v-9410a952" wx:if="{{!item.selected&&!item.isSelectMe}}">{{'编号'+item.acb32b+''}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </block>
+    </block>
+    <view bindtap="__e" class="apply-btn data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'showApplyDialog',['$event'] ] ] ] ]}}" wx:if="{{!unApply}}">确认预约</view>
+    <view class="apply-btn data-v-9410a952" wx:else>已预约</view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-9410a952" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','applyShow','$event',[] ] ] ] ] ]}}" mode="center" value="{{applyShow}}" vueId="08fe408f-10" vueSlots="{{['default']}}" width="80%">
+        <view class="modal-box contact-modal data-v-9410a952">
+            <view class="modal-title data-v-9410a952">预约信息</view>
+            <view class="contact-item data-v-9410a952">
+                <text class="contact-label data-v-9410a952">联系人：</text>
+                <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-9410a952" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','contactPerson','$event',[] ] ] ] ] ]}}" placeholder="请填写联系人" value="{{contactPerson}}" vueId="{{'08fe408f-11'+','+'08fe408f-10'}}"></u-input>
+            </view>
+            <view class="contact-item data-v-9410a952">
+                <text class="contact-label data-v-9410a952">联系电话：</text>
+                <u-input bind:__l="__l" bind:input="__e" border="{{border}}" class="data-v-9410a952" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','contactPhone','$event',[] ] ] ] ] ]}}" placeholder="请填写联系电话" type="number" value="{{contactPhone}}" vueId="{{'08fe408f-12'+','+'08fe408f-10'}}"></u-input>
+            </view>
+            <view class="modal-fixed data-v-9410a952">
+                <view bindtap="__e" class="modal-btn data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'e3',['$event'] ] ] ] ]}}">取消</view>
+                <view bindtap="__e" class="modal-btn active data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'applyFair',['$event'] ] ] ] ]}}">确 定</view>
+            </view>
+        </view>
+    </u-popup>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-9410a952" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','jobShow','$event',[] ] ] ] ] ]}}" mode="right" value="{{jobShow}}" vueId="08fe408f-13" vueSlots="{{['default']}}">
+        <view class="job-all data-v-9410a952">
+            <view class="job-title data-v-9410a952">全部职位</view>
+            <scroll-view class="data-v-9410a952" scrollY="true" style="height:calc(100vh - 320rpx);">
+                <view class="job-list data-v-9410a952">
+                    <view class="job-item data-v-9410a952" wx:for="{{cb21List}}" wx:key="index">
+                        <view class="item-name data-v-9410a952">{{item.name}}</view>
+                        <view class="item-checkbox data-v-9410a952">
+                            <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-9410a952" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['cb21List','',index] ] ] ] ] ] ]}}" shape="circle" value="{{item.checked}}" vueId="{{'08fe408f-14-'+index+','+'08fe408f-13'}}"></u-checkbox>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+            <view class="job-bottom data-v-9410a952">
+                <view bindtap="__e" class="job-btn data-v-9410a952" data-event-opts="{{[ [ 'tap',[ [ 'checkJob',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

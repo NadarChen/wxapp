@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "签约绑定",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-parse": "/uview-ui/components/u-parse/u-parse"
+    }
+}

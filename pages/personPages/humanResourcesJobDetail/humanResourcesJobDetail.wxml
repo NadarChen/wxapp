@@ -1,0 +1,128 @@
+<view class="page-box data-v-a9f298d8">
+    <view class="detail-box data-v-a9f298d8">
+        <view class="job-item data-v-a9f298d8">
+            <view class="job-info data-v-a9f298d8">
+                <view class="job-top data-v-a9f298d8">
+                    <view class="job-name data-v-a9f298d8">{{jobItem.acb213}}</view>
+                    <view class="job-money data-v-a9f298d8">{{jobItem.slary}}</view>
+                </view>
+                <view class="job-decr data-v-a9f298d8">
+                    <view class="decr-item data-v-a9f298d8">
+                        <u-image bind:__l="__l" class="decr-img data-v-a9f298d8" height="30rpx" src="{{baseImgUrl+'/static/images/ic_job_seat.png'}}" vueId="945f801c-1" width="24rpx"></u-image>
+                        <text class="data-v-a9f298d8">{{jobItem.acb217}}</text>
+                    </view>
+                    <view class="decr-item data-v-a9f298d8">
+                        <u-image bind:__l="__l" class="decr-img data-v-a9f298d8" height="24rpx" src="{{baseImgUrl+'/static/images/ic_job_work.png'}}" vueId="945f801c-2" width="28rpx"></u-image>
+                        <text class="data-v-a9f298d8">{{jobItem.acc217_dsc?jobItem.acc217_dsc:'经验不限'}}</text>
+                    </view>
+                    <view class="decr-item data-v-a9f298d8">
+                        <u-image bind:__l="__l" class="decr-img data-v-a9f298d8" height="36rpx" src="{{baseImgUrl+'/static/images/ic_job_record.png'}}" vueId="945f801c-3" width="32rpx"></u-image>
+                        <text class="data-v-a9f298d8">{{jobItem.aac011_dsc?jobItem.aac011_dsc:'学历不限'}}</text>
+                    </view>
+                </view>
+            </view>
+            <view class="job-man data-v-a9f298d8">
+                <view class="man-lt data-v-a9f298d8">
+                    <u-image bind:__l="__l" class="data-v-a9f298d8" height="100rpx" shape="circle" src="{{manInfo.headUrl}}" vueId="945f801c-4" width="100rpx"></u-image>
+                </view>
+                <view class="man-rt data-v-a9f298d8">
+                    <view class="man-info data-v-a9f298d8">
+                        <view class="man-top data-v-a9f298d8">
+                            <text class="man-name data-v-a9f298d8">{{manInfo.name}}</text>
+                        </view>
+                        <view class="man-company data-v-a9f298d8">{{manInfo.company}}</view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="job-detail data-v-a9f298d8">
+            <view class="detail-item data-v-a9f298d8">
+                <view class="detail-title data-v-a9f298d8">职位描述</view>
+                <view class="detail-con data-v-a9f298d8">
+                    <u-read-more bind:__l="__l" class="data-v-a9f298d8 vue-ref" closeText="展开" data-ref="uReadMore" shadowStyle="{{shadowStyle}}" showHeight="{{630}}" toggle="{{true}}" vueId="945f801c-5" vueSlots="{{['default']}}">
+                        <rich-text class="data-v-a9f298d8">
+                            <view class="decr-text _div data-v-a9f298d8">{{jobItem.acb216?jobItem.acb216:'暂无描述'}}</view>
+                        </rich-text>
+                    </u-read-more>
+                </view>
+            </view>
+            <view class="detail-item data-v-a9f298d8">
+                <view class="detail-title data-v-a9f298d8">职位福利</view>
+                <view class="detail-con data-v-a9f298d8">
+                    <view class="welfare-group data-v-a9f298d8" wx:if="{{jobItem.acb214_tags}}">
+                        <text class="welfare-item data-v-a9f298d8" wx:for="{{jobItem.acb214_tags}}" wx:key="index">{{item}}</text>
+                    </view>
+                    <view class="welfare-group data-v-a9f298d8" wx:else>
+                        <text class="welfare-item data-v-a9f298d8">福利面议</text>
+                    </view>
+                </view>
+            </view>
+            <view class="detail-item data-v-a9f298d8">
+                <view class="detail-title data-v-a9f298d8">公司信息</view>
+                <view class="detail-con data-v-a9f298d8" wx:if="{{jobItem.aab001a}}">
+                    <view bindtap="__e" class="company-item data-v-a9f298d8" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyDetail',['$0'],['jobItem.aab001a'] ] ] ] ]}}">
+                        <view class="company-lt data-v-a9f298d8">
+                            <u-image bind:__l="__l" class="company-icon data-v-a9f298d8" height="68rpx" slot="icon" src="{{jobItem.companyLogoa}}" vueId="945f801c-6" width="68rpx"></u-image>
+                            <view class="info-decr data-v-a9f298d8">
+                                <view class="company-name data-v-a9f298d8">{{jobItem.aab004a+''}}<text class="blue-bg data-v-a9f298d8">委托公司</text>
+                                </view>
+                                <view class="company-decr data-v-a9f298d8">{{(jobItem.aab019_dsca?jobItem.aab019_dsca:'企业')+' |\n\t\t\t\t\t\t\t\t\t'+(jobItem.aab022_dsca?jobItem.aab022_dsca:'未知行业')+' | '+(jobItem.aab056_dsca?jobItem.aab056_dsca:'未知规模')}}</view>
+                                <view class="company-decr data-v-a9f298d8">{{(jobItem.addra?jobItem.addra:'---')+''}}</view>
+                            </view>
+                        </view>
+                        <view class="company-rt data-v-a9f298d8">
+                            <u-icon bind:__l="__l" class="data-v-a9f298d8" color="#CCCCCC" name="arrow-right" size="20" vueId="945f801c-7"></u-icon>
+                        </view>
+                    </view>
+                    <view class="detail-map data-v-a9f298d8" wx:if="{{showMap}}">
+                        <map class="data-v-a9f298d8" latitude="{{latitudea}}" longitude="{{longitudea}}" markers="{{coversa}}" style="width:100%;height:312rpx;"></map>
+                    </view>
+                </view>
+                <view class="detail-con data-v-a9f298d8">
+                    <view bindtap="__e" class="company-item data-v-a9f298d8" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyDetail',['$0'],['jobItem.aab001'] ] ] ] ]}}">
+                        <view class="company-lt data-v-a9f298d8">
+                            <u-image bind:__l="__l" class="company-icon data-v-a9f298d8" height="68rpx" slot="icon" src="{{jobItem.companyLogo}}" vueId="945f801c-8" width="68rpx"></u-image>
+                            <view class="info-decr data-v-a9f298d8">
+                                <view class="company-name data-v-a9f298d8">{{jobItem.aab004+''}}<text class="red-bg data-v-a9f298d8">人资机构</text>
+                                </view>
+                                <view class="company-decr data-v-a9f298d8">{{(jobItem.aab019_dsc?jobItem.aab019_dsc:'企业')+' |\n\t\t\t\t\t\t\t\t\t'+(jobItem.aab022_dsc?jobItem.aab022_dsc:'未知行业')+' | '+(jobItem.aab056_dsc?jobItem.aab056_dsc:'未知规模')}}</view>
+                                <view class="company-decr data-v-a9f298d8">{{(jobItem.addr?jobItem.addr:'---')+''}}</view>
+                            </view>
+                        </view>
+                        <view class="company-rt data-v-a9f298d8">
+                            <u-icon bind:__l="__l" class="data-v-a9f298d8" color="#CCCCCC" name="arrow-right" size="20" vueId="945f801c-9"></u-icon>
+                        </view>
+                    </view>
+                    <view class="detail-map data-v-a9f298d8" wx:if="{{showMap}}">
+                        <map class="data-v-a9f298d8" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" style="width:100%;height:312rpx;"></map>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="detail-bottom data-v-a9f298d8">
+        <view class="bottom-lt data-v-a9f298d8">
+            <view class="bottom-btn data-v-a9f298d8">
+                <button class="sharebtn data-v-a9f298d8" hoverClass="iconHover" openType="share">
+                    <u-icon bind:__l="__l" class="data-v-a9f298d8" color="{{isShare?'#145EFF':'#999999'}}" name="share" size="40" vueId="945f801c-10"></u-icon>
+                </button>
+                <text class="data-v-a9f298d8" style="{{'color:'+(isShare?'#145EFF':'#999999')+';'}}">{{isShare?'已分享':'分享'}}</text>
+            </view>
+            <view bindtap="__e" class="bottom-btn data-v-a9f298d8" data-event-opts="{{[ [ 'tap',[ ['fnCollect'] ] ] ]}}">
+                <u-icon bind:__l="__l" class="data-v-a9f298d8" color="{{isCollect?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="945f801c-11"></u-icon>
+                <text class="data-v-a9f298d8" style="{{'color:'+(isCollect?'#145EFF':'#999999')+';'}}">{{isCollect?'已收藏':'收藏'}}</text>
+            </view>
+        </view>
+        <view class="bottom-rt data-v-a9f298d8">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-a9f298d8" data-event-opts="{{[ [ '^click',[ ['fnApplyOpen'] ] ] ]}}" type="primary" vueId="945f801c-12" vueSlots="{{['default']}}">{{isApply?'已投递':'投递简历'}}</u-button>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-a9f298d8" closeable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','applyShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{applyShow}}" vueId="945f801c-13" vueSlots="{{['default']}}">
+        <view class="apply-choice data-v-a9f298d8">
+            <view class="choice-btn data-v-a9f298d8">
+                <view bindtap="__e" class="btn-reset data-v-a9f298d8" data-event-opts="{{[ [ 'tap',[ [ 'fnClose',['$event'] ] ] ] ]}}">关闭</view>
+                <view bindtap="__e" class="btn-yes data-v-a9f298d8" data-event-opts="{{[ [ 'tap',[ [ 'fnApply',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

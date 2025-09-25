@@ -1,0 +1,211 @@
+<view class="page-box data-v-ce1b01bc">
+    <view class="{{['diy-nav','','data-v-ce1b01bc',isNavChange===1?'diy-nav-plus':'']}}">
+        <view class="statusBar data-v-ce1b01bc" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+        <view class=" c-flex diy-nav-box data-v-ce1b01bc">
+            <view class="diy-nav-left c-flex-1 data-v-ce1b01bc">
+                <image bindtap="__e" class="diy-nav-icon data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'homePage',['$event'] ] ] ] ]}}" mode="aspectFit" src="{{navIcon}}"></image>
+            </view>
+            <view class="diy-nav-mid data-v-ce1b01bc">首页</view>
+            <view class="diy-nav-right c-flex-1 data-v-ce1b01bc"></view>
+        </view>
+    </view>
+    <view class="top data-v-ce1b01bc">
+        <image class="top-bg data-v-ce1b01bc" mode="widthFix" src="{{bgScr}}"></image>
+        <view class="data-v-ce1b01bc" style="{{'padding-top:'+navHeight+'px'+';'}}"></view>
+        <view class="top-cont c-flex data-v-ce1b01bc" wx:if="{{roleObj.userName}}">
+            <view class="top-left data-v-ce1b01bc">
+                <view class="top-name data-v-ce1b01bc">{{'HI, '+roleObj.userName+''}}<image class="top-icon1 data-v-ce1b01bc" mode="aspectFit" src="{{topIconSrc}}" wx:if="{{isTeacher===1}}"></image>
+                    <image class="top-icon1 data-v-ce1b01bc" mode="aspectFit" src="{{topIconSrc02}}" wx:if="{{isTeacher===0}}"></image>
+                </view>
+                <view class="top-tip data-v-ce1b01bc">{{roleObj.userAccountPlus}}</view>
+            </view>
+            <view bindtap="__e" class="top-tip data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'personPage',['$event'] ] ] ] ]}}">个人资料</view>
+            <u-icon bind:__l="__l" bind:click="__e" class="top-icon2 data-v-ce1b01bc" color="#d2d2d2" data-event-opts="{{[ [ '^click',[ ['personPage'] ] ] ]}}" name="arrow-right" size="20" vueId="f54433b8-1"></u-icon>
+        </view>
+        <view class="top-row c-flex data-v-ce1b01bc" wx:if="{{isTeacher===1}}">
+            <view bindtap="__e" class="top-row-item c-flex-1 c-flex data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'attendancePage',['$event'] ] ] ] ]}}">
+                <image class="top-row-bg data-v-ce1b01bc" mode="aspectFill" src="{{funIconSrc01}}"></image>
+                <image class="top-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{funIconSrc02}}"></image>
+                <view class="top-row-value c-flex-1 data-v-ce1b01bc">考勤打卡</view>
+            </view>
+            <view bindtap="__e" class="top-row-item c-flex-1 data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'noticePage',['$event'] ] ] ] ]}}">
+                <image class="top-row-bg data-v-ce1b01bc" mode="aspectFill" src="{{funIconSrc03}}"></image>
+                <image class="top-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{funIconSrc04}}"></image>
+                <view class="top-row-value c-flex-1 data-v-ce1b01bc">消息通知</view>
+                <view class="top-row-num data-v-ce1b01bc" wx:if="{{$root.m0!==0}}">{{noticeNum}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="fun-row c-flex data-v-ce1b01bc" wx:if="{{isTeacher===1}}">
+        <view bindtap="__e" class="fun-row-item data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'functionPage',['$0'],[ [ ['funList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="fun-row-dot data-v-ce1b01bc" wx:if="{{item.m1}}">{{instructionNum+''}}</view>
+            <image class="fun-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{item.$orig.icon}}"></image>
+            <view class="fun-row-name data-v-ce1b01bc">{{item.$orig.name+''}}</view>
+        </view>
+    </view>
+    <view class="statics data-v-ce1b01bc" wx:if="{{isTeacher===0}}">
+        <view class="statics-box data-v-ce1b01bc">
+            <view class="statics-top c-flex data-v-ce1b01bc">
+                <view class="statics-top-name c-flex-1 data-v-ce1b01bc">消息通知</view>
+            </view>
+            <view class="statics-null data-v-ce1b01bc">
+                <image class="statics-null-icon data-v-ce1b01bc" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="statics-null-tip data-v-ce1b01bc">暂无消息通知</view>
+            </view>
+            <view bindtap="__e" class="cont-item data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['newsList','',index] ] ] ] ] ] ]}}" wx:for="{{newsList}}" wx:key="index">
+                <view class="cont-item-title c-flex data-v-ce1b01bc">
+                    <view class="cont-item-left data-v-ce1b01bc">
+                        <image class="cont-item-icon data-v-ce1b01bc" mode="aspectFit" src="{{newsSrc01}}"></image>
+                        <view class="cont-item-tag data-v-ce1b01bc"></view>
+                    </view>
+                    <view class="cont-item-mid c-flex-1 data-v-ce1b01bc">{{''+(item.type===1?'考勤缺卡':item.type===2?'老师入库确认':'老师离职确认')+''}}</view>
+                    <view class="cont-item-right data-v-ce1b01bc">12分钟前</view>
+                </view>
+                <view class="cont-item-details data-v-ce1b01bc">您2024年06月15上午下课签退缺卡，请确认！</view>
+                <view class="cont-item-bottom c-flex data-v-ce1b01bc">
+                    <view class="cont-item-bottom-left c-flex-1 data-v-ce1b01bc">查看详情</view>
+                    <u-icon bind:__l="__l" class="data-v-ce1b01bc" color="#999999" name="arrow-right" vueId="{{'f54433b8-2-'+index}}"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="statics data-v-ce1b01bc" wx:if="{{$root.g0}}">
+        <view class="statics-box data-v-ce1b01bc">
+            <view class="statics-top c-flex data-v-ce1b01bc">
+                <view class="statics-top-name c-flex-1 data-v-ce1b01bc">个人考勤统计</view>
+            </view>
+            <view class="statics-time data-v-ce1b01bc">{{'统计截止 '+currentDate2}}</view>
+            <view class="statics-class c-flex data-v-ce1b01bc">
+                <view class="statics-class-left data-v-ce1b01bc">
+                    <view class="statics-class-title data-v-ce1b01bc">培训班级：</view>
+                    <view bindtap="__e" class="statics-class-name data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'changeStudent',[1] ] ] ] ]}}">{{personList[personIndex].bdf037+''}}</view>
+                </view>
+                <view bindtap="__e" class="statics-class-right data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'changeStudent',[1] ] ] ] ]}}" wx:if="{{$root.g1>1}}">
+                    <u-icon bind:__l="__l" class="statics-class-icon data-v-ce1b01bc" color="#333333" name="arrow-up-fill" size="18" vueId="f54433b8-3"></u-icon>
+                    <u-icon bind:__l="__l" class="data-v-ce1b01bc" color="#333333" name="arrow-down-fill" size="18" vueId="f54433b8-4"></u-icon>
+                </view>
+            </view>
+            <view class="statics-row c-flex data-v-ce1b01bc">
+                <view class="statics-row-item c-flex-1 data-v-ce1b01bc">
+                    <image class="statics-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{stiticIconSrc01}}"></image>
+                    <view class="statics-row-label data-v-ce1b01bc">出勤次数</view>
+                    <view class="statics-row-num data-v-ce1b01bc">{{personList[personIndex].one}}</view>
+                </view>
+                <view class="statics-row-item-right c-flex-1 data-v-ce1b01bc">
+                    <image class="statics-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{stiticIconSrc02}}"></image>
+                    <view class="statics-row-label data-v-ce1b01bc">出勤率</view>
+                    <view class="statics-row-num data-v-ce1b01bc">{{''+(personList[personIndex].two&&personList[personIndex].two!==null&&personList[personIndex].two!==''?personList[personIndex].two:'0')+''}}</view>
+                </view>
+            </view>
+            <view class="statics-bottom c-flex data-v-ce1b01bc">
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{personList[personIndex].three}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">迟到次数</view>
+                </view>
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{personList[personIndex].four}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">早退次数</view>
+                </view>
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{personList[personIndex].six}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">缺勤次数</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="statics data-v-ce1b01bc" wx:if="{{$root.g2}}">
+        <view class="statics-box data-v-ce1b01bc">
+            <view class="statics-top c-flex data-v-ce1b01bc">
+                <view class="statics-top-name c-flex-1 data-v-ce1b01bc">学员考勤统计</view>
+                <view bindtap="__e" class="statics-data data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'openCalendar',['$event'] ] ] ] ]}}">{{currentDate}}</view>
+                <view bindtap="__e" class="statics-icon data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'openCalendar',['$event'] ] ] ] ]}}">
+                    <u-icon bind:__l="__l" class="statics-icon-icon data-v-ce1b01bc" color="#333333" name="arrow-up-fill" size="18" vueId="f54433b8-5"></u-icon>
+                    <u-icon bind:__l="__l" class="data-v-ce1b01bc" color="#333333" name="arrow-down-fill" size="18" vueId="f54433b8-6"></u-icon>
+                </view>
+            </view>
+            <view class="statics-class c-flex data-v-ce1b01bc">
+                <view class="statics-class-left data-v-ce1b01bc">
+                    <view class="statics-class-title data-v-ce1b01bc">培训班级：</view>
+                    <view bindtap="__e" class="statics-class-name data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'changeStudent',[2] ] ] ] ]}}">{{studentList[studentIndex].bdf037+''}}</view>
+                </view>
+                <view bindtap="__e" class="statics-class-right data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'changeStudent',[2] ] ] ] ]}}" wx:if="{{$root.g3>1}}">
+                    <u-icon bind:__l="__l" class="statics-class-icon data-v-ce1b01bc" color="#333333" name="arrow-up-fill" size="18" vueId="f54433b8-7"></u-icon>
+                    <u-icon bind:__l="__l" class="data-v-ce1b01bc" color="#333333" name="arrow-down-fill" size="18" vueId="f54433b8-8"></u-icon>
+                </view>
+            </view>
+            <view class="statics-row c-flex data-v-ce1b01bc">
+                <view class="statics-row-item c-flex-1 data-v-ce1b01bc">
+                    <image class="statics-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{stiticIconSrc01}}"></image>
+                    <view class="statics-row-label data-v-ce1b01bc">出勤次数</view>
+                    <view class="statics-row-num data-v-ce1b01bc">{{studentList[studentIndex].one}}</view>
+                </view>
+                <view class="statics-row-item-right c-flex-1 data-v-ce1b01bc">
+                    <image class="statics-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{stiticIconSrc02}}"></image>
+                    <view class="statics-row-label data-v-ce1b01bc">出勤率</view>
+                    <view class="statics-row-num data-v-ce1b01bc">{{''+(studentList[studentIndex].two&&studentList[studentIndex].two!==null&&studentList[studentIndex].two!==''?studentList[studentIndex].two:'0')+''}}</view>
+                </view>
+            </view>
+            <view class="statics-bottom c-flex data-v-ce1b01bc">
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{studentList[studentIndex].three}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">迟到次数</view>
+                </view>
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{studentList[studentIndex].four}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">早退次数</view>
+                </view>
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{studentList[studentIndex].five}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">请假次数</view>
+                </view>
+                <view class="statics-bottom-item data-v-ce1b01bc">
+                    <view class="statics-bottom-num data-v-ce1b01bc">{{studentList[studentIndex].six}}</view>
+                    <view class="statics-bottom-label data-v-ce1b01bc">缺勤次数</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="40" class="data-v-ce1b01bc" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','changeShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{changeShow}}" vueId="f54433b8-9" vueSlots="{{['default']}}">
+        <view class="changePopup data-v-ce1b01bc">
+            <view class="coursePopup-top data-v-ce1b01bc">班级切换<u-icon bind:__l="__l" bind:click="__e" class="coursePopup-top-icon data-v-ce1b01bc" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['changeClose'] ] ] ]}}" name="close" size="36" vueId="{{'f54433b8-10'+','+'f54433b8-9'}}"></u-icon>
+            </view>
+            <view class="changePopup-top data-v-ce1b01bc">
+                <view class="coursePopup-cont-title data-v-ce1b01bc">当前班级</view>
+                <view class="changePopup-row c-flex data-v-ce1b01bc">
+                    <image class="changePopup-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{popIconSrc01}}"></image>
+                    <view class="changePopup-row-right data-v-ce1b01bc">
+                        <view class="changePopup-row-title data-v-ce1b01bc">{{''+($root.g4>0?classChangeList[selectIndex].bdf037:'')+''}}</view>
+                    </view>
+                </view>
+            </view>
+            <view class="coursePopup-cont data-v-ce1b01bc">
+                <scroll-view class="coursePopup-cont-view data-v-ce1b01bc" scrollY="true">
+                    <view class="coursePopup-cont-title data-v-ce1b01bc">其他班级</view>
+                    <view bindtap="__e" class="{{['changePopup-row','c-flex','data-v-ce1b01bc',selectIndex===index?'changePopup-row-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectClassChange',[index] ] ] ] ]}}" wx:for="{{classChangeList}}" wx:key="index">
+                        <image class="changePopup-row-icon data-v-ce1b01bc" mode="aspectFit" src="{{popIconSrc01}}"></image>
+                        <view class="changePopup-row-right changePopup-row-right-plus data-v-ce1b01bc">
+                            <view class="changePopup-row-title data-v-ce1b01bc">{{item.bdf037}}</view>
+                        </view>
+                        <image class="changePopup-row-icon2 data-v-ce1b01bc" mode="aspectFit" src="{{popIconSrc02}}" wx:if="{{selectIndex===index}}"></image>
+                    </view>
+                </scroll-view>
+            </view>
+            <view class="changePopup-bottom data-v-ce1b01bc">
+                <view bindtap="__e" class="changePopup-bottom-botton data-v-ce1b01bc" data-event-opts="{{[ [ 'tap',[ [ 'changeClassOrder',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-ce1b01bc" data-event-opts="{{[ [ '^change',[ ['calendarChange'] ] ],[ '^input',[ [ '__set_model',[ '','calendarShow','$event',[] ] ] ] ] ]}}" mode="{{mode}}" value="{{calendarShow}}" vueId="f54433b8-11"></u-calendar>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-ce1b01bc" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','areaShow','$event',[] ] ] ] ] ]}}" mode="top" value="{{areaShow}}" vueId="f54433b8-12" vueSlots="{{['default']}}">
+        <view class="areaPop data-v-ce1b01bc">
+            <view class="statusBar data-v-ce1b01bc" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+            <view class="areaPop-top data-v-ce1b01bc">城市切换<u-icon bind:__l="__l" bind:click="__e" class="areaPop-top-icon data-v-ce1b01bc" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['cancelPage'] ] ] ]}}" name="close" size="36" vueId="{{'f54433b8-13'+','+'f54433b8-12'}}"></u-icon>
+            </view>
+            <scroll-view class="areaPop-cont-view data-v-ce1b01bc" scrollY="true">
+                <view class="areaPop-cont data-v-ce1b01bc">
+                    <view bindtap="__e" class="{{['areaPop-cont-item','data-v-ce1b01bc',selectedAddr===item.value?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'fnSelectAddr',['$0'],[ [ ['addrs','',index] ] ] ] ] ] ]}}" wx:for="{{addrs}}" wx:key="index">{{item.label}}</view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+</view>

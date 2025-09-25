@@ -1,0 +1,30 @@
+.message-detail.data-v-971e50da {
+    background-color: #fff;
+    padding: 32rpx;
+}
+
+.message-detail .message-detail-head.data-v-971e50da {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 32rpx;
+    padding-bottom: 32rpx;
+}
+
+.message-detail .message-title.data-v-971e50da {
+    font-size: 36rpx;
+    font-weight: 700;
+    line-height: 72rpx;
+}
+
+.message-detail .message-date.data-v-971e50da {
+    color: #999;
+    font-size: 28rpx;
+    text-align: center;
+}
+
+.message-detail.data-v-971e50da ._div,.message-detail.data-v-971e50da ._p,.message-detail.data-v-971e50da .MsoNormal {
+    background: #fff!important;
+}
+
+.message-detail.data-v-971e50da .back-index {
+    background: #cdddff!important;
+}

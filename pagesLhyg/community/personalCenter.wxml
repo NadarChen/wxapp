@@ -1,0 +1,21 @@
+<view class="page-box data-v-7ec5652a">
+    <back-index bind:__l="__l" class="data-v-7ec5652a" vueId="59e7c11c-1"></back-index>
+    <view class="banner data-v-7ec5652a">
+        <u-image bind:__l="__l" class="portrait-icon data-v-7ec5652a" height="136rpx" src="{{baseImgUrl+'/lhygStatic/images/index/ic_portrait.png'}}" vueId="59e7c11c-2" width="136rpx"></u-image>
+        <view class="base-info data-v-7ec5652a">
+            <view class="name data-v-7ec5652a">{{''+userTitle+'，您好！'}}</view>
+            <view class="phone data-v-7ec5652a">
+                <view class="ic ic-phone _i data-v-7ec5652a"></view>
+                <text class="data-v-7ec5652a">{{'手机号：'+(baseInfo.naturalBo.mobile||'暂无')}}</text>
+            </view>
+        </view>
+    </view>
+    <view class="bg data-v-7ec5652a">
+        <view bindtap="__e" class="cell data-v-7ec5652a" data-event-opts="{{[ [ 'tap',[ [ 'toOtherPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+            <u-image bind:__l="__l" class="data-v-7ec5652a" height="42" src="{{baseImgUrl+item.icon}}" vueId="{{'59e7c11c-3-'+index}}" width="36"></u-image>
+            <view class="title data-v-7ec5652a">{{''+item.name+''}}</view>
+            <u-icon bind:__l="__l" class="data-v-7ec5652a" name="arrow-right" size="28" vueId="{{'59e7c11c-4-'+index}}"></u-icon>
+        </view>
+    </view>
+    <tab-bar-xfl-index bind:__l="__l" class="data-v-7ec5652a vue-ref" current_menu="{{2}}" data-ref="indexTabbar" vueId="59e7c11c-5" wx:if="{{identity=='3'}}"></tab-bar-xfl-index>
+</view>

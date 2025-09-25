@@ -1,0 +1,117 @@
+<view class="page-box data-v-5868d286">
+    <view class="search-box data-v-5868d286">
+        <view class="data-v-5868d286" style="width:76%;">
+            <u-search bind:__l="__l" bind:blur="__e" bind:clear="__e" bind:input="__e" bind:search="__e" class="data-v-5868d286" data-event-opts="{{[ [ '^search',[ ['fnSearch'] ] ],[ '^blur',[ ['fnSearch'] ] ],[ '^clear',[ ['fnSearch'] ] ],[ '^input',[ [ '__set_model',[ '','acb603Desc','$event',[] ] ] ] ] ]}}" placeholder="请输入用工描述" showAction="{{false}}" value="{{acb603Desc}}" vueId="b4b07c2e-1"></u-search>
+        </view>
+        <view bindtap="__e" class="releaseJob data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'addEmploy',['$event'] ] ] ] ]}}">
+            <u-icon bind:__l="__l" class="data-v-5868d286" color="#315CE0" name="plus" size="28" vueId="b4b07c2e-2"></u-icon>
+            <text class="fb data-v-5868d286">用工发布</text>
+        </view>
+    </view>
+    <view class="content-box data-v-5868d286">
+        <view class="headerBox data-v-5868d286">
+            <u-tabs-swiper activeColor="#2855DF" activeItemStyle="{{ { fontFamily:'PingFangSC-Medium',color:'#333333' } }}" barHeight="6" barWidth="{{barWidth}}" bgColor="#F0F2F9" bind:__l="__l" bind:change="__e" class="data-v-5868d286 vue-ref" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" data-ref="tabs" gutter="64" height="70" list="{{list}}" vueId="b4b07c2e-3"></u-tabs-swiper>
+        </view>
+        <scroll-view bindscrolltolower="__e" class="companyList data-v-5868d286" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100% - 90rpx);">
+            <yt-none bind:__l="__l" class="data-v-5868d286" isShow="{{showNone}}" tip="{{tip}}" vueId="b4b07c2e-4"></yt-none>
+            <view class="companyIem data-v-5868d286" wx:for="{{employList}}" wx:key="index">
+                <view class="control data-v-5868d286" wx:if="{{current!=2}}">
+                    <view class="employTop data-v-5868d286">
+                        <view bindtap="__e" class="data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'goDetails',['$0'],[ [ ['employList','',index] ] ] ] ] ] ]}}">
+                            <view class="data-v-5868d286">
+                                <label class="employName _span data-v-5868d286" title="{{item.acb603Desc}}">{{item.acb603Desc?item.acb603Desc:'未知'}}</label>
+                                <label class="employName _span data-v-5868d286" title="{{item.acb605}}">{{'【'+(item.acb605?item.acb605:'未知')+'】'}}</label>
+                            </view>
+                            <view class="data-v-5868d286">
+                                <label class="employType _span data-v-5868d286" style="background:#fa2020;" wx:if="{{item.acb604==1}}">缺</label>
+                                <label class="employType _span data-v-5868d286" style="background:#07be62;" wx:if="{{item.acb604==0}}">余</label>
+                                <label class="personNumber _span data-v-5868d286">{{(item.acb601?item.acb601:0)+'人'}}</label>
+                                <label class="salary _span data-v-5868d286">平均月薪：<label class="_span data-v-5868d286">{{item.acb00w?item.acb00w:0}}</label>元</label>
+                                <view class="data-v-5868d286" style="color:#00a26b;margin-left:70rpx;" wx:if="{{item.aae100==1&&item.aae016==1&&item.acb00t==0&&item.flag_date==1}}">共享中</view>
+                                <block wx:else>
+                                    <view class="data-v-5868d286" style="color:#999999;margin-left:70rpx;" wx:if="{{item.acb00t==1}}">已归档</view>
+                                    <view class="data-v-5868d286" style="margin-left:50rpx;" wx:else>
+                                        <label class="_span data-v-5868d286" style="color:#007dee;" wx:if="{{item.aae016==99}}">审核中</label>
+                                        <label class="_span data-v-5868d286" style="color:#00a26b;" wx:if="{{item.aae016==0}}">审核不通过</label>
+                                        <label class="_span data-v-5868d286" style="color:#999999;" wx:if="{{item.aae016==1}}">审核通过</label>
+                                    </view>
+                                </block>
+                            </view>
+                        </view>
+                        <view class="yae42199 _div data-v-5868d286" wx:if="{{item.aae016=='99'}}">
+                            <label class="_span data-v-5868d286">{{'审核机构：'+item.orgname}}</label>
+                        </view>
+                        <block wx:else>
+                            <view class="data-v-5868d286" wx:if="{{item.acb00t==1}}">
+                                <label class="_span data-v-5868d286">匹配人数：<label class="_span data-v-5868d286">{{item.acb00u}}</label>人</label>
+                            </view>
+                            <view class="data-v-5868d286" wx:else>
+                                <label bindtap="__e" class="_span data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'handleFile',['$0'],[ [ ['employList','',index,'acb600'] ] ] ] ] ] ]}}" wx:if="{{item.aae016!=0}}">归档</label>
+                                <label bindtap="__e" class="_span data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'handleRefresh',['$0'],[ [ ['employList','',index,'acb600'] ] ] ] ] ] ]}}" wx:if="{{item.aae016!=0}}">刷新</label>
+                            </view>
+                        </block>
+                    </view>
+                    <view class="content data-v-5868d286">
+                        <label class="_span data-v-5868d286" wx:if="{{item.aae016!='99'&&item.acb00t==1}}">{{'归档备注：'+(item.acb00v?item.acb00v:'无')}}</label>
+                        <view class="data-v-5868d286" style="color:red;font-weight:500;">{{(item.acb602?item.acb602:'---')+'到期'}}</view>
+                    </view>
+                    <view class="foot data-v-5868d286">
+                        <label class="_span data-v-5868d286">{{'【工作地点】：'+item.acb605}}</label>
+                    </view>
+                </view>
+                <view class="control data-v-5868d286" wx:else>
+                    <view class="employTop data-v-5868d286">
+                        <view class="data-v-5868d286">
+                            <view class="data-v-5868d286">
+                                <label class="employName _span data-v-5868d286">{{item.aac003?item.aac003:'未知'}}</label>
+                                <label class="employName _span data-v-5868d286" title="{{item.aab004}}">{{'【'+(item.aab004?item.aab004:'未知')+'】'}}</label>
+                            </view>
+                            <view class="data-v-5868d286">
+                                <label class="personNumber _span data-v-5868d286">{{item.aac002?item.aac002:'未知'}}</label>
+                                <label class="salary _span data-v-5868d286">月工资：<label class="_span data-v-5868d286">{{item.acb00x?item.acb00x:0}}</label>元</label>
+                            </view>
+                        </view>
+                        <view class="data-v-5868d286" style="display:flex;gap:20rpx;">
+                            <label bindtap="__e" class="_span data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'toFilings',['$0','1'],[ [ ['employList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acb00y}}">续签</label>
+                            <label bindtap="__e" class="_span data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'toFilings',['$0','0'],[ [ ['employList','',index] ] ] ] ] ] ]}}" wx:if="{{!item.acb00y}}">备案</label>
+                            <label bindtap="__e" class="_span data-v-5868d286" data-event-opts="{{[ [ 'tap',[ [ 'toSecure',['$0'],[ [ ['employList','',index] ] ] ] ] ] ]}}" wx:if="{{item.acb00y}}">解除</label>
+                        </view>
+                    </view>
+                    <view class="content data-v-5868d286">
+                        <label class="_span data-v-5868d286">{{'甲方单位：'+(item.acb2b4?item.acb2b4:'未签约')}}</label>
+                        <label class="_span data-v-5868d286" wx:if="{{item.aae031}}">{{item.aae031+'到期'}}</label>
+                        <label class="_span data-v-5868d286">{{'续签数:'+(item.acb00z?item.acb00z:'0')}}</label>
+                    </view>
+                    <view class="foot data-v-5868d286" style="display:flex;justify-content:space-between;">
+                        <label class="_span data-v-5868d286">{{'协议开始时间：'+(item.aae030?item.aae030:'未签约')}}</label>
+                        <label class="_span data-v-5868d286">{{'联系电话：'+(item.aae005?item.aae005:'未签约')}}</label>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="12" class="data-v-5868d286" data-event-opts="{{[ [ '^close',[ ['closeFileModal'] ] ],[ '^input',[ [ '__set_model',[ '','showFileModal','$event',[] ] ] ] ] ]}}" mode="center" value="{{showFileModal}}" vueId="b4b07c2e-5" vueSlots="{{['default']}}" width="686rpx">
+        <view class="modal-box data-v-5868d286">
+            <view class="modal-title data-v-5868d286">
+                <view class="title-lt data-v-5868d286">
+                    <text class="data-v-5868d286">归档信息</text>
+                </view>
+            </view>
+            <view class="modal-center data-v-5868d286">
+                <view class="modal-item data-v-5868d286">
+                    <view class="tit data-v-5868d286">
+                        <text class="data-v-5868d286" style="color:red;">*</text>归档人数</view>
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-5868d286" data-event-opts="{{[ [ '^blur',[ ['validateNumAcb00u'] ] ],[ '^input',[ [ '__set_model',[ '','acb00u','$event',[] ] ] ] ] ]}}" placeholder="请输入归档人数(整数)" type="number" value="{{acb00u}}" vueId="{{'b4b07c2e-6'+','+'b4b07c2e-5'}}"></u-input>
+                </view>
+                <view class="modal-item data-v-5868d286">
+                    <view class="tit data-v-5868d286">归档备注</view>
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-5868d286" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acb00v','$event',[] ] ] ] ] ]}}" placeholder="请填写归档备注" type="textarea" value="{{acb00v}}" vueId="{{'b4b07c2e-7'+','+'b4b07c2e-5'}}"></u-input>
+                </view>
+            </view>
+            <view class="modal-bottom data-v-5868d286">
+                <u-button bind:__l="__l" bind:click="__e" class="modal-btn data-v-5868d286" data-event-opts="{{[ [ '^click',[ ['closeFileModal'] ] ] ]}}" vueId="{{'b4b07c2e-8'+','+'b4b07c2e-5'}}" vueSlots="{{['default']}}">取消</u-button>
+                <u-button bind:__l="__l" bind:click="__e" class="modal-btn data-v-5868d286" data-event-opts="{{[ [ '^click',[ ['saveArchivedInfo'] ] ] ]}}" type="primary" vueId="{{'b4b07c2e-9'+','+'b4b07c2e-5'}}" vueSlots="{{['default']}}">确定</u-button>
+            </view>
+        </view>
+    </u-popup>
+</view>

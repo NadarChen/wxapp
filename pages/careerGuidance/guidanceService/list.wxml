@@ -1,0 +1,20 @@
+<view class="page-box data-v-5f3a4540">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-5f3a4540" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="efe23874-1"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-5f3a4540" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-5f3a4540" isShow="{{noData}}" tip="暂无需求数据" vueId="efe23874-2"></yt-none>
+        <view class="list-box data-v-5f3a4540">
+            <view class="list-item data-v-5f3a4540" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-5f3a4540">{{''+(item.aac003||item.aab004)+''}}</view>
+                <view class="item-info data-v-5f3a4540">
+                    <view class="label data-v-5f3a4540">申请日期：</view>
+                    <view class="value data-v-5f3a4540">{{''+(item.adc705||'暂无')+''}}</view>
+                </view>
+                <view class="btns-box data-v-5f3a4540">
+                    <view bindtap="__e" class="btn data-v-5f3a4540" data-event-opts="{{[ [ 'tap',[ [ 'toConfirm',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{current==0}}">确认</view>
+                    <view bindtap="__e" class="btn data-v-5f3a4540" data-event-opts="{{[ [ 'tap',[ [ 'toFeedback',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{current==1}}">指导反馈</view>
+                    <view bindtap="__e" class="btn data-v-5f3a4540" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">查看详情</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

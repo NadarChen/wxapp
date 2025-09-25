@@ -1,0 +1,47 @@
+<view class="page-box data-v-02d853db">
+    <view class="navBar data-v-02d853db">
+        <view class="tabs-list data-v-02d853db">
+            <view class="tabs-item data-v-02d853db" wx:for="{{TabsList}}" wx:key="index">
+                <text bindtap="__e" class="{{['data-v-02d853db',current===index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[index] ] ] ] ]}}">{{item}}</text>
+            </view>
+        </view>
+    </view>
+    <view class="gdList data-v-02d853db">
+        <scroll-view bindscrolltolower="__e" class="data-v-02d853db" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:calc(100vh - 130rpx);">
+            <yt-none bind:__l="__l" class="data-v-02d853db" isShow="{{showGdlist}}" tip="暂无工单信息" vueId="5832a88b-1"></yt-none>
+            <view bindtap="__e" class="person-item data-v-02d853db" data-event-opts="{{[ [ 'tap',[ [ 'handleToDetail',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="job-title data-v-02d853db">
+                    <view class="job-name data-v-02d853db">{{''+(item.$orig.acb213?item.$orig.acb213:'---')+''}}<label class="ddState _span data-v-02d853db">{{item.f0}}</label>
+                    </view>
+                    <view class="job-price data-v-02d853db">薪资：<label class="price-num _span data-v-02d853db">{{item.$orig.acb2a3}}</label>{{'元-'+(item.$orig.acb2a4_desc?item.$orig.acb2a4_desc:'暂无')+''}}</view>
+                </view>
+                <view class="mid-info data-v-02d853db">
+                    <view class="ic ic_company _i data-v-02d853db" style="margin-right:8rpx;"></view>
+                    <view class="data-v-02d853db" wx:if="{{item.$orig.aab004}}">用工机构：<text class="data-v-02d853db">{{item.$orig.aab004?item.$orig.aab004:'---'}}</text>
+                    </view>
+                    <view class="data-v-02d853db" wx:if="{{item.$orig.aac003}}">用工个人：<text class="data-v-02d853db">{{item.$orig.aac003?item.$orig.aac003:'---'}}</text>
+                    </view>
+                </view>
+                <view class="mid-info last data-v-02d853db">
+                    <view class="ic ic-seat-gary _i data-v-02d853db" style="margin-right:8rpx;"></view>地址信息：<text class="data-v-02d853db">{{item.$orig.acb303}}</text>
+                </view>
+                <view class="time data-v-02d853db">工单时间：<text class="data-v-02d853db">{{(item.$orig.acb2a5?item.g0:'')+'~'+(item.$orig.acb2a6?item.g1:'')}}</text>
+                </view>
+                <view class="bottom-info data-v-02d853db">
+                    <u-dropdown bind:__l="__l" class="data-v-02d853db vue-ref-in-for" data-ref="uDropdown" titleSize="26" vueId="{{'5832a88b-2-'+index}}" vueSlots="{{['default']}}">
+                        <u-dropdown-item bind:__l="__l" class="data-v-02d853db" title="更多" vueId="{{'5832a88b-3-'+index+','+'5832a88b-2-'+index}}" vueSlots="{{['default']}}">
+                            <view class="slot-content data-v-02d853db">
+                                <view catchtap="__e" class="data-v-02d853db" data-event-opts="{{[ [ 'tap',[ [ 'handlecomplate',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}">维权</view>
+                                <view catchtap="__e" class="data-v-02d853db" data-event-opts="{{[ [ 'tap',[ [ 'handleApplyCancel',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:if="{{item.$orig.acc3a1==2}}">取消工单</view>
+                            </view>
+                        </u-dropdown-item>
+                    </u-dropdown>
+                    <u-button bind:__l="__l" catch:click="__e" class="data-v-02d853db" customStyle="{{customStyleActive}}" data-custom-hidden="{{!(item.$orig.acc3a1==2)}}" data-event-opts="{{[ [ '^click',[ [ 'handleConfirmFinish',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'5832a88b-4-'+index}}" vueSlots="{{['default']}}">完成</u-button>
+                    <u-button bind:__l="__l" catch:click="__e" class="data-v-02d853db" customStyle="{{customStyle}}" data-custom-hidden="{{!(item.$orig.acc3a1==3&&item.$orig.acb2b9==1)}}" data-event-opts="{{[ [ '^click',[ [ 'handleApplyCancelConfirm',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'5832a88b-5-'+index}}" vueSlots="{{['default']}}">确认取消</u-button>
+                    <u-button bind:__l="__l" catch:click="__e" class="data-v-02d853db" customStyle="{{customStyleActive}}" data-custom-hidden="{{!(item.$orig.acc3a1==5&&item.$orig.acb2b9==1)}}" data-event-opts="{{[ [ '^click',[ [ 'handleConfirm',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'5832a88b-6-'+index}}" vueSlots="{{['default']}}">确认完成</u-button>
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-02d853db" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'handleOn',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'5832a88b-7-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acc3a1==6}}">工单评价</u-button>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

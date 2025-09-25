@@ -1,0 +1,28 @@
+<view class="page-box data-v-7dae3034">
+    <view class="cont data-v-7dae3034" style="{{'padding-bottom:'+paddingBottom+'rpx'+';'}}">
+        <view class="cont-null data-v-7dae3034" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-7dae3034" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-7dae3034">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item data-v-7dae3034" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+            <view class="cont-item-title c-flex data-v-7dae3034">
+                <view class="c-flex-1 cont-item-title-value data-v-7dae3034">{{item.aac003+'-提交请假'}}</view>
+                <view class="cont-item-title-time data-v-7dae3034">{{''+(item.bae004!==null&&item.bae004!==''?item.bae004:item.bae001)+''}}</view>
+            </view>
+            <view class="cont-item-row data-v-7dae3034">
+                <view class="cont-item-row-label data-v-7dae3034">开始时间：</view>{{item.bdc001+''}}</view>
+            <view class="cont-item-row data-v-7dae3034">
+                <view class="cont-item-row-label data-v-7dae3034">结束时间：</view>{{item.bdc002+''}}</view>
+            <view class="cont-item-row data-v-7dae3034">
+                <view class="cont-item-row-label data-v-7dae3034">培训班级：</view>{{item.bdf037+''}}</view>
+            <view class="cont-item-row data-v-7dae3034">
+                <view class="cont-item-row-label data-v-7dae3034">请假原因：</view>{{item.bdc003+''}}</view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-7dae3034" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="38185752-1" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <view class="leave-bottom data-v-7dae3034" wx:if="{{$root.m0}}">
+        <view class="leave-bottom-box data-v-7dae3034">
+            <view bindtap="__e" class="leave-bottom-botton data-v-7dae3034" data-event-opts="{{[ [ 'tap',[ [ 'addPage',['$event'] ] ] ] ]}}">新增请假</view>
+        </view>
+    </view>
+</view>

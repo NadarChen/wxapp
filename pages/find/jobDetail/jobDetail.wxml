@@ -1,0 +1,166 @@
+<view class="page-box data-v-87283aa0">
+    <back-index bind:__l="__l" class="data-v-87283aa0" types="{{false}}" vueId="5dde1754-1"></back-index>
+    <view class="detail-box data-v-87283aa0">
+        <view class="detail-box-top data-v-87283aa0">
+            <view class="job-base-info data-v-87283aa0">
+                <view class="job-item data-v-87283aa0">
+                    <view class="job-info data-v-87283aa0">
+                        <view class="job-top data-v-87283aa0">
+                            <view class="job-name data-v-87283aa0">{{jobItem.acb213||'--'}}</view>
+                            <view class="job-money data-v-87283aa0">{{jobItem.slary||'--'}}</view>
+                        </view>
+                        <view class="job-decr data-v-87283aa0">
+                            <view class="decr-item data-v-87283aa0">
+                                <u-image bind:__l="__l" class="decr-img data-v-87283aa0" mode="widthFix" src="{{baseImgUrl+'/static/images/ic_position.png'}}" vueId="5dde1754-2" width="24rpx"></u-image>
+                                <text class="data-v-87283aa0">{{jobItem.acb215Desc||'未知'}}</text>
+                            </view>
+                            <view class="decr-item data-v-87283aa0">
+                                <u-image bind:__l="__l" class="decr-img data-v-87283aa0" mode="widthFix" src="{{baseImgUrl+'/static/images/ic_work.png'}}" vueId="5dde1754-3" width="32rpx"></u-image>
+                                <text class="data-v-87283aa0">{{jobItem.acc217Desc?jobItem.acc217Desc:'经验不限'}}</text>
+                            </view>
+                            <view class="decr-item data-v-87283aa0">
+                                <u-image bind:__l="__l" class="decr-img data-v-87283aa0" height="32rpx" mode="widthFix" src="{{baseImgUrl+'/static/images/ic_education.png'}}" vueId="5dde1754-4" width="32rpx"></u-image>
+                                <text class="data-v-87283aa0">{{jobItem.aac011Desc?jobItem.aac011Desc:'学历不限'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="job-man data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ [ 'phoneCall',['$event'] ] ] ] ]}}">
+                        <view class="man-lt data-v-87283aa0">
+                            <u-image bind:__l="__l" class="data-v-87283aa0" height="100rpx" shape="circle" src="{{headUrl}}" vueId="5dde1754-5" width="100rpx"></u-image>
+                        </view>
+                        <view class="man-rt data-v-87283aa0">
+                            <view class="man-info data-v-87283aa0">
+                                <text class="man-name data-v-87283aa0">{{jobItem.acb224}}</text>
+                            </view>
+                            <view class="man-phone data-v-87283aa0">
+                                <u-image bind:__l="__l" class="data-v-87283aa0" height="26" src="{{baseImgUrl+'/static/images/ic_p.png'}}" vueId="5dde1754-6" width="26"></u-image>
+                                <view class="man-company data-v-87283aa0">{{jobItem.acb225_t}}</view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                <view class="job-nav data-v-87283aa0">
+                    <view class="job-nav-list _ul data-v-87283aa0">
+                        <view bindtap="__e" class="{{['job-nav-list-item','_li','data-v-87283aa0',jobActive==item.id?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'changeScrollTop',['$0'],[ [ ['jobNav','id',item.id,'id'] ] ] ] ] ] ]}}" wx:for="{{jobNav}}" wx:for-index="__i0__" wx:key="id">{{''+item.title+''}}<label class="job-line _span data-v-87283aa0" wx:if="{{jobActive==item.id}}"></label>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="job-company-info data-v-87283aa0">
+            <scroll-view bindscroll="__e" class="scroll-Y data-v-87283aa0" data-event-opts="{{[ [ 'scroll',[ [ 'scroll',['$event'] ] ] ] ]}}" scrollIntoView="{{intoIndex}}" scrollTop="{{scrollTop}}" scrollWithAnimation="{{true}}" scrollY="true">
+                <view bindtouchend="__e" bindtouchstart="__e" class="job-detail data-v-87283aa0" data-event-opts="{{[ [ 'touchstart',[ [ 'touchStart',['$event'] ] ] ],[ 'touchend',[ [ 'touchEnd',['$event'] ] ] ] ]}}" id="scroll-out">
+                    <view class="detail-item data-v-87283aa0" id="scroll0">
+                        <view class="detail-item-next data-v-87283aa0">
+                            <view class="detail-title data-v-87283aa0">职位介绍</view>
+                            <view class="detail-con data-v-87283aa0">
+                                <view class="welfare-group data-v-87283aa0" wx:if="{{jobItem.acb214}}">
+                                    <text class="welfare-item data-v-87283aa0">{{jobItem.aac011Desc}}</text>
+                                    <text class="welfare-item data-v-87283aa0">{{jobItem.acb469Desc}}</text>
+                                </view>
+                                <view class="welfare-group data-v-87283aa0" wx:if="{{jobItem.acb214}}">
+                                    <text class="welfare-item data-v-87283aa0" wx:for="{{$root.l0}}" wx:key="index">{{item}}</text>
+                                </view>
+                                <view class="welfare-group data-v-87283aa0" wx:else>
+                                    <text class="welfare-item data-v-87283aa0">福利面议</text>
+                                </view>
+                                <u-read-more bind:__l="__l" class="data-v-87283aa0 vue-ref" closeText="展开" data-ref="uReadMore" showHeight="{{630}}" toggle="{{true}}" vueId="5dde1754-7" vueSlots="{{['default']}}">
+                                    <view class="rich-html _div data-v-87283aa0">{{jobItem.acb216}}</view>
+                                </u-read-more>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="detail-item data-v-87283aa0" id="scroll1">
+                        <view class="detail-title data-v-87283aa0">工作地点<view bindtap="__e" class="_p data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ [ 'fnToAddress',['$event'] ] ] ] ]}}" id="nav-btn">
+                                <u-icon bind:__l="__l" class="data-v-87283aa0" color="#145EFF" name="map-fill" vueId="5dde1754-8"></u-icon>
+                                <label class="_span data-v-87283aa0">导航</label>
+                            </view>
+                        </view>
+                        <view class="detail-con data-v-87283aa0">
+                            <view class="data-v-87283aa0" style="margin-bottom:12rpx;">{{jobItem.addr}}</view>
+                            <view class="detail-map data-v-87283aa0" wx:if="{{showMap}}">
+                                <map class="data-v-87283aa0" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" style="width:100%;height:312rpx;"></map>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="detail-item data-v-87283aa0" id="scroll2">
+                        <view class="detail-title data-v-87283aa0">公司信息</view>
+                        <view class="detail-con data-v-87283aa0">
+                            <view bindtap="__e" class="company-item data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyDetail',['$0'],['jobItem.aab001'] ] ] ] ]}}">
+                                <view class="company-lt data-v-87283aa0">
+                                    <u-image bind:__l="__l" class="company-icon data-v-87283aa0" height="68rpx" slot="icon" src="{{jobItem.companyLogo}}" vueId="5dde1754-9" width="68rpx"></u-image>
+                                    <view class="info-decr data-v-87283aa0">
+                                        <view class="company-name data-v-87283aa0">{{jobItem.aab004||'--'}}</view>
+                                        <view class="company-decr data-v-87283aa0">{{''+(jobItem.aab019Desc?jobItem.aab019Desc:'--')+' |\n\t\t\t\t\t\t\t\t\t\t\t'+(jobItem.aab022Desc?jobItem.aab022Desc:'未知行业')+' |\n\t\t\t\t\t\t\t\t\t\t\t'+(jobItem.aab056Desc?jobItem.aab056Desc:'未知规模')+''}}</view>
+                                    </view>
+                                </view>
+                                <view class="company-rt data-v-87283aa0">
+                                    <u-icon bind:__l="__l" class="data-v-87283aa0" color="#CCCCCC" name="arrow-right" size="20" vueId="5dde1754-10"></u-icon>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                    <view class="detail-item data-v-87283aa0" id="scroll3">
+                        <view class="detail-title data-v-87283aa0">精选职位</view>
+                        <view class="job-card data-v-87283aa0" wx:if="{{$root.g0>0}}">
+                            <view class="job-card-item data-v-87283aa0" wx:for="{{$root.l1}}" wx:key="index">
+                                <view bindtap="__e" class="job-item-name-salary data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobDetail',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}">
+                                    <text class="job-item-name data-v-87283aa0">{{item.$orig.acb213}}</text>
+                                    <text class="job-item-salary data-v-87283aa0">{{item.$orig.salary}}</text>
+                                </view>
+                                <view class="job-require data-v-87283aa0">{{''+item.$orig.require+''}}</view>
+                                <view class="job-recurite-person data-v-87283aa0">
+                                    <view bindtap="__e" class="recurite-person-info data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}" data-event-params="{{ { item:item.$orig } }}">
+                                        <u-image bind:__l="__l" class="data-v-87283aa0" height="42rpx" mode="aspectFill" src="{{item.$orig.aae707}}" vueId="{{'5dde1754-11-'+index}}" width="42rpx"></u-image>
+                                        <text class="data-v-87283aa0">{{item.$orig.aab004}}</text>
+                                        <text class="data-v-87283aa0">{{item.g1}}</text>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="data-v-87283aa0" wx:else>
+                            <u-empty bind:__l="__l" class="data-v-87283aa0" mode="data" text="暂无精选职位" vueId="5dde1754-12"></u-empty>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+        <view class="detail-bottom data-v-87283aa0">
+            <view class="bottom-lt data-v-87283aa0">
+                <view bindtap="__e" class="bottom-btn data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ ['toWebView'] ] ] ]}}">
+                    <u-icon bind:__l="__l" class="data-v-87283aa0" color="{{isShare?'#145EFF':'#999999'}}" hoverClass="iconHover" name="error-circle" size="40" vueId="5dde1754-13"></u-icon>
+                    <text class="data-v-87283aa0" style="{{'color:'+(isShare?'#145EFF':'#999999')+';'}}">{{isShare?'已分享':'投诉'}}</text>
+                </view>
+                <view bindtap="__e" class="bottom-btn data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ ['handleChat'] ] ] ]}}">
+                    <button class="sharebtn data-v-87283aa0" hoverClass="iconHover">
+                        <u-icon bind:__l="__l" class="data-v-87283aa0" name="chat" size="46" vueId="5dde1754-14"></u-icon>
+                    </button>
+                    <text class="data-v-87283aa0">聊天</text>
+                </view>
+                <view bindtap="__e" class="bottom-btn data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ ['handleCollection'] ] ] ]}}">
+                    <u-icon bind:__l="__l" class="data-v-87283aa0" color="{{isCollect?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="5dde1754-15"></u-icon>
+                    <text class="data-v-87283aa0" style="{{'color:'+(isCollect?'#145EFF':'#999999')+';'}}">{{isCollect?'已收藏':'收藏'}}</text>
+                </view>
+            </view>
+            <view class="bottom-rt data-v-87283aa0">
+                <u-button bind:__l="__l" bind:click="__e" class="data-v-87283aa0" data-event-opts="{{[ [ '^click',[ ['e1'] ] ] ]}}" type="primary" vueId="5dde1754-16" vueSlots="{{['default']}}">{{isApply?'已投递':'投递简历'}}</u-button>
+            </view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" borderRadius="14" class="data-v-87283aa0" closeable="{{false}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','showDelivePopup','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{showDelivePopup}}" vueId="5dde1754-17" vueSlots="{{['default']}}">
+        <view class="popup_box data-v-87283aa0">
+            <view class="popup-title data-v-87283aa0">选择你要投递的简历</view>
+            <scroll-view class="data-v-87283aa0" scrollY="true" style="height:400rpx;margin-bottom:50rpx;">
+                <view bindtap="__e" class="popup_item data-v-87283aa0" data-event-opts="{{[ [ 'tap',[ [ 'setAcc200',['$0'],[ [ ['resumeList','acc200',item.$orig.acc200] ] ] ] ] ] ]}}" wx:for="{{$root.l2}}" wx:for-index="__i1__" wx:key="acc200">
+                    <view class="popup-title-Delive data-v-87283aa0">{{''+item.$orig.acc201+''}}</view>
+                    <view class="popup_info data-v-87283aa0">
+                        <text class="data-v-87283aa0">{{item.$orig.aac003}}</text>
+                        <text class="data-v-87283aa0" wx:if="{{item.g2}}">期望职位:</text>
+                        <label class="_span data-v-87283aa0" wx:for="{{item.$orig.cc21List}}" wx:for-item="one" wx:key="index">{{one.aca112_cc21}}</label>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+    <u-modal bind:__l="__l" bind:cancel="__e" bind:confirm="__e" bind:input="__e" cancelText="否" class="data-v-87283aa0" confirmText="是" content="{{tipContent}}" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^cancel',[ ['cancel'] ] ],[ '^input',[ [ '__set_model',[ '','showModal','$event',[] ] ] ] ] ]}}" showCancelButton="{{true}}" value="{{showModal}}" vueId="5dde1754-18"></u-modal>
+</view>

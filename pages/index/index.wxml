@@ -1,0 +1,56 @@
+<view class="page-box data-v-57280228">
+    <nav-bar-index background="{{ { background:'rgba(0, 78, 219)' } }}" bind:__l="__l" bind:changeAddr="__e" bind:changeKey="__e" class="data-v-57280228 vue-ref" data-event-opts="{{[ [ '^changeKey',[ ['changeKey'] ] ],[ '^changeAddr',[ ['changeAddr'] ] ] ]}}" data-ref="indexNavbar" imgHeight="684" navBackGround="{{navBackGroundType}}" userInfo="{{userInfo}}" vueId="8dd740cc-1"></nav-bar-index>
+    <view class="page-custom pbTab index-style data-v-57280228">
+        <view class="index-wrap data-v-57280228">
+            <view class="wrap-con-top data-v-57280228">
+                <view class="nav-list data-v-57280228">
+                    <view class="nav-item uni-bg-red data-v-57280228">
+                        <view bindtap="__e" class="{{['nav-item-list','data-v-57280228',!val.imgUrl?'show-nav-item-list':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'fnToSkip',['$0'],[ [ ['navListTop','',key] ] ] ] ] ] ]}}" wx:for="{{navListTop}}" wx:for-index="key" wx:for-item="val" wx:key="key">
+                            <u-image bind:__l="__l" class="data-v-57280228" height="56rpx" src="{{val.imgUrl}}" style="display:inline-block;margin-bottom:14rpx;" vueId="{{'8dd740cc-2-'+key}}" width="56rpx"></u-image>
+                            <view class="data-v-57280228">{{val.name}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="wrap-con data-v-57280228">
+                <view class="nav-list data-v-57280228">
+                    <view class="nav-item uni-bg-red data-v-57280228">
+                        <view bindtap="__e" class="{{['nav-item-list','data-v-57280228',!val.imgUrl?'show-nav-item-list':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'fnToSkip',['$0'],[ [ ['navList','',key] ] ] ] ] ] ]}}" wx:for="{{navList}}" wx:for-index="key" wx:for-item="val" wx:key="key">
+                            <u-image bind:__l="__l" class="data-v-57280228" height="{{132}}" src="{{val.imgUrl}}" style="display:inline-block;" vueId="{{'8dd740cc-3-'+key}}" width="{{124}}"></u-image>
+                            <view class="data-v-57280228">{{val.name}}</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="report-list data-v-57280228">
+            <view class="report-title data-v-57280228">
+                <view class="title-lt data-v-57280228">
+                    <view class="ic ic-hot _i data-v-57280228"></view>
+                    <text class="data-v-57280228">热门业务</text>
+                </view>
+                <view bindtap="__e" class="title-rt data-v-57280228" data-event-opts="{{[ [ 'tap',[ [ 'handleMoreApply',['$event'] ] ] ] ]}}">更多+</view>
+            </view>
+            <view class="report-item data-v-57280228">
+                <view bindtap="__e" class="item-detail data-v-57280228" data-event-opts="{{[ [ 'tap',[ [ 'handleApply',['$0'],[ [ ['policyReport','',index] ] ] ] ] ] ]}}" wx:for="{{policyReport}}" wx:key="index">
+                    <u-image bind:__l="__l" class="data-v-57280228" mode="scaleToFill" src="{{item.imgUrl}}" vueId="{{'8dd740cc-4-'+index}}"></u-image>
+                    <view class="item-text data-v-57280228">{{item.text}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <tab-bar-index barType="0" bind:__l="__l" class="data-v-57280228 vue-ref" current_menu="{{0}}" data-ref="indexTabbar" vueId="8dd740cc-5"></tab-bar-index>
+    <u-modal bind:__l="__l" bind:input="__e" class="data-v-57280228" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','agreeShow','$event',[] ] ] ] ] ]}}" showConfirmButton="{{false}}" title="个人信息保护政策" titleStyle="{{ { fontSize:'32rpx',color:'#333333',fontWeight:'bold' } }}" value="{{agreeShow}}" vueId="8dd740cc-6" vueSlots="{{['default']}}">
+        <view class="agree-con data-v-57280228">
+            <view bindtap="__e" class="agree-decr data-v-57280228" data-event-opts="{{[ [ 'tap',[ [ 'agreePrivacy',['$event'] ] ] ] ]}}">
+                <view class="agree-item data-v-57280228">感谢您信任并使用云南云招聘，依据最新法律要求，我们更新了隐私政策。请您仔细阅读<text class="data-v-57280228">《个人信息保护政策》</text>，并确认了解我们对您的个人信息的处理原则。</view>
+                <view class="agree-item data-v-57280228">如您同意该协议，请点击“我已阅读并同意”后，继续使用我们的产品和服务，我们依法全力保护您的个人信息安全。</view>
+            </view>
+            <view class="agree-bottom data-v-57280228">
+                <view bindtap="__e" class="agree-btn data-v-57280228" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">我已阅读并同意</view>
+            </view>
+        </view>
+    </u-modal>
+    <u-modal bind:__l="__l" bind:cancel="__e" bind:confirm="__e" bind:input="__e" cancelText="放弃" class="data-v-57280228" content="您有待填写的问卷调查,现在去填写？" data-event-opts="{{[ [ '^confirm',[ ['questionnaireConfirm'] ] ],[ '^cancel',[ ['questionnaireCancel'] ] ],[ '^input',[ [ '__set_model',[ '','questionnaireShow','$event',[] ] ] ] ] ]}}" showCancelButton="{{true}}" value="{{questionnaireShow}}" vueId="8dd740cc-7"></u-modal>
+    <rich-text-modal bind:__l="__l" bind:close="__e" class="data-v-57280228" content="{{currentNotice.content}}" data-event-opts="{{[ [ '^close',[ ['e1'] ] ] ]}}" maskClosable="{{currentNotice.isMask}}" show="{{showRichTextModal}}" title="{{currentNotice.title||'通知'}}" vueId="8dd740cc-8"></rich-text-modal>
+</view>

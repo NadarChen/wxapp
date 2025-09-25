@@ -1,0 +1,193 @@
+<view class="page-box">
+    <back-index bind:__l="__l" vueId="69196386-1"></back-index>
+    <view class="content-box">
+        <view class="headImg-box">
+            <view bindtap="__e" class="headImg" data-event-opts="{{[ [ 'tap',[ [ 'previewImage',['$event'] ] ] ] ]}}">
+                <u-image bind:__l="__l" height="94rpx" shape="circle" src="{{headImg}}" vueId="69196386-2" width="94rpx"></u-image>
+            </view>
+            <view bindtap="__e" class="r-text" data-event-opts="{{[ [ 'tap',[ [ 'chooseAvatar',['$event'] ] ] ] ]}}">修改头像</view>
+        </view>
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>姓名</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aac003','$event',[] ] ] ] ] ]}}" placeholder="请填写姓名" type="text" value="{{aac003}}" vueId="69196386-3"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>证件号码</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^blur',[ ['fnAac002Blur'] ] ],[ '^input',[ [ '__set_model',[ '','aac002','$event',[] ] ] ] ] ]}}" disabled="{{disabled}}" placeholder="请填写证件号码,如:身份证号" type="text" value="{{aac002}}" vueId="69196386-4"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>性别</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','aac004_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择性别" type="text" value="{{aac004_dsc}}" vueId="69196386-5"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac004'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac004','$event',[] ],['showObj'] ] ] ] ]}}" disabled="{{true}}" list="{{$root.g0}}" value="{{showObj.aac004}}" vueId="69196386-6"></u-select>
+                </view>
+            </view>
+        </view>
+        <view class="jobTime-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>出生日期</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','aac006','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请填写出生日期" type="text" value="{{aac006}}" vueId="69196386-7"></u-input>
+                    <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['changeDate'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac006','$event',[] ],['showObj'] ] ] ] ]}}" defaultTime="{{defaultTime}}" endYear="{{$root.g1-1}}" maskCloseAble="{{true}}" mode="time" params="{{dateParams}}" showTimeTag="{{false}}" startYear="1920" value="{{showObj.aac006}}" vueId="69196386-8"></u-picker>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>联系电话</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle2}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aae005','$event',[] ] ] ] ] ]}}" disabled="{{true}}" maxlength="{{11}}" placeholder="请填写联系电话" type="number" value="{{aae005}}" vueId="69196386-9"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>民族</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e2'] ] ],[ '^input',[ [ '__set_model',[ '','aac005_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择族别" type="text" value="{{aac005_dsc}}" vueId="69196386-10"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac005'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac005','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g2}}" value="{{showObj.aac005}}" vueId="69196386-11"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-12"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>学历</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e3'] ] ],[ '^input',[ [ '__set_model',[ '','aac011_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择学历" type="text" value="{{aac011_dsc}}" vueId="69196386-13"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac011'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac011','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g3}}" value="{{showObj.aac011}}" vueId="69196386-14"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-15"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>户口所在地行政区划</view>
+                <view class="input-box">
+                    <yt-address bind:__l="__l" bind:change="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^change',[ ['addressBackAab301'] ] ],[ '^input',[ [ '__set_model',[ '','aac010','$event',[] ] ] ] ] ]}}" inputAlign="left" placeholder="请选择户口所在地行政区划" value="{{aac010}}" vueId="69196386-16"></yt-address>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-17"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>户口所在地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aac010_a','$event',[] ] ] ] ] ]}}" placeholder="请填写户口所在地址" type="text" value="{{aac010_a}}" vueId="69196386-18"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>常住地行政区划</view>
+                <view class="input-box">
+                    <yt-address bind:__l="__l" bind:change="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^change',[ ['addressBackAae006'] ] ],[ '^input',[ [ '__set_model',[ '','aae006','$event',[] ] ] ] ] ]}}" inputAlign="left" placeholder="请选择常住地行政区划" value="{{aae006}}" vueId="69196386-19"></yt-address>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-20"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>常住地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aae006_a','$event',[] ] ] ] ] ]}}" placeholder="请填写常住地址" type="text" value="{{aae006_a}}" vueId="69196386-21"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">工作年限</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e4'] ] ],[ '^input',[ [ '__set_model',[ '','acc217_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择工作年限" type="text" value="{{acc217_dsc}}" vueId="69196386-22"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc217'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc217','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g4}}" value="{{showObj.acc217}}" vueId="69196386-23"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-24"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">电子邮箱</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aae015','$event',[] ] ] ] ] ]}}" placeholder="请填写电子邮箱地址" type="text" value="{{aae015}}" vueId="69196386-25"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">户口性质</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e5'] ] ],[ '^input',[ [ '__set_model',[ '','aac009_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择户口性质" type="text" value="{{aac009_dsc}}" vueId="69196386-26"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmaac009'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac009','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g5}}" value="{{showObj.aac009}}" vueId="69196386-27"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-28"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">政治面貌</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e6'] ] ],[ '^input',[ [ '__set_model',[ '','aac024_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择政治面貌" type="text" value="{{aac024_dsc}}" vueId="69196386-29"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac024'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac024','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g6}}" value="{{showObj.aac024}}" vueId="69196386-30"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-31"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">婚姻状况</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e7'] ] ],[ '^input',[ [ '__set_model',[ '','aac017_dsc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择婚姻状况" type="text" value="{{aac017_dsc}}" vueId="69196386-32"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac017'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac017','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g7}}" value="{{showObj.aac017}}" vueId="69196386-33"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="69196386-34"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">毕业学校</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aac045','$event',[] ] ] ] ] ]}}" placeholder="请填写学校名称" type="text" value="{{aac045}}" vueId="69196386-35"></u-input>
+                </view>
+            </view>
+        </view>
+        <view>
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="69196386-36" vueSlots="{{['default']}}">确认并保存</u-button>
+        </view>
+    </view>
+</view>

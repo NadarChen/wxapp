@@ -1,0 +1,14 @@
+<view class="out-box data-v-4be2d51a">
+    <view class="inner_box data-v-4be2d51a">
+        <view class="box_title data-v-4be2d51a">紧缺人才趋势</view>
+    </view>
+    <view class="inner_content data-v-4be2d51a">
+        <u-image bind:__l="__l" class="data-v-4be2d51a" mode="widthFix" src="{{imgSrc+'line1.png'}}" vueId="67c499f3-1" width="100%"></u-image>
+    </view>
+    <view class="inner_box data-v-4be2d51a">
+        <view class="box_title data-v-4be2d51a">紧缺人才分布(前五)</view>
+    </view>
+    <view class="inner_content data-v-4be2d51a">
+        <u-image bind:__l="__l" class="data-v-4be2d51a" mode="widthFix" src="{{imgSrc+'bar1.png'}}" vueId="67c499f3-2" width="100%"></u-image>
+    </view>
+</view>

@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "找工作",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "back-index": "/components/backIndex/backIndex",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "tab-bar-index": "/components/tabBar-index/tabBar-index",
+        "screen": "/components/screen/screen"
+    }
+}

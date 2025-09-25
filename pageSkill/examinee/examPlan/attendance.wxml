@@ -1,0 +1,53 @@
+<view class="page-box data-v-c8ce6400">
+    <view class="page-bg data-v-c8ce6400">
+        <image class="data-v-c8ce6400" src="{{avatar}}" style="width:120rpx;height:120rpx;margin:20rpx;"></image>
+        <view class="data-v-c8ce6400">
+            <view class="fb-txt1 data-v-c8ce6400">{{userName}}</view>
+            <view class="fb-txt2 data-v-c8ce6400">{{'人员类型：'+roleName}}</view>
+        </view>
+    </view>
+    <view class="fb-box data-v-c8ce6400">
+        <view class="plan-title data-v-c8ce6400">
+            <view class="plan-center data-v-c8ce6400">
+                <image class="tag-img data-v-c8ce6400" src="{{plan1}}" wx:if="{{item.bdz050=='1'}}"></image>
+                <image class="tag-img data-v-c8ce6400" src="{{plan2}}" wx:if="{{item.bdz050=='2'}}"></image>
+                <image class="tag-img data-v-c8ce6400" src="{{plan3}}" wx:if="{{item.bdz050=='3'}}"></image>
+                <view class="plan-item-ti data-v-c8ce6400">{{item.bdz011}}</view>
+            </view>
+        </view>
+        <view class="plan-desc data-v-c8ce6400">
+            <view class="plan-left data-v-c8ce6400">开始时间：</view>
+            <view class="plan-right data-v-c8ce6400">{{item.bdz048}}</view>
+        </view>
+        <view class="plan-desc data-v-c8ce6400" wx:if="{{$root.g0}}">
+            <view class="plan-left data-v-c8ce6400">考场地址：</view>
+            <view class="plan-right data-v-c8ce6400">{{targetPoint.address}}</view>
+        </view>
+        <view class="plan-desc data-v-c8ce6400" wx:if="{{$root.g1}}">
+            <view class="plan-left data-v-c8ce6400">考场坐标：</view>
+            <view class="plan-right data-v-c8ce6400">{{targetPoint.lat+','+targetPoint.lng}}</view>
+        </view>
+        <view class="plan-desc-bottom data-v-c8ce6400"></view>
+        <view class="attedn-box data-v-c8ce6400">
+            <view bindtap="__e" class="attedn-box-btn data-v-c8ce6400" data-event-opts="{{[ [ 'tap',[ ['exeSignIn'] ] ] ]}}" wx:if="{{!isSuccess}}">
+                <view class="data-v-c8ce6400" style="margin-bottom:20rpx;">签到打卡</view>
+                <view class="data-v-c8ce6400">{{currentTime}}</view>
+            </view>
+            <view class="data-v-c8ce6400" wx:if="{{isSuccess}}">
+                <image class="data-v-c8ce6400" src="{{attend}}" style="width:204rpx;height:210rpx;"></image>
+                <view class="data-v-c8ce6400" style="margin-top:20rpx;text-align:center;">签到成功</view>
+            </view>
+            <view class="location-info data-v-c8ce6400" wx:else>
+                <view class="li-address data-v-c8ce6400">
+                    <view class="data-v-c8ce6400" wx:if="{{$root.g2}}">{{'地址：'+location.address+''}}</view>
+                    <view class="data-v-c8ce6400" wx:if="{{$root.g3}}">{{'坐标：('+location.lat+','+location.lng+')'+''}}</view>
+                </view>
+                <view class="li-tip data-v-c8ce6400">
+                    <u-alert-tips bind:__l="__l" class="li-tip-msg data-v-c8ce6400" title="{{tip}}" type="{{tipType}}" vueId="50fd19f4-1"></u-alert-tips>
+                    <text bindtap="__e" class="li-tip-refresh data-v-c8ce6400" data-event-opts="{{[ [ 'tap',[ [ 'getCurrentLocation',[true] ] ] ] ]}}">{{refreshText}}</text>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="footer data-v-c8ce6400"></view>
+</view>

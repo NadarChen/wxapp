@@ -1,0 +1,100 @@
+.search-box.data-v-634cc874 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    display: -webkit-flex;
+    display: flex;
+    height: 108rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 0 32rpx;
+}
+
+.search-box .add-qingjia .fb.data-v-634cc874 {
+    color: #145eff;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    padding-left: 8rpx;
+}
+
+.content-box.data-v-634cc874 {
+    height: 100%;
+}
+
+.content-box .headerBox.data-v-634cc874 {
+    margin-top: 20rpx;
+}
+
+.content-box .swiper-box.data-v-634cc874 {
+    height: calc(100% - 260rpx);
+    padding: 24rpx;
+}
+
+.content-box .swiper-box .list-item.data-v-634cc874 {
+    background: #fff;
+    border-radius: 6rpx;
+    box-shadow: 0 4rpx 12rpx 0 #ebebf0;
+    margin-bottom: 24rpx;
+    padding: 24rpx;
+}
+
+.content-box .swiper-box .list-item .item-title.data-v-634cc874 {
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 900;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    overflow: hidden;
+    padding-right: 8rpx;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.content-box .swiper-box .list-item .item-title .right-style.data-v-634cc874 {
+    font-size: 28rpx;
+    font-weight: 500;
+}
+
+.content-box .swiper-box .list-item .item-title .wait.data-v-634cc874 {
+    color: #3854eb;
+}
+
+.content-box .swiper-box .list-item .item-title .pass.data-v-634cc874 {
+    color: #29d5a8;
+}
+
+.content-box .swiper-box .list-item .item-title .not-pass.data-v-634cc874 {
+    color: #f92b2a;
+}
+
+.content-box .swiper-box .list-item .left-row1.data-v-634cc874 {
+    border-bottom: 1rpx dotted #999;
+    font-family: PingFang SC;
+    font-size: 26rpx;
+    font-weight: 400;
+    padding: 24rpx 0;
+}
+
+.content-box .swiper-box .list-item .left-row1 text.data-v-634cc874 {
+    color: #999;
+    margin-left: 4rpx;
+}
+
+.content-box .swiper-box .list-item .left-row2.data-v-634cc874 {
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFang SC;
+    font-size: 26rpx;
+    font-weight: 400;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-top: 24rpx;
+}
+
+.content-box .swiper-box .list-item .left-row2 .left-row text.data-v-634cc874 {
+    color: #999;
+}

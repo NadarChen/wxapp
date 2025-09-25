@@ -1,0 +1,41 @@
+<view class="faceAuthentication">
+    <view class="yt-business-top">
+        <view class="step-box">
+            <view class="circle-box _div" style="{{'width:'+(current==0?'0%':current==1?'50%':'100%')+';'}}">
+                <view class="circle-out"></view>
+                <view class="circle-center"></view>
+            </view>
+        </view>
+        <view class="step-title-box">
+            <view class="{{['_div',true?'step-title-li':'',current==0?'step-title-li-active':'']}}">基本信息</view>
+            <view class="{{['_div',true?'step-title-li':'',current==1?'step-title-li-active':'']}}">人脸认证</view>
+            <view class="{{['_div',true?'step-title-li':'',current==2?'step-title-li-active':'']}}">完善信息</view>
+        </view>
+    </view>
+    <u-form bind:__l="__l" class="vue-ref" data-custom-hidden="{{!(current==0)}}" data-ref="uForm" model="{{form}}" vueId="6edc184a-1" vueSlots="{{['default']}}">
+        <view class="form-box">
+            <u-form-item bind:__l="__l" label="姓名" labelWidth="{{labelWidth}}" prop="aac003" required="{{true}}" vueId="{{'6edc184a-2'+','+'6edc184a-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.aac003}}" vueId="{{'6edc184a-3'+','+'6edc184a-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="身份证号" labelWidth="{{labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'6edc184a-4'+','+'6edc184a-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'6edc184a-5'+','+'6edc184a-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="电话号码" labelWidth="{{labelWidth}}" prop="aac067" required="{{true}}" vueId="{{'6edc184a-6'+','+'6edc184a-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac067','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aac067}}" vueId="{{'6edc184a-7'+','+'6edc184a-6'}}"></u-input>
+            </u-form-item>
+        </view>
+    </u-form>
+    <view class="c-box" hidden="{{!(current==1)}}">人脸认证</view>
+    <view class="c-box" hidden="{{!(current==2)}}">完善信息</view>
+    <view class="opera-box">
+        <view class="opera-btn" hidden="{{!(current==1)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleFace'] ] ] ]}}" type="primary" vueId="6edc184a-8" vueSlots="{{['default']}}">去人脸认证</u-button>
+        </view>
+        <view class="opera-btn" hidden="{{!(current==2)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleBase'] ] ] ]}}" type="primary" vueId="6edc184a-9" vueSlots="{{['default']}}">去完善信息</u-button>
+        </view>
+        <view class="opera-btn" hidden="{{!(current!=2)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleNext'] ] ] ]}}" type="primary" vueId="6edc184a-10" vueSlots="{{['default']}}">下一步</u-button>
+        </view>
+    </view>
+</view>

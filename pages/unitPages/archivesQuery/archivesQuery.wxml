@@ -1,0 +1,73 @@
+<view class="page-box data-v-e3c68df2">
+    <view class="archives data-v-e3c68df2">
+        <view class="archives-nav data-v-e3c68df2">
+            <u-tabs activeColor="#ffffff" barHeight="5" barStyle="{{ { bottom:'-4rpx',background:'#ffffff',borderRadius:'3rpx' } }}" barWidth="42" bgColor="#044AE3" bind:__l="__l" bind:change="__e" class="data-v-e3c68df2" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['clickTab'] ] ] ]}}" gutter="24" height="42" inactiveColor="#ffffff" isScroll="{{false}}" list="{{archivesNav}}" vueId="357ae8df-1"></u-tabs>
+        </view>
+    </view>
+    <view class="archives-box data-v-e3c68df2">
+        <view class="title data-v-e3c68df2">申请人信息</view>
+        <view class="info-box data-v-e3c68df2">
+            <view class="data-v-e3c68df2">
+                <text class="data-v-e3c68df2" style="color:red;">*</text>姓名</view>
+            <view class="input-box data-v-e3c68df2">
+                <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-e3c68df2" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','name','$event',[] ] ] ] ] ]}}" placeholder="姓名" type="{{text}}" value="{{name}}" vueId="357ae8df-2"></u-input>
+            </view>
+        </view>
+        <view class="info-box data-v-e3c68df2" wx:if="{{current==0}}">
+            <view class="data-v-e3c68df2">
+                <text class="data-v-e3c68df2" style="color:red;">*</text>公民身份号码</view>
+            <view class="input-box data-v-e3c68df2">
+                <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" border="{{false}}" class="data-v-e3c68df2" data-event-opts="{{[ [ '^blur',[ ['fnAac002Blur'] ] ],[ '^input',[ [ '__set_model',[ '','idCard','$event',[] ] ] ] ] ]}}" placeholder="公民身份号码" type="{{text}}" value="{{idCard}}" vueId="357ae8df-3"></u-input>
+            </view>
+        </view>
+        <view class="info-box data-v-e3c68df2" wx:if="{{current==1}}">
+            <view class="data-v-e3c68df2">寄件单位</view>
+            <view class="input-box data-v-e3c68df2">
+                <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-e3c68df2" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','unitName','$event',[] ] ] ] ] ]}}" placeholder="寄件单位" type="{{text}}" value="{{unitName}}" vueId="357ae8df-4"></u-input>
+            </view>
+        </view>
+    </view>
+    <view class="archives-box data-v-e3c68df2">
+        <view class="title data-v-e3c68df2">受理机构</view>
+        <view class="info-box data-v-e3c68df2">
+            <view class="data-v-e3c68df2">
+                <text class="data-v-e3c68df2" style="color:red;">*</text>受理机构</view>
+            <view class="input-box data-v-e3c68df2">
+                <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" class="data-v-e3c68df2" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','cName','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="受理机构" type="{{text}}" value="{{cName}}" vueId="357ae8df-5"></u-input>
+                <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-e3c68df2" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" disabled="{{true}}" list="{{AuditOrgList}}" value="{{show}}" vueId="357ae8df-6"></u-select>
+            </view>
+        </view>
+        <view class="info-box data-v-e3c68df2">
+            <view class="data-v-e3c68df2">受理地区</view>
+            <view class="input-box data-v-e3c68df2">
+                <u-input bind:__l="__l" bind:input="__e" border="{{false}}" class="data-v-e3c68df2" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','areaName','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder=" " type="{{text}}" value="{{areaName}}" vueId="357ae8df-7"></u-input>
+            </view>
+        </view>
+    </view>
+    <view class="archives-box data-v-e3c68df2">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-e3c68df2" data-event-opts="{{[ [ '^click',[ ['query'] ] ] ]}}" type="primary" vueId="357ae8df-8" vueSlots="{{['default']}}">查询</u-button>
+    </view>
+    <view class="archives-box data-v-e3c68df2" style="height:200rpx;">
+        <view class="title data-v-e3c68df2">查询结果</view>
+        <view class="input-box response data-v-e3c68df2">
+            <rich-text class="data-v-e3c68df2" nodes="{{response}}"></rich-text>
+        </view>
+    </view>
+    <view class="archives-box data-v-e3c68df2" wx:if="{{showTable}}">
+        <view class="data-v-e3c68df2">若您的档案未查到，可联系相关档案管理服务机构查询</view>
+        <view class="data-v-e3c68df2">
+            <u-table bind:__l="__l" class="data-v-e3c68df2" vueId="357ae8df-9" vueSlots="{{['default']}}">
+                <u-tr bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-10'+','+'357ae8df-9'}}" vueSlots="{{['default']}}">
+                    <u-th bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-11'+','+'357ae8df-10'}}" vueSlots="{{['default']}}">单位名称</u-th>
+                    <u-th bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-12'+','+'357ae8df-10'}}" vueSlots="{{['default']}}">联系电话</u-th>
+                    <u-th bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-13'+','+'357ae8df-10'}}" vueSlots="{{['default']}}">办公地址</u-th>
+                </u-tr>
+                <u-tr bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-14-'+index+','+'357ae8df-9'}}" vueSlots="{{['default']}}" wx:for="{{AuditOrgInfoList}}" wx:key="index">
+                    <u-td bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-15-'+index+','+'357ae8df-14-'+index}}" vueSlots="{{['default']}}">{{''+item.cName+''}}</u-td>
+                    <u-td bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-16-'+index+','+'357ae8df-14-'+index}}" vueSlots="{{['default']}}">{{''+item.cTel+''}}</u-td>
+                    <u-td bind:__l="__l" class="data-v-e3c68df2" vueId="{{'357ae8df-17-'+index+','+'357ae8df-14-'+index}}" vueSlots="{{['default']}}">{{''+item.cAreaName+''}}</u-td>
+                </u-tr>
+            </u-table>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "工单信息",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-tag": "/uview-ui/components/u-tag/u-tag"
+    }
+}

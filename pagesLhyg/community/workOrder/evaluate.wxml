@@ -1,0 +1,65 @@
+<view class="page-box data-v-05c8d6c0">
+    <view class="job-title data-v-05c8d6c0">
+        <view class="job-name data-v-05c8d6c0">{{''+(gdDetail.acb213?gdDetail.acb213:'暂无')+''}}</view>
+        <view class="job-price data-v-05c8d6c0">薪资：<label class="price-num _span data-v-05c8d6c0">{{gdDetail.acb2a3}}</label>元/小时</view>
+    </view>
+    <view class="eva-out data-v-05c8d6c0">
+        <view class="eva_box1 data-v-05c8d6c0">本次用工感受怎么样?</view>
+        <view class="eva_box2 data-v-05c8d6c0">您的评价将帮助他人做的更好</view>
+        <u-rate activeColor="#FFAC00" bind:__l="__l" bind:change="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^change',[ ['starClick'] ] ] ]}}" size="62" value="{{form.acc3f6}}" vueId="b350ff34-1"></u-rate>
+        <view class="eva_box4 data-v-05c8d6c0">
+            <text class="data-v-05c8d6c0" wx:if="{{acc3f6==0}}">未评价</text>
+            <text class="data-v-05c8d6c0" wx:else>{{eInf[form.acc3f6-1]}}</text>
+        </view>
+    </view>
+    <view class="uform-out data-v-05c8d6c0">
+        <u-form bind:__l="__l" class="data-v-05c8d6c0 vue-ref" data-ref="uForm" labelWidth="{{300}}" model="{{form}}" vueId="b350ff34-2" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" class="data-v-05c8d6c0" label="评价备注" prop="acc3f7" required="{{true}}" vueId="{{'b350ff34-3'+','+'b350ff34-2'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc3f7','$event',[] ],['form'] ] ] ] ]}}" placeholder="{{rules.acc3f7[0].message}}" value="{{form.acc3f7}}" vueId="{{'b350ff34-4'+','+'b350ff34-3'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-05c8d6c0" label="是否正常用工" prop="acc3f8" required="{{true}}" vueId="{{'b350ff34-5'+','+'b350ff34-2'}}" vueSlots="{{['default']}}">
+                <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc3f8','$event',[] ],['form'] ] ] ] ]}}" value="{{form.acc3f8}}" vueId="{{'b350ff34-6'+','+'b350ff34-5'}}" vueSlots="{{['default']}}">
+                    <view class="data-v-05c8d6c0" style="display:flex;float:right;">
+                        <label class="radio-group-cell data-v-05c8d6c0" wx:for="{{chooseList}}" wx:key="index">
+                            <view class="data-v-05c8d6c0" style="margin-right:8rpx;">{{item.label}}</view>
+                            <u-radio bind:__l="__l" class="data-v-05c8d6c0" name="{{item.value}}" vueId="{{'b350ff34-7-'+index+','+'b350ff34-6'}}"></u-radio>
+                        </label>
+                    </view>
+                </u-radio-group>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-05c8d6c0" label="是否按时支付工资" prop="acc3f9" required="{{true}}" vueId="{{'b350ff34-8'+','+'b350ff34-2'}}" vueSlots="{{['default']}}">
+                <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc3f9','$event',[] ],['form'] ] ] ] ]}}" value="{{form.acc3f9}}" vueId="{{'b350ff34-9'+','+'b350ff34-8'}}" vueSlots="{{['default']}}">
+                    <view class="data-v-05c8d6c0" style="display:flex;float:right;">
+                        <label class="radio-group-cell data-v-05c8d6c0" wx:for="{{chooseList}}" wx:key="index">
+                            <view class="data-v-05c8d6c0" style="margin-right:8rpx;">{{item.label}}</view>
+                            <u-radio bind:__l="__l" class="data-v-05c8d6c0" name="{{item.value}}" vueId="{{'b350ff34-10-'+index+','+'b350ff34-9'}}"></u-radio>
+                        </label>
+                    </view>
+                </u-radio-group>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-05c8d6c0" label="是否从事额外工作" prop="acc3fa" required="{{true}}" vueId="{{'b350ff34-11'+','+'b350ff34-2'}}" vueSlots="{{['default']}}">
+                <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc3fa','$event',[] ],['form'] ] ] ] ]}}" value="{{form.acc3fa}}" vueId="{{'b350ff34-12'+','+'b350ff34-11'}}" vueSlots="{{['default']}}">
+                    <view class="data-v-05c8d6c0" style="display:flex;float:right;">
+                        <label class="radio-group-cell data-v-05c8d6c0" wx:for="{{chooseList}}" wx:key="index">
+                            <view class="data-v-05c8d6c0" style="margin-right:8rpx;">{{item.label}}</view>
+                            <u-radio bind:__l="__l" class="data-v-05c8d6c0" name="{{item.value}}" vueId="{{'b350ff34-13-'+index+','+'b350ff34-12'}}"></u-radio>
+                        </label>
+                    </view>
+                </u-radio-group>
+            </u-form-item>
+            <u-form-item bind:__l="__l" class="data-v-05c8d6c0" label="用工态度是否好" prop="acc3fb" required="{{true}}" vueId="{{'b350ff34-14'+','+'b350ff34-2'}}" vueSlots="{{['default']}}">
+                <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acc3fb','$event',[] ],['form'] ] ] ] ]}}" value="{{form.acc3fb}}" vueId="{{'b350ff34-15'+','+'b350ff34-14'}}" vueSlots="{{['default']}}">
+                    <view class="data-v-05c8d6c0" style="display:flex;float:right;">
+                        <label class="radio-group-cell data-v-05c8d6c0" wx:for="{{chooseList}}" wx:key="index">
+                            <view class="data-v-05c8d6c0" style="margin-right:8rpx;">{{item.label}}</view>
+                            <u-radio bind:__l="__l" class="data-v-05c8d6c0" name="{{item.value}}" vueId="{{'b350ff34-16-'+index+','+'b350ff34-15'}}"></u-radio>
+                        </label>
+                    </view>
+                </u-radio-group>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="apply-box data-v-05c8d6c0">
+        <u-button bind:__l="__l" bind:click="__e" class="data-v-05c8d6c0" data-event-opts="{{[ [ '^click',[ ['submit'] ] ] ]}}" type="primary" vueId="b350ff34-17" vueSlots="{{['default']}}">确认提交</u-button>
+    </view>
+</view>

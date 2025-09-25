@@ -1,0 +1,74 @@
+.page-box {
+    height: 100%;
+}
+
+.page-box .content-box {
+    background: #fff;
+    padding: 0 32rpx;
+}
+
+.page-box .content-box>view {
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0 20rpx;
+}
+
+.page-box .content-box>view .info-box {
+    width: 640rpx;
+}
+
+.page-box .content-box>view .info-box .tit {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    height: 37rpx;
+}
+
+.page-box .content-box>view .info-box .upload-list {
+    display: -webkit-flex;
+    display: flex;
+}
+
+.page-box .content-box>view .info-box .upload-list .upload-item {
+    width: 50%;
+}
+
+.page-box .content-box>view .icon-box {
+    margin-top: 36rpx;
+    width: 16rpx;
+}
+
+.page-box .content-box .headImg-box .headImg {
+    background: #fff;
+    border-radius: 50%;
+    box-sizing: border-box;
+    height: 102rpx;
+    padding: 4rpx;
+    position: relative;
+    width: 102rpx;
+}
+
+.page-box .content-box .headImg-box .r-text {
+    color: #5797b5;
+    line-height: 80rpx;
+}
+
+.page-box .content-box .jobTime-box .input-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .jobTime-box .input-box .inputItem {
+    width: 320rpx;
+}
+
+.page-box .content-box .jobTime-box .input-box .center {
+    height: 70rpx;
+    line-height: 70rpx;
+    width: 40rpx;
+}

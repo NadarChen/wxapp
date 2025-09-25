@@ -1,0 +1,56 @@
+<view class="{{['data-v-2b78ab78',true?'mini-area-wrapper':'',addrType=='text'?'noAfter':'']}}">
+    <u-input bind:__l="__l" bind:click="__e" class="data-v-2b78ab78" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['handleShow'] ] ] ]}}" disabled="{{true}}" inputAlign="{{inputAlign}}" placeholder="{{placeholder}}" type="text" value="{{tempObj.namepath?tempObj.namepath:tempObj.areaname?tempObj.areaname:defaultValue}}" vueId="5e321f42-1" wx:if="{{addrType==''}}"></u-input>
+    <text bindtap="__e" class="addrTxt data-v-2b78ab78" data-event-opts="{{[ [ 'tap',[ [ 'handleShow',['$event'] ] ] ] ]}}" wx:if="{{addrType=='text'}}">{{tempObj.namepath?tempObj.namepath:tempObj.areaname?tempObj.areaname:defaultValue}}</text>
+    <mini-popup bind:__l="__l" bind:clickMask="__e" class="data-v-2b78ab78" data-event-opts="{{[ [ '^clickMask',[ ['clickMask'] ] ] ]}}" isShowPopup="{{isShowPopup}}" maskCloseable="{{maskCloseable}}" vueId="5e321f42-2" vueSlots="{{['default']}}">
+        <view class="{{['popup-content-wrapper','data-v-2b78ab78',round?'round':'']}}">
+            <view class="toolbar data-v-2b78ab78">
+                <view bindtap="__e" class="reset-btn data-v-2b78ab78" data-event-opts="{{[ [ 'tap',[ [ 'resetChoosed',['$event'] ] ] ] ]}}">清空选择</view>
+                <view class="left data-v-2b78ab78">地区选择</view>
+                <view catchtap="__e" class="right data-v-2b78ab78" data-event-opts="{{[ [ 'tap',[ [ 'closePopup',['$event'] ] ] ] ]}}">确认选择</view>
+            </view>
+            <view class="tabs data-v-2b78ab78">
+                <label bindtap="__e" class="{{['_span','data-v-2b78ab78',currentSelectedStep===1?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickProvinceTab',['$event'] ] ] ] ]}}" hidden="{{!isShowProviceTab}}">{{selectedProvice.aac010}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-2b78ab78',currentSelectedStep===2?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickCityTab',['$event'] ] ] ] ]}}" hidden="{{!isShowCityTab}}">{{selectedCity.aac010}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-2b78ab78',currentSelectedStep===3?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickAreaTab',['$event'] ] ] ] ]}}" hidden="{{!isShowAreaTab}}">{{selectedArea.aac010}}</label>
+                <label bindtap="__e" class="{{['_span','data-v-2b78ab78',currentSelectedStep===4?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTownTab',['$event'] ] ] ] ]}}" hidden="{{!isShowTownTab}}">{{selectedTown.aac010}}</label>
+            </view>
+            <scroll-view class="tab-content data-v-2b78ab78" scrollY="{{true}}">
+                <view class="{{['province','data-v-2b78ab78',currentSelectedStep===1?'':'out']}}" hidden="{{!(currentSelectedStep===1)}}">
+                    <view class="_ul data-v-2b78ab78">
+                        <view catchtap="__e" class="{{['_li','data-v-2b78ab78',item.selected?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickProvinceItem',['$0',index],[ [ ['province','',index] ] ] ] ] ] ]}}" wx:for="{{province}}" wx:key="index">
+                            <label class="_span data-v-2b78ab78">{{item.areaname}}</label>
+                            <view class="icon icon-hook _i data-v-2b78ab78" hidden="{{!item.selected}}"></view>
+                        </view>
+                    </view>
+                </view>
+                <view class="{{['city','data-v-2b78ab78',currentSelectedStep===2?'':'out']}}" hidden="{{!(currentSelectedStep===2)}}">
+                    <view class="_ul data-v-2b78ab78">
+                        <view bindtap="__e" class="{{['_li','data-v-2b78ab78',item.selected?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickCityItem',['$0',index],[ [ ['city','',index] ] ] ] ] ] ]}}" wx:for="{{city}}" wx:key="index">
+                            <label class="_span data-v-2b78ab78">{{item.areaname}}</label>
+                            <view class="icon icon-hook _i data-v-2b78ab78" hidden="{{!item.selected}}"></view>
+                        </view>
+                    </view>
+                </view>
+                <view class="{{['area','data-v-2b78ab78',currentSelectedStep===3?'':'out']}}" hidden="{{!(currentSelectedStep===3)}}">
+                    <view class="_ul data-v-2b78ab78">
+                        <view bindtap="__e" class="{{['_li','data-v-2b78ab78',item.selected?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickAreaItem',['$0',index],[ [ ['area','',index] ] ] ] ] ] ]}}" wx:for="{{area}}" wx:key="index">
+                            <label class="_span data-v-2b78ab78">{{item.areaname}}</label>
+                            <view class="icon icon-hook _i data-v-2b78ab78" hidden="{{!item.selected}}"></view>
+                        </view>
+                    </view>
+                </view>
+                <view class="{{['town','data-v-2b78ab78',currentSelectedStep===4?'':'out']}}" hidden="{{!(currentSelectedStep===4)}}">
+                    <view class="_ul data-v-2b78ab78">
+                        <view bindtap="__e" class="{{['_li','data-v-2b78ab78',item.selected?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickTownItem',['$0',index],[ [ ['town','',index] ] ] ] ] ] ]}}" wx:for="{{town}}" wx:key="index">
+                            <label class="_span data-v-2b78ab78">{{item.areaname}}</label>
+                            <view class="icon icon-hook _i data-v-2b78ab78" hidden="{{!item.selected}}"></view>
+                        </view>
+                    </view>
+                </view>
+                <view class="loading data-v-2b78ab78" style="{{'display:'+(isShowLoading?'flex':'none')+';'}}">
+                    <view class="icon icon-loading _i data-v-2b78ab78"></view>
+                </view>
+            </scroll-view>
+        </view>
+    </mini-popup>
+</view>

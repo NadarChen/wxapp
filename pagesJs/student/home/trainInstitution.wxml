@@ -1,0 +1,55 @@
+<view class="page-box data-v-4bbc30ec">
+    <view class="top data-v-4bbc30ec">
+        <view class="top-search data-v-4bbc30ec">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-4bbc30ec" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','bdf002','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入机构名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.bdf002}}" vueId="2bca6d9a-1"></u-search>
+        </view>
+        <view class="top-tab c-flex data-v-4bbc30ec">
+            <view bindtap="__e" class="top-tab-item data-v-4bbc30ec" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">更多筛选<image class="top-tab-item-icon data-v-4bbc30ec" mode="aspectFit" src="{{classFilter}}"></image>
+            </view>
+        </view>
+    </view>
+    <view class="cont data-v-4bbc30ec" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-4bbc30ec" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-4bbc30ec" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-4bbc30ec">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="org-row  data-v-4bbc30ec" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{list}}" wx:key="index">
+            <view class="org-title data-v-4bbc30ec">{{item.bdf002}}</view>
+            <view class="org-details data-v-4bbc30ec" wx:if="{{item.bdf023!==''&&item.bdf023!==null}}">{{item.bdf023}}</view>
+            <view class="org-tag c-flex data-v-4bbc30ec" wx:if="{{item.bdf006Name!==''||item.distance!==null}}">
+                <view class="data-v-4bbc30ec" style="flex:1;">
+                    <view class="org-tag-item data-v-4bbc30ec">{{''+(item.bdf006Name&&item.bdf006Name!==null&&item.bdf006Name!==''?item.bdf006Name:'')+''}}</view>
+                </view>
+                <view class="cont-item-time data-v-4bbc30ec" wx:if="{{item.distance&&item.distance!==null&&item.distance!==''}}">{{'距离您：'+item.distance+'km'}}</view>
+            </view>
+            <view class="org-address data-v-4bbc30ec" wx:if="{{item.details!==''}}">
+                <view class="org-address-title data-v-4bbc30ec">机构地址</view>
+                <view class="org-address-details data-v-4bbc30ec">{{item.details}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-4bbc30ec" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="2bca6d9a-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-4bbc30ec" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','areaShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="top" value="{{areaShow}}" vueId="2bca6d9a-3" vueSlots="{{['default']}}">
+        <view class="areaPop data-v-4bbc30ec">
+            <view class="areaPop-top data-v-4bbc30ec">筛选<u-icon bind:__l="__l" bind:click="__e" class="areaPop-top-icon data-v-4bbc30ec" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['e1'] ] ] ]}}" name="close" size="36" vueId="{{'2bca6d9a-4'+','+'2bca6d9a-3'}}"></u-icon>
+            </view>
+            <view class="areaPop-title data-v-4bbc30ec">培训机构类型</view>
+            <view class="areaPop-cont data-v-4bbc30ec">
+                <view bindtap="__e" class="{{['areaPop-cont-item','data-v-4bbc30ec',selectedAddr1===item.value?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'e2',['$event'] ] ] ] ]}}" data-event-params="{{ { item:item } }}" wx:for="{{orgTypeList}}" wx:key="index">{{''+item.label+''}}</view>
+            </view>
+            <view class="areaPop-title data-v-4bbc30ec">职业（工种）</view>
+            <view class="areaPop-search data-v-4bbc30ec">
+                <u-search bgColor="#EFF2F9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-4bbc30ec" color="#333333" data-event-opts="{{[ [ '^change',[ ['getWorkType'] ] ],[ '^input',[ [ '__set_model',[ '','bdz002','$event',[] ] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入工种名称" placeholderColor="#999999" searchIconColor="#999999" showAction="{{false}}" value="{{bdz002}}" vueId="{{'2bca6d9a-5'+','+'2bca6d9a-3'}}"></u-search>
+            </view>
+            <scroll-view class="areaPop-cont-view data-v-4bbc30ec" scrollY="true" style="{{'height:'+scrollHeight+'rpx'+';'}}">
+                <view class="areaPop-cont data-v-4bbc30ec">
+                    <view bindtap="__e" class="{{['areaPop-cont-item','data-v-4bbc30ec',item.check?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'workSelect',[index] ] ] ] ]}}" wx:for="{{workTypeList}}" wx:key="index">{{''+item.bdz002+''}}</view>
+                </view>
+            </scroll-view>
+            <view class="areaPop-bottom c-flex data-v-4bbc30ec">
+                <view bindtap="__e" class="areaPop-bottom-left c-flex-1 data-v-4bbc30ec" data-event-opts="{{[ [ 'tap',[ [ 'resetPage',['$event'] ] ] ] ]}}">重置</view>
+                <view bindtap="__e" class="areaPop-bottom-right c-flex-2 data-v-4bbc30ec" data-event-opts="{{[ [ 'tap',[ [ 'submitPage',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

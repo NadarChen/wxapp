@@ -1,0 +1,40 @@
+<view class="listData-box data-v-6ea780d9">
+    <view class="box-header data-v-6ea780d9">
+        <view class="tab data-v-6ea780d9">
+            <view bindtap="__e" class="{{['data-v-6ea780d9','tab-item',item.type==active?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0'],[ [ ['list1','id',item.id] ] ] ] ] ] ]}}" wx:for="{{list1}}" wx:for-index="__i0__" wx:key="id">{{''+item.name+''}}</view>
+        </view>
+        <view class="search data-v-6ea780d9">
+            <view bindtap="__e" class="area data-v-6ea780d9" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}" wx:if="{{active=='range'}}">{{areaStr}}</view>
+            <u-search bgColor="transparent" bind:__l="__l" bind:change="__e" bind:input="__e" bind:search="__e" borderColor="#FFFFFF33" class="data-v-6ea780d9" color="#ffffff99" data-event-opts="{{[ [ '^change',[ ['searchList'] ] ],[ '^search',[ ['searchList'] ] ],[ '^input',[ [ '__set_model',[ '','searchName','$event',[] ] ] ] ] ]}}" placeholder="{{active=='job'?'请输入职业名称':active=='organization'?'请输入机构名称':'请选择州市区县'}}" placeholderColor="#ffffff99" searchIconColor="#ffffff99" shape="square" showAction="{{false}}" value="{{searchName}}" vueId="66491b4d-1" wx:else></u-search>
+        </view>
+    </view>
+    <view class="box-list data-v-6ea780d9">
+        <scroll-view bindscrolltolower="__e" class="data-v-6ea780d9" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 150px);">
+            <block wx:if="{{$root.g0}}">
+                <view bindtap="__e" class="card data-v-6ea780d9" data-event-opts="{{[ [ 'tap',[ [ 'cardClick',['$0'],[ [ ['listData','bdf100',item.$orig.bdf100] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:for-index="__i1__" wx:key="bdf100">
+                    <view class="card-title data-v-6ea780d9">{{item.$orig.bdf008}}</view>
+                    <view class="card-address data-v-6ea780d9">{{'地址：'+(item.$orig.bdf014?item.m0:'')}}</view>
+                    <view class="card-view data-v-6ea780d9">
+                        <view class="view-left data-v-6ea780d9">
+                            <view class="left-title data-v-6ea780d9">
+                                <image mode class="data-v-6ea780d9" src="{{baseImgUrl}}" style="width:14px;height:14px;"></image>
+                                <view class="left-name data-v-6ea780d9">评价工种数：</view>
+                            </view>
+                            <view class="left-number data-v-6ea780d9">{{item.$orig.bdf120?item.$orig.bdf120:0}}</view>
+                        </view>
+                        <view class="view-right data-v-6ea780d9">
+                            <view class="left-title data-v-6ea780d9">
+                                <image mode class="data-v-6ea780d9" src="{{baseImgUrl1}}" style="width:14px;height:14px;"></image>
+                                <view class="left-name data-v-6ea780d9">信用分数：</view>
+                            </view>
+                            <view class="right-number data-v-6ea780d9">{{item.$orig.bdf311?item.$orig.bdf311:0}}</view>
+                        </view>
+                    </view>
+                    <view class="card-footer data-v-6ea780d9">{{'评价职业：'+(item.$orig.bdf067List?item.g1:'')+(item.g2?'...等'+item.g3+'项':'')+''}}</view>
+                </view>
+            </block>
+            <u-empty bind:__l="__l" class="data-v-6ea780d9" mode="data" text="暂无机构数据" vueId="66491b4d-2" wx:else></u-empty>
+        </scroll-view>
+    </view>
+    <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-6ea780d9" data-event-opts="{{[ [ '^confirm',[ ['regionConfirm'] ] ],[ '^input',[ [ '__set_model',[ '','show1','$event',[] ] ] ] ] ]}}" defaultRegion="{{['云南省','昆明市','五华区']}}" mode="region" value="{{show1}}" vueId="66491b4d-3"></u-picker>
+</view>

@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "统计分析",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "e-recruit-data": "/pages/unitPages/statisticAnalysis/part/eRecruitData",
+        "e-line-chart": "/pages/unitPages/statisticAnalysis/part/eLineChart",
+        "e-histogram-chart": "/pages/unitPages/statisticAnalysis/part/eHistogramChart",
+        "e-histogram-chart2": "/pages/unitPages/statisticAnalysis/part/eHistogramChart2",
+        "e-histogram-chart3": "/pages/unitPages/statisticAnalysis/part/eHistogramChart3",
+        "interview-tabel": "/pages/unitPages/statisticAnalysis/part/interviewTabel"
+    }
+}

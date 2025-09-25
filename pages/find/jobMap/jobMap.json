@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "就业地图",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "screen": "/components/screen/screen",
+        "u-tabs-swiper": "/uview-ui/components/u-tabs-swiper/u-tabs-swiper",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-icon": "/uview-ui/components/u-icon/u-icon"
+    }
+}

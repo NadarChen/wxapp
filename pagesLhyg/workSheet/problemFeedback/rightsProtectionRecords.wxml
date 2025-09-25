@@ -1,0 +1,61 @@
+<view class="right_protection data-v-ebc951f2">
+    <view class="tab data-v-ebc951f2">
+        <view bindtap="__e" class="{{['data-v-ebc951f2',true?'tab-item':'',current==index?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabsChange',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </view>
+    <view class="data-v-ebc951f2" style="padding:20rpx;height:calc(100% - 62rpx);">
+        <scroll-view bindscrolltolower="__e" class="data-v-ebc951f2" data-event-opts="{{[ [ 'scrolltolower',[ [ 'getData',[true] ] ] ] ]}}" scrollY="true" style="height:92vh;">
+            <yt-none bind:__l="__l" class="data-v-ebc951f2" isShow="{{showTslist}}" tip="暂无维权信息" vueId="8d5fea42-1"></yt-none>
+            <view class="protection_card data-v-ebc951f2" wx:for="{{tsList}}" wx:key="index">
+                <view class="card_li data-v-ebc951f2">
+                    <label class="li_label _span data-v-ebc951f2">投诉对象：</label>
+                    <label class="li_text _span data-v-ebc951f2">{{item.acc3z2}}</label>
+                </view>
+                <view class="card_li data-v-ebc951f2">
+                    <label class="li_label _span data-v-ebc951f2">投诉原因：</label>
+                    <label class="li_text _span data-v-ebc951f2">{{item.acc3z3}}</label>
+                </view>
+                <view class="card_li data-v-ebc951f2">
+                    <label class="li_label _span data-v-ebc951f2">投诉时间：</label>
+                    <label class="li_text _span data-v-ebc951f2">{{item.aae163}}</label>
+                </view>
+                <view class="card_li data-v-ebc951f2">
+                    <label class="li_label _span data-v-ebc951f2">处理状态：</label>
+                    <label class="li_text _span data-v-ebc951f2" style="color:red;" wx:if="{{item.acc3z4==0}}">未处理</label>
+                    <label class="li_text _span data-v-ebc951f2" style="color:#1989fa;" wx:if="{{item.acc3z4==1}}">已处理</label>
+                </view>
+                <view class="inner_card data-v-ebc951f2">
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">处理方式：</label>
+                        <label class="li_text _span data-v-ebc951f2" wx:if="{{item.acc3z5==1}}">电话联系</label>
+                        <label class="li_text _span data-v-ebc951f2" wx:if="{{item.acc3z5==2}}">上门走访</label>
+                        <label class="li_text _span data-v-ebc951f2" wx:if="{{!item.acc3z5}}">暂无</label>
+                    </view>
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">处理结果：</label>
+                        <label class="li_text _span data-v-ebc951f2">{{item.acc3z6||'暂无'}}</label>
+                    </view>
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">处理时间：</label>
+                        <label class="li_text _span data-v-ebc951f2">{{item.acc3z9||'暂无'}}</label>
+                    </view>
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">结果满意度评价：</label>
+                        <label class="li_text _span data-v-ebc951f2">{{item.acc3Z7||'暂无'}}</label>
+                    </view>
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">经办人：</label>
+                        <label class="li_text _span data-v-ebc951f2">{{item.acc3Z7||'暂无'}}</label>
+                    </view>
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">经办机构：</label>
+                        <label class="li_text _span data-v-ebc951f2">{{item.aae017_desc||'暂无'}}</label>
+                    </view>
+                    <view class="card_li data-v-ebc951f2">
+                        <label class="li_label _span data-v-ebc951f2">经办时间：</label>
+                        <label class="li_text _span data-v-ebc951f2">{{item.aae036||'暂无'}}</label>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+</view>

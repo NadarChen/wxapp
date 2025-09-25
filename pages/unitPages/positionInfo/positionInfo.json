@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "职位信息",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

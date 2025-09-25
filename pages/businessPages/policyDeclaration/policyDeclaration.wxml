@@ -1,0 +1,20 @@
+<view class="policyDeclaration">
+    <view hidden="{{!(showNum==0||showNum==1)}}">
+        <view class="common-title">办业务</view>
+        <view class="content-box">
+            <view bindtap="__e" class="content-item" data-event-opts="{{[ [ 'tap',[ [ 'NavigateTo',['$0'],[ [ ['serviceList','',index] ] ] ] ] ] ]}}" wx:for="{{serviceList}}" wx:key="index">
+                <image class="icon" src="{{item.imgSrc}}"></image>
+                <view class="icon-title">{{''+item.text+''}}</view>
+            </view>
+        </view>
+    </view>
+    <view hidden="{{!(showNum==0||showNum==2)}}">
+        <view class="common-title">领补贴</view>
+        <view class="content-box">
+            <view bindtap="__e" class="content-item" data-event-opts="{{[ [ 'tap',[ [ 'NavigateTo',['$0'],[ [ ['subsidyList','',index] ] ] ] ] ] ]}}" wx:for="{{subsidyList}}" wx:key="index">
+                <image class="icon" src="{{item.imgSrc}}"></image>
+                <view class="icon-title">{{''+item.text+''}}</view>
+            </view>
+        </view>
+    </view>
+</view>

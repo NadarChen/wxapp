@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "岗位代发",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-dropdown": "/uview-ui/components/u-dropdown/u-dropdown",
+        "u-dropdown-item": "/uview-ui/components/u-dropdown-item/u-dropdown-item",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-tag": "/uview-ui/components/u-tag/u-tag",
+        "u-select": "/uview-ui/components/u-select/u-select"
+    }
+}

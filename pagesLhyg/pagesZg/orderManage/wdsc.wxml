@@ -1,0 +1,26 @@
+<view class="sc-box  data-v-7343e434">
+    <scroll-view bindscrolltolower="__e" class="data-v-7343e434" data-event-opts="{{[ [ 'scrolltolower',[ [ 'queryCollect',[true] ] ] ] ]}}" scrollY="true" style="height:100vh;">
+        <yt-none bind:__l="__l" class="data-v-7343e434" isShow="{{showScList}}" tip="暂无收藏信息" vueId="05642fe0-1"></yt-none>
+        <view bindtap="__e" class="yg-li data-v-7343e434" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],[ [ ['scList','',index] ] ] ] ] ] ]}}" wx:for="{{scList}}" wx:key="index">
+            <view class="out-content data-v-7343e434">
+                <view class="yg-li-l-icon data-v-7343e434">
+                    <image mode class="data-v-7343e434" src="{{femalePic}}" wx:if="{{item.aac004==2}}"></image>
+                    <image mode class="data-v-7343e434" src="{{malePic}}" wx:if="{{item.aac004==1}}"></image>
+                </view>
+                <view class="yg-li-r-info data-v-7343e434">
+                    <view class="yg-li-r-info-title data-v-7343e434">{{''+(item.aac003?item.aac003:'--')+''}}<view class="ic ic-female _i data-v-7343e434" style="margin-left:4rpx;" wx:if="{{item.aac004==2}}"></view>
+                        <view class="ic ic-male _i data-v-7343e434" style="margin-left:4rpx;" wx:if="{{item.aac004==1}}"></view>
+                    </view>
+                    <view class="yg-li-r-info-label data-v-7343e434">
+                        <label class="_span data-v-7343e434">{{'服务类型：'+(item.acc3c3Desc?item.acc3c3Desc:'--')}}</label>
+                    </view>
+                </view>
+            </view>
+            <view class="time-box data-v-7343e434">期望工作地址：<text class="data-v-7343e434">{{item.acc3c2?item.acc3c2:'--'}}</text>
+            </view>
+            <view class="time-box data-v-7343e434">收藏时间：<text class="data-v-7343e434">{{item.aae395?item.aae395:'--'}}</text>
+            </view>
+            <view class="opera-box data-v-7343e434"></view>
+        </view>
+    </scroll-view>
+</view>

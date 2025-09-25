@@ -1,0 +1,22 @@
+<view class="page-box data-v-f8d42bea">
+    <view class="top-box data-v-f8d42bea">
+        <u-tabs activeColor="#fff" bgColor="#054ae3" bind:__l="__l" bind:change="__e" class="data-v-f8d42bea" current="{{activeIndex}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" inactiveColor="#97b4f3" isScroll="{{false}}" list="{{tabs}}" vueId="21b04f4a-1"></u-tabs>
+        <view class="search-box data-v-f8d42bea">
+            <view class="search data-v-f8d42bea">
+                <icon class="data-v-f8d42bea" color="#afc5f6" size="18" type="search"></icon>
+                <input bindconfirm="__e" class="input-box data-v-f8d42bea" confirmType="search" data-event-opts="{{[ [ 'confirm',[ [ 'onSearch',['$event'] ] ] ] ]}}" placeholder="请输入计划名称" placeholderStyle="color:#afc5f6" value="{{params.planName}}"></input>
+            </view>
+            <view bindtap="__e" class="filter data-v-f8d42bea" data-event-opts="{{[ [ 'tap',[ [ 'onFilter',['$event'] ] ] ] ]}}">筛选<image class="data-v-f8d42bea" src="{{filterImage}}" style="width:40rpx;height:40rpx;"></image>
+            </view>
+        </view>
+    </view>
+    <scroll-view bindrefresherrefresh="__e" bindscrolltolower="__e" class="data-v-f8d42bea" data-event-opts="{{[ [ 'refresherrefresh',[ [ 'onPullRefresh',['$event'] ] ] ],[ 'scrolltolower',[ [ 'scrolltolower',['$event'] ] ] ] ]}}" lowerThreshold="10" refresherEnabled="{{true}}" refresherTriggered="{{trigger}}" scrollY="true" style="flex:1;overflow-y:auto;">
+        <block wx:if="{{$root.g0>0}}">
+            <view class="data-v-f8d42bea" style="width:100%;" wx:if="{{item.g1>0}}" wx:for="{{$root.l0}}" wx:key="bdz001">
+                <custom-plan-item bind:__l="__l" bind:onExpand="__e" class="data-v-f8d42bea" data-event-opts="{{[ [ '^onExpand',[ [ 'onExpand',['$event',index] ] ] ] ]}}" examActive="{{activeIndex}}" from="{{0}}" item="{{item.$orig}}" vueId="{{'21b04f4a-2-'+index}}"></custom-plan-item>
+            </view>
+        </block>
+        <view class="data-v-f8d42bea" style="text-align:center;font-weight:#ccc;" wx:else>暂无数据</view>
+    </scroll-view>
+    <custom-filter bind:__l="__l" bind:closeFilter="__e" bind:onConfirmFilter="__e" bind:onReset="__e" class="data-v-f8d42bea" data-event-opts="{{[ [ '^onConfirmFilter',[ ['onConfirmFilter'] ] ],[ '^onReset',[ ['onReset'] ] ],[ '^closeFilter',[ ['closeFilter'] ] ] ]}}" show="{{isShow}}" vueId="21b04f4a-3"></custom-filter>
+</view>

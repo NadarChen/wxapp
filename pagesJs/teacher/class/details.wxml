@@ -1,0 +1,258 @@
+<view class="page-box data-v-09cc8f84">
+    <view class="top data-v-09cc8f84">
+        <image class="top-pic data-v-09cc8f84" mode="aspectFill" src="{{classBgSrc01}}"></image>
+    </view>
+    <view class="{{['cont','data-v-09cc8f84',statusType===1?'cont-line':'']}}">
+        <view class="cont-title data-v-09cc8f84">{{''+form.bdf037+''}}</view>
+        <view class="cont-tag c-flex data-v-09cc8f84">
+            <view class="cont-tag-item data-v-09cc8f84">{{''+form.bcb013}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84" wx:if="{{form.bdf002&&form.bdf002!==null&&form.bdf002!==''}}">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">所属机构：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{''+form.bdf002}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训类型：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{''+form.bdf009Name}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训时间：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.bdf031+' ~ '+form.bdf032}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训项目等级（工种等级）：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{''+form.bcb015Name}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训班级分类：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{''+(form.bdf014==='1'?'技能培训':form.bdf014==='2'?'创业培训':form.bdf014==='3'?'以工代训':form.bdf014==='4'?'企业新型学徒':'')+''}}</view>
+        </view>
+        <view class="data-v-09cc8f84" wx:if="{{statusType===2}}">
+            <view class="cont-row c-flex data-v-09cc8f84" wx:if="{{form.baf007&&form.baf007!==null&&form.baf007!==''}}">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">机构地址：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{form.baf007}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-09cc8f84">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训人数：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{form.bdf030}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-09cc8f84">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训人员类别：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{form.bdf008Name}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-09cc8f84">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">班主任姓名/项目负责人：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{form.aac003}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-09cc8f84">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">联系电话：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{form.aac067}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-09cc8f84">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训地点：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{form.bvf010}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-09cc8f84">
+                <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训班级简介：</view>
+                <view class="cont-row-value data-v-09cc8f84">{{''+(form.bdf045&&form.bdf045!==null&&form.bdf045!==''?form.bdf045:'')+''}}</view>
+            </view>
+        </view>
+    </view>
+    <scroll-view class="tab data-v-09cc8f84" scrollLeft="{{scrollLeft}}" scrollWithAnimation="{{true}}" scrollX="{{true}}" wx:if="{{statusType===1}}">
+        <view bindtap="__e" class="{{['tab-item','data-v-09cc8f84',item.id==currentIndex?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0',index],[ [ ['tabList','',index] ] ] ] ] ] ]}}" data-id="{{index}}" wx:if="{{item.show}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+    </scroll-view>
+    <view class="tab-one data-v-09cc8f84" wx:if="{{currentIndex===0&&statusType===1}}">
+        <view class="tab-one-title data-v-09cc8f84">基础信息</view>
+        <view class="cont-row c-flex data-v-09cc8f84" wx:if="{{form.bdf002&&form.bdf002!==null&&form.bdf002!==''}}">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">所属机构：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.bdf002}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84" wx:if="{{form.baf007&&form.baf007!==null&&form.baf007!==''}}">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">机构地址：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.baf007}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训人数：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.bdf030}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训人员类别：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.bdf008Name}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">班主任姓名/项目负责人：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.aac003}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">联系电话：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.aac067}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训地点：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{form.bvf010}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训班级简介：</view>
+            <view class="cont-row-value data-v-09cc8f84">{{''+(form.bdf045&&form.bdf045!==null&&form.bdf045!==''?form.bdf045:'')+''}}</view>
+        </view>
+        <view class="cont-row c-flex data-v-09cc8f84" wx:if="{{false}}">
+            <view class="cont-row-label c-flex-1 data-v-09cc8f84">培训附件：</view>
+            <view class="cont-row-value data-v-09cc8f84"></view>
+        </view>
+        <view class="cont-file c-flex data-v-09cc8f84" wx:if="{{false}}">
+            <view class="cont-file-left data-v-09cc8f84">
+                <image class="cont-file-icon data-v-09cc8f84" mode="aspectFit" src="{{fileIconSrc01}}"></image>
+            </view>
+            <view class="cont-file-mid c-flex-1 data-v-09cc8f84">完成数据库维护清相关说明.pdf</view>
+            <view class="cont-file-right data-v-09cc8f84">查看</view>
+        </view>
+    </view>
+    <view class="tab-two data-v-09cc8f84" wx:if="{{currentIndex===1&&statusType===1}}">
+        <view class="tab-two-title data-v-09cc8f84">课程信息</view>
+        <view class="cont-null data-v-09cc8f84" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-09cc8f84" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-09cc8f84">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="tab-two-item c-flex data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'coursePage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+            <view class="tab-two-item-left data-v-09cc8f84" wx:if="{{false}}">
+                <image class="tab-two-item-left-pic data-v-09cc8f84" mode="aspectFill" src="{{bgScr}}"></image>
+            </view>
+            <view class="tab-two-item-right data-v-09cc8f84">
+                <view class="tab-two-item-title data-v-09cc8f84">
+                    <image class="tab-two-item-icon data-v-09cc8f84" mode="aspectFit" src="{{courseScr01}}" wx:if="{{item.bde022==='1'}}"></image>
+                    <image class="tab-two-item-icon data-v-09cc8f84" mode="aspectFit" src="{{courseScr02}}" wx:if="{{item.bde022==='2'}}"></image>{{''+item.bde024+''}}</view>
+                <view class="tab-two-item-row data-v-09cc8f84">{{'上课类型：'+(item.bde021==='1'?'线上课':'线下课')}}</view>
+                <view class="tab-two-item-row data-v-09cc8f84" wx:if="{{item.bde021==='2'}}">{{'授课老师：'+item.aac003}}</view>
+                <view class="tab-two-item-row data-v-09cc8f84" wx:if="{{item.bde021==='2'}}">{{'上课时间：'+item.bde051+'~'+item.bde028+''}}</view>
+                <view class="tab-two-item-row data-v-09cc8f84">{{'培训学时：'+item.bde025+'学时'}}</view>
+                <view class="tab-two-item-row data-v-09cc8f84" wx:if="{{item.bde021==='2'}}">{{'培训地址：'+item.baf017}}</view>
+                <view class="tab-two-item-row data-v-09cc8f84" wx:if="{{item.bde021==='1'}}">{{'学习平台：'+(item.bde023==='1'?'本平台(云南省职业技能培训管理服务平台)':item.bde023)}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-09cc8f84" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="681dd088-1" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <view class="tab-three data-v-09cc8f84" wx:if="{{currentIndex===2&&statusType===1}}">
+        <view class="tab-two-title data-v-09cc8f84">教师信息</view>
+        <view class="cont-null data-v-09cc8f84" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-09cc8f84" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-09cc8f84">暂无内容</view>
+        </view>
+        <view class="tab-three-item c-flex data-v-09cc8f84" wx:for="{{list}}" wx:key="index">
+            <view class="tab-three-item-left data-v-09cc8f84" wx:if="{{item.aac004==='1'||item.aac004==='2'}}">
+                <image class="tab-three-item-head data-v-09cc8f84" mode="aspectFill" src="{{headScr02}}" wx:if="{{item.aac004==='2'}}"></image>
+                <image class="tab-three-item-head data-v-09cc8f84" mode="aspectFill" src="{{headScr03}}" wx:if="{{item.aac004==='1'}}"></image>
+            </view>
+            <view class="tab-three-item-right data-v-09cc8f84">
+                <view class="tab-three-item-name data-v-09cc8f84">{{item.aac003+''}}<image class="tab-three-item-icon data-v-09cc8f84" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{item.aac004==='2'}}"></image>
+                    <image class="tab-three-item-icon data-v-09cc8f84" mode="aspectFit" src="{{sexSrc02}}" wx:if="{{item.aac004==='1'}}"></image>
+                </view>
+                <view class="tab-three-item-row data-v-09cc8f84">{{'身份证号：'+item.aac044Plus}}</view>
+                <view class="tab-three-item-row data-v-09cc8f84" wx:if="{{item.bdc026&&item.bdc026!==null}}">{{'备案号：'+item.bdc026+''}}</view>
+                <view class="tab-three-item-bottom data-v-09cc8f84">
+                    <image bindtap="__e" class="tab-three-item-icon2 data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'attendancePage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" mode="aspectFit" src="{{checkSrc01}}"></image>
+                    <view bindtap="__e" class="tab-three-item-tip1 data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'attendancePage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">考勤</view>
+                    <image bindtap="__e" class="tab-three-item-icon2 data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'detailsPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" mode="aspectFit" src="{{checkSrc02}}"></image>
+                    <view bindtap="__e" class="tab-three-item-tip2 data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'detailsPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">查看详情</view>
+                </view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-09cc8f84" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="681dd088-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <view class="tab-three data-v-09cc8f84" wx:if="{{currentIndex===3&&statusType===1}}">
+        <view class="tab-two-title data-v-09cc8f84">学员信息</view>
+        <view class="cont-null data-v-09cc8f84" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-09cc8f84" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-09cc8f84">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="tab-three-item c-flex data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'studentPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{list}}" wx:key="index">
+            <view class="tab-three-item-left data-v-09cc8f84" wx:if="{{item.aac004==='1'||item.aac004==='2'}}">
+                <image class="tab-three-item-head data-v-09cc8f84" mode="aspectFill" src="{{headScr02}}" wx:if="{{item.aac004==='2'}}"></image>
+                <image class="tab-three-item-head data-v-09cc8f84" mode="aspectFill" src="{{headScr03}}" wx:if="{{item.aac004==='1'}}"></image>
+            </view>
+            <view class="tab-three-item-right data-v-09cc8f84">
+                <view class="tab-three-item-name data-v-09cc8f84">{{item.aac003+''}}<image class="tab-three-item-icon data-v-09cc8f84" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{item.aac004==='2'}}"></image>
+                    <image class="tab-three-item-icon data-v-09cc8f84" mode="aspectFit" src="{{sexSrc02}}" wx:if="{{item.aac004==='1'}}"></image>
+                </view>
+                <view class="tab-four-item-row data-v-09cc8f84">{{'身份证号：'+item.aac044Plus}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-09cc8f84" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="681dd088-3" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <view class="tab-three data-v-09cc8f84" wx:if="{{currentIndex===4&&statusType===1}}">
+        <view class="tab-two-title data-v-09cc8f84">台账信息</view>
+        <view class="cont-null data-v-09cc8f84" wx:if="{{$root.g0===0}}">
+            <image class="cont-null-icon data-v-09cc8f84" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-09cc8f84">暂无内容</view>
+        </view>
+        <view class="table-box data-v-09cc8f84" wx:if="{{$root.g1>0}}">
+            <view class="table-title c-flex data-v-09cc8f84">
+                <view class="table-title-left data-v-09cc8f84">资料名称</view>
+            </view>
+            <view class="table-title c-flex table-title-line data-v-09cc8f84" wx:for="{{list}}" wx:key="index">
+                <view class="table-title-left data-v-09cc8f84">{{item.bdf050}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="tab-three data-v-09cc8f84" wx:if="{{currentIndex===5&&statusType===1}}">
+        <view class="tab-two-title-c data-v-09cc8f84">
+            <view class="tab-two-title data-v-09cc8f84">评价反馈</view>
+            <view class="tab-two-desc tab-two-desc-pb data-v-09cc8f84" wx:if="{{form.bdf014!=='2'}}">{{''+isFilling+'人已填，'+isUnFilling+'人未填'}}</view>
+        </view>
+        <view class="c-tip data-v-09cc8f84" wx:if="{{form.bdz026==='1'}}">
+            <view class="data-v-09cc8f84">
+                <view class="tip-desc data-v-09cc8f84">问卷名称：</view>
+                <view class="tip-title data-v-09cc8f84">测试后测试</view>
+            </view>
+            <view bindtap="__e" class="share-btn data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'shareBtn',['$event'] ] ] ] ]}}">分享问卷</view>
+        </view>
+        <view class="modal-mask data-v-09cc8f84" wx:if="{{questionPagePop}}">
+            <view class="modal-content data-v-09cc8f84">
+                <view class="popup-content data-v-09cc8f84">
+                    <view class="popup-title-c data-v-09cc8f84">邀请学员完成评价问卷！</view>
+                    <image class="data-v-09cc8f84" src="{{shareImg}}" style="width:654rpx;height:900rpx;"></image>
+                    <view class=" qr-code-image-c data-v-09cc8f84">
+                        <image class="qr-code-image data-v-09cc8f84" src="{{'data:image/png;base64,'+questionQrCode.fileBase64}}"></image>
+                    </view>
+                    <view class="btn-group data-v-09cc8f84">
+                        <button bindtap="__e" class="btn-group-1 data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'copyLink',['$event'] ] ] ] ]}}" plain="true" type="primary">复制链接</button>
+                        <button bindtap="__e" class="btn-group-2 data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'downloadQrCodeImg',['$event'] ] ] ] ]}}" type="primary">下载二维码</button>
+                    </view>
+                </view>
+                <icon bindtap="__e" class="clear-close-btn data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'closePopup',['$event'] ] ] ] ]}}" size="22" type="clear"></icon>
+            </view>
+        </view>
+        <view class="tab-two-title-c select-time-c data-v-09cc8f84" wx:if="{{form.bdf014==='2'}}">
+            <view class="tab-two-title-c data-v-09cc8f84">
+                <view class="select-time data-v-09cc8f84">
+                    <picker bindchange="__e" class="data-v-09cc8f84" data-event-opts="{{[ [ 'change',[ [ 'bindDateChange',['$event'] ] ] ] ]}}" mode="date" value="{{date}}">
+                        <view class="uni-input data-v-09cc8f84">{{date}}</view>
+                    </picker>
+                </view>
+                <view class="statics-icon data-v-09cc8f84">
+                    <u-icon bind:__l="__l" class="statics-icon-icon data-v-09cc8f84" color="#333333" name="arrow-up-fill" size="18" vueId="681dd088-4"></u-icon>
+                    <u-icon bind:__l="__l" class="data-v-09cc8f84" color="#333333" name="arrow-down-fill" size="18" vueId="681dd088-5"></u-icon>
+                </view>
+            </view>
+            <view class="tab-two-desc data-v-09cc8f84">{{isFilling+'人已填，'+isUnFilling+'人未填'}}</view>
+        </view>
+        <view class="cont-null data-v-09cc8f84" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-09cc8f84" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-09cc8f84">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="tab-three-item c-flex data-v-09cc8f84" data-event-opts="{{[ [ 'tap',[ [ 'getEvaluateDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" style="background-color:#ffffff;border:1px solid #EFF2F9;align-items:center;" wx:for="{{list}}" wx:key="index">
+            <view class="tab-three-item-left data-v-09cc8f84" wx:if="{{item.aac004==='1'||item.aac004==='2'}}">
+                <image class="tab-three-item-head data-v-09cc8f84" mode="aspectFill" src="{{headScr02}}" wx:if="{{item.aac004==='2'}}"></image>
+                <image class="tab-three-item-head data-v-09cc8f84" mode="aspectFill" src="{{headScr03}}" wx:if="{{item.aac004==='1'}}"></image>
+            </view>
+            <view class="tab-three-item-right data-v-09cc8f84">
+                <view class="tab-three-item-name data-v-09cc8f84">{{item.aac003+''}}<image class="tab-three-item-icon data-v-09cc8f84" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{item.aac004==='2'}}"></image>
+                    <image class="tab-three-item-icon data-v-09cc8f84" mode="aspectFit" src="{{sexSrc02}}" wx:if="{{item.aac004==='1'}}"></image>
+                </view>
+                <view class="tab-three-item-row data-v-09cc8f84">{{'身份证号：'+item.aac044}}</view>
+            </view>
+            <view class="filling-state-tag data-v-09cc8f84" wx:if="{{item.bdz005}}">已填写</view>
+            <view class="un-filling-state-tag data-v-09cc8f84" wx:else>未填写</view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-09cc8f84" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="681dd088-6" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

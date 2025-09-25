@@ -1,0 +1,5 @@
+<view class="page-box data-v-dbf0347a">
+    <view class="ca-down data-v-dbf0347a">
+        <view bindtap="__e" class="btn-down data-v-dbf0347a" data-event-opts="{{[ [ 'tap',[ [ 'issueCert',['$0'],[ [ ['companyEntrance','',index] ] ] ] ] ] ]}}" wx:for="{{companyEntrance}}">{{''+item.entName+''}}</view>
+    </view>
+</view>

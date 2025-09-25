@@ -1,0 +1,196 @@
+.gd-box.data-v-d4c7fd74 {
+    background: #f0f2f9;
+}
+
+.gd-box .yg-li.data-v-d4c7fd74 {
+    background: #fff;
+    border-radius: 10rpx;
+    margin: 20rpx;
+    padding: 20rpx;
+}
+
+.gd-box .yg-li .out-content.data-v-d4c7fd74 {
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    padding-bottom: 10rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-l-icon.data-v-d4c7fd74 {
+    width: 120rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-l-icon image.data-v-d4c7fd74 {
+    height: 100rpx;
+    width: 100rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info.data-v-d4c7fd74 {
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-title.data-v-d4c7fd74 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 700;
+    margin-right: 10rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-title .ddState.data-v-d4c7fd74 {
+    background: #fff;
+    border: 1rpx solid #1579fe;
+    border-radius: 24rpx;
+    color: #1579ff;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 48rpx;
+    letter-spacing: 0;
+    line-height: 48rpx;
+    margin-left: 24rpx;
+    padding: 0 12rpx;
+    text-align: center;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-label.data-v-d4c7fd74 {
+    color: #9a9a9a;
+    font-size: 30rpx;
+    margin-top: 10rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-label ._span.data-v-d4c7fd74 {
+    margin-right: 20rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info .yg-li-tags.data-v-d4c7fd74 {
+    overflow: hidden;
+    padding-top: 12rpx;
+}
+
+.gd-box .yg-li .out-content .yg-li-r-info .yg-li-tags .yg-li-tag.data-v-d4c7fd74 {
+    background: rgba(21,121,254,.1);
+    border-radius: 18rpx;
+    color: #1579fe;
+    float: left;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    height: 44rpx;
+    line-height: 30rpx;
+    margin-right: 12rpx;
+    padding: 8rpx 12rpx;
+}
+
+.gd-box .yg-li .time-box.data-v-d4c7fd74 {
+    color: #9a9a9a;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-top: 10rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.gd-box .yg-li .time-box text.data-v-d4c7fd74 {
+    color: #333;
+    font-weight: 500;
+}
+
+.gd-box .yg-li .wjReason text.data-v-d4c7fd74 {
+    color: red;
+}
+
+.gd-box .yg-li .opera-box.data-v-d4c7fd74 {
+    margin-top: 10rpx;
+    text-align: right;
+}
+
+.gd-box .yg-li .opera-box .opera-btn.data-v-d4c7fd74 {
+    border-radius: 29rpx;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 65rpx;
+    letter-spacing: 0;
+    line-height: 65rpx;
+    margin-right: 12rpx;
+    padding: 0 24rpx;
+    text-align: center;
+}
+
+.gd-box .yg-li .opera-box .opera-btn-chat.data-v-d4c7fd74 {
+    background: #fff;
+    border: 1rpx solid #737478;
+    color: #737478;
+}
+
+.gd-box .yg-li .opera-box .opera-btn-change.data-v-d4c7fd74 {
+    background: #1579fe;
+    color: #fff;
+}
+
+.gd-box .yg-li .opera-box .opera-btn-refause.data-v-d4c7fd74 {
+    background: #fff;
+    border: 1rpx solid #f71d3a;
+    color: #f71d3a;
+}
+
+.bg-style.data-v-d4c7fd74 {
+    height: 640rpx;
+    position: relative;
+}
+
+.bg-style .img-style.data-v-d4c7fd74 {
+    margin-left: 150rpx;
+    position: absolute;
+    z-index: 10;
+}
+
+.bg-style .popup-invitation.data-v-d4c7fd74 {
+    background: #fff;
+    padding: 150rpx 10rpx 10rpx;
+    position: absolute;
+    top: 50rpx;
+    width: 100%;
+}
+
+.bg-style .popup-invitation .popup-invitation-title.data-v-d4c7fd74 {
+    font-size: 32rpx;
+    font-weight: 600;
+    padding: 10rpx;
+    text-align: center;
+}
+
+.bg-style .popup-invitation textarea.data-v-d4c7fd74 {
+    background: #f0f3ff;
+    background: #f7f6ff;
+    border-radius: 8rpx;
+    height: 200rpx;
+    margin: 10rpx auto;
+    padding: 20rpx;
+    width: 526rpx;
+}
+
+.bg-style .popup-invitation .popup-btn.data-v-d4c7fd74 {
+    background: #0453f5;
+    border-radius: 8rpx;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+    height: 88rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    line-height: 88rpx;
+    margin: 20rpx auto;
+    width: 310rpx;
+}

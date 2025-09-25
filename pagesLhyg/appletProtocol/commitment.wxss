@@ -1,0 +1,56 @@
+.underline.data-v-3dad6e33 {
+    text-decoration: underline;
+}
+
+.strong.data-v-3dad6e33 {
+    font-weight: 600;
+}
+
+.agree .agree-item.data-v-3dad6e33 {
+    padding: 20rpx 32rpx;
+}
+
+.agree .agree-item .agree-head.data-v-3dad6e33 {
+    color: #000;
+    font-size: 42rpx;
+    font-weight: 600;
+    margin-bottom: 40rpx;
+    text-align: center;
+}
+
+.agree .agree-item .agree-title.data-v-3dad6e33 {
+    color: #333;
+    font-size: 34rpx;
+    font-weight: 600;
+    margin-bottom: 24rpx;
+    text-align: justify;
+}
+
+.agree .agree-item .agree-list.data-v-3dad6e33 {
+    color: #333;
+    font-size: 32rpx;
+}
+
+.agree .agree-item .agree-box.data-v-3dad6e33 {
+    margin-bottom: 24rpx;
+}
+
+.agree .agree-item .agree-box .agree-box-child .agree-title-child.data-v-3dad6e33 {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 600;
+    margin-bottom: 24rpx;
+    text-align: justify;
+}
+
+.agree .agree-item .agree-box .agree-decr.data-v-3dad6e33 {
+    color: #333;
+    font-size: 32rpx;
+    line-height: 48rpx;
+    margin-bottom: 16rpx;
+    text-align: justify;
+}
+
+.agree .agree-item .agree-box .agree-decr.text-rt.data-v-3dad6e33 {
+    text-align: right;
+}

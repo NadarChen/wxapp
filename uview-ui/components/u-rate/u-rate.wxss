@@ -1,0 +1,12 @@
+.u-rate.data-v-533abf00 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+    margin: 0;
+    padding: 0;
+}
+
+.u-icon.data-v-533abf00 {
+    box-sizing: border-box;
+}

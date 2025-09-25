@@ -1,0 +1,124 @@
+<view class="page-box data-v-6bbb8786">
+    <view class="human-nav data-v-6bbb8786">
+        <u-tabs activeColor="#145EFF" barHeight="4" barStyle="{{ { borderRadius:'2rpx' } }}" barWidth="68" bind:__l="__l" bind:change="__e" class="data-v-6bbb8786" current="{{tabCur}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" fontSize="32" height="88" inactiveColor="#333333" itemWidth="220" list="{{navList}}" vueId="0bb5ea40-1"></u-tabs>
+    </view>
+    <view class="human-con data-v-6bbb8786">
+        <view class="human-item data-v-6bbb8786" wx:if="{{tabCur==0}}">
+            <view class="job-search data-v-6bbb8786">
+                <view class="search-box data-v-6bbb8786">
+                    <view bindtap="__e" class="ic ic-search _i data-v-6bbb8786" data-event-opts="{{[ [ 'tap',[ ['fnQuery'] ] ] ]}}"></view>
+                    <u-input bind:__l="__l" bind:input="__e" class="search-input data-v-6bbb8786" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" height="60" placeholder="请输入需要搜索的职位名称" value="{{keyword}}" vueId="0bb5ea40-2"></u-input>
+                </view>
+            </view>
+            <view class="job-box data-v-6bbb8786">
+                <view class="job-nav data-v-6bbb8786">
+                    <view class="nav-lt data-v-6bbb8786">
+                        <u-tabs activeColor="#333333" barHeight="5" barStyle="{{ { borderRadius:'2rpx',background:'#2855DF' } }}" barWidth="42" bgColor="none" bind:__l="__l" bind:change="__e" class="data-v-6bbb8786" current="{{jobCur}}" data-event-opts="{{[ [ '^change',[ ['jobNavChange'] ] ] ]}}" gutter="22" height="52" inactiveColor="#333333" list="{{jobNavList}}" vueId="0bb5ea40-3"></u-tabs>
+                    </view>
+                    <view class="nav-rt data-v-6bbb8786">
+                        <view bindtap="__e" class="screen data-v-6bbb8786" data-event-opts="{{[ [ 'tap',[ [ 'openScreen',['$event'] ] ] ] ]}}">
+                            <text class="data-v-6bbb8786">筛选</text>
+                            <u-icon bind:__l="__l" class="data-v-6bbb8786" color="#aaaaaa" name="arrow-down-fill" size="18" vueId="0bb5ea40-4"></u-icon>
+                        </view>
+                    </view>
+                </view>
+                <view class="job-result data-v-6bbb8786">
+                    <scroll-view bindscrolltolower="__e" class="data-v-6bbb8786" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 330rpx);">
+                        <yt-none bind:__l="__l" class="data-v-6bbb8786" isShow="{{showNone}}" tip="暂无相关职位信息" vueId="0bb5ea40-5"></yt-none>
+                        <view class="job-list data-v-6bbb8786">
+                            <view class="job-item data-v-6bbb8786" wx:for="{{jobList}}" wx:key="index">
+                                <view bindtap="__e" class="job-info data-v-6bbb8786" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}">
+                                    <view class="job-top data-v-6bbb8786">
+                                        <view class="job-name data-v-6bbb8786">{{item.acb213}}</view>
+                                        <view class="job-money data-v-6bbb8786">{{item.slary}}</view>
+                                    </view>
+                                    <view class="job-decr data-v-6bbb8786">
+                                        <view class="decr-list data-v-6bbb8786">
+                                            <text class="data-v-6bbb8786">{{item.acc217_dsc?item.acc217_dsc:'经验不限'}}</text>
+                                            <text class="data-v-6bbb8786">{{item.aac011_dsc?item.aac011_dsc:'学历不限'}}</text>
+                                        </view>
+                                        <view class="decr-num data-v-6bbb8786">
+                                            <view class="ic ic-eye _i data-v-6bbb8786"></view>
+                                            <text class="data-v-6bbb8786">查看<text class="blue-text data-v-6bbb8786">{{item.acb212}}</text>次</text>
+                                        </view>
+                                    </view>
+                                    <view class="job-tags data-v-6bbb8786">
+                                        <view class="tag-item data-v-6bbb8786" wx:for="{{item.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{''+item1}}</view>
+                                    </view>
+                                    <view class="job-decr data-v-6bbb8786">
+                                        <view class="decr-list data-v-6bbb8786">
+                                            <u-image bind:__l="__l" class="decr-img data-v-6bbb8786" height="30rpx" src="{{baseImgSrc+'/static/images/ic_job_seat.png'}}" vueId="{{'0bb5ea40-6-'+index}}" width="24rpx"></u-image>
+                                            <text class="data-v-6bbb8786">{{item.acb217?item.acb217:'工作地面议'}}</text>
+                                        </view>
+                                    </view>
+                                </view>
+                                <view bindtap="__e" class="company-item data-v-6bbb8786" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['jobList','',index,'aab001'] ] ] ] ] ] ]}}">
+                                    <view class="company-lt data-v-6bbb8786">
+                                        <u-image bind:__l="__l" class="company-icon data-v-6bbb8786" height="68rpx" src="{{item.companyLogo}}" vueId="{{'0bb5ea40-7-'+index}}" width="68rpx"></u-image>
+                                        <view class="info-decr data-v-6bbb8786">
+                                            <view class="company-name data-v-6bbb8786">{{item.aab004}}</view>
+                                            <view class="company-decr data-v-6bbb8786">{{item.aab022_dsc+'/'+item.aab056_dsc+'/'+item.aab019_dsc}}</view>
+                                        </view>
+                                    </view>
+                                    <view class="company-rt data-v-6bbb8786">
+                                        <u-icon bind:__l="__l" class="data-v-6bbb8786" color="#CCCCCC" name="arrow-right" size="20" vueId="{{'0bb5ea40-8-'+index}}"></u-icon>
+                                    </view>
+                                </view>
+                            </view>
+                        </view>
+                    </scroll-view>
+                </view>
+            </view>
+        </view>
+        <view class="human-item data-v-6bbb8786" wx:if="{{tabCur==1}}">
+            <view class="job-search data-v-6bbb8786">
+                <view class="search-box data-v-6bbb8786">
+                    <view bindtap="__e" class="ic ic-search _i data-v-6bbb8786" data-event-opts="{{[ [ 'tap',[ ['fnQueryEntrustCom'] ] ] ]}}"></view>
+                    <u-input bind:__l="__l" bind:input="__e" class="search-input data-v-6bbb8786" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','unitWord','$event',[] ] ] ] ] ]}}" height="60" placeholder="请输入需要搜索的企业名称" value="{{unitWord}}" vueId="0bb5ea40-9"></u-input>
+                </view>
+            </view>
+            <view class="unit-result data-v-6bbb8786">
+                <scroll-view class="data-v-6bbb8786" scrollY="true" style="height:calc(100vh - 240rpx);">
+                    <yt-none bind:__l="__l" class="data-v-6bbb8786" isShow="{{showNone1}}" tip="暂无相关职位信息" vueId="0bb5ea40-10"></yt-none>
+                    <view class="unit-list data-v-6bbb8786">
+                        <view class="unit-item data-v-6bbb8786" wx:for="{{unitList}}" wx:key="index">
+                            <view class="unit-lt data-v-6bbb8786">
+                                <view class="unit-icon data-v-6bbb8786">
+                                    <u-image bind:__l="__l" class="data-v-6bbb8786" height="100%" mode="scaleToFill" src="{{item.companyLogo}}" vueId="{{'0bb5ea40-11-'+index}}" width="100%"></u-image>
+                                </view>
+                            </view>
+                            <view class="unit-rt data-v-6bbb8786">
+                                <view class="unit-name data-v-6bbb8786">{{item.aab004}}</view>
+                                <view class="unit-decr data-v-6bbb8786">
+                                    <view class="decr-item data-v-6bbb8786">
+                                        <text class="data-v-6bbb8786">{{item.aab022_dsc}}</text>/</view>
+                                    <view class="decr-item data-v-6bbb8786">
+                                        <text class="data-v-6bbb8786">{{item.aab019_dsc}}</text>/</view>
+                                    <view class="decr-item data-v-6bbb8786">
+                                        <u-icon bind:__l="__l" class="decr-icon data-v-6bbb8786" color="#999999" name="map" size="28" vueId="{{'0bb5ea40-12-'+index}}"></u-icon>
+                                        <text class="data-v-6bbb8786">{{item.aab301_dsc}}</text>
+                                    </view>
+                                </view>
+                                <view class="unit-info data-v-6bbb8786">
+                                    <view class="info-lt data-v-6bbb8786">岗位数量：<text class="data-v-6bbb8786">{{item.count1}}</text>个</view>
+                                    <view class="info-rt data-v-6bbb8786">招聘人数：<text class="data-v-6bbb8786">{{item.count2?item.count2:'0'}}</text>个</view>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </view>
+        </view>
+        <view class="human-item data-v-6bbb8786" wx:if="{{tabCur==2}}">
+            <scroll-view class="data-v-6bbb8786" scrollY="true" style="height:calc(100vh - 100rpx);">
+                <view class="org-suggest data-v-6bbb8786">
+                    <view class="org-name data-v-6bbb8786">{{ab01.aab004}}</view>
+                    <view class="org-decr data-v-6bbb8786"></view>
+                    <yt-none bind:__l="__l" class="data-v-6bbb8786" isShow="{{showNone2}}" tip="暂无相关信息" vueId="0bb5ea40-13"></yt-none>
+                    <u-parse bind:__l="__l" class="data-v-6bbb8786" html="{{content}}" vueId="0bb5ea40-14"></u-parse>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <screen bind:__l="__l" bind:close="__e" bind:define="__e" class="data-v-6bbb8786 vue-ref" data-event-opts="{{[ [ '^define',[ ['closeScreen'] ] ],[ '^close',[ ['e0'] ] ] ]}}" data-ref="screen" screenCodeList="{{screenCodeList}}" show="{{showScreen}}" vueId="0bb5ea40-15"></screen>
+</view>

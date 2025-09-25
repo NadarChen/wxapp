@@ -1,0 +1,98 @@
+.page-box.data-v-700c5562 {
+    padding: 22rpx 20rpx;
+}
+
+.employment-section.data-v-700c5562 {
+    background: #fff;
+    border-bottom: 1rpx solid #eee;
+    height: 100rpx;
+    padding: 35rpx;
+}
+
+.employment-item.data-v-700c5562 {
+    background: #fff;
+    border-radius: 6rpx;
+    box-shadow: 0rpx 2rpx 4rpx 0rpx #ebebf0;
+    margin-bottom: 24rpx;
+    padding: 22rpx 35rpx;
+}
+
+.employment-item.data-v-700c5562:last-child {
+    margin-bottom: 0rpx;
+}
+
+.employment-info.data-v-700c5562 {
+    border-bottom: 1rpx dashed #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    gap: 4rpx;
+    padding-bottom: 20rpx;
+}
+
+.employment-info .employment-top.data-v-700c5562 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.employment-info .employment-top .employment-name.data-v-700c5562 {
+    color: #333;
+    font-size: 30rpx;
+    font-weight: 600;
+}
+
+.employment-info .employment-top .employment-money.data-v-700c5562 {
+    color: #fa1313;
+    font-family: PingFangSC-Medium;
+    font-size: 28rpx;
+    font-weight: 500;
+}
+
+.employment-info .employment-decr.data-v-700c5562 {
+    margin: 15rpx 0;
+}
+
+.employment-info .employment-decr .decr1.data-v-700c5562 {
+    color: #666;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.employment-info .employment-requirement.data-v-700c5562 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    padding-bottom: 15rpx;
+}
+
+.employment-publisher.data-v-700c5562 {
+    display: -webkit-flex;
+    display: flex;
+    margin-top: 22rpx;
+}
+
+.employment-publisher .publisher-info.data-v-700c5562 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    margin: 0 20rpx;
+    width: 70%;
+}
+
+.employment-publisher .publisher-info text.data-v-700c5562:last-child {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+}

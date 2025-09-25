@@ -1,0 +1,63 @@
+<view class="page-box data-v-448f52b7">
+    <view class="result-title data-v-448f52b7">
+        <u-image bind:__l="__l" class="data-v-448f52b7" height="48rpx" src="{{baseImgUrl+'/static/images/invite_pass.png'}}" vueId="4d5b852f-1" width="54rpx"></u-image>
+        <text class="data-v-448f52b7" wx:if="{{cc31Info.acc312=='0'}}">等待面试!</text>
+        <text class="data-v-448f52b7" wx:if="{{cc31Info.acc312=='1'}}">面试已通过！</text>
+        <text class="data-v-448f52b7" wx:if="{{cc31Info.acc312=='3'||cc31Info.acc312=='2'}}">面试未通过！</text>
+        <text class="data-v-448f52b7" wx:if="{{cc31Info.acc312=='5'}}">面试反馈超时！</text>
+    </view>
+    <view class=" result-wrap data-v-448f52b7">
+        <view class="result-bg data-v-448f52b7"></view>
+        <view class="result-box data-v-448f52b7">
+            <view class="result-top data-v-448f52b7">
+                <view class="top-lt data-v-448f52b7">
+                    <u-image bind:__l="__l" class="data-v-448f52b7" height="100rpx" src="{{cc31Info.companyLogo}}" vueId="4d5b852f-2" width="108rpx"></u-image>
+                </view>
+                <view class="top-rt data-v-448f52b7">
+                    <view class="company-title data-v-448f52b7">{{cc31Info.aab004}}</view>
+                </view>
+            </view>
+            <view class="result-decr data-v-448f52b7">
+                <view class="decr-item data-v-448f52b7">
+                    <text class="decr-name data-v-448f52b7">时间</text>
+                    <text class="data-v-448f52b7">{{cc31Info.acb222}}</text>
+                </view>
+                <view class="decr-item data-v-448f52b7">
+                    <text class="decr-name data-v-448f52b7">职位</text>
+                    <text class="data-v-448f52b7">{{(cc31Info.aca112?cc31Info.aca112:'--')+'，'+cc31Info.slary}}</text>
+                </view>
+                <view class="decr-item data-v-448f52b7">
+                    <text class="decr-name data-v-448f52b7">联系人</text>
+                    <view class="decr-phone data-v-448f52b7">
+                        <u-icon bind:__l="__l" class="data-v-448f52b7" color="#145EFF" name="phone-fill" size="20" vueId="4d5b852f-3"></u-icon>
+                        <text bindtap="__e" class="data-v-448f52b7" data-event-opts="{{[ [ 'tap',[ [ 'phoneCall',['$0'],['cc31Info.aae005'] ] ] ] ]}}">呼叫</text>
+                    </view>
+                </view>
+                <view class="decr-item data-v-448f52b7" wx:if="{{cc31Info.acc315=='0'}}">
+                    <text class="decr-name data-v-448f52b7">地址</text>
+                    <text class="data-v-448f52b7">{{cc31Info.acb223}}</text>
+                </view>
+            </view>
+            <view class="result-map data-v-448f52b7" wx:if="{{showMap}}">
+                <map class="data-v-448f52b7" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" style="width:100%;height:198rpx;"></map>
+            </view>
+        </view>
+        <view class="result-box data-v-448f52b7">
+            <view class="rate-title data-v-448f52b7">面试进度</view>
+            <view class="rate-box data-v-448f52b7">
+                <view class="rate-list data-v-448f52b7">
+                    <view class="rate-item data-v-448f52b7" wx:for="{{rateList}}" wx:key="index">
+                        <view class="rate-node data-v-448f52b7">
+                            <view class="{{['data-v-448f52b7',true?'node-dot':'',index<rateCur?'dot-active':'']}}" wx:if="{{index<$root.g0}}"></view>
+                        </view>
+                        <view class="rate-info data-v-448f52b7">
+                            <view class="info-name data-v-448f52b7">{{item.name}}</view>
+                            <view class="info-decr data-v-448f52b7">{{item.decr}}</view>
+                        </view>
+                        <view class="rate-line data-v-448f52b7" wx:if="{{index<$root.g1-1}}"></view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

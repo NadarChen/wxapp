@@ -1,0 +1,83 @@
+<view class="page-box data-v-66ce4df2">
+    <map class="data-v-66ce4df2" id="jobMap" includePoints="{{includePoints}}" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" style="width:100%;height:66vh;"></map>
+    <view bindtap="__e" class="back-ggfw data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'back',['$event'] ] ] ] ]}}" wx:if="{{isNeedBack}}">
+        <image mode class="data-v-66ce4df2" src="{{baseImgUrl+'/mapBack.png'}}"></image>
+    </view>
+    <view class="slide-box data-v-66ce4df2" style="{{'top:'+topDistance+';'}}">
+        <view animation="{{animationData}}" bindtouchend="__e" bindtouchmove="__e" bindtouchstart="__e" class="slide-box-top data-v-66ce4df2" data-event-opts="{{[ [ 'touchstart',[ [ 'touchStart',['$event'] ] ] ],[ 'touchmove',[ [ 'touchMove',['$event'] ] ] ],[ 'touchend',[ [ 'touchEnd',['$event'] ] ] ] ]}}">
+            <label class="line-top _span data-v-66ce4df2"></label>
+            <view class="slide-box-input data-v-66ce4df2">
+                <view class="data-v-66ce4df2" style="width:500rpx;">
+                    <u-search bind:__l="__l" bind:clear="__e" bind:focus="__e" bind:input="__e" bind:search="__e" class="data-v-66ce4df2" data-event-opts="{{[ [ '^search',[ ['search'] ] ],[ '^clear',[ ['clear'] ] ],[ '^focus',[ ['searchFocus'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" showAction="{{false}}" value="{{keyword}}" vueId="72fbf154-1" width="50rpx"></u-search>
+                </view>
+                <text bindtap="__e" class="data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'showScreen',['$event'] ] ] ] ]}}">筛选></text>
+                <screen bind:__l="__l" bind:close="__e" bind:define="__e" class="data-v-66ce4df2" data-event-opts="{{[ [ '^define',[ ['closeScreen'] ] ],[ '^close',[ ['e0'] ] ] ]}}" screenCodeList="{{screenCodeList}}" show="{{show}}" vueId="72fbf154-2"></screen>
+            </view>
+            <u-tabs-swiper bind:__l="__l" bind:change="__e" class="data-v-66ce4df2 vue-ref" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" data-ref="uTabs" isScroll="{{false}}" list="{{list}}" swiperWidth="750" vueId="72fbf154-3"></u-tabs-swiper>
+        </view>
+        <swiper bindanimationfinish="__e" bindtransition="__e" class="data-v-66ce4df2" current="{{swiperCurrent}}" data-event-opts="{{[ [ 'transition',[ [ 'transition',['$event'] ] ] ],[ 'animationfinish',[ [ 'animationfinish',['$event'] ] ] ] ]}}" style="{{'height:'+'70vh'+';'}}">
+            <swiper-item class="swiper-item data-v-66ce4df2">
+                <scroll-view bindscrolltolower="__e" class="job-list data-v-66ce4df2" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:100%;width:100%;">
+                    <yt-none bind:__l="__l" class="data-v-66ce4df2" isShow="{{showJobFairNone}}" tip="暂无相关信息" vueId="72fbf154-4"></yt-none>
+                    <view bindtap="__e" class="jobfair-item data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'toJobfairDetail',['$0'],[ [ ['jobfairList','',index] ] ] ] ] ] ]}}" wx:for="{{jobfairList}}" wx:key="index">
+                        <view class="jobfair-top data-v-66ce4df2">
+                            <view class="jobfair-name data-v-66ce4df2">{{''+item.acb331+''}}</view>
+                            <view class="jobfair-time data-v-66ce4df2">
+                                <u-icon bind:__l="__l" class="data-v-66ce4df2" name="clock" style="color:#2847DF;" vueId="{{'72fbf154-5-'+index}}"></u-icon>{{''+item.acb333+'至'+item.acb334+''}}</view>
+                        </view>
+                        <view class="jobfair-bottom data-v-66ce4df2">
+                            <view class="jobfair-add data-v-66ce4df2">
+                                <u-icon bind:__l="__l" class="data-v-66ce4df2" name="map" style="color:#2847DF;" vueId="{{'72fbf154-6-'+index}}"></u-icon>{{''+item.acb303+''}}</view>
+                            <view catchtap="__e" class="jobfair-seat data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['jobfairList','',index] ] ] ] ] ] ]}}">
+                                <u-icon bind:__l="__l" class="data-v-66ce4df2" name="map-fill" vueId="{{'72fbf154-7-'+index}}"></u-icon>距你<text class="data-v-66ce4df2">{{item.seat?item.seat:'--'}}</text>公里</view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item data-v-66ce4df2">
+                <scroll-view bindscrolltolower="__e" class="job-list data-v-66ce4df2" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:100%;width:100%;">
+                    <yt-none bind:__l="__l" class="data-v-66ce4df2" isShow="{{showJobNone}}" tip="暂无相关信息" vueId="72fbf154-8"></yt-none>
+                    <view class="job-item data-v-66ce4df2" wx:for="{{jobList}}" wx:key="index">
+                        <view bindtap="__e" class="job-top data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'fnToJobDetail',['$0'],[ [ ['jobList','',index,'acb210'] ] ] ] ] ] ]}}">
+                            <view class="job-name data-v-66ce4df2" style="color:#2847DF;">{{''+item.acb213+''}}</view>
+                            <view class="job-money data-v-66ce4df2">{{item.slary}}</view>
+                        </view>
+                        <view class="job-bottom data-v-66ce4df2">
+                            <view class="job-company data-v-66ce4df2">
+                                <view class="ic ic-company _i data-v-66ce4df2"></view>
+                                <text class="data-v-66ce4df2">{{item.aab004}}</text>
+                            </view>
+                            <view catchtap="__e" class="job-seat data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'fnShowPoint',['$0'],[ [ ['jobList','',index] ] ] ] ] ] ]}}">
+                                <u-icon bind:__l="__l" class="data-v-66ce4df2" name="map-fill" vueId="{{'72fbf154-9-'+index}}"></u-icon>距您<text class="data-v-66ce4df2">{{item.seat?item.seat:'--'}}</text>公里</view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+            <swiper-item class="swiper-item data-v-66ce4df2">
+                <scroll-view bindscrolltolower="__e" class="job-list data-v-66ce4df2" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:100%;width:100%;">
+                    <yt-none bind:__l="__l" class="data-v-66ce4df2" isShow="{{showOrgNone}}" tip="暂无相关信息" vueId="72fbf154-10"></yt-none>
+                    <view class="company-item data-v-66ce4df2" wx:for="{{serviceOrgList}}" wx:key="index">
+                        <view class="company-top data-v-66ce4df2">
+                            <view class="company-name data-v-66ce4df2">{{item.outletsName}}</view>
+                        </view>
+                        <view class="data-v-66ce4df2" wx:if="{{item.phone}}">
+                            <u-icon bind:__l="__l" class="data-v-66ce4df2" name="phone" style="color:#2847DF;" vueId="{{'72fbf154-11-'+index}}"></u-icon>
+                            <text class="data-v-66ce4df2" style="color:#a5a5a5;">{{item.phone}}</text>
+                        </view>
+                        <view class="data-v-66ce4df2">
+                            <u-icon bind:__l="__l" class="data-v-66ce4df2" name="clock" style="color:#2847DF;" vueId="{{'72fbf154-12-'+index}}"></u-icon>
+                            <text class="data-v-66ce4df2" style="color:#a5a5a5;">{{item.outletsDes}}</text>
+                        </view>
+                        <view class="company-bottom data-v-66ce4df2">
+                            <view class="company-addr data-v-66ce4df2">
+                                <u-icon bind:__l="__l" class="data-v-66ce4df2" name="map" style="color:#2847DF;" vueId="{{'72fbf154-13-'+index}}"></u-icon>
+                                <text class="data-v-66ce4df2">{{item.outletsAddress}}</text>
+                            </view>
+                            <view bindtap="__e" class="job-seat data-v-66ce4df2" data-event-opts="{{[ [ 'tap',[ [ 'fnShowServicePoint',['$0'],[ [ ['serviceOrgList','',index] ] ] ] ] ] ]}}">距您<text class="data-v-66ce4df2">{{item.seat}}</text>公里</view>
+                        </view>
+                    </view>
+                </scroll-view>
+            </swiper-item>
+        </swiper>
+    </view>
+</view>

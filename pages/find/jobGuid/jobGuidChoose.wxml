@@ -1,0 +1,29 @@
+<view class="page-box data-v-4db7c797">
+    <view class="banner data-v-4db7c797">
+        <u-image bind:__l="__l" class="data-v-4db7c797" height="348rpx" src="{{baseImgUrl+'/static/images/human_banner.png'}}" vueId="6941ac4f-1" width="375rpx"></u-image>
+    </view>
+    <view class="human-box data-v-4db7c797">
+        <view class="human-title data-v-4db7c797">选择人员身份</view>
+        <view class="human-list data-v-4db7c797">
+            <view bindtap="__e" class="human-item data-v-4db7c797" data-event-opts="{{[ [ 'tap',[ [ 'checkMatter',['$0'],[ [ ['humanList','',index] ] ] ] ] ] ]}}" wx:for="{{humanList}}" wx:key="index">
+                <u-image bind:__l="__l" class="item-bg data-v-4db7c797" height="224rpx" src="{{item.bgUrl}}" vueId="{{'6941ac4f-2-'+index}}" width="686rpx"></u-image>
+                <view class="item-tag data-v-4db7c797" style="{{'color:'+humanColor[index]+';'+'background:'+humanBgColor[index]+';'}}">{{''+item.tag+''}}</view>
+                <view class="item-info data-v-4db7c797">
+                    <view class="item-lt data-v-4db7c797">
+                        <view class="item-name data-v-4db7c797">{{item.name}}</view>
+                        <view class="item-decr data-v-4db7c797">{{item.decr}}</view>
+                    </view>
+                    <view class="item-rt data-v-4db7c797">
+                        <view class="item-radio data-v-4db7c797">
+                            <text class="data-v-4db7c797" style="{{'color:'+humanColor[index]+';'}}">{{item.isCheck?'已选择':'未选择'}}</text>
+                            <u-icon bind:__l="__l" class="radio-icon data-v-4db7c797" color="{{humanColor[index]}}" name="checkmark-circle-fill" size="28" vueId="{{'6941ac4f-3-'+index}}" wx:if="{{item.isCheck}}"></u-icon>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="human-btn data-v-4db7c797">
+            <view bindtap="__e" class="btn-primary data-v-4db7c797" data-event-opts="{{[ [ 'tap',[ ['toPage'] ] ] ]}}">确认并前往</view>
+        </view>
+    </view>
+</view>

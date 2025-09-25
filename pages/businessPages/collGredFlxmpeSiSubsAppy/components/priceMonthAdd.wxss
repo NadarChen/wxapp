@@ -1,0 +1,60 @@
+.popup-content.data-v-5f7e9125 {
+    background: #fff;
+    border-radius: 8rpx;
+    max-height: 80vh;
+    padding: 48rpx;
+    width: 100vw;
+}
+
+.popup-title.data-v-5f7e9125 {
+    border-bottom: 1px solid #eee;
+    font-size: 32rpx;
+    font-weight: 500;
+    padding: 20rpx 0;
+    text-align: center;
+}
+
+.data-v-5f7e9125 .u-table {
+    border-radius: 8rpx;
+    margin-bottom: 48rpx;
+    overflow: auto;
+    position: relative;
+    width: 100%;
+}
+
+.data-v-5f7e9125 .u-td-content {
+    font-size: 24rpx;
+    height: 36rpx;
+    text-align: center;
+}
+
+.data-v-5f7e9125 .u-td-content,.popup-footer.data-v-5f7e9125 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.popup-footer.data-v-5f7e9125 {
+    border-top: 1px solid #eee;
+}
+
+.popup-footer .uni-button.data-v-5f7e9125 {
+    border-radius: 8rpx;
+    font-size: 28rpx;
+    margin: 0 96rpx;
+    min-width: 218rpx;
+    width: 218rpx;
+}
+
+.data-v-5f7e9125 .u-button {
+    min-width: 218rpx;
+    width: 218rpx;
+}
+
+.my-tmp-btn.data-v-5f7e9125 {
+    margin: 24rpx auto;
+    width: 218rpx!important;
+}

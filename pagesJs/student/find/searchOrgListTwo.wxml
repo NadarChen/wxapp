@@ -1,0 +1,21 @@
+<view class="page-box data-v-50d0a1d4">
+    <view class="cont data-v-50d0a1d4">
+        <view class="cont-title-tip data-v-50d0a1d4" wx:if="{{queryPm.bdf002!==''&&queryPm.bdf002!==null}}">已选工种：<text class="data-v-50d0a1d4">{{queryPm.bdf002}}</text>
+        </view>
+        <view class="cont-null data-v-50d0a1d4" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-50d0a1d4" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-50d0a1d4">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item c-flex data-v-50d0a1d4" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{list}}" wx:key="index">
+            <view class="cont-item-left data-v-50d0a1d4">
+                <image class="cont-item-pic data-v-50d0a1d4" mode="aspectFill" src="{{classBgSrc02}}"></image>
+            </view>
+            <view class="cont-item-right data-v-50d0a1d4">
+                <view class="cont-item-title data-v-50d0a1d4">{{item.bdf002}}</view>
+                <view class="cont-item-tag data-v-50d0a1d4">{{''+item.details+''}}</view>
+                <view class="cont-item-time data-v-50d0a1d4" wx:if="{{item.distance&&item.distance!==null&&item.distance!==''}}">{{'距离您：'+item.distance+'km'}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-50d0a1d4" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="6d77cc9c-1" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

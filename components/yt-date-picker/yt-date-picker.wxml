@@ -1,0 +1,4 @@
+<view class="yt-select data-v-58c0f5e4">
+    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" class="data-v-58c0f5e4" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','value','$event',[] ] ] ] ] ]}}" disabled="{{true}}" inputAlign="{{inputAlign}}" placeholder="{{placeholder}}" type="select" value="{{value}}" vueId="814370bc-1"></u-input>
+    <u-picker bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-58c0f5e4" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','pickerShow','$event',[] ] ] ] ] ]}}" mode="time" params="{{params}}" value="{{pickerShow}}" vueId="814370bc-2"></u-picker>
+</view>

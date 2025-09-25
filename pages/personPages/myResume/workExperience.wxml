@@ -1,0 +1,56 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>公司名称</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aab004','$event',[] ] ] ] ] ]}}" placeholder="请填写公司名称" type="text" value="{{aab004}}" vueId="a1118e44-1"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>职位类型</view>
+                <view class="input-box">
+                    <mini-work-type bind:__l="__l" bind:jobChange="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^jobChange',[ ['changeWorkType'] ] ] ]}}" defaultVal="{{aca112}}" placeholder="请选择职位类型" vueId="a1118e44-2"></mini-work-type>
+                </view>
+            </view>
+        </view>
+        <view class="jobTime-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>在职时间</view>
+                <view class="input-box">
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'focusEvent',[1] ] ] ],[ '^input',[ [ '__set_model',[ '','aae030Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="入职时间" type="text" value="{{aae030Desc}}" vueId="a1118e44-3"></u-input>
+                    </view>
+                    <view class="center">-</view>
+                    <view class="inputItem">
+                        <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ [ 'focusEvent',[2] ] ] ],[ '^input',[ [ '__set_model',[ '','aae031Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="离职时间" type="text" value="{{aae031Desc}}" vueId="a1118e44-4"></u-input>
+                    </view>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ [ 'timeEvent',[1,'$event'] ] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow1','$event',[] ] ] ] ] ]}}" mode="date" value="{{calenderShow1}}" vueId="a1118e44-5"></u-calendar>
+                    <u-calendar bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ [ 'timeEvent',[2,'$event'] ] ] ],[ '^input',[ [ '__set_model',[ '','calenderShow2','$event',[] ] ] ] ] ]}}" mode="date" value="{{calenderShow2}}" vueId="a1118e44-6"></u-calendar>
+                    <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['setJobTime'] ] ] ]}}" style="width:30%;" type="primary" vueId="a1118e44-7" vueSlots="{{['default']}}">至今</u-button>
+                </view>
+            </view>
+        </view>
+        <view class="jobDescription-box">
+            <view class="info-box">
+                <view class="tit">工作描述</view>
+                <view class="input-box">
+                    <editor bindinput="__e" bindready="__e" data-event-opts="{{[ [ 'ready',[ [ 'acc251Ready',['$event'] ] ] ],[ 'input',[ [ 'acc251Change',['$event'] ] ] ] ]}}" id="editor" placeholder="请描述你在该公司的主要工作内容以及突出的贡献"></editor>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="content-btn" wx:if="{{editFlag}}">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['delEvent'] ] ] ]}}" style="width:30%;" vueId="a1118e44-8" vueSlots="{{['default']}}">删除</u-button>
+        <view class="_div" style="width:10%;"></view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:60%;" type="primary" vueId="a1118e44-9" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+    <view class="content-btn" wx:else>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="a1118e44-10" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

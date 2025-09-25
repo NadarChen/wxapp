@@ -1,0 +1,6 @@
+<view class="back-ball-box data-v-6c777648">
+    <view class="back-ball _div data-v-6c777648">
+        <view bindtap="__e" class="back-index _div data-v-6c777648" data-event-opts="{{[ [ 'tap',[ [ 'backIndex',['$event'] ] ] ] ]}}" wx:if="{{types}}">{{msg}}</view>
+        <view bindtap="__e" class="back-index _div data-v-6c777648" data-event-opts="{{[ [ 'tap',[ [ 'backLastpages',['$event'] ] ] ] ]}}" wx:else>首页</view>
+    </view>
+</view>

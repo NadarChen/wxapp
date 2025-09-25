@@ -1,0 +1,28 @@
+.u-image.data-v-32babe48 {
+    position: relative;
+    transition: opacity .5s ease-in-out;
+}
+
+.u-image__image.data-v-32babe48 {
+    height: 100%;
+    width: 100%;
+}
+
+.u-image__error.data-v-32babe48,.u-image__loading.data-v-32babe48 {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #f3f4f6;
+    color: #909399;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    font-size: 46rpx;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+}

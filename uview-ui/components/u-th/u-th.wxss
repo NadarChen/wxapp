@@ -1,0 +1,15 @@
+.u-th.data-v-070b0340 {
+    background-color: #f5f6f8;
+    color: #303133;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    flex-direction: column;
+    font-size: 28rpx;
+    font-weight: 700;
+    -webkit-justify-content: center;
+    justify-content: center;
+}

@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "教师首页",
+    "navigationStyle": "custom",
+    "usingComponents": {
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-calendar": "/uview-ui/components/u-calendar/u-calendar"
+    }
+}

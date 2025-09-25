@@ -1,0 +1,23 @@
+.page.data-v-63dd026a {
+    position: relative;
+}
+
+.imageBox.data-v-63dd026a {
+    height: 120px;
+    margin: 20px auto;
+    width: 120px;
+}
+
+.viewImage.data-v-63dd026a {
+    width: 120px;
+}
+
+.loading-content.data-v-63dd026a {
+    margin-top: 200rpx;
+    text-align: center;
+}
+
+.loading-content-txt.data-v-63dd026a {
+    color: #145eff;
+    margin-top: 32rpx;
+}

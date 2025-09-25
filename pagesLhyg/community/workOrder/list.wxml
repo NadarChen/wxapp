@@ -1,0 +1,50 @@
+<view class="page-box data-v-4f165da5">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-4f165da5" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="d8944ffe-1"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-4f165da5" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-4f165da5" isShow="{{noData}}" tip="暂无工单数据" vueId="d8944ffe-2"></yt-none>
+        <view class="list-box data-v-4f165da5">
+            <view bindtap="__e" class="list-item data-v-4f165da5" data-event-opts="{{[ [ 'tap',[ [ 'toDetail',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="item-title data-v-4f165da5">
+                    <text class="data-v-4f165da5">{{item.$orig.acb213||'--'}}</text>
+                    <u-tag bind:__l="__l" class="tag data-v-4f165da5" mode="light" text="{{item.g0.name}}" vueId="{{'d8944ffe-3-'+index}}"></u-tag>
+                </view>
+                <view class="item-info data-v-4f165da5">
+                    <view class="label data-v-4f165da5">薪资：</view>
+                    <view class="value data-v-4f165da5">
+                        <text class="title-salary data-v-4f165da5">{{item.$orig.acb2a3?item.$orig.acb2a3+'元':'暂无'}}</text>{{'-'+(item.$orig.acb2a4Desc||'暂无')+''}}</view>
+                </view>
+                <view class="item-info data-v-4f165da5" wx:if="{{item.$orig.aab004}}">
+                    <view class="label data-v-4f165da5">用工机构：</view>
+                    <view class="value data-v-4f165da5">{{''+(item.$orig.aab004||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-4f165da5" wx:if="{{item.$orig.aac003}}">
+                    <view class="label data-v-4f165da5">用工个人：</view>
+                    <view class="value data-v-4f165da5">{{''+(item.$orig.aac003||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-4f165da5">
+                    <view class="label data-v-4f165da5">地址信息：</view>
+                    <view class="value data-v-4f165da5">{{''+(item.$orig.acb303||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-4f165da5">
+                    <view class="label data-v-4f165da5">工单时间：</view>
+                    <view class="value data-v-4f165da5">{{''+(item.$orig.acb2a5||'--')+' ~\n\t\t\t\t\t\t'+(item.$orig.acb2a6||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-4f165da5">
+                    <view class="label data-v-4f165da5">工单解除原因：</view>
+                    <view class="value data-v-4f165da5">{{''+(item.$orig.acb2b8||'--')+''}}</view>
+                </view>
+                <view class="btns-box data-v-4f165da5">
+                    <u-dropdown bind:__l="__l" class="data-v-4f165da5 vue-ref-in-for" data-ref="uDropdown" titleSize="26" vueId="{{'d8944ffe-4-'+index}}" vueSlots="{{['default']}}">
+                        <u-dropdown-item bind:__l="__l" class="data-v-4f165da5" title="更多" vueId="{{'d8944ffe-5-'+index+','+'d8944ffe-4-'+index}}" vueSlots="{{['default']}}">
+                            <view class="slot-content data-v-4f165da5">
+                                <view catchtap="__e" class="data-v-4f165da5" data-event-opts="{{[ [ 'tap',[ [ 'toFeedBack',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">权益维护</view>
+                                <view catchtap="__e" class="data-v-4f165da5" data-event-opts="{{[ [ 'tap',[ [ 'toEvaluate',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">工单评价</view>
+                            </view>
+                        </u-dropdown-item>
+                    </u-dropdown>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <tab-bar-xfl-index bind:__l="__l" class="data-v-4f165da5 vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="d8944ffe-6"></tab-bar-xfl-index>
+</view>

@@ -1,0 +1,60 @@
+.yt-business-top.data-v-95a1950c {
+    height: 140rpx;
+    padding: 24rpx 0;
+    width: 100%;
+}
+
+.step-box.data-v-95a1950c {
+    background: #e9f0ff;
+    border-radius: 5rpx;
+    height: 10rpx;
+    margin: 12rpx auto;
+    position: relative;
+    width: 65%;
+}
+
+.circle-box.data-v-95a1950c {
+    background: #004cfa;
+    border-radius: 5rpx;
+    height: 10rpx;
+    position: relative;
+    width: 0;
+}
+
+.circle-out.data-v-95a1950c {
+    background: rgba(0,75,250,.3);
+    border-radius: 50%;
+    height: 50rpx;
+    position: absolute;
+    right: -20rpx;
+    top: -20rpx;
+    width: 50rpx;
+}
+
+.circle-center.data-v-95a1950c {
+    background: #004bfa;
+    border-radius: 50%;
+    height: 20rpx;
+    position: absolute;
+    right: -5rpx;
+    top: -5rpx;
+    width: 20rpx;
+}
+
+.step-title-box.data-v-95a1950c {
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular,PingFang SC;
+    font-size: 28rpx;
+    font-weight: 400;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    line-height: 80rpx;
+    margin: 0 auto;
+    width: 80%;
+}
+
+.step-title-li-active.data-v-95a1950c {
+    color: #333;
+}

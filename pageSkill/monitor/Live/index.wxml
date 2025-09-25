@@ -1,0 +1,58 @@
+<view class="wrapper data-v-8e2223c2">
+    <block wx:if="{{qrcodeReady}}">
+        <view class="list-wrapper _div data-v-8e2223c2" wx:for="{{liveUrls}}" wx:for-index="__i0__" wx:key="videoUrl">
+            <live-player autoplay="{{true}}" class="live-wrapper data-v-8e2223c2" enableAutoRotation="{{true}}" id="liveUrlId" mode="live" muted="{{true}}" src="{{item.videoUrl}}"></live-player>
+        </view>
+        <view class="info data-v-8e2223c2" wx:if="{{planName}}">
+            <view class="info-item data-v-8e2223c2">
+                <view class="item-icon data-v-8e2223c2"></view>
+                <view class="item-name data-v-8e2223c2">{{'计划名称：'+planName}}</view>
+            </view>
+            <view class="info-item data-v-8e2223c2">
+                <view class="item-icon data-v-8e2223c2"></view>
+                <view class="item-name data-v-8e2223c2">{{'联系电话：'+phone}}</view>
+            </view>
+            <view class="info-item data-v-8e2223c2">
+                <view class="item-icon data-v-8e2223c2"></view>
+                <view class="item-name data-v-8e2223c2">{{'考点名称：'+examName}}</view>
+            </view>
+            <view class="info-item data-v-8e2223c2">
+                <view class="item-icon data-v-8e2223c2"></view>
+                <view class="item-name data-v-8e2223c2">{{'考场名称：'+roomName}}</view>
+            </view>
+            <view class="info-item data-v-8e2223c2">
+                <view class="item-icon data-v-8e2223c2"></view>
+                <view class="item-name data-v-8e2223c2">{{'开始时间：'+time1}}</view>
+            </view>
+            <view class="info-item data-v-8e2223c2">
+                <view class="item-icon data-v-8e2223c2"></view>
+                <view class="item-name data-v-8e2223c2">{{'结束时间：'+time2}}</view>
+            </view>
+        </view>
+        <block wx:else>
+            <view class="info data-v-8e2223c2" wx:if="{{deviceName}}">
+                <view class="info-item data-v-8e2223c2">
+                    <view class="item-icon data-v-8e2223c2"></view>
+                    <view class="item-name data-v-8e2223c2">{{'设备名称：'+deviceName}}</view>
+                </view>
+                <view class="info-item data-v-8e2223c2">
+                    <view class="item-icon data-v-8e2223c2"></view>
+                    <view class="item-name data-v-8e2223c2">{{'摄像头名称：'+monitorName}}</view>
+                </view>
+            </view>
+            <block wx:else>
+                <view class="info data-v-8e2223c2" wx:if="{{replayStartTime}}">
+                    <view class="info-item data-v-8e2223c2">
+                        <view class="item-icon data-v-8e2223c2"></view>
+                        <view class="item-name data-v-8e2223c2">{{'回放开始时间：'+replayStartTime}}</view>
+                    </view>
+                    <view class="info-item data-v-8e2223c2">
+                        <view class="item-icon data-v-8e2223c2"></view>
+                        <view class="item-name data-v-8e2223c2">{{'回放结束时间：'+replayEndTime}}</view>
+                    </view>
+                </view>
+            </block>
+        </block>
+    </block>
+    <block wx:else></block>
+</view>

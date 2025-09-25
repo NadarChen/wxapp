@@ -1,0 +1,41 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="top-box">
+            <text class="tit">管理招聘邀请 / 拒绝模板</text>
+            <view class="note">
+                <text>*</text>
+                <text>在招聘或婉拒应聘人员时，可快速选择对应的模板进行回复</text>
+            </view>
+        </view>
+        <view class="listTit">
+            <view class="info-box">
+                <text>模板列表</text>
+            </view>
+            <view class="icon-box">
+                <u-image mode bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['toTemplateEditPage'] ] ] ]}}" height="36rpx" src="{{imgSrc+'add.png'}}" vueId="36b62522-1" width="36rpx"></u-image>
+            </view>
+        </view>
+        <view wx:if="{{$root.g0>0}}">
+            <view bindtap="__e" class="list" data-event-opts="{{[ [ 'tap',[ [ 'toTemplateEditPage',['$0'],[ [ ['cb22List','',index] ] ] ] ] ] ]}}" wx:for="{{cb22List}}" wx:key="index">
+                <view class="job">
+                    <view class="info-box">
+                        <text>{{item.acb227}}</text>
+                        <text class="padding-box">{{item.acb22m=='0'?'邀请模板':'拒绝模板'}}</text>
+                    </view>
+                    <view class="icon-box">
+                        <u-icon bind:__l="__l" name="arrow-right" size="24" vueId="{{'36b62522-2-'+index}}"></u-icon>
+                    </view>
+                </view>
+                <view class="ares">
+                    <view class="info-box">
+                        <text class="break-txt">{{item.acb221}}</text>
+                    </view>
+                </view>
+            </view>
+            <u-loadmore bind:__l="__l" status="{{status}}" vueId="36b62522-3"></u-loadmore>
+        </view>
+        <view wx:else>
+            <yt-none bind:__l="__l" isShow="{{true}}" tip="暂无模板" vueId="36b62522-4"></yt-none>
+        </view>
+    </view>
+</view>

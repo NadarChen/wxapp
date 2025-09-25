@@ -1,0 +1,95 @@
+.page-box.data-v-7dddeffc {
+    background: #eff2f9;
+    height: 100%;
+    width: 100%;
+}
+
+.banner.data-v-7dddeffc {
+    background: url("http://47.108.167.239:9000/rsces/home/home_bg.png") 50%/cover no-repeat;
+    height: 448rpx;
+    padding: 20rpx 30rpx 0;
+    position: relative;
+    top: -80rpx;
+    width: 100%;
+}
+
+.search-box.data-v-7dddeffc {
+    margin-top: 30rpx;
+}
+
+.search-box.data-v-7dddeffc,.search.data-v-7dddeffc {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 0 30rpx;
+    width: 100%;
+}
+
+.search.data-v-7dddeffc {
+    background: #ffffff33;
+    border-radius: 40rpx;
+    color: #fff;
+    height: 80rpx;
+    margin-top: 50rpx;
+}
+
+.input-box.data-v-7dddeffc {
+    font-size: 28rpx;
+    margin-left: 10rpx;
+    width: 100%;
+}
+
+.filter.data-v-7dddeffc {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #afc5f6;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-left: 10rpx;
+    text-align: center;
+    width: 120rpx;
+}
+
+.plan-box.data-v-7dddeffc {
+    margin-top: -60rpx;
+    padding: 0 30rpx;
+}
+
+.plan-item.data-v-7dddeffc {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    border-radius: 10rpx;
+    display: -webkit-flex;
+    display: flex;
+    height: 172rpx;
+    margin-bottom: 30rpx;
+    padding: 0 32rpx;
+    width: 100%;
+}
+
+.plan-img.data-v-7dddeffc {
+    height: 100rpx;
+    width: 100rpx;
+}
+
+.paln-right.data-v-7dddeffc {
+    margin-left: 30rpx;
+}
+
+.plan-name.data-v-7dddeffc {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 700;
+    margin-bottom: 10rpx;
+}
+
+.plan-text.data-v-7dddeffc {
+    color: #999;
+    font-size: 24rpx;
+}

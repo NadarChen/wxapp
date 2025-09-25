@@ -1,0 +1,42 @@
+<view class="page-box data-v-565e994a">
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-565e994a" count="cate_count" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabsChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabsList}}" name="cate_name" vueId="757510fc-1"></u-tabs>
+    <view class="gdList data-v-565e994a">
+        <scroll-view bindscrolltolower="__e" class="data-v-565e994a" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:80vh;">
+            <yt-none bind:__l="__l" class="data-v-565e994a" isShow="{{showGdlist}}" tip="暂无工单信息" vueId="757510fc-2"></yt-none>
+            <view bindtap="__e" class="person-item data-v-565e994a" data-event-opts="{{[ [ 'tap',[ [ 'handleToDetail',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="job-title data-v-565e994a">
+                    <view class="job-name data-v-565e994a">{{''+(item.$orig.acb213?item.$orig.acb213:'---')+''}}<label class="ddState _span data-v-565e994a" wx:if="{{current==0}}">{{item.f0}}</label>
+                        <label class="ddState _span data-v-565e994a" wx:if="{{current==1&&isSign=='1'&&!item.$orig.acb01c}}">待招工方签字</label>
+                    </view>
+                    <view class="job-price data-v-565e994a">薪资：<label class="price-num _span data-v-565e994a">{{item.$orig.acb2a3}}</label>{{'元-'+(item.$orig.acb2a4Desc?item.$orig.acb2a4Desc:'暂无')+''}}</view>
+                </view>
+                <view class="mid-info data-v-565e994a">
+                    <view class="ic ic_company _i data-v-565e994a" style="margin-right:8rpx;"></view>
+                    <view class="data-v-565e994a" wx:if="{{item.$orig.aab004}}">用工机构：<text class="data-v-565e994a">{{item.$orig.aab004?item.$orig.aab004:'---'}}</text>
+                    </view>
+                    <view class="data-v-565e994a" wx:if="{{item.$orig.aac003}}">用工个人：<text class="data-v-565e994a">{{item.$orig.aac003?item.$orig.aac003:'---'}}</text>
+                    </view>
+                </view>
+                <view class="mid-info last data-v-565e994a">
+                    <view class="ic ic-seat-gary _i data-v-565e994a" style="margin-right:8rpx;"></view>地址信息：<text class="data-v-565e994a">{{item.$orig.acb303}}</text>
+                </view>
+                <view class="time data-v-565e994a">工单时间：<text class="data-v-565e994a">{{(item.$orig.acb2a5?item.g0:'')+'~'+(item.$orig.acb2a6?item.g1:'')}}</text>
+                </view>
+                <view class="time jcReason data-v-565e994a" wx:if="{{item.$orig.acb2b7==2}}">工单解除原因：<text class="data-v-565e994a">{{item.$orig.acb2b8}}</text>
+                </view>
+                <view class="bottom-info data-v-565e994a">
+                    <u-dropdown bind:__l="__l" class="data-v-565e994a vue-ref-in-for" data-ref="uDropdown" titleSize="26" vueId="{{'757510fc-3-'+index}}" vueSlots="{{['default']}}" wx:if="{{isSign=='1'}}">
+                        <u-dropdown-item bind:__l="__l" class="data-v-565e994a" title="更多" vueId="{{'757510fc-4-'+index+','+'757510fc-3-'+index}}" vueSlots="{{['default']}}" wx:if="{{isSign=='1'}}">
+                            <view class="slot-content data-v-565e994a">
+                                <view catchtap="__e" class="data-v-565e994a" data-event-opts="{{[ [ 'tap',[ [ 'handlecomplate',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}">权益维护</view>
+                                <view catchtap="__e" class="data-v-565e994a" data-event-opts="{{[ [ 'tap',[ [ 'priPdf',['$0'],[ [ ['gdList','',index] ] ] ] ] ] ]}}" wx:if="{{isSign=='1'}}">合同查看</view>
+                            </view>
+                        </u-dropdown-item>
+                    </u-dropdown>
+                    <u-button bind:__l="__l" bind:click="__e" class="data-v-565e994a" customStyle="{{customStyleActive}}" data-event-opts="{{[ [ '^click',[ [ 'handleOn',['$0',index],[ [ ['gdList','',index] ] ] ] ] ] ]}}" shape="circle" vueId="{{'757510fc-5-'+index}}" vueSlots="{{['default']}}" wx:if="{{item.$orig.acb2b7==1&&item.$orig.cc3fNum==0}}">工单评价</u-button>
+                </view>
+            </view>
+        </scroll-view>
+    </view>
+    <tab-bar-lgindex barType="UT01" bind:__l="__l" class="data-v-565e994a vue-ref" current_menu="{{1}}" data-ref="indexTabbar" vueId="757510fc-6"></tab-bar-lgindex>
+</view>

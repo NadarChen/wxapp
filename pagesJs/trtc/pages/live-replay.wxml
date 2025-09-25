@@ -1,0 +1,10 @@
+<view class="container data-v-2d9410ab">
+    <video autoplay="{{true}}" bindfullscreenchange="__e" class="video-player data-v-2d9410ab" controls="{{true}}" data-event-opts="{{[ [ 'fullscreenchange',[ [ 'handleFullScreenChange',['$event'] ] ] ] ]}}" enableAutoRotation="{{true}}" id="myVideo" showFullscreenBtn="{{true}}" showMuteBtn="{{true}}" showPlayBtn="{{true}}" showSnapshotButton="{{true}}" src="{{videoUrl}}" title="{{bde024}}">
+        <cover-view class="top-container data-v-2d9410ab" hidden="{{!isShowTitle}}">
+            <cover-view class="top_box data-v-2d9410ab">
+                <cover-view class="top_drop data-v-2d9410ab"></cover-view>
+                <cover-view class="top_text data-v-2d9410ab">{{bde024}}</cover-view>
+            </cover-view>
+        </cover-view>
+    </video>
+</view>

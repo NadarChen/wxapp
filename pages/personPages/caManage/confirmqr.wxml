@@ -1,0 +1,11 @@
+<view class="page data-v-f150fbe4">
+    <view class="loading-content data-v-f150fbe4" wx:if="{{showLoading}}">
+        <u-loading bind:__l="__l" class="data-v-f150fbe4" color="#145eff" size="64" vueId="639940b8-1"></u-loading>
+        <view class="loading-content-txt data-v-f150fbe4">加载中</view>
+    </view>
+    <block wx:if="{{$root.g0}}">
+        <view class="uni-padding-wrap uni-common-mt data-v-f150fbe4" wx:for="{{listDate}}" wx:key="index">
+            <button bindtap="__e" class="data-v-f150fbe4" data-event-opts="{{[ [ 'tap',[ [ 'qrWithPin',['$0'],[ [ ['listDate','',index] ] ] ] ] ] ]}}" style="width:90%;margin-top:20px;" type="default">{{item.entName}}</button>
+        </view>
+    </block>
+</view>

@@ -1,0 +1,96 @@
+.box-header.data-v-e269edae {
+    background: #054ae3;
+    box-sizing: border-box;
+    height: 110px;
+    padding: 15px;
+}
+
+.box-header .search.data-v-e269edae {
+    background-color: #ffffff33;
+    margin-top: 18px;
+    width: 100%;
+}
+
+.box-header .current.data-v-e269edae {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    margin-top: 13px;
+}
+
+.box-header .current .label.data-v-e269edae {
+    color: #ffffff99;
+    line-height: 18px;
+}
+
+.box-header .current .label.data-v-e269edae,.box-header .current .value.data-v-e269edae {
+    font-family: Source Han Sans CN;
+    font-size: 14px;
+    font-weight: regular;
+    letter-spacing: 0;
+    text-align: left;
+}
+
+.box-header .current .value.data-v-e269edae {
+    color: #fff;
+    line-height: 24px;
+}
+
+.box-list.data-v-e269edae {
+    background-color: #eff2f9;
+    box-sizing: border-box;
+    height: calc(100vh - 110px);
+    padding: 15px;
+}
+
+.box-list .card.data-v-e269edae {
+    background: #fff;
+    border-radius: 4px;
+    box-sizing: border-box;
+    height: 140px;
+    margin-top: 15px;
+    padding: 5px 15px;
+}
+
+.box-list .card.data-v-e269edae:nth-child(1) {
+    margin-top: 0;
+}
+
+.box-list .card .card-title.data-v-e269edae {
+    color: #333;
+    font-family: Microsoft YaHei;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 28px;
+    text-align: justified;
+}
+
+.box-list .card .data-box .data.data-v-e269edae {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.box-list .card .data-box .data .label.data-v-e269edae {
+    color: #999;
+    font-family: Source Han Sans CN;
+    font-size: 14px;
+    font-weight: regular;
+    letter-spacing: 0;
+    line-height: 18px;
+    text-align: left;
+}
+
+.box-list .card .data-box .data .value.data-v-e269edae {
+    color: #333;
+    font-family: Microsoft YaHei;
+    font-size: 14px;
+    font-weight: regular;
+    letter-spacing: 0;
+    line-height: 18px;
+    text-align: left;
+}

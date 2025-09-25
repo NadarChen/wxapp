@@ -1,0 +1,15 @@
+<view class="lhyg-page">
+    <view class="common-title">请选择取消原因</view>
+    <view class="choose-list">
+        <view bindtap="__e" class="choose-li" data-event-opts="{{[ [ 'tap',[ [ 'handleChecked',['$0',index],[ [ ['chooseList','code',item.code] ] ] ] ] ] ]}}" wx:for="{{chooseList}}" wx:key="code">
+            <view class="choose-label">{{item.name}}</view>
+            <view class="{{[true?'checked-icon':'',item.checked?'checked-hover':'']}}">√</view>
+        </view>
+    </view>
+    <view class="cancel-reason" hidden="{{!showTextArea}}">
+        <u-input bind:__l="__l" bind:input="__e" border="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','reason','$event',[] ] ] ] ] ]}}" placeholder="请输入原因" type="{{type}}" value="{{reason}}" vueId="741227eb-1"></u-input>
+    </view>
+    <view class="cancel-box">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleApply'] ] ] ]}}" type="primary" vueId="741227eb-2" vueSlots="{{['default']}}">确定取消</u-button>
+    </view>
+</view>

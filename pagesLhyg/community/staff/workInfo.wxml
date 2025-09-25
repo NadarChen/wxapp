@@ -1,0 +1,33 @@
+<view class="page-box data-v-579ac8ba">
+    <view class="search-box data-v-579ac8ba">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-579ac8ba" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入所在岗位" value="{{keyword}}" vueId="9bbd4c7a-1"></u-search>
+    </view>
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-579ac8ba" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="9bbd4c7a-2"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-579ac8ba" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-579ac8ba" isShow="{{noData}}" tip="暂无工单数据" vueId="9bbd4c7a-3"></yt-none>
+        <view class="list-box data-v-579ac8ba">
+            <view class="list-item data-v-579ac8ba" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-579ac8ba">
+                    <text class="data-v-579ac8ba">{{item.aac003||'--'}}</text>
+                    <u-tag bind:__l="__l" class="tag data-v-579ac8ba" mode="light" text="{{item.acb2b7==0?'进行中':item.acb2b7==1?'已完成':'未完成'}}" vueId="{{'9bbd4c7a-4-'+index}}"></u-tag>
+                </view>
+                <view class="item-info data-v-579ac8ba">
+                    <view class="label data-v-579ac8ba">所在岗位：</view>
+                    <view class="value data-v-579ac8ba">{{''+(item.acb213||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-579ac8ba">
+                    <view class="label data-v-579ac8ba">所在单位：</view>
+                    <view class="value data-v-579ac8ba">{{''+(item.aab004||'--')+''}}</view>
+                </view>
+                <view class="item-info data-v-579ac8ba">
+                    <view class="label data-v-579ac8ba">所属基地：</view>
+                    <view class="value data-v-579ac8ba">{{''+(item.bcb01c||'--')+''}}</view>
+                </view>
+                <view class="btns-box data-v-579ac8ba" wx:if="{{item.acb2b7=='0'}}">
+                    <view bindtap="__e" class="btn data-v-579ac8ba" data-event-opts="{{[ [ 'tap',[ [ 'handleOk',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">完成</view>
+                    <view bindtap="__e" class="btn btn-delete data-v-579ac8ba" data-event-opts="{{[ [ 'tap',[ [ 'handleCancel',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}">取消</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+</view>

@@ -1,0 +1,19 @@
+<view class="empEntrepreCertificateManageCheck">
+    <view class="form-box">
+        <view class="common-title">验证条件</view>
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="7ec291e9-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="就业创业证编号" labelWidth="{{labelWidth}}" prop="aac021" required="{{true}}" vueId="{{'7ec291e9-2'+','+'7ec291e9-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac021','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.aac021}}" vueId="{{'7ec291e9-3'+','+'7ec291e9-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="身份证号码" labelWidth="{{labelWidth}}" prop="aac002" required="{{true}}" vueId="{{'7ec291e9-4'+','+'7ec291e9-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac002','$event',[] ],['form'] ] ] ] ]}}" inputAlign="right" value="{{form.aac002}}" vueId="{{'7ec291e9-5'+','+'7ec291e9-4'}}"></u-input>
+            </u-form-item>
+            <view style="padding:48rpx 0;">
+                <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handle'] ] ] ]}}" type="primary" vueId="{{'7ec291e9-6'+','+'7ec291e9-1'}}" vueSlots="{{['default']}}">验证就业创业证</u-button>
+            </view>
+            <view>
+                <text>{{message}}</text>
+            </view>
+        </u-form>
+    </view>
+</view>

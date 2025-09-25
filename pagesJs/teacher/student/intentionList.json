@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "意向学员",
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#054AE3",
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-loadmore": "/uview-ui/components/u-loadmore/u-loadmore"
+    }
+}

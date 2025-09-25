@@ -1,0 +1,132 @@
+.step-box.data-v-864ebc8e {
+    background: #fff;
+    border-radius: 8rpx;
+    margin-bottom: 24rpx;
+    padding: 0 24rpx;
+}
+
+.step-box.data-v-864ebc8e:last-child {
+    margin-bottom: 0;
+}
+
+.step-box .step-title.data-v-864ebc8e {
+    color: #24272d;
+    font-family: PingFangSC-Medium;
+    font-size: 34rpx;
+    font-weight: 500;
+    margin-bottom: 10rpx;
+    padding-top: 32rpx;
+}
+
+.step-box .step-form .job-box.data-v-864ebc8e {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0;
+}
+
+.step-box .step-form .job-box.data-v-864ebc8e:last-child {
+    border-bottom: none;
+}
+
+.step-box .step-form .job-box .info-box.data-v-864ebc8e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    width: 640rpx;
+}
+
+.step-box .step-form .job-box .info-box .tit.data-v-864ebc8e {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    line-height: 40rpx;
+}
+
+.step-box .step-form .job-box .info-box .input-box.data-v-864ebc8e {
+    -webkit-flex: 1;
+    flex: 1;
+    padding: 0 10rpx;
+}
+
+.step-box .step-form .job-box .info-box .input-box .tags-group.data-v-864ebc8e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-justify-content: flex-end;
+    justify-content: flex-end;
+}
+
+.step-box .step-form .job-box .info-box .input-box .tags-group .tags-item.data-v-864ebc8e {
+    background: #f7f7f7;
+    border-radius: 6px;
+    height: 42rpx;
+    line-height: 42rpx;
+    margin-right: 42rpx;
+    margin-top: 10rpx;
+    padding: 0 16rpx;
+    text-align: center;
+}
+
+.step-box .step-form .job-box .info-box .input-box .tags-group .tags-item text.data-v-864ebc8e {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    padding-right: 4rpx;
+}
+
+.step-box .step-form .job-box .icon-box.data-v-864ebc8e {
+    min-width: 16rpx;
+}
+
+.modal-content.data-v-864ebc8e {
+    padding: 0 32rpx;
+}
+
+.modal-content .job-box.data-v-864ebc8e {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0;
+}
+
+.modal-content .job-box.data-v-864ebc8e:last-child {
+    border-bottom: none;
+}
+
+.modal-content .job-box .info-box.data-v-864ebc8e {
+    -webkit-flex: 1;
+    flex: 1;
+}
+
+.modal-content .job-box .info-box .tit.data-v-864ebc8e {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    line-height: 40rpx;
+    margin-bottom: 14rpx;
+}
+
+.modal-content .job-box .info-box .input-box.data-v-864ebc8e {
+    -webkit-flex: 1;
+    flex: 1;
+    padding: 0 10rpx;
+}
+
+.modal-content .job-box .icon-box.data-v-864ebc8e {
+    min-width: 16rpx;
+}

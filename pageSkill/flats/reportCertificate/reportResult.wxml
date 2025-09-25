@@ -1,0 +1,24 @@
+<view class="page-box data-v-2cc2d04d">
+    <view class="page-bg data-v-2cc2d04d">
+        <view class="data-v-2cc2d04d">
+            <view class="fb-txt1 data-v-2cc2d04d">进度查询结果如下</view>
+            <view class="fb-txt2 data-v-2cc2d04d">{{'查询结果截止于'+currentTime}}</view>
+        </view>
+        <image class="fb-img data-v-2cc2d04d" src="{{certificatequery}}"></image>
+    </view>
+    <view class="fb-box data-v-2cc2d04d">
+        <view class="base-box data-v-2cc2d04d">
+            <view class="c-title data-v-2cc2d04d">
+                <view class="left-line data-v-2cc2d04d"></view>上报信息</view>
+            <view class="plan-desc data-v-2cc2d04d" wx:for="{{baseInfoObj}}" wx:for-index="label" wx:for-item="key" wx:key="*this">
+                <view class="plan-left data-v-2cc2d04d">{{key+'：'}}</view>
+                <view class="plan-right data-v-2cc2d04d">{{baseInfo[label]||'--'}}</view>
+            </view>
+        </view>
+        <view class="base-box data-v-2cc2d04d">
+            <view class="c-title data-v-2cc2d04d">
+                <view class="left-line data-v-2cc2d04d"></view>证书入网信息</view>
+            <u-steps activeColor="#0b9d79" bind:__l="__l" class="data-v-2cc2d04d" current="{{current}}" direction="column" list="{{numList}}" mode="number" unActiveColor="#ced0d6" vueId="6b97ba59-1"></u-steps>
+        </view>
+    </view>
+</view>

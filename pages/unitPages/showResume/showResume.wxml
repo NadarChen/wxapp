@@ -1,0 +1,172 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="personInfo">
+            <view class="info-box">
+                <view class="personName">
+                    <text>{{aac003}}</text>
+                    <view class="{{['_i',true?'ic ic-sex':'',resumeInfo.perInf.aac004=='2'?'ic-girl':'',resumeInfo.perInf.aac004=='1'?'ic-boy':'']}}" style="margin-left:4rpx;"></view>
+                </view>
+                <view class="otherInfo break-txt">
+                    <label class="_span">{{(resumeInfo.perInf?resumeInfo.perInf.age:'--')+'岁 |\n\t\t\t\t\t\t'+(resumeInfo.perInf?$root.g0:'--')+' |\n\t\t\t\t\t\t'+(resumeInfo.perInf?$root.g1:'--')+''}}</label>
+                </view>
+                <view class="phoneNumber">
+                    <text>{{'手机号码：'+acb501}}</text>
+                </view>
+                <view class="phoneNumber">
+                    <text>{{'邮箱地址：'+aae159}}</text>
+                </view>
+                <view class="otherInfo">
+                    <text>{{'联系地址：'+(resumeInfo.perInf.aae006?resumeInfo.perInf.aae006:'--')}}</text>
+                </view>
+            </view>
+            <view class="headImg">
+                <u-image bind:__l="__l" height="128rpx" src="{{headImg}}" vueId="65e1e362-1" width="128rpx"></u-image>
+            </view>
+        </view>
+        <view class="jobIntention">
+            <view class="tit">
+                <view class="info-box">
+                    <text>求职意向</text>
+                </view>
+            </view>
+            <view class="resume-box">
+                <view class="job">
+                    <view class="info-box">
+                        <text>{{resumeInfo.aca112}}</text>
+                        <label class="padding-box _span">{{(resumeInfo.acc034_l?resumeInfo.acc034_l:'0')+' -\n\t\t\t\t\t\t\t'+(resumeInfo.acc034_h?resumeInfo.acc034_h:'未知')}}</label>
+                    </view>
+                </view>
+                <view class="ares" hidden="{{!(resumeInfo.acb217||resumeInfo.ycb213_dsc)}}">
+                    <view class="info-box">
+                        <text hidden="{{!resumeInfo.acb217}}">{{resumeInfo.acb217}}</text>
+                        <text class="padding-box" hidden="{{!resumeInfo.ycb213_dsc}}">{{resumeInfo.ycb213_dsc}}</text>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="jobExpre">
+            <view class="tit">
+                <view class="info-box">
+                    <text>工作经历</text>
+                </view>
+            </view>
+            <view class="noData" wx:if="{{$root.g2==0}}">
+                <text>--------暂无--------</text>
+            </view>
+            <view class="resume-box" wx:if="{{$root.g3>0}}" wx:for="{{$root.l0}}">
+                <view class="job">
+                    <view class="info-box">
+                        <text>{{item.$orig.aab004}}</text>
+                    </view>
+                </view>
+                <view class="ares">
+                    <view class="info-box">
+                        <text>{{item.$orig.aae030+' - '+item.$orig.aae031}}</text>
+                        <text class="padding-box">{{item.$orig.aca112}}</text>
+                    </view>
+                </view>
+                <view class="workExperience">
+                    <text>{{item.g4}}</text>
+                </view>
+            </view>
+        </view>
+        <view class="eduIntention">
+            <view class="tit">
+                <view class="info-box">
+                    <text>教育经历</text>
+                </view>
+            </view>
+            <view class="noData" wx:if="{{$root.g5==0}}">
+                <text>--------暂无--------</text>
+            </view>
+            <view class="resume-box" wx:if="{{$root.g6>0}}" wx:for="{{resumeInfo.cc26List}}">
+                <view class="job">
+                    <view class="info-box">
+                        <text>{{item.acc261}}</text>
+                    </view>
+                </view>
+                <view class="ares">
+                    <view class="info-box">
+                        <text>{{item.aae030+' - '+item.aae031}}</text>
+                        <text class="padding-box">{{item.acc262?item.acc262:'--'}}</text>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="trainExperience">
+            <view class="tit">
+                <view class="info-box">
+                    <text>培训经历</text>
+                </view>
+            </view>
+            <view class="noData" wx:if="{{$root.g7==0}}">
+                <text>--------暂无--------</text>
+            </view>
+            <view class="resume-box" wx:if="{{$root.g8>0}}" wx:for="{{$root.l1}}">
+                <view class="job">
+                    <view class="info-box">
+                        <text>{{item.$orig.acc271}}</text>
+                    </view>
+                </view>
+                <view class="ares">
+                    <view class="info-box">
+                        <text>{{item.$orig.aae030+' - '+item.$orig.aae031}}</text>
+                        <text class="padding-box">{{item.$orig.acc272}}</text>
+                    </view>
+                </view>
+                <view class="workExperience">
+                    <text>{{item.g9}}</text>
+                </view>
+            </view>
+        </view>
+        <view class="languageLevel">
+            <view class="tit">
+                <view class="info-box">
+                    <text>语言水平</text>
+                </view>
+            </view>
+            <view class="noData" wx:if="{{$root.g10==0}}">
+                <text>--------暂无--------</text>
+            </view>
+            <view class="resume-box" wx:if="{{$root.g11>0}}" wx:for="{{$root.l2}}">
+                <view class="job">
+                    <view class="info-box">
+                        <text>{{item.g12}}</text>
+                    </view>
+                </view>
+                <view class="ares">
+                    <view class="info-box">
+                        <text>{{'熟练程度：'+item.g13}}</text>
+                        <text class="padding-box">{{'读写能力：'+item.g14}}</text>
+                        <text class="padding-box">{{'听说能力：'+item.g15}}</text>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="selfDescribe">
+            <view class="tit">
+                <view class="info-box">
+                    <text>自我评价</text>
+                </view>
+            </view>
+            <view class="noData" wx:if="{{!resumeInfo.acc209}}">
+                <text>--------暂无--------</text>
+            </view>
+            <view class="workExperience" wx:if="{{resumeInfo.acc209}}">
+                <view class="info-box">
+                    <text>{{$root.g16}}</text>
+                </view>
+            </view>
+        </view>
+        <view style="display:flex;margin:20rpx 0;" wx:if="{{showButtom!='0'}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['openRefuse'] ] ] ]}}" style="width:45%;" vueId="65e1e362-2" vueSlots="{{['default']}}" wx:if="{{acc300}}">拒绝</u-button>
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['fnBack'] ] ] ]}}" style="width:45%;" vueId="65e1e362-3" vueSlots="{{['default']}}" wx:else>返回</u-button>
+            <view class="_div" style="width:10%;"></view>
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['open'] ] ] ]}}" style="width:45%;" type="primary" vueId="65e1e362-4" vueSlots="{{['default']}}">邀请面试</u-button>
+        </view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['collection'] ] ] ]}}" style="width:100%;" type="warning" vueId="65e1e362-5" vueSlots="{{['default']}}" wx:if="{{!acb230}}">收藏简历</u-button>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['delCollection'] ] ] ]}}" style="width:100%;" type="warning" vueId="65e1e362-6" vueSlots="{{['default']}}" wx:else>取消收藏</u-button>
+    </view>
+    <send-invited-modal aab001="{{company.aab001}}" bind:__l="__l" bind:confirm="__e" class="vue-ref" data-event-opts="{{[ [ '^confirm',[ ['doSendInvited'] ] ] ]}}" data-ref="modal" resume="{{resumeInfo}}" type="{{0}}" vueId="65e1e362-7"></send-invited-modal>
+    <send-invited-modal aab001="{{company.aab001}}" bind:__l="__l" bind:confirm="__e" class="vue-ref" data-event-opts="{{[ [ '^confirm',[ ['doSendRefuse'] ] ] ]}}" data-ref="refuse" resume="{{resumeInfo}}" type="{{1}}" vueId="65e1e362-8"></send-invited-modal>
+</view>

@@ -1,0 +1,15 @@
+{
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "地图找活",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "nav-bar-map": "/components/navBar-map/navBar-map",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-dropdown": "/uview-ui/components/u-dropdown/u-dropdown",
+        "u-dropdown-item": "/uview-ui/components/u-dropdown-item/u-dropdown-item",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "yt-none": "/components/yt-none/yt-none",
+        "yt-address": "/components/yt-address/yt-address",
+        "tab-bar-lgindex": "/components/tabBar-lgindex/tabBar-lgindex"
+    }
+}

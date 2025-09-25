@@ -1,0 +1,108 @@
+<view class="page-box">
+    <view class="job-step">
+        <u-steps bind:__l="__l" current="{{stepCurrent}}" list="{{stepList}}" mode="number" vueId="5063d5b0-1"></u-steps>
+    </view>
+    <view class="content-box" hidden="{{!(stepCurrent==0)}}">
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>姓名</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" class="input-text" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['userInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{userInfo.aac003}}" vueId="5063d5b0-2"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>性别</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aac004_dsc','$event',[] ],['userInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{userInfo.aac004_dsc}}" vueId="5063d5b0-3"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>联系电话</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae005','$event',[] ],['userInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{userInfo.aae005}}" vueId="5063d5b0-4"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="job-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>常住地址</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae006','$event',[] ],['userInfo'] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{userInfo.aae006}}" vueId="5063d5b0-5"></u-input>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="content-box" hidden="{{!(stepCurrent==1)}}">
+        <view class="msg-box">
+            <view class="info-box cloumn">
+                <view class="tit">
+                    <text style="color:red;">*</text>擅长指导类型</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','aac354_desc','$event',[] ] ] ] ] ]}}" placeholder="请选择" type="text" value="{{aac354_desc}}" vueId="5063d5b0-6"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac354'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac354','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g0}}" value="{{showObj.aac354}}" vueId="5063d5b0-7"></u-select>
+                </view>
+            </view>
+        </view>
+        <view class="msg-box">
+            <view class="info-box cloumn">
+                <view class="tit">
+                    <text style="color:red;">*</text>职业指导等级</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{false}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','aac355_desc','$event',[] ] ] ] ] ]}}" placeholder="请选择" type="text" value="{{aac355_desc}}" vueId="5063d5b0-8"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAac355'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac355','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g1}}" value="{{showObj.aac355}}" vueId="5063d5b0-9"></u-select>
+                </view>
+            </view>
+        </view>
+        <view class="msg-box">
+            <view class="info-box cloumn">
+                <view class="tit">
+                    <text style="color:red;">*</text>服务区域地址</view>
+                <view class="input-box">
+                    <yt-address bind:__l="__l" bind:change="__e" bind:input="__e" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^change',[ ['confirmAddress'] ] ],[ '^input',[ [ '__set_model',[ '','aab301_dsc','$event',[] ] ] ] ] ]}}" limitFloor="3" value="{{aab301_dsc}}" vueId="5063d5b0-10"></yt-address>
+                </view>
+            </view>
+        </view>
+        <view class="msg-box">
+            <view class="info-box cloumn">
+                <view class="tit">
+                    <text style="color:red;">*</text>主要业务工作简历</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{true}}" customStyle="{{feedbackTextarea}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aac358','$event',[] ] ],['onKeyInput'] ] ] ]}}" height="200" maxlength="4000" placeholder="请输入主要业务工作简历…" type="textarea" value="{{aac358}}" vueId="5063d5b0-11"></u-input>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="content-box" hidden="{{!(stepCurrent==2)}}">
+        <view class="apply-title">签约资料上传</view>
+        <view class="apply-form">
+            <view class="upload-file">
+                <view bindtap="__e" class="file-box" data-event-opts="{{[ [ 'tap',[ [ 'fileUpload',[index] ] ] ] ]}}" wx:for="{{picList}}" wx:key="index">
+                    <view class="file-tip" wx:if="{{item.upImgsrc==''}}">
+                        <u-image bind:__l="__l" height="88rpx" mode="scaleToFill" src="{{item.uploadsrc}}" vueId="{{'5063d5b0-12-'+index}}" width="88rpx"></u-image>
+                        <view class="file-text">{{item.name}}</view>
+                    </view>
+                    <image class="file-img" src="{{item.upImgsrc}}" wx:if="{{item.upImgsrc!=''}}"></image>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="bottom-box">
+        <view class="bottomBtn">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['prehandle'] ] ] ]}}" disabled="{{stepCurrent==0}}" type="primary" vueId="5063d5b0-13" vueSlots="{{['default']}}">上一步</u-button>
+        </view>
+        <view class="bottomBtn" hidden="{{!(stepCurrent==$root.g2-1)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleSave'] ] ] ]}}" disabled="{{saveDisabled}}" type="primary" vueId="5063d5b0-14" vueSlots="{{['default']}}">保存</u-button>
+        </view>
+        <view class="bottomBtn" hidden="{{!(stepCurrent<$root.g3-1)}}">
+            <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['nexthandle'] ] ] ]}}" type="primary" vueId="5063d5b0-15" vueSlots="{{['default']}}">下一步</u-button>
+        </view>
+    </view>
+</view>

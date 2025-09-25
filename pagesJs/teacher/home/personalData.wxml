@@ -1,0 +1,25 @@
+<view class="page-box data-v-45cbe866">
+    <view class="row-box data-v-45cbe866">
+        <view class="row row-plus c-flex data-v-45cbe866">
+            <view class="row-label c-flex-1 data-v-45cbe866">个人姓名</view>
+            <view class="row-value data-v-45cbe866">{{roleObj.userName}}</view>
+        </view>
+        <view class="row c-flex data-v-45cbe866">
+            <view class="row-label c-flex-1 data-v-45cbe866">证件号码</view>
+            <view class="row-value data-v-45cbe866">{{roleObj.userAccount}}</view>
+        </view>
+    </view>
+    <view class="row-box data-v-45cbe866" wx:if="{{roleObj.isIn===1}}">
+        <view class="row row-plus c-flex data-v-45cbe866">
+            <view class="row-label c-flex-1 data-v-45cbe866">人员类型</view>
+            <view class="row-value data-v-45cbe866">{{($root.m0===2?'教师':$root.m1===3?'班主任':'')+''}}</view>
+        </view>
+        <view class="row c-flex data-v-45cbe866" wx:if="{{roleObj.bdc026&&roleObj.bdc026!==null&&roleObj.bdc026!==''?roleObj.bdc026:''}}">
+            <view class="row-label c-flex-1 data-v-45cbe866">教师备案号</view>
+            <view class="row-value data-v-45cbe866">{{roleObj.bdc026}}</view>
+        </view>
+    </view>
+    <view class="bottom data-v-45cbe866">
+        <view bindtap="__e" class="bottom-button data-v-45cbe866" data-event-opts="{{[ [ 'tap',[ ['changePage'] ] ] ]}}">切换用户</view>
+    </view>
+</view>

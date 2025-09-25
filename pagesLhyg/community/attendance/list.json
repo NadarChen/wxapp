@@ -1,0 +1,11 @@
+{
+    "navigationBarTitleText": "考勤管理",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-dropdown": "/uview-ui/components/u-dropdown/u-dropdown",
+        "u-dropdown-item": "/uview-ui/components/u-dropdown-item/u-dropdown-item",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-calendar": "/uview-ui/components/u-calendar/u-calendar"
+    }
+}

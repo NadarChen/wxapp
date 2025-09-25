@@ -1,0 +1,64 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>语种</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','acc241Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择掌握的语种信息" type="text" value="{{acc241Desc}}" vueId="9ef2f02c-1"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc241'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc241','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g0}}" value="{{showObj.acc241}}" vueId="9ef2f02c-2"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="9ef2f02c-3"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>熟练程度</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e1'] ] ],[ '^input',[ [ '__set_model',[ '','acc242Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择熟练程度" type="text" value="{{acc242Desc}}" vueId="9ef2f02c-4"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc242'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc242','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g1}}" value="{{showObj.acc242}}" vueId="9ef2f02c-5"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="9ef2f02c-6"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>读写能力</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e2'] ] ],[ '^input',[ [ '__set_model',[ '','acc243Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择读写能力" type="text" value="{{acc243Desc}}" vueId="9ef2f02c-7"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc243'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc243','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g2}}" value="{{showObj.acc243}}" vueId="9ef2f02c-8"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="9ef2f02c-9"></u-icon>
+            </view>
+        </view>
+        <view class="jobName-box">
+            <view class="info-box">
+                <view class="tit">
+                    <text style="color:red;">*</text>听说能力</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:click="__e" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['e3'] ] ],[ '^input',[ [ '__set_model',[ '','acc244Desc','$event',[] ] ] ] ] ]}}" disabled="{{true}}" placeholder="请选择听说能力" type="text" value="{{acc244Desc}}" vueId="9ef2f02c-10"></u-input>
+                    <u-select bind:__l="__l" bind:confirm="__e" bind:input="__e" data-event-opts="{{[ [ '^confirm',[ ['confirmAcc244'] ] ],[ '^input',[ [ '__set_model',[ '$0','acc244','$event',[] ],['showObj'] ] ] ] ]}}" list="{{$root.g3}}" value="{{showObj.acc244}}" vueId="9ef2f02c-11"></u-select>
+                </view>
+            </view>
+            <view class="icon-box">
+                <u-icon bind:__l="__l" color="#AAAAAA" name="arrow-right" vueId="9ef2f02c-12"></u-icon>
+            </view>
+        </view>
+    </view>
+    <view class="content-btn" wx:if="{{editFlag}}">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['delEvent'] ] ] ]}}" style="width:30%;" vueId="9ef2f02c-13" vueSlots="{{['default']}}">删除</u-button>
+        <view class="_div" style="width:10%;"></view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:60%;" type="primary" vueId="9ef2f02c-14" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+    <view class="content-btn" wx:else>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="9ef2f02c-15" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

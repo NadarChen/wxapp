@@ -1,0 +1,22 @@
+<view class="mini-major data-v-ef584838">
+    <u-input bind:__l="__l" bind:click="__e" class="data-v-ef584838" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^click',[ ['showPop'] ] ] ]}}" disabled="{{true}}" placeholder="{{placeholder}}" type="text" value="{{defaultValue}}" vueId="fbafbcbc-1"></u-input>
+    <mini-popup bind:__l="__l" bind:clickMask="__e" class="data-v-ef584838" data-event-opts="{{[ [ '^clickMask',[ ['clickMask'] ] ] ]}}" isShowPopup="{{isShowPopup}}" maskCloseable="{{maskCloseable}}" vueId="fbafbcbc-2" vueSlots="{{['default']}}">
+        <view class="major-choose data-v-ef584838">
+            <view class="toolbar data-v-ef584838">
+                <view bindtap="__e" class="cancel-btn data-v-ef584838" data-event-opts="{{[ [ 'tap',[ [ 'handleConcel',['$event'] ] ] ] ]}}">取消</view>
+                <view bindtap="__e" class="confirm-btn data-v-ef584838" data-event-opts="{{[ [ 'tap',[ [ 'handleConfirm',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+            <view class="{{['tabs','data-v-ef584838',majorCurrent!=0?'tabs-active':'']}}">
+                <text bindtap="__e" class="data-v-ef584838" data-event-opts="{{[ [ 'tap',[ [ 'handleFloorBack',['$event'] ] ] ] ]}}">返回上一级↑</text>
+            </view>
+            <scroll-view class="tab-content data-v-ef584838" scrollY="true">
+                <view class="_ul data-v-ef584838">
+                    <view catchtap="__e" class="{{['_li','data-v-ef584838',item.selected&&isLast?'active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleMajor',['$0',index],[ [ ['majorArr','',index] ] ] ] ] ] ]}}" wx:for="{{majorArr}}" wx:key="index">
+                        <text class="data-v-ef584838">{{item.label}}</text>
+                        <view class="r-icon _i data-v-ef584838" hidden="{{!(item.selected&&isLast)}}">✔</view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </mini-popup>
+</view>

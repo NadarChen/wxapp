@@ -1,0 +1,26 @@
+<view style="width:100%;height:100%;background-color:black;">
+    <view style="width:100%;height:100%;">
+        <view style="width:100%;height:100%;">
+            <live-pusher backgroundMute="{{backgroundMute}}" beauty="{{beauty}}" bindstatechange="__e" data-event-opts="{{[ [ 'statechange',[ [ 'onPushEvent',['$event'] ] ] ] ]}}" debug="{{debug}}" enableCamera="{{enableCamera}}" hidden="{{hide}}" id="camera-push" mode="{{mode}}" muted="{{muted}}" orientation="{{orientation}}" style="width:100%;height:100%;" url="{{pushUrl}}" waitingImage="https://mc.qcloudimg.com/static/img/daeed8616ac5df256c0591c22a65c4d3/pause_publish.jpg" whiteness="{{whiteness}}">
+                <cover-view style="width:100%;height:70px;position:absolute;bottom:30px;">
+                    <cover-view class="bottom_box">
+                        <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onSwitchCameraClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/camera.png'}}"></cover-image>
+                        <cover-view class="bottom_text">翻转</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box">
+                        <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onBeautyClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/'+(beauty==0?'beauty-dis':'beauty')+'.png'}}"></cover-image>
+                        <cover-view class="bottom_text">美颜</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box">
+                        <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onMuteClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/'+(muted?'mic-dis':'mic')+'.png'}}"></cover-image>
+                        <cover-view class="bottom_text">声音</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box">
+                        <cover-image bindtap="__e" class="bottom_button" data-event-opts="{{[ [ 'tap',[ [ 'onLogClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/'+(debug?'log':'log2')+'.png'}}"></cover-image>
+                        <cover-view class="bottom_text">日志</cover-view>
+                    </cover-view>
+                </cover-view>
+            </live-pusher>
+        </view>
+    </view>
+</view>

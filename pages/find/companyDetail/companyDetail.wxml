@@ -1,0 +1,73 @@
+<view class="page-box data-v-38a911b0">
+    <view class="_div data-v-38a911b0" id="company-top">
+        <view class="_div data-v-38a911b0" id="company-info">
+            <u-avatar bind:__l="__l" class="data-v-38a911b0" src="{{companyInfo.companyLogo}}" vueId="470cb554-1"></u-avatar>
+            <view class="_div data-v-38a911b0" id="company-base-info">
+                <view class="_p data-v-38a911b0" id="company-name">{{companyInfo.aab004}}</view>
+                <view class="_ul data-v-38a911b0" id="some-info">
+                    <view class="_li data-v-38a911b0">{{companyInfo.comtags||'--'}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="_div data-v-38a911b0" id="work-fl">
+            <view class="fl-list2 _div data-v-38a911b0" wx:if="{{$root.g0}}">
+                <view class="fl-list2-box _div data-v-38a911b0" style="{{'width:'+$root.g1*32+'vw'+';'}}">
+                    <view class="fl-list2-item _div data-v-38a911b0" wx:for="{{companyInfo.acb00s_desc}}" wx:key="index">
+                        <u-icon bind:__l="__l" class="data-v-38a911b0" color="#fff" name="{{item.img}}" size="28" vueId="{{'470cb554-2-'+index}}"></u-icon>
+                        <label class="_span data-v-38a911b0">{{item.title}}</label>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="_div data-v-38a911b0" id="company-main">
+        <view class="tit-header _div data-v-38a911b0">
+            <view class="tit-name _p data-v-38a911b0">公司地址</view>
+        </view>
+        <view class="_div data-v-38a911b0" id="nav-to">
+            <view class="nav-comp-address _p data-v-38a911b0">{{companyInfo.aae006}}</view>
+            <view bindtap="__e" class="_p data-v-38a911b0" data-event-opts="{{[ [ 'tap',[ ['navTo'] ] ] ]}}" id="nav-btn">
+                <u-icon bind:__l="__l" class="data-v-38a911b0" name="map-fill" size="24" vueId="470cb554-3"></u-icon>
+                <label class="_span data-v-38a911b0">导航</label>
+            </view>
+        </view>
+        <view class="tit-header tit-header2 _div data-v-38a911b0">
+            <view class="tit-name _p data-v-38a911b0">公司介绍</view>
+        </view>
+        <view class="_div data-v-38a911b0" id="company-introduce">
+            <view class="_p data-v-38a911b0">{{$root.g2}}</view>
+        </view>
+        <block wx:if="{{$root.g3>0}}">
+            <view class="tit-header tit-header3 _div data-v-38a911b0">
+                <view class="tit-name _p data-v-38a911b0">公司相册</view>
+            </view>
+            <view class="company-pic _div data-v-38a911b0">
+                <view class="_div data-v-38a911b0" style="width:242vw;display:flex;flex-wrap:nowrap;">
+                    <u-image bind:__l="__l" bind:click="__e" class="company-pic-item data-v-38a911b0" data-event-opts="{{[ [ '^click',[ [ 'previewImg',['$0','$1'],[ [ ['companyImgList','',__i0__] ],'companyImgList' ] ] ] ] ]}}" height="326rpx" src="{{item}}" vueId="{{'470cb554-4-'+__i0__}}" width="576rpx" wx:for="{{companyImgList}}" wx:for-index="__i0__"></u-image>
+                </view>
+            </view>
+        </block>
+        <block wx:if="{{$root.g4>0}}">
+            <view class="tit-header tit-header4 _div data-v-38a911b0">
+                <view class="tit-name _p data-v-38a911b0">面试评价</view>
+            </view>
+            <view class="_div data-v-38a911b0" id="envaluate">
+                <view class="_div data-v-38a911b0" style="{{'display:flex;flex-wrap:nowrap;'+'width:'+$root.g5*93+'vw'+';'}}">
+                    <view class="interview-envaluate _div data-v-38a911b0" wx:for="{{interviewAccecc}}">
+                        <view class="envaluate-person-info _div data-v-38a911b0">
+                            <u-icon bind:__l="__l" class="person-pic data-v-38a911b0" name="{{baseImgUrl+'/static/images/loginapp_idCard.png'}}" size="76" vueId="{{'470cb554-5-'+index}}"></u-icon>
+                            <view class="envaluate-person _div data-v-38a911b0">
+                                <view class="person-name _p data-v-38a911b0">{{item.name}}</view>
+                                <view class="_p data-v-38a911b0">
+                                    <u-rate bind:__l="__l" bind:input="__e" class="data-v-38a911b0" count="{{5}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','countStart','$event',[] ],[ [ ['interviewAccecc','',index] ] ] ] ] ] ]}}" disabled="{{true}}" value="{{item.countStart}}" vueId="{{'470cb554-6-'+index}}"></u-rate>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="person-desc _div data-v-38a911b0">{{item.acc677}}</view>
+                    </view>
+                </view>
+            </view>
+        </block>
+    </view>
+    <slide-top aab001="{{aab001}}" bind:__l="__l" bind:fnToJobDetail="__e" bind:loadFinished="__e" bind:queryList="__e" class="data-v-38a911b0 vue-ref" data-event-opts="{{[ [ '^loadFinished',[ ['loadFinished'] ] ],[ '^queryList',[ ['fnQueryJobList'] ] ],[ '^fnToJobDetail',[ ['fnToJobDetail'] ] ] ]}}" data-ref="slideTop" list="{{jobList}}" navList="{{jobNav}}" pageNumber="{{pageNumber}}" secondNav="{{secondNav}}" status="{{status}}" totalList="{{totalList}}" vueId="470cb554-7"></slide-top>
+</view>

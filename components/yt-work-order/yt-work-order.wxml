@@ -1,0 +1,45 @@
+<view class="data-v-255517ce">
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-255517ce" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','isShowChooseJob','$event',[] ] ] ] ] ]}}" height="60%" mode="bottom" value="{{isShowChooseJob}}" vueId="f5633a10-1" vueSlots="{{['default']}}" width="100%">
+        <scroll-view bindscrolltolower="__e" class="job-choose-scroll data-v-255517ce" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" scrollY="{{true}}">
+            <yt-none bind:__l="__l" class="data-v-255517ce" isShow="{{showGdList}}" tip="暂无工单信息" vueId="{{'f5633a10-2'+','+'f5633a10-1'}}"></yt-none>
+            <view class="job-card data-v-255517ce" wx:for="{{jobList}}" wx:key="index">
+                <view bindtap="__e" class="{{['job-card-inner','data-v-255517ce',jobChecked===index?'job-card-inner-checked':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleCheckJob',[index] ] ] ] ]}}">
+                    <view class="job-card-inner-l data-v-255517ce">
+                        <radio checked="{{jobChecked===index}}" class="data-v-255517ce" color="#2e82f1"></radio>
+                    </view>
+                    <view class="job-card-inner-r data-v-255517ce">
+                        <view class="j-sb job-card-li data-v-255517ce">
+                            <view class="title data-v-255517ce">{{''+item.acb213+''}}</view>
+                            <view class="data-v-255517ce">薪资：<label class="_span data-v-255517ce" style="color:red;">{{item.acb2a3}}</label>{{'元/'+item.acb2a4_desc+''}}</view>
+                        </view>
+                        <view class="j-sb job-card-li data-v-255517ce">
+                            <view class="data-v-255517ce">{{'工作人数：'+item.acb21g+''}}</view>
+                            <view class="data-v-255517ce">已招人数：<label class="_span data-v-255517ce" style="color:#30A7FF;">{{item.acb2a8}}</label>
+                            </view>
+                        </view>
+                        <view class="j-sb job-card-li data-v-255517ce">
+                            <view class="data-v-255517ce">{{'发布时间：'+item.aae036+''}}</view>
+                            <view class="data-v-255517ce">{{'电话：'+item.aae005+''}}</view>
+                        </view>
+                        <view class="job-card-li data-v-255517ce">
+                            <u-icon bind:__l="__l" class="data-v-255517ce" color="#30A7FF" name="map-fill" size="28" vueId="{{'f5633a10-3-'+index+','+'f5633a10-1'}}"></u-icon>{{'工作地址：'+item.acb303+''}}</view>
+                    </view>
+                    <view class="data-v-255517ce" style="height:20rpx;background-color:#f7f6ff;"></view>
+                </view>
+            </view>
+        </scroll-view>
+        <view bindtap="__e" class="btn-style data-v-255517ce" data-event-opts="{{[ [ 'tap',[ [ 'open',['$event'] ] ] ] ]}}">推送职位</view>
+    </u-popup>
+    <u-popup bind:__l="__l" class="data-v-255517ce vue-ref" data-ref="popup" mode="center" vueId="f5633a10-4" vueSlots="{{['default']}}" width="80%">
+        <view class="bg-style data-v-255517ce">
+            <view class="img-style data-v-255517ce">
+                <u-image bind:__l="__l" class="data-v-255517ce" height="202rpx" src="{{imgIcon}}" vueId="{{'f5633a10-5'+','+'f5633a10-4'}}" width="292rpx"></u-image>
+            </view>
+            <view class="popup-invitation data-v-255517ce">
+                <view class="popup-invitation-title data-v-255517ce">邀请信息通知</view>
+                <textarea bindinput="__e" class="data-v-255517ce" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','invitation','$event',[] ] ] ] ] ]}}" placeholder="请输入您想说的邀请信息…" value="{{invitation}}"></textarea>
+                <view bindtap="__e" class="popup-btn data-v-255517ce" data-event-opts="{{[ [ 'tap',[ [ 'handleSureInvitation',['$event'] ] ] ] ]}}">发送通知</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

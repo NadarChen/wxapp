@@ -1,0 +1,21 @@
+<view class="page-box data-v-4856daee">
+    <view class="playerInfo item-box data-v-4856daee">
+        <view class="video data-v-4856daee">
+            <video bindfullscreenchange="fullscreenchange" class="data-v-4856daee" objectFit="contain" showCenterPlayBtn="true" showLoading="{{true}}" src="{{videoUrl}}" style="width:100%;margin-top:20rpx;" wx:if="{{reload}}"></video>
+            <text class="data-v-4856daee" style="color:red;">(视频大小限制200MB)</text>
+            <view class="data-v-4856daee" wx:if="{{showUpload}}">努力上传中...视频文件较大，耗时较长</view>
+        </view>
+        <view class="button-group data-v-4856daee">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-4856daee" data-event-opts="{{[ [ '^click',[ ['chooseVideo'] ] ] ]}}" disabled="{{clickFlag}}" type="primary" vueId="c28380c6-1" vueSlots="{{['default']}}">上传视频</u-button>
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-4856daee" data-event-opts="{{[ [ '^click',[ ['deleteVideo'] ] ] ]}}" disabled="{{clickFlag}}" type="error" vueId="c28380c6-2" vueSlots="{{['default']}}">删除视频</u-button>
+        </view>
+    </view>
+    <view class="detail-item data-v-4856daee" wx:if="{{showAuditInfo}}">
+        <view class="detail-title data-v-4856daee">审核信息</view>
+        <view class="detail-con data-v-4856daee">
+            <view class="decr-text decr-name data-v-4856daee">{{'审核状态：'+(videoInfo.audit_state=='2'?'待审核':videoInfo.audit_state=='0'?'审核通过':'审核不通过')+''}}</view>
+            <view class="decr-text data-v-4856daee" wx:if="{{videoInfo.audit_state=='1'}}">{{'审核不通过原因：'+videoInfo.audit_reason+''}}</view>
+        </view>
+    </view>
+    <u-modal bind:__l="__l" bind:cancel="__e" bind:confirm="__e" bind:input="__e" cancelText="否" class="data-v-4856daee" confirmText="是" content="{{tipContent}}" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^cancel',[ ['cancel'] ] ],[ '^input',[ [ '__set_model',[ '','showModal','$event',[] ] ] ] ] ]}}" showCancelButton="true" value="{{showModal}}" vueId="c28380c6-3"></u-modal>
+</view>

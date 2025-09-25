@@ -1,0 +1,10 @@
+<view>
+    <block wx:if="{{$root.g0>0}}">
+        <view class="uni-padding-wrap uni-common-mt" wx:for="{{listDate}}" wx:key="index">
+            <button bindtap="__e" data-event-opts="{{[ [ 'tap',[ [ 'issueCert',['$0'],[ [ ['listDate','',index,'accountUId'] ] ] ] ] ] ]}}" style="width:90%;margin-top:20px;" type="default">{{item.entName}}</button>
+        </view>
+        <view class="imageBox" wx:if="{{$root.g1==0}}">
+            <text class="textCertificate">暂无下载信息~</text>
+        </view>
+    </block>
+</view>

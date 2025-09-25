@@ -1,0 +1,25 @@
+.empEntrepreCertificateManage .form-box.data-v-b49de58a {
+    padding: 0 48rpx;
+}
+
+.empEntrepreCertificateManage .common-title.data-v-b49de58a {
+    box-sizing: border-box;
+    color: #333;
+    font-family: PingFangSC-Medium,PingFang SC;
+    font-size: 32rpx;
+    font-weight: 500;
+    height: 90rpx;
+    line-height: 90rpx;
+    padding-left: 24rpx;
+    position: relative;
+}
+
+.empEntrepreCertificateManage .common-title.data-v-b49de58a::after {
+    background: #004cfa;
+    content: "";
+    height: 32rpx;
+    left: 0;
+    position: absolute;
+    top: 29rpx;
+    width: 6rpx;
+}

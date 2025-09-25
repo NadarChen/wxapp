@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "选择招聘岗位",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-checkbox": "/uview-ui/components/u-checkbox/u-checkbox"
+    }
+}

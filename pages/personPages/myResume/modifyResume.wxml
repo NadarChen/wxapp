@@ -1,0 +1,21 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">简历名称</view>
+                <view class="input-box">
+                    <u-input bind:__l="__l" bind:input="__e" border="{{border}}" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc201','$event',[] ] ] ] ] ]}}" maxlength="33" placeholder="请填写简历名称" type="text" value="{{acc201}}" vueId="8eaed61c-1"></u-input>
+                </view>
+            </view>
+        </view>
+        <view class="hideInfo">
+            <view class="info-box">
+                <text class="tit">是否公开简历</text>
+            </view>
+            <view class="btn-box">
+                <u-switch bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','acc202Flag','$event',[] ] ] ] ] ]}}" value="{{acc202Flag}}" vueId="8eaed61c-2"></u-switch>
+            </view>
+        </view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" style="width:100%;" type="primary" vueId="8eaed61c-3" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

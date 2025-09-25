@@ -1,0 +1,388 @@
+.zgEmpDetails.data-v-025415b8 {
+    background: #f0f3f9;
+    height: 100%;
+}
+
+.zgEmpDetails .gd-box .yg-li.data-v-025415b8 {
+    background: #fff;
+    margin: 20rpx;
+    padding: 20rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content.data-v-025415b8 {
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    padding-bottom: 20rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-l-icon.data-v-025415b8 {
+    width: 120rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-l-icon image.data-v-025415b8 {
+    height: 100rpx;
+    width: 100rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info.data-v-025415b8 {
+    -webkit-flex: 1;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-title.data-v-025415b8 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 700;
+    margin-right: 10rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-title .ddState.data-v-025415b8 {
+    background: #fff;
+    border: 1rpx solid #1579fe;
+    border-radius: 24rpx;
+    color: #1579ff;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 48rpx;
+    letter-spacing: 0;
+    line-height: 48rpx;
+    margin-left: 24rpx;
+    padding: 0 12rpx;
+    text-align: center;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-label.data-v-025415b8 {
+    color: #9a9a9a;
+    font-size: 30rpx;
+    margin-top: 10rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info .yg-li-r-info-label ._span.data-v-025415b8 {
+    margin-right: 20rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info .yg-li-tags.data-v-025415b8 {
+    overflow: hidden;
+    padding-top: 12rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .yg-li-r-info .yg-li-tags .yg-li-tag.data-v-025415b8 {
+    background: rgba(21,121,254,.1);
+    border-radius: 18rpx;
+    color: #1579fe;
+    float: left;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    height: 44rpx;
+    line-height: 30rpx;
+    margin-right: 12rpx;
+    padding: 8rpx 12rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .out-content .rateStyle view.data-v-025415b8 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    padding-top: 15rpx;
+    text-align: center;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box.data-v-025415b8 {
+    margin-top: 10rpx;
+    width: 100%;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .time-box.data-v-025415b8 {
+    color: #9a9a9a;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 54rpx;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .jcReason text.data-v-025415b8 {
+    color: red;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .opera-box.data-v-025415b8 {
+    text-align: right;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .bottom-info.data-v-025415b8 .u-dropdown__menu__item {
+    -webkit-justify-content: normal;
+    justify-content: normal;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .bottom-info.data-v-025415b8 .u-dropdown__content {
+    bottom: auto;
+    left: -30rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .bottom-info.data-v-025415b8 .u-dropdown__content__mask {
+    position: relative;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .bottom-info.data-v-025415b8 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .bottom-info .slot-content.data-v-025415b8 {
+    background-color: #fff;
+    text-align: center;
+    width: 130rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .bottom-info .slot-content view.data-v-025415b8 {
+    border-bottom: 1rpx solid #f5f5f5;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 27rpx;
+    font-weight: 400;
+    padding: 10rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .opera-btn.data-v-025415b8 {
+    border: 1rpx solid #1579fe;
+    border-radius: 29rpx;
+    color: #1579fe;
+    display: inline-block;
+    font-family: PingFangSC-Medium;
+    font-size: 26rpx;
+    font-weight: 500;
+    height: 65rpx;
+    letter-spacing: 0;
+    line-height: 65rpx;
+    margin-right: 12rpx;
+    padding: 0 24rpx;
+    text-align: center;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .opera-btn-chat.data-v-025415b8 {
+    background: #fff;
+    border: 1rpx solid #737478;
+    color: #737478;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .opera-btn-change.data-v-025415b8 {
+    background: #1579fe;
+    color: #fff;
+}
+
+.zgEmpDetails .gd-box .yg-li .opera-time-box .opera-btn-refause.data-v-025415b8 {
+    background: #fff;
+    border: 1rpx solid #f71d3a;
+    color: #f71d3a;
+}
+
+.zgEmpDetails .gd-box .yg-li .yg-bot.data-v-025415b8 {
+    display: -webkit-flex;
+    display: flex;
+    margin-top: 20rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .yg-bot .address.data-v-025415b8 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #999;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    width: 70%;
+}
+
+.zgEmpDetails .gd-box .yg-li .yg-bot .address .address-des.data-v-025415b8 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.zgEmpDetails .gd-box .yg-li .yg-bot .lianxi.data-v-025415b8 {
+    background: #0453f5;
+    border-radius: 4px;
+    color: #fff;
+    font-family: PingFangSC-Medium;
+    font-size: 24rpx;
+    font-weight: 700;
+    height: 42rpx;
+    line-height: 42rpx;
+    text-align: center;
+    width: 116rpx;
+}
+
+.zgEmpDetails .gd-box .yg-li .yg-bot .yaoqing.data-v-025415b8 {
+    margin-left: 5rpx;
+}
+
+.zgEmpDetails .demandInfo.data-v-025415b8 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+}
+
+.zgEmpDetails .demandInfo .demand-detail.data-v-025415b8 {
+    background: #fff;
+    border-radius: 8px;
+    margin: 40rpx 5% 0;
+    padding: 32rpx;
+    width: 90%;
+}
+
+.zgEmpDetails .demandInfo .demand-detail .info-top.data-v-025415b8 {
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 32rpx;
+}
+
+.zgEmpDetails .demandInfo .demand-detail .info-bottom.data-v-025415b8 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+}
+
+.zgEmpDetails .demandInfo .demand-detail .info-bottom .info-detail.data-v-025415b8 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 20rpx 0;
+}
+
+.zgEmpDetails .demandInfo .demand-detail .info-bottom .info-detail .describe.data-v-025415b8 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 32rpx;
+    font-weight: 400;
+    line-height: 40rpx;
+}
+
+.zgEmpDetails .demandInfo .demand-detail .info-bottom .info-detail .content.data-v-025415b8 {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+    line-height: 42rpx;
+    text-align: right;
+    width: 70%;
+}
+
+.zgEmpDetails .order-status.data-v-025415b8 {
+    background: #fff;
+    border-radius: 8px;
+    margin: 40rpx 5% 0;
+    padding: 32rpx;
+    width: 90%;
+}
+
+.zgEmpDetails .order-status .info-top.data-v-025415b8 {
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 32rpx;
+}
+
+.zgEmpDetails .order-status .order-status-w.data-v-025415b8 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Regular;
+    font-size: 34rpx;
+    font-weight: 500;
+    -webkit-justify-content: center;
+    justify-content: center;
+    padding: 36rpx;
+}
+
+.zgEmpDetails .order-status .order-status-w.data-v-025415b8:before {
+    background: #cbcbcb;
+    border-radius: 50%;
+    content: "";
+    display: block;
+    height: 18rpx;
+    margin-right: 20rpx;
+    width: 18rpx;
+}
+
+.bg-style.data-v-025415b8 {
+    height: 640rpx;
+    position: relative;
+}
+
+.bg-style .img-style.data-v-025415b8 {
+    margin-left: 150rpx;
+    position: absolute;
+    z-index: 10;
+}
+
+.bg-style .popup-invitation.data-v-025415b8 {
+    background: #fff;
+    padding: 150rpx 10rpx 10rpx;
+    position: absolute;
+    top: 50rpx;
+    width: 100%;
+}
+
+.bg-style .popup-invitation .popup-invitation-title.data-v-025415b8 {
+    font-size: 32rpx;
+    font-weight: 600;
+    padding: 10rpx;
+    text-align: center;
+}
+
+.bg-style .popup-invitation textarea.data-v-025415b8 {
+    background: #f0f3ff;
+    background: #f7f6ff;
+    border-radius: 8rpx;
+    height: 200rpx;
+    margin: 10rpx auto;
+    padding: 20rpx;
+    width: 526rpx;
+}
+
+.bg-style .popup-invitation .popup-btn.data-v-025415b8 {
+    background: #0453f5;
+    border-radius: 8rpx;
+    color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+    height: 88rpx;
+    -webkit-justify-content: center;
+    justify-content: center;
+    line-height: 88rpx;
+    margin: 20rpx auto;
+    width: 310rpx;
+}

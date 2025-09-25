@@ -1,0 +1,289 @@
+.page-box.data-v-57d10f50 {
+    padding-bottom: 60rpx;
+    position: relative;
+}
+
+.page-box .banner.data-v-57d10f50 {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #0453f5;
+    display: -webkit-flex;
+    display: flex;
+    height: 294rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 0 4.8%;
+    position: relative;
+}
+
+.page-box .info.data-v-57d10f50 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    gap: 16rpx;
+}
+
+.page-box .info .welcome.data-v-57d10f50 {
+    color: #fff;
+    font-family: PingFangSC-Semibold;
+    font-size: 32rpx;
+    font-weight: 600;
+    text-align: center;
+}
+
+.page-box .info .phone.data-v-57d10f50 {
+    color: #fff;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+    opacity: .76;
+}
+
+.page-box .login-btn.data-v-57d10f50 {
+    background: #fff;
+    border-radius: 31px;
+    color: #0453f5;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    height: 60rpx;
+    line-height: 60rpx;
+    opacity: .88;
+    text-align: center;
+    width: 25%;
+}
+
+.page-box .content-box.data-v-57d10f50 {
+    -webkit-flex: 1;
+    flex: 1;
+    height: 100%;
+    margin-top: -50rpx;
+    padding: 0 20rpx 250rpx;
+    position: relative;
+    z-index: 2;
+}
+
+.page-box .content-box .content-top.data-v-57d10f50 {
+    -webkit-align-items: center;
+    align-items: center;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px 0 rgba(235,235,240,.42);
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    margin-bottom: 40rpx;
+    padding: 44rpx 10rpx;
+}
+
+.page-box .content-box .content-top .top_right>._span.data-v-57d10f50 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 32rpx;
+    font-weight: 550;
+    margin-left: 8rpx;
+    text-align: center;
+}
+
+.page-box .content-box .content-top .top_left.data-v-57d10f50,.page-box .content-box .content-top .top_middle.data-v-57d10f50 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    gap: 14rpx;
+}
+
+.page-box .content-box .content-top .top_left .name.data-v-57d10f50,.page-box .content-box .content-top .top_left>._span.data-v-57d10f50,.page-box .content-box .content-top .top_middle .name.data-v-57d10f50,.page-box .content-box .content-top .top_middle>._span.data-v-57d10f50 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 550;
+    text-align: center;
+}
+
+.page-box .content-box .content-top .top_left .rz_status.data-v-57d10f50,.page-box .content-box .content-top .top_middle .rz_status.data-v-57d10f50 {
+    background: #ebebeb;
+    border-radius: 40rpx;
+    height: 45rpx;
+    line-height: 45rpx;
+    text-align: center;
+}
+
+.page-box .content-box .content-top .top_left .more-status.data-v-57d10f50,.page-box .content-box .content-top .top_middle .more-status.data-v-57d10f50 {
+    display: inline-block;
+}
+
+.page-box .content-box .content-top .top_left .isShenHe.data-v-57d10f50,.page-box .content-box .content-top .top_middle .isShenHe.data-v-57d10f50 {
+    background: #1579fe;
+    color: #fff;
+}
+
+.page-box .content-box .content-top .top_left .isPass.data-v-57d10f50,.page-box .content-box .content-top .top_middle .isPass.data-v-57d10f50 {
+    background: #00c870;
+    color: #fff;
+}
+
+.page-box .content-box .content-top .top_left .noPass.data-v-57d10f50,.page-box .content-box .content-top .top_middle .noPass.data-v-57d10f50 {
+    background: #ff000d;
+    color: #fff;
+}
+
+.page-box .content-box .content-top .top_middle.data-v-57d10f50 {
+    width: 70%;
+}
+
+.page-box .content-box .content-top .top_middle_guZhu.data-v-57d10f50 {
+    width: 60%;
+}
+
+.page-box .content-box .content-top .top_middle.data-v-57d10f50 .u-radio__label {
+    margin-right: 1rpx;
+}
+
+.page-box .content-box .content-middle.data-v-57d10f50 {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px 0 rgba(235,235,240,.42);
+}
+
+.page-box .content-box .content-middle .order-section.data-v-57d10f50 {
+    border-bottom: 1rpx solid #eee;
+    height: 120rpx;
+    padding: 42rpx;
+}
+
+.page-box .content-box .content-middle .middle-content.data-v-57d10f50 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx;
+}
+
+.page-box .content-box .content-middle .middle-content .demand-btn.data-v-57d10f50 {
+    background: #f1f7fa;
+    border-radius: 8px;
+    display: -webkit-flex;
+    display: flex;
+    height: 140rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 15rpx;
+    width: 48%;
+}
+
+.page-box .content-box .content-middle .middle-content .demand-btn .demand-left.data-v-57d10f50 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    gap: 10rpx;
+}
+
+.page-box .content-box .content-middle .middle-content .demand-btn .demand-left>._span.data-v-57d10f50:nth-child(1) {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+}
+
+.page-box .content-box .content-middle .middle-content .demand-btn .demand-left>._span.data-v-57d10f50:nth-child(2) {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+}
+
+.page-box .content-box .content-middle .middle-content .demand-btn .demand-right.data-v-57d10f50 {
+    background-image: linear-gradient(270deg,#017fff,#31a8f8);
+    border-radius: 19rpx;
+    color: #fff;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    height: 40rpx;
+    line-height: 40rpx;
+    margin-top: 20rpx;
+    text-align: center;
+    width: 90rpx;
+}
+
+.page-box .content-box .content-middle .middle-content .order-btn.data-v-57d10f50 {
+    background: #fff7f2;
+    border-radius: 8px;
+    display: -webkit-flex;
+    display: flex;
+    height: 140rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 15rpx;
+    width: 48%;
+}
+
+.page-box .content-box .content-middle .middle-content .order-btn .order-left.data-v-57d10f50 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    gap: 10rpx;
+}
+
+.page-box .content-box .content-middle .middle-content .order-btn .order-left>._span.data-v-57d10f50:nth-child(1) {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+}
+
+.page-box .content-box .content-middle .middle-content .order-btn .order-left>._span.data-v-57d10f50:nth-child(2) {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+}
+
+.page-box .content-box .content-middle .middle-content .order-btn .order-right.data-v-57d10f50 {
+    background-image: linear-gradient(270deg,#ff6702,#ff8331);
+    border-radius: 19rpx;
+    color: #fff;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    height: 40rpx;
+    line-height: 40rpx;
+    margin-top: 20rpx;
+    text-align: center;
+    width: 90rpx;
+}
+
+.page-box .content-box .content-bottom.data-v-57d10f50 {
+    background: #fff;
+    border-radius: 12px;
+    margin-top: 40rpx;
+    padding: 0 10rpx;
+}
+
+.page-box .content-box .content-bottom .item-name.data-v-57d10f50 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 34rpx;
+    font-weight: 500;
+    line-height: 34rpx;
+    margin-left: 12rpx;
+}
+
+.page-box .content-box .content-bottom .prompt.data-v-57d10f50 {
+    color: #999;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+}
+
+.page-box .content-box .content-bottom .prompt>._span.data-v-57d10f50 {
+    color: #ff8209;
+    font-family: PingFangSC-Regular;
+    font-size: 30rpx;
+    font-weight: 400;
+}

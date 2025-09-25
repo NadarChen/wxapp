@@ -1,0 +1,37 @@
+<view class="page-box data-v-387f396d">
+    <view class="search-box data-v-387f396d">
+        <u-search actionStyle="{{ { color:'#ffffff' } }}" bind:__l="__l" bind:custom="__e" bind:input="__e" class="data-v-387f396d" data-event-opts="{{[ [ '^custom',[ ['handleSearch'] ] ],[ '^input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入人员名称" value="{{keyword}}" vueId="512f158e-1"></u-search>
+    </view>
+    <view bindtap="__e" class="btn-ok data-v-387f396d" data-event-opts="{{[ [ 'tap',[ [ 'initAll',['$event'] ] ] ] ]}}">批量派工</view>
+    <u-tabs bind:__l="__l" bind:change="__e" class="data-v-387f396d" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" vueId="512f158e-2"></u-tabs>
+    <scroll-view bindscrolltolower="__e" class="data-v-387f396d" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScroll',['$event'] ] ] ] ]}}" id="scroll" scrollY="{{true}}" style="{{'height: calc(100vh - '+scrollTopDistance+'px)'}}">
+        <yt-none bind:__l="__l" class="data-v-387f396d" isShow="{{noData}}" tip="暂无人员数据" vueId="512f158e-3"></yt-none>
+        <view class="list-box data-v-387f396d">
+            <view class="list-item data-v-387f396d" wx:for="{{list}}" wx:key="index">
+                <view class="item-title data-v-387f396d">{{''+(item.aac003||'--')+''}}</view>
+                <view class="item-info data-v-387f396d">
+                    <view class="label data-v-387f396d">联系电话：</view>
+                    <view class="value data-v-387f396d">{{''+(item.aae005Gr||'--')+''}}</view>
+                </view>
+            </view>
+        </view>
+    </scroll-view>
+    <u-modal asyncClose="{{true}}" bind:__l="__l" bind:confirm="__e" bind:input="__e" class="data-v-387f396d vue-ref" data-event-opts="{{[ [ '^confirm',[ ['confirm'] ] ],[ '^input',[ [ '__set_model',[ '','modalShow','$event',[] ] ] ] ] ]}}" data-ref="uModal" showCancelButton="{{true}}" title="选择派工人员" value="{{modalShow}}" vueId="512f158e-4" vueSlots="{{['default']}}" width="80%">
+        <view class="slot-content list-box data-v-387f396d">
+            <scroll-view bindscrolltolower="__e" class="data-v-387f396d" data-event-opts="{{[ [ 'scrolltolower',[ [ 'handleScrollModal',['$event'] ] ] ] ]}}" scrollY="{{true}}" style="height:60vh;">
+                <yt-none bind:__l="__l" class="data-v-387f396d" isShow="{{noDataAll}}" tip="暂无人员数据" vueId="{{'512f158e-5'+','+'512f158e-4'}}"></yt-none>
+                <u-checkbox-group bind:__l="__l" class="data-v-387f396d" vueId="{{'512f158e-6'+','+'512f158e-4'}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-387f396d" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['disWorkList','',index] ] ] ] ] ] ]}}" name="{{item.aac003}}" value="{{item.checked}}" vueId="{{'512f158e-7-'+index+','+'512f158e-6'}}" vueSlots="{{['default']}}" wx:for="{{disWorkList}}" wx:key="index">
+                        <view class="list-item data-v-387f396d">
+                            <view class="item-title data-v-387f396d">{{''+(item.aac003||'--')+''}}</view>
+                            <view class="item-info data-v-387f396d">
+                                <view class="label data-v-387f396d">联系电话：</view>
+                                <view class="value data-v-387f396d">{{''+(item.acb501||item.aae005||'--')+''}}</view>
+                            </view>
+                        </view>
+                    </u-checkbox>
+                </u-checkbox-group>
+            </scroll-view>
+        </view>
+    </u-modal>
+</view>

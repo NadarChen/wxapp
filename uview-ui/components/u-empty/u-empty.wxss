@@ -1,0 +1,28 @@
+.u-empty.data-v-2e22d22c {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    flex-direction: column;
+    height: 100%;
+    -webkit-justify-content: center;
+    justify-content: center;
+}
+
+.u-image.data-v-2e22d22c {
+    margin-bottom: 20rpx;
+}
+
+.u-slot-wrap.data-v-2e22d22c {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    -webkit-justify-content: center;
+    justify-content: center;
+    margin-top: 20rpx;
+}

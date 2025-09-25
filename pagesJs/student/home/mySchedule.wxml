@@ -1,0 +1,61 @@
+<view class="page-box data-v-7006843f">
+    <view class="top data-v-7006843f">
+        <view bindtap="__e" class="top-date data-v-7006843f" data-event-opts="{{[ [ 'tap',[ [ 'openWeek',['$event'] ] ] ] ]}}">{{''+startDate+'~'+endDate+''}}<view class="top-icon data-v-7006843f">
+                <view bindtap="__e" class="c-flex c-column data-v-7006843f" data-event-opts="{{[ [ 'tap',[ [ 'openWeek',['$event'] ] ] ] ]}}">
+                    <u-icon bind:__l="__l" class="top-icon-icon1 data-v-7006843f" color="#ffffff" name="arrow-up-fill" size="16" vueId="de6af6b2-1"></u-icon>
+                    <u-icon bind:__l="__l" class="top-icon-icon2 data-v-7006843f" color="#ffffff" name="arrow-down-fill" size="16" vueId="de6af6b2-2"></u-icon>
+                </view>
+            </view>
+        </view>
+        <view class="top-cont data-v-7006843f">
+            <view class="top-cont-title data-v-7006843f">{{'日期：'+tabList[currentIndex].year+'年'+tabList[currentIndex].month+'月'}}</view>
+            <scroll-view class="tab data-v-7006843f" scrollLeft="{{scrollLeft}}" scrollWithAnimation="{{true}}" scrollX="{{true}}">
+                <view bindtap="__e" class="{{['tab-item','data-v-7006843f',index==currentIndex?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0',index],[ [ ['tabList','',index] ] ] ] ] ] ]}}" data-id="{{index}}" wx:for="{{tabList}}" wx:key="index">
+                    <view class="tab-item-week data-v-7006843f">{{item.week}}</view>
+                    <view class="tab-item-day data-v-7006843f">{{item.data}}</view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+    <view class="cont data-v-7006843f">
+        <view class="cont-null data-v-7006843f" wx:if="{{$root.g0===0}}">
+            <image class="cont-null-icon data-v-7006843f" mode="aspectFit" src="{{nullSrc03}}"></image>
+            <view class="cont-null-tip data-v-7006843f">今日无课程</view>
+        </view>
+        <view class="cont-item data-v-7006843f" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="cont-item-title c-flex data-v-7006843f">
+                <image class="cont-item-title-icon data-v-7006843f" mode="aspectFit" src="{{staticSrc01}}"></image>
+                <view class="c-flex-1 cont-item-title-value data-v-7006843f">{{item.$orig.bde024}}</view>
+            </view>
+            <view class="cont-item-row data-v-7006843f">
+                <view class="cont-item-row-label data-v-7006843f">上课时间：</view>{{item.m0+'~'+item.m1+''}}</view>
+            <view class="cont-item-row data-v-7006843f">
+                <view class="cont-item-row-label data-v-7006843f">授课老师：</view>{{item.$orig.aac003+''}}</view>
+            <view class="cont-item-row data-v-7006843f">
+                <view class="cont-item-row-label data-v-7006843f">上课地点：</view>{{item.$orig.baf017+''}}</view>
+            <view class="cont-item-row data-v-7006843f">
+                <view class="cont-item-row-label data-v-7006843f">培训班级：</view>{{item.$orig.bdf037+''}}</view>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-7006843f" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','weekShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{weekShow}}" vueId="de6af6b2-3" vueSlots="{{['default']}}">
+        <view class="week data-v-7006843f">
+            <view class="week-top c-flex data-v-7006843f">
+                <view bindtap="__e" class="week-top-left data-v-7006843f" data-event-opts="{{[ [ 'tap',[ [ 'cancelPage',['$event'] ] ] ] ]}}">取消</view>
+                <view class="week-top-mid data-v-7006843f">请选择</view>
+                <view bindtap="__e" class="week-top-right data-v-7006843f" data-event-opts="{{[ [ 'tap',[ [ 'orderPage',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+            <view class="week-data c-flex data-v-7006843f">
+                <view class="week-data-left data-v-7006843f">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-7006843f" color="#666666" data-event-opts="{{[ [ '^click',[ ['lastMonthPage'] ] ] ]}}" name="arrow-left" size="32" vueId="{{'de6af6b2-4'+','+'de6af6b2-3'}}"></u-icon>
+                </view>
+                <view class="week-data-value data-v-7006843f">{{popYear+'年'+$root.m2+'月'}}</view>
+                <view class="week-data-right data-v-7006843f">
+                    <u-icon bind:__l="__l" bind:click="__e" class="data-v-7006843f" color="#666666" data-event-opts="{{[ [ '^click',[ ['nextMonthPage'] ] ] ]}}" name="arrow-right" size="32" vueId="{{'de6af6b2-5'+','+'de6af6b2-3'}}"></u-icon>
+                </view>
+            </view>
+            <view class="week-cont data-v-7006843f">
+                <view bindtap="__e" class="{{['week-cont-row','data-v-7006843f',index===selectIndex?'week-cont-row-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'weekSelect',[index] ] ] ] ]}}" wx:for="{{weekList}}" wx:key="index">{{'第'+index+1+'周（'+item.start+' ~ '+item.end+'）'}}</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

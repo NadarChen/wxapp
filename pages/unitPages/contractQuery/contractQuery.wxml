@@ -1,0 +1,54 @@
+<view class="page-box data-v-dc77f276">
+    <view class="contract-nav data-v-dc77f276">
+        <u-tabs activeColor="#145EFF" barHeight="4" barStyle="{{ { borderRadius:'2rpx' } }}" barWidth="68" bind:__l="__l" bind:change="__e" class="data-v-dc77f276" current="{{navCur}}" data-event-opts="{{[ [ '^change',[ ['navChange'] ] ] ]}}" fontSize="32" height="88" inactiveColor="#333333" itemWidth="220" list="{{navList}}" vueId="b2855a3e-1"></u-tabs>
+    </view>
+    <view class="contract-box data-v-dc77f276">
+        <view class="contract-search data-v-dc77f276">
+            <u-search bind:__l="__l" bind:custom="__e" bind:input="__e" bind:search="__e" class="data-v-dc77f276" data-event-opts="{{[ [ '^search',[ ['search'] ] ],[ '^custom',[ ['search'] ] ],[ '^input',[ [ '__set_model',[ '','unitWord','$event',[] ] ] ] ] ]}}" placeholder="请输入需要搜索的企业名称" value="{{unitWord}}" vueId="b2855a3e-2"></u-search>
+        </view>
+        <view class="contract-result data-v-dc77f276">
+            <scroll-view bindscrolltolower="__e" class="data-v-dc77f276" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:calc(100vh - 240rpx);">
+                <yt-none bind:__l="__l" class="data-v-dc77f276" isShow="{{showNone}}" tip="暂无相关企业信息" vueId="b2855a3e-3"></yt-none>
+                <view class="unit-list data-v-dc77f276">
+                    <view class="unit-item data-v-dc77f276" wx:for="{{$root.l0}}" wx:key="index">
+                        <view class="unit-lt data-v-dc77f276">
+                            <view class="unit-icon data-v-dc77f276">
+                                <u-image bind:__l="__l" class="data-v-dc77f276" height="100%" mode="scaleToFill" src="{{item.$orig.unitLogo}}" vueId="{{'b2855a3e-4-'+index}}" width="100%"></u-image>
+                            </view>
+                        </view>
+                        <view class="unit-rt data-v-dc77f276">
+                            <view class="unit-name data-v-dc77f276">
+                                <view class="name-lt data-v-dc77f276">
+                                    <text class="data-v-dc77f276">{{item.$orig.aab004}}</text>
+                                    <text class="blue-bg data-v-dc77f276" wx:if="{{item.$orig.aae100==1&&item.$orig.yae421==1}}">已签约</text>
+                                </view>
+                            </view>
+                            <view class="unit-decr data-v-dc77f276">
+                                <view class="decr-item data-v-dc77f276">
+                                    <text class="data-v-dc77f276">{{item.$orig.aab022_desc||'未知行业'}}</text>/</view>
+                                <view class="decr-item data-v-dc77f276">
+                                    <text class="data-v-dc77f276">{{item.$orig.aab019?item.g0:'未知单位类型'}}</text>/</view>
+                                <view class="decr-item data-v-dc77f276">
+                                    <u-icon bind:__l="__l" class="decr-icon data-v-dc77f276" color="#999999" name="map" size="28" vueId="{{'b2855a3e-5-'+index}}"></u-icon>
+                                    <text class="data-v-dc77f276">{{item.$orig.aae006}}</text>
+                                </view>
+                            </view>
+                            <view class="unit-info data-v-dc77f276" wx:if="{{item.$orig.aae100==1&&item.$orig.yae421==1}}">
+                                <view class="info-lt data-v-dc77f276">岗位数量：<text class="data-v-dc77f276">{{item.$orig.jobCount}}</text>个</view>
+                                <view class="info-rt data-v-dc77f276">招聘人数：<text class="data-v-dc77f276">{{item.$orig.recuitCount}}</text>个</view>
+                            </view>
+                            <view class="unit-status data-v-dc77f276" wx:else>
+                                <view class="status-info data-v-dc77f276">
+                                    <text class="{{['data-v-dc77f276','status-point',item.$orig.yae421=='1'?'blueP':'redP']}}"></text>
+                                    <text class="status-label data-v-dc77f276">当前状态：</text>
+                                    <text class="status-decr data-v-dc77f276">{{item.f0}}</text>
+                                    <text bindtap="__e" class="status-btn data-v-dc77f276" data-event-opts="{{[ [ 'tap',[ [ 'reApply',['$event'] ] ] ] ]}}" wx:if="{{item.$orig.yae421=='0'}}">重新签约</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+</view>

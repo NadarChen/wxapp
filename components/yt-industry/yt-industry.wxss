@@ -1,0 +1,112 @@
+.industry-wrap.data-v-053c1326 {
+    background: #fff;
+    height: 100%;
+    left: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+}
+
+.change-tips.data-v-053c1326 {
+    border-bottom: 1px solid #f5f5f5;
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 31rpx;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 80rpx;
+    text-align: center;
+}
+
+.industry-list.data-v-053c1326 {
+    box-shadow: 0 0 2px 0 rgba(0,0,0,.1);
+    height: calc(100% - 300rpx);
+}
+
+.industry-title.data-v-053c1326 {
+    color: #393939;
+    float: left;
+    font-family: PingFangSC-Medium;
+    font-size: 30rpx;
+    font-weight: 500;
+    height: 80rpx;
+    letter-spacing: 0;
+    line-height: 80rpx;
+    padding: 0 60rpx;
+    position: relative;
+    width: 100%;
+}
+
+.icon-circle.data-v-053c1326 {
+    background: #fff;
+    border: 6rpx solid red;
+    border-radius: 50%;
+    box-sizing: border-box;
+    display: inline-block;
+    height: 24rpx;
+    left: 30rpx;
+    position: absolute;
+    top: 28rpx;
+    width: 24rpx;
+}
+
+.industry-li.data-v-053c1326 {
+    background-image: linear-gradient(-45deg,rgba(21,121,254,.06),rgba(21,121,254,.02));
+    border: 2rpx solid #1579fe;
+    border-radius: 40rpx;
+    color: #001e45;
+    float: left;
+    font-family: SourceHanSansCN-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+    height: 80rpx;
+    letter-spacing: 0.82rpx;
+    line-height: 80rpx;
+    margin-bottom: 30rpx;
+    margin-left: 30rpx;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 218rpx;
+}
+
+.industry-li-active.data-v-053c1326 {
+    background-image: linear-gradient(-45deg,#1579fe,rgba(21,121,254,.6));
+    border: 2px solid #1579fe;
+    color: #fff;
+}
+
+.opera-confirm.data-v-053c1326 {
+    background: #1579fe;
+    border-radius: 50rpx;
+    color: #fff;
+    font-family: PingFangSC-Medium;
+    font-size: 36rpx;
+    font-weight: 500;
+    height: 100rpx;
+    line-height: 100rpx;
+    margin: 20rpx auto 0;
+    text-align: center;
+    width: 496rpx;
+}
+
+.opera-cancel.data-v-053c1326 {
+    background: #9cc7ff;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 48rpx;
+    height: 70rpx;
+    line-height: 70rpx;
+    margin: 20rpx auto 0;
+    text-align: center;
+    width: 70rpx;
+}
+
+.bottomAni.data-v-053c1326 {
+    -webkit-animation-duration: .5s;
+    animation-duration: .5s;
+    -webkit-animation-name: bottomIn;
+    animation-name: bottomIn;
+}

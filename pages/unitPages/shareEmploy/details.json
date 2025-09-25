@@ -1,0 +1,7 @@
+{
+    "navigationBarTitleText": "共享用工详情",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-section": "/uview-ui/components/u-section/u-section"
+    }
+}

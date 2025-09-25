@@ -1,0 +1,23 @@
+<view class="lhyg-page data-v-52e2bbe8">
+    <scroll-view bindscrolltolower="__e" class="data-v-52e2bbe8" data-event-opts="{{[ [ 'scrolltolower',[ [ 'queryCollect',[true] ] ] ] ]}}" scrollY="true" style="height:100vh;">
+        <yt-none bind:__l="__l" class="data-v-52e2bbe8" isShow="{{showScList}}" tip="暂无收藏信息" vueId="0973bf0c-1"></yt-none>
+        <view bindtap="__e" class="job-detail  data-v-52e2bbe8" data-event-opts="{{[ [ 'tap',[ [ 'handleDetail',['$0'],[ [ ['scList','',index] ] ] ] ] ] ]}}" wx:for="{{scList}}" wx:key="index">
+            <view class="job-title data-v-52e2bbe8">
+                <view class="job-name data-v-52e2bbe8">{{''+item.acb213+''}}</view>
+                <view class="job-price data-v-52e2bbe8">薪资：<label class="price-num _span data-v-52e2bbe8">{{item.acb2a3+'元'}}</label>{{(item.acb2a4Desc?'-'+item.acb2a4Desc:'')+''}}</view>
+            </view>
+            <view class="p-info p-state data-v-52e2bbe8">
+                <label class="s-num _span data-v-52e2bbe8">{{(item.acb21g?item.acb21g:'1')+'人'}}</label>
+            </view>
+            <view class="p-info p-state data-v-52e2bbe8">
+                <view class="ic ic_company _i data-v-52e2bbe8" style="margin-right:4rpx;width:30rpx;height:30rpx;"></view>
+                <label class="_span data-v-52e2bbe8" hidden="{{!item.aab004}}">{{'用工单位：'+item.aab004}}</label>
+                <label class="_span data-v-52e2bbe8" hidden="{{!item.aac003Yq}}">{{'用工个体：'+item.aac003Yq}}</label>
+            </view>
+            <view class="p-info p-state data-v-52e2bbe8">
+                <view class="ic ic-seat-gary _i data-v-52e2bbe8" style="margin-right:4rpx;width:30rpx;height:30rpx;"></view>
+                <label class="_span data-v-52e2bbe8">{{'地址信息：'+(item.acb217?item.acb217:item.acb303)}}</label>
+            </view>
+        </view>
+    </scroll-view>
+</view>

@@ -1,0 +1,74 @@
+<view class="page-box data-v-b57072a0">
+    <view class="cont data-v-b57072a0">
+        <view class="cont-name c-flex data-v-b57072a0">
+            <view class="cont-name-label data-v-b57072a0">{{form.bdf037}}</view>
+        </view>
+        <view class="cont-box data-v-b57072a0">
+            <view class="cont-title data-v-b57072a0">基本信息</view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">班级编码：</view>
+                <view class="cont-row-value data-v-b57072a0">{{form.bdf036}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">班级类型：</view>
+                <view class="cont-row-value data-v-b57072a0">{{''+($root.m0===1?'技能培训':$root.m1===2?'创业培训':$root.m2===3?'以工代训':$root.m3===4?'企业新型学徒':'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">异常分类：</view>
+                <view class="cont-row-value data-v-b57072a0">{{''+($root.m4===1?'无法打卡':$root.m5===2?'忘记打卡':$root.m6===3?'培训地无网络':$root.m7===4?'定位不清晰':'')+''}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">异常处理开始时间：</view>
+                <view class="cont-row-value data-v-b57072a0">{{form.bdc005}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">异常处理结束时间：</view>
+                <view class="cont-row-value data-v-b57072a0">{{form.bdc006}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">异常处理人数：</view>
+                <view class="cont-row-value data-v-b57072a0">{{form.bdc007}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">异常原因：</view>
+                <view class="cont-row-value data-v-b57072a0">{{form.bdc008}}</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">附件：</view>
+                <view class="cont-row-value data-v-b57072a0">请前往电脑教师端查询</view>
+            </view>
+            <view class="cont-row c-flex data-v-b57072a0">
+                <view class="cont-row-label c-flex-1 data-v-b57072a0">审核状态：</view>
+                <view class="{{['cont-row-value','data-v-b57072a0',$root.m8===1?'cont-row-blue':$root.m9===2?'cont-row-blue':$root.m10===3?'cont-row-green':$root.m11===4?'cont-row-red':'']}}">{{''+($root.m12===1?'初审待审核':$root.m13===2?'初审审核通过':$root.m14===3?'审核通过':$root.m15===4?'审核不通过':'')+''}}</view>
+            </view>
+        </view>
+        <view class="cont-box data-v-b57072a0">
+            <view class="cont-title data-v-b57072a0">审批流程</view>
+            <view class="step data-v-b57072a0" wx:for="{{auditList}}" wx:key="index">
+                <view class="step-title c-flex data-v-b57072a0">
+                    <view class="step-title-value c-flex-1 data-v-b57072a0">{{item.approvalName}}</view>
+                    <view class="{{['step-title-tag','data-v-b57072a0',item.approvalResult==='审核通过'?'step-title-tag-green':item.approvalResult==='审核不通过'?'step-title-tag-red':'']}}">{{''+item.approvalResult+''}}</view>
+                </view>
+                <view class="step-row data-v-b57072a0" wx:if="{{item.approvalResult!=='待审核'}}">
+                    <text class="data-v-b57072a0">审核意见：</text>{{item.approvalComments+''}}</view>
+                <view class="step-row data-v-b57072a0" wx:if="{{item.approvalResult!=='待审核'}}">
+                    <text class="data-v-b57072a0">审核机构：</text>{{item.organizationName+''}}</view>
+                <view class="step-row data-v-b57072a0" wx:if="{{item.approvalResult!=='待审核'}}">
+                    <text class="data-v-b57072a0">审核时间：</text>{{item.approvedAt+''}}</view>
+                <view class="step-row data-v-b57072a0" wx:if="{{item.approvalResult==='待审核'}}">
+                    <text class="data-v-b57072a0">发起时间：</text>{{item.approvedAt+''}}</view>
+            </view>
+        </view>
+        <view class="cont-box data-v-b57072a0">
+            <view class="cont-title data-v-b57072a0">打卡异常人员</view>
+            <view class="personnel data-v-b57072a0" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="personnel-row data-v-b57072a0">
+                    <text class="data-v-b57072a0">姓名：</text>{{item.$orig.aac003+''}}</view>
+                <view class="personnel-row data-v-b57072a0">
+                    <text class="data-v-b57072a0">人员类型：</text>{{(item.m16===1?'学员':item.m17===2?'教师':item.m18===3?'班主任':'')+''}}</view>
+                <view class="personnel-row data-v-b57072a0">
+                    <text class="data-v-b57072a0">证件号码：</text>{{item.m19+''}}</view>
+            </view>
+        </view>
+    </view>
+</view>

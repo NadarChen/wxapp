@@ -1,0 +1,61 @@
+<view class="page-box data-v-598d3fc8">
+    <u-loading-page bind:__l="__l" class="data-v-598d3fc8" loading="{{pageLoading}}" vueId="4fc98b84-1"></u-loading-page>
+    <view class="login-box data-v-598d3fc8">
+        <view class="login-top data-v-598d3fc8">
+            <view class="logo-title data-v-598d3fc8">
+                <view class="logo-name data-v-598d3fc8">{{fairInfo.acb331}}</view>
+            </view>
+        </view>
+        <view class="login-tab data-v-598d3fc8">
+            <view class="tab-type-con data-v-598d3fc8">
+                <view class="login-item data-v-598d3fc8">
+                    <view class="login-form data-v-598d3fc8">
+                        <u-form bind:__l="__l" class="data-v-598d3fc8 vue-ref" data-ref="uForm1" errorType="{{['message','border-bottom']}}" labelPosition="top" model="{{formData}}" vueId="4fc98b84-2" vueSlots="{{['default']}}">
+                            <u-form-item bind:__l="__l" class="data-v-598d3fc8" label="手机号码" labelStyle="{{labelStyle}}" leftIcon="{{baseImgUrl+'/login/ic_phone.png'}}" leftIconStyle="{{leftIconStyle}}" prop="mobileNo" vueId="{{'4fc98b84-3'+','+'4fc98b84-2'}}" vueSlots="{{['default']}}">
+                                <view class="phone-input-box data-v-598d3fc8">
+                                    <view class="phone-mask-box data-v-598d3fc8" wx:if="{{maskPhone.prefix}}">
+                                        <view class="{{['phone-segment-container','data-v-598d3fc8',inputSuccess?'input-success':'']}}">
+                                            <text class="phone-segment prefix data-v-598d3fc8">{{maskPhone.prefix}}</text>
+                                            <view class="segment-divider data-v-598d3fc8"></view>
+                                            <input bindinput="__e" class="phone-segment middle-input data-v-598d3fc8" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','middleInput','$event',[] ] ],[ 'handleMiddleInput',['$event'] ] ] ] ]}}" maxlength="4" placeholder="****" type="number" value="{{middleInput}}"></input>
+                                            <view class="segment-divider data-v-598d3fc8"></view>
+                                            <text class="phone-segment suffix data-v-598d3fc8">{{maskPhone.suffix}}</text>
+                                        </view>
+                                        <text bindtap="__e" class="clear-btn ripple data-v-598d3fc8" data-event-opts="{{[ [ 'tap',[ [ 'clearMiddleInput',['$event'] ] ] ] ]}}" wx:if="{{middleInput}}">×</text>
+                                        <button bindgetphonenumber="__e" class="wx-phone-btn reauth-btn data-v-598d3fc8" data-event-opts="{{[ [ 'getphonenumber',[ [ 'getPhoneNumber',['$event'] ] ] ] ]}}" openType="getPhoneNumber">
+                                            <text class="data-v-598d3fc8">重新授权</text>
+                                        </button>
+                                    </view>
+                                    <block wx:else>
+                                        <text class="phone-placeholder data-v-598d3fc8">需要授权获取手机号</text>
+                                        <button bindgetphonenumber="__e" class="wx-phone-btn data-v-598d3fc8" data-event-opts="{{[ [ 'getphonenumber',[ [ 'getPhoneNumber',['$event'] ] ] ] ]}}" openType="getPhoneNumber">
+                                            <text class="data-v-598d3fc8">微信授权</text>
+                                        </button>
+                                    </block>
+                                </view>
+                            </u-form-item>
+                            <u-form-item bind:__l="__l" class="data-v-598d3fc8" label="验证码" labelStyle="{{labelStyle}}" leftIcon="{{baseImgUrl+'/login/ic_code.png'}}" leftIconStyle="{{codeStyle}}" prop="smsCode" vueId="{{'4fc98b84-4'+','+'4fc98b84-2'}}" vueSlots="{{['default','right']}}">
+                                <u-input bind:__l="__l" bind:input="__e" class="data-v-598d3fc8" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','smsCode','$event',[] ],['formData'] ] ] ] ]}}" placeholder="请输入验证码" type="text" value="{{formData.smsCode}}" vueId="{{'4fc98b84-5'+','+'4fc98b84-4'}}"></u-input>
+                                <u-button bind:__l="__l" bind:click="__e" class="{{['data-v-598d3fc8',telCodeData.disabled?'disabled-btn':'']}}" customStyle="{{buttonStyle}}" data-event-opts="{{[ [ '^click',[ ['getYZM'] ] ] ]}}" disabled="{{telCodeData.disabled}}" hairLine="{{false}}" slot="right" vueId="{{'4fc98b84-6'+','+'4fc98b84-4'}}" vueSlots="{{['default']}}">{{''+telCodeData.name+''}}</u-button>
+                            </u-form-item>
+                        </u-form>
+                    </view>
+                    <view class="login-btn data-v-598d3fc8">
+                        <u-button bind:__l="__l" bind:click="__e" class="data-v-598d3fc8" data-event-opts="{{[ [ '^click',[ ['doLogin'] ] ] ]}}" disabled="{{mainDisabled}}" loading="{{loading}}" type="primary" vueId="4fc98b84-7" vueSlots="{{['default']}}">{{(loading?'提交中...':'签到')+''}}</u-button>
+                    </view>
+                </view>
+            </view>
+            <view class="{{['login-tip','data-v-598d3fc8',showTip?'show-tip':'']}}">
+                <view class="tip-title data-v-598d3fc8">温馨提示：</view>
+                <view class="tip-decr data-v-598d3fc8">
+                    <view class="data-v-598d3fc8">1. 如果长时间未收到验证码短信，可拨打云南职介中心技术支持电话。</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view class="login-bottom data-v-598d3fc8">
+        <u-image bind:__l="__l" class="data-v-598d3fc8" height="100%" src="{{baseImgUrl+'/login/ic_login_bottom.png'}}" vueId="4fc98b84-8" width="100%"></u-image>
+    </view>
+    <u-toast bind:__l="__l" class="data-v-598d3fc8 vue-ref" data-ref="uToast" vueId="4fc98b84-9"></u-toast>
+    <u-verification-code bind:__l="__l" bind:change="__e" class="data-v-598d3fc8 vue-ref" data-event-opts="{{[ [ '^change',[ ['codeChange'] ] ] ]}}" data-ref="uCode" seconds="{{60}}" vueId="4fc98b84-10"></u-verification-code>
+</view>

@@ -1,0 +1,10 @@
+{
+    "navigationBarTitleText": "用工二维码",
+    "enablePullDownRefresh": false,
+    "navigationBarBackgroundColor": "#2094FF",
+    "navigationBarTextStyle": "white",
+    "usingComponents": {
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

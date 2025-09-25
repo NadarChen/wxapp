@@ -1,0 +1,31 @@
+<view class="page-box data-v-351810fb">
+    <view class="page-bg data-v-351810fb">
+        <view class="data-v-351810fb">
+            <view class="fb-txt1 data-v-351810fb">请填写下列信息</view>
+            <view class="fb-txt2 data-v-351810fb">以下四项信息皆为必填项</view>
+        </view>
+        <image class="fb-img data-v-351810fb" src="{{certificatequery}}"></image>
+    </view>
+    <view class="fb-box data-v-351810fb">
+        <u-form bind:__l="__l" borderBottom="{{false}}" class="data-v-351810fb vue-ref" data-ref="formRef" labelWidth="180" model="{{form}}" rules="{{rules}}" vueId="6dea8f6b-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="data-v-351810fb" label="姓名:" prop="examineeName" required="{{true}}" vueId="{{'6dea8f6b-2'+','+'6dea8f6b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-351810fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','examineeName','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入姓名" required="{{true}}" value="{{form.examineeName}}" vueId="{{'6dea8f6b-3'+','+'6dea8f6b-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="data-v-351810fb" label="身份证号码:" prop="examineeIdCard" required="{{true}}" vueId="{{'6dea8f6b-4'+','+'6dea8f6b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-351810fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','examineeIdCard','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入身份证号码" value="{{form.examineeIdCard}}" vueId="{{'6dea8f6b-5'+','+'6dea8f6b-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="data-v-351810fb" label="证书编码:" vueId="{{'6dea8f6b-6'+','+'6dea8f6b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" class="data-v-351810fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','certificateCode','$event',[] ],['form'] ] ] ] ]}}" placeholder="请输入证书编码" value="{{form.certificateCode}}" vueId="{{'6dea8f6b-7'+','+'6dea8f6b-6'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" borderBottom="{{false}}" class="data-v-351810fb" label="验证码:" prop="vsCode" required="{{true}}" right="{{true}}" vueId="{{'6dea8f6b-8'+','+'6dea8f6b-1'}}" vueSlots="{{['right']}}">
+                <view class="data-v-351810fb" slot="right" style="display:flex;">
+                    <u-input bind:__l="__l" bind:input="__e" class="form-input data-v-351810fb" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','vsCode','$event',[] ],['form'] ] ] ] ]}}" maxlength="6" placeholder="请输入验证码" value="{{form.vsCode}}" vueId="{{'6dea8f6b-9'+','+'6dea8f6b-8'}}"></u-input>
+                    <image class="msg-code data-v-351810fb" src="{{vsCode}}"></image>
+                </view>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="footer data-v-351810fb">
+        <button bindtap="__e" class="footer-btn data-v-351810fb" data-event-opts="{{[ [ 'tap',[ [ 'onsubmit',['$event'] ] ] ] ]}}">开始查询</button>
+    </view>
+</view>

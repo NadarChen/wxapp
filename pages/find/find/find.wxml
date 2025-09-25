@@ -1,0 +1,21 @@
+<view class="page-box data-v-8727809c">
+    <view class="page-custom pbTab pTop0 data-v-8727809c">
+        <view class="find-list data-v-8727809c">
+            <view class="find-item data-v-8727809c" wx:for="{{findList}}" wx:key="index">
+                <view class="find-lt data-v-8727809c">
+                    <view class="find-icon data-v-8727809c">
+                        <u-image bind:__l="__l" class="data-v-8727809c" height="100%" src="{{item.title=='找机构'?item.iconPath:baseImgUrl+item.iconPath}}" vueId="{{'5dc790d8-1-'+index}}" width="100%"></u-image>
+                    </view>
+                    <view class="find-info data-v-8727809c">
+                        <view class="find-title data-v-8727809c">{{item.title}}</view>
+                        <view class="find-decr data-v-8727809c">{{item.decr}}</view>
+                    </view>
+                </view>
+                <view bindtap="__e" class="find-rt data-v-8727809c" data-event-opts="{{[ [ 'tap',[ [ 'toPage',['$0','$1'],[ [ ['findList','',index,'url'] ],[ ['findList','',index,'title'] ] ] ] ] ] ]}}">
+                    <view class="find-btn data-v-8727809c">去查看</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <tab-bar-index barType="0" bind:__l="__l" class="data-v-8727809c vue-ref" current_menu="{{3}}" data-ref="indexTabbar" vueId="5dc790d8-2"></tab-bar-index>
+</view>

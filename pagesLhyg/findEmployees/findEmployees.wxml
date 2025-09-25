@@ -1,0 +1,113 @@
+<view class="page-box data-v-368ffb0a">
+    <nav-bar-map background="none" bind:__l="__l" bind:tabsChange="__e" class="data-v-368ffb0a vue-ref" data-event-opts="{{[ [ '^tabsChange',[ ['tabsChange'] ] ] ]}}" data-ref="indexNavbar" imgHeight="780" isBack="{{true}}" isHome="{{false}}" vueId="c9203188-1"></nav-bar-map>
+    <view class="cate-content data-v-368ffb0a" hidden="{{!(current==0)}}">
+        <view class="job-search data-v-368ffb0a">
+            <view class="search-box data-v-368ffb0a">
+                <view class="search-word data-v-368ffb0a">
+                    <u-input bind:__l="__l" bind:input="__e" class="data-v-368ffb0a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','searchWord','$event',[] ] ] ] ] ]}}" placeholder="请输入学历/服务类型" value="{{searchWord}}" vueId="c9203188-2"></u-input>
+                </view>
+                <view bindtap="__e" class="search-btn data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'getMyLocation',['$event'] ] ] ] ]}}">搜索</view>
+            </view>
+        </view>
+        <view class="map-operation data-v-368ffb0a">
+            <u-dropdown bind:__l="__l" class="data-v-368ffb0a" titleSize="26" vueId="c9203188-3" vueSlots="{{['default']}}">
+                <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-368ffb0a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','distance','$event',[] ],['filterRange'] ] ] ] ]}}" options="{{filterOptions}}" title="范围" value="{{filterRange.distance}}" vueId="{{'c9203188-4'+','+'c9203188-3'}}"></u-dropdown-item>
+                <u-dropdown-item bind:__l="__l" bind:input="__e" class="data-v-368ffb0a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','lnla','$event',[] ],['filterRange'] ] ] ] ]}}" height="600" options="{{filterOptionsAddress}}" title="地区" value="{{filterRange.lnla}}" vueId="{{'c9203188-5'+','+'c9203188-3'}}"></u-dropdown-item>
+            </u-dropdown>
+        </view>
+        <view class="map-fixed data-v-368ffb0a">
+            <map bindcallouttap="__e" bindlabeltap="__e" bindmarkertap="__e" bindregionchange="__e" circles="{{circles}}" class="data-v-368ffb0a" data-event-opts="{{[ [ 'markertap',[ [ 'markertap',['$event'] ] ] ],[ 'labeltap',[ [ 'labeltap',['$event'] ] ] ],[ 'callouttap',[ [ 'callouttap',['$event'] ] ] ],[ 'regionchange',[ [ 'regionchange',['$event'] ] ] ] ]}}" id="map" latitude="{{latitude}}" longitude="{{longitude}}" markers="{{covers}}" scale="{{scale}}" showLocation="{{true}}" style="width:100%;height:90vh;">
+                <cover-view class="data-v-368ffb0a" slot="callout">
+                    <cover-view class="data-v-368ffb0a" markerId="{{item.id}}" wx:for="{{covers}}" wx:key="index">
+                        <cover-view class="customCallout data-v-368ffb0a">
+                            <cover-view class="content1 online data-v-368ffb0a">{{''+(item.jobInfo.aac003||'--')+''}}</cover-view>
+                            <cover-view class="content2 data-v-368ffb0a">服务类型：<cover-view class="salary data-v-368ffb0a">{{item.jobInfo.acc3c3?item.jobInfo.acc3c3:'--'}}</cover-view>
+                            </cover-view>
+                        </cover-view>
+                    </cover-view>
+                </cover-view>
+                <cover-view class="minusAndplus data-v-368ffb0a">
+                    <cover-view bindtap="__e" class="data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'minusAndplus',[1] ] ] ] ]}}">+</cover-view>
+                    <cover-view bindtap="__e" class="data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'minusAndplus',[2] ] ] ] ]}}">-</cover-view>
+                </cover-view>
+            </map>
+        </view>
+        <view bindtap="__e" class="fair-item person-detail data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'fnToShowResumePage',['$0'],['gdObj'] ] ] ] ]}}" hidden="{{!detailShow}}">
+            <view class="personal-info data-v-368ffb0a">
+                <view class="info-box data-v-368ffb0a">
+                    <u-image bind:__l="__l" class="data-v-368ffb0a" height="102" shape="circle" src="{{gdObj.imgUrl}}" vueId="c9203188-6" width="102"></u-image>
+                    <view class="info-list data-v-368ffb0a">
+                        <view class="info-top data-v-368ffb0a">
+                            <view class="decr-title data-v-368ffb0a">{{gdObj.aac003?$root.g0+'**':'-'}}</view>
+                            <view catchtap="__e" class="collection-resume data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'fnCollect',['$0'],['gdObj'] ] ] ] ]}}">
+                                <u-icon bind:__l="__l" class="data-v-368ffb0a" color="{{gdObj.acb2k0?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="c9203188-7"></u-icon>
+                                <text class="data-v-368ffb0a" style="{{'color:'+(gdObj.acb2k0?'#145EFF':'#999999')+';'}}">{{gdObj.acb2k0?'已收藏':'收藏'}}</text>
+                            </view>
+                        </view>
+                        <view class="info-decr data-v-368ffb0a">
+                            <text class="data-v-368ffb0a">{{gdObj.aac004?$root.g1:'性别未知'}}</text>
+                            <text class="data-v-368ffb0a">{{(gdObj.age?gdObj.age:'-')+'岁'}}</text>
+                            <text class="data-v-368ffb0a">{{gdObj.aac011?$root.g2:'学历未知'}}</text>
+                        </view>
+                    </view>
+                </view>
+                <view class="info-wish data-v-368ffb0a">{{'服务类型：'+(gdObj.acc3c3?gdObj.acc3c3:'--')}}</view>
+                <view class="info-wish data-v-368ffb0a">{{'服务区域：'+(gdObj.acc3c2?gdObj.acc3c2:'--')}}</view>
+            </view>
+        </view>
+    </view>
+    <view class="cate-content cate-list data-v-368ffb0a" hidden="{{!(current==1)}}">
+        <view class="filter data-v-368ffb0a">
+            <view class="filter-search data-v-368ffb0a">
+                <view class="filter-box data-v-368ffb0a">
+                    <view class="filter-word data-v-368ffb0a">
+                        <u-input bind:__l="__l" bind:input="__e" class="data-v-368ffb0a" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','filterName','$event',[] ] ] ] ] ]}}" placeholder="请输入学历/服务类型" value="{{filterName}}" vueId="c9203188-8"></u-input>
+                    </view>
+                    <view bindtap="__e" class="filter-btn data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ ['initSearch'] ] ] ]}}">搜索</view>
+                </view>
+            </view>
+            <view class="job-nav data-v-368ffb0a">
+                <view class="nav-lt data-v-368ffb0a">
+                    <view class="tab data-v-368ffb0a">
+                        <view class="tab-item active data-v-368ffb0a" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+                    </view>
+                </view>
+                <view class="nav-rt data-v-368ffb0a">
+                    <view bindtap="__e" class="screen data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'openScreen',['$event'] ] ] ] ]}}">
+                        <text class="data-v-368ffb0a">条件筛选</text>
+                        <u-icon bind:__l="__l" class="data-v-368ffb0a" color="#aaaaaa" name="arrow-down-fill" size="18" vueId="c9203188-9"></u-icon>
+                    </view>
+                    <screen bind:__l="__l" bind:close="__e" bind:define="__e" class="data-v-368ffb0a vue-ref" data-event-opts="{{[ [ '^define',[ ['closeScreen'] ] ],[ '^close',[ ['e0'] ] ] ]}}" data-ref="screen" screenCodeList="{{screenCodeList}}" show="{{showScreen}}" vueId="c9203188-10"></screen>
+                </view>
+            </view>
+        </view>
+        <view class="yg-list data-v-368ffb0a">
+            <scroll-view bindscrolltolower="__e" class="list-scroll data-v-368ffb0a" data-event-opts="{{[ [ 'scrolltolower',[ [ 'scrollList',['$event'] ] ] ] ]}}" lowerThreshold="30" scrollY="true" style="height:calc(100vh - 500rpx);">
+                <yt-none bind:__l="__l" class="data-v-368ffb0a" isShow="{{showNone}}" tip="暂无相关人员推荐" vueId="c9203188-11"></yt-none>
+                <view bindtap="__e" class="fair-item data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'fnToShowResumePage',['$0'],[ [ ['personList','',index] ] ] ] ] ] ]}}" wx:if="{{!showNone}}" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="personal-info data-v-368ffb0a">
+                        <view class="info-box data-v-368ffb0a">
+                            <u-image bind:__l="__l" class="data-v-368ffb0a" height="102" shape="circle" src="{{item.$orig.imgUrl}}" vueId="{{'c9203188-12-'+index}}" width="102"></u-image>
+                            <view class="info-list data-v-368ffb0a">
+                                <view class="info-top data-v-368ffb0a">
+                                    <view class="decr-title data-v-368ffb0a">{{(item.$orig.aac003?item.g3+'**':'-')+''}}</view>
+                                    <view catchtap="__e" class="collection-resume data-v-368ffb0a" data-event-opts="{{[ [ 'tap',[ [ 'fnCollect',['$0',index],[ [ ['personList','',index] ] ] ] ] ] ]}}">
+                                        <u-icon bind:__l="__l" class="data-v-368ffb0a" color="{{item.$orig.acb2k0?'#145EFF':'#999999'}}" hoverClass="iconHover" name="star" size="40" vueId="{{'c9203188-13-'+index}}"></u-icon>
+                                        <text class="data-v-368ffb0a" style="{{'color:'+(item.$orig.acb2k0?'#145EFF':'#999999')+';'}}">{{item.$orig.acb2k0?'已收藏':'收藏'}}</text>
+                                    </view>
+                                </view>
+                                <view class="info-decr data-v-368ffb0a">
+                                    <text class="data-v-368ffb0a">{{item.$orig.aac004?item.g4:'性别未知'}}</text>
+                                    <text class="data-v-368ffb0a">{{(item.$orig.age?item.$orig.age:'-')+'岁'}}</text>
+                                    <text class="data-v-368ffb0a">{{item.$orig.aac011?item.g5:'学历未知'}}</text>
+                                </view>
+                            </view>
+                        </view>
+                        <view class="info-wish data-v-368ffb0a">{{'服务类型：'+(item.$orig.acc3c3Desc?item.$orig.acc3c3Desc:'--')}}</view>
+                        <view class="info-wish data-v-368ffb0a">{{'服务区域：'+(item.$orig.acc3c2?item.$orig.acc3c2:'--')}}</view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+    </view>
+</view>

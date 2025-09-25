@@ -1,0 +1,45 @@
+<view class="page-box data-v-93c33436">
+    <view class="top data-v-93c33436">
+        <view class="top-head c-flex data-v-93c33436">
+            <view class="top-head-left data-v-93c33436">
+                <image class="top-head-head data-v-93c33436" mode="aspectFill" src="{{headScr02}}" wx:if="{{rParam.aac004==='2'}}"></image>
+                <image class="top-head-head data-v-93c33436" mode="aspectFill" src="{{headScr03}}" wx:if="{{rParam.aac004==='1'}}"></image>
+            </view>
+            <view class="top-head-right data-v-93c33436">
+                <view class="top-head-name data-v-93c33436">{{rParam.aac003+''}}<image class="top-head-sex data-v-93c33436" mode="aspectFit" src="{{sexSrc01}}" wx:if="{{rParam.aac004==='2'}}"></image>
+                    <image class="top-head-sex data-v-93c33436" mode="aspectFit" src="{{sexSrc03}}" wx:if="{{rParam.aac004==='1'}}"></image>
+                </view>
+                <view class="top-head-id data-v-93c33436" wx:if="{{rParam.aac044&&rParam.aac044!==null&&idShow}}">{{''+rParam.aac044+''}}<u-icon bind:__l="__l" bind:click="__e" class="top-head-icon data-v-93c33436" color="#ffffffbd" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye-fill" size="32" vueId="0daed7c1-1"></u-icon>
+                </view>
+                <view class="top-head-id data-v-93c33436" wx:if="{{rParam.aac044&&rParam.aac044!==null&&!idShow}}">{{''+$root.g0+'********'+$root.g1+''}}<u-icon bind:__l="__l" bind:click="__e" class="top-head-icon data-v-93c33436" color="#ffffffbd" data-event-opts="{{[ [ '^click',[ ['idLook'] ] ] ]}}" name="eye" size="32" vueId="0daed7c1-2"></u-icon>
+                </view>
+                <view class="top-head-time data-v-93c33436" wx:if="{{rParam.bdz005}}">{{''+rParam.bdz006+''}}</view>
+            </view>
+        </view>
+        <view class="filling-state-tag data-v-93c33436">{{rParam.bdz005?'已填写':'未填写'}}</view>
+    </view>
+    <view class="info-box data-v-93c33436" wx:if="{{$root.g2}}">
+        <u-form bind:__l="__l" class="mt20 form-cont data-v-93c33436 vue-ref" data-ref="ruleFormRef" labelPosition="top" vueId="0daed7c1-3" vueSlots="{{['default']}}">
+            <view class="question-title _div data-v-93c33436">{{form.bdz002}}</view>
+            <view class="question-desc _div data-v-93c33436">{{form.bdz003}}</view>
+            <view class="_div data-v-93c33436" style="margin-bottom:12px;" wx:for="{{form.surveyDetailReqVO}}" wx:for-index="Idx" wx:for-item="VO" wx:key="Idx">
+                <u-form-item bind:__l="__l" class="data-v-93c33436" label="{{Idx+1+'、'+VO.bdz006}}" required="{{VO.bdz004}}" vueId="{{'0daed7c1-4-'+Idx+','+'0daed7c1-3'}}" vueSlots="{{['default']}}">
+                    <view class="c-flex pt12 pl20 _div data-v-93c33436" style="align-items:center;width:100%;" wx:for="{{VO.bdz007List}}" wx:for-index="izx" wx:key="izx">
+                        <u-radio-group bind:__l="__l" bind:input="__e" class="mr0 data-v-93c33436" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdz015','$event',[] ],[ [ ['form.surveyDetailReqVO','',Idx],['bdz007List','',izx] ] ] ] ] ] ]}}" disabled="{{isCheck}}" value="{{item.bdz015}}" vueId="{{'0daed7c1-5-'+Idx+'-'+izx+','+'0daed7c1-4-'+Idx}}" vueSlots="{{['default']}}" wx:if="{{VO.bdz003=='1'}}">
+                            <u-radio bind:__l="__l" class="data-v-93c33436" name="{{true}}" vueId="{{'0daed7c1-6-'+Idx+'-'+izx+','+'0daed7c1-5-'+Idx+'-'+izx}}"></u-radio>
+                        </u-radio-group>
+                        <u-checkbox bind:__l="__l" bind:input="__e" class="mr8 data-v-93c33436" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdz015','$event',[] ],[ [ ['form.surveyDetailReqVO','',Idx],['bdz007List','',izx] ] ] ] ] ] ]}}" disabled="{{isCheck}}" value="{{item.bdz015}}" vueId="{{'0daed7c1-7-'+Idx+'-'+izx+','+'0daed7c1-4-'+Idx}}" wx:if="{{VO.bdz003=='2'}}"></u-checkbox>
+                        <view class="pl10 c-flex _div data-v-93c33436">
+                            <view class="_div data-v-93c33436" wx:if="{{VO.bdz003=='1'||VO.bdz003=='2'}}">{{item.bdz007}}</view>
+                        </view>
+                    </view>
+                    <u-input autocomplete="off" autosize="{{ { minRows:3 } }}" bind:__l="__l" bind:input="__e" class="data-v-93c33436" clearable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdz014','$event',[] ],[ [ ['form.surveyDetailReqVO','',Idx] ] ] ] ] ] ]}}" disabled="{{isCheck}}" placeholder="请输入" type="textarea" value="{{VO.bdz014}}" vueId="{{'0daed7c1-8-'+Idx+','+'0daed7c1-4-'+Idx}}" wx:if="{{VO.bdz003==='3'}}"></u-input>
+                    <view class="_div data-v-93c33436" style="width:100%;" wx:if="{{VO.bdz003==='4'}}">
+                        <u-rate bind:__l="__l" bind:input="__e" class="data-v-93c33436" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdz017','$event',[] ],[ [ ['form.surveyDetailReqVO','',Idx] ] ] ] ] ] ]}}" disabled="{{isCheck}}" value="{{VO.bdz017}}" vueId="{{'0daed7c1-9-'+Idx+','+'0daed7c1-4-'+Idx}}"></u-rate>
+                        <u-input autocomplete="off" autosize="{{ { minRows:3 } }}" bind:__l="__l" bind:input="__e" class="data-v-93c33436" clearable="{{true}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bdz012','$event',[] ],[ [ ['form.surveyDetailReqVO','',Idx] ] ] ] ] ] ]}}" disabled="{{isCheck}}" placeholder="请输入" type="textarea" value="{{VO.bdz012}}" vueId="{{'0daed7c1-10-'+Idx+','+'0daed7c1-4-'+Idx}}" wx:if="{{VO.bdz017!==0&&VO.bdz017<VO.bdz011}}"></u-input>
+                    </view>
+                </u-form-item>
+            </view>
+        </u-form>
+    </view>
+</view>

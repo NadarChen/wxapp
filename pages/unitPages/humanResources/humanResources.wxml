@@ -1,0 +1,30 @@
+<view class="page-box data-v-e6fe7d52">
+    <view class="banner data-v-e6fe7d52">
+        <u-image bind:__l="__l" class="data-v-e6fe7d52" height="142rpx" src="{{baseImgUrl+'/static/images/human_text.png'}}" vueId="0397ea8f-1" width="324rpx"></u-image>
+        <u-image bind:__l="__l" class="data-v-e6fe7d52" height="348rpx" src="{{baseImgUrl+'/static/images/human_banner.png'}}" vueId="0397ea8f-2" width="375rpx"></u-image>
+    </view>
+    <view class="human-box data-v-e6fe7d52">
+        <view class="human-title data-v-e6fe7d52">选择办理事项</view>
+        <view class="human-list data-v-e6fe7d52">
+            <view bindtap="__e" class="human-item data-v-e6fe7d52" data-event-opts="{{[ [ 'tap',[ [ 'checkMatter',['$0'],[ [ ['humanList','',index] ] ] ] ] ] ]}}" wx:for="{{humanList}}" wx:key="index">
+                <u-image bind:__l="__l" class="item-bg data-v-e6fe7d52" height="224rpx" src="{{item.bgUrl}}" vueId="{{'0397ea8f-3-'+index}}" width="686rpx"></u-image>
+                <view class="item-tag data-v-e6fe7d52" style="{{'color:'+humanColor[index]+';'+'background:'+humanBgColor[index]+';'}}">{{item.tag}}</view>
+                <view class="item-info data-v-e6fe7d52">
+                    <view class="item-lt data-v-e6fe7d52">
+                        <view class="item-name data-v-e6fe7d52">{{item.name}}</view>
+                        <view class="item-decr data-v-e6fe7d52">{{item.decr}}</view>
+                    </view>
+                    <view class="item-rt data-v-e6fe7d52">
+                        <view class="item-radio data-v-e6fe7d52">
+                            <text class="data-v-e6fe7d52" style="{{'color:'+humanColor[index]+';'}}">{{item.isCheck?'已选择':'未选择'}}</text>
+                            <u-icon bind:__l="__l" class="radio-icon data-v-e6fe7d52" color="{{humanColor[index]}}" name="checkmark-circle-fill" size="28" vueId="{{'0397ea8f-4-'+index}}" wx:if="{{item.isCheck}}"></u-icon>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="human-btn data-v-e6fe7d52">
+            <view bindtap="__e" class="btn-primary data-v-e6fe7d52" data-event-opts="{{[ [ 'tap',[ ['toPage'] ] ] ]}}">确认并前往</view>
+        </view>
+    </view>
+</view>

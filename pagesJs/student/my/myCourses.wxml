@@ -1,0 +1,31 @@
+<view class="page-box data-v-0949fecd">
+    <view class="top data-v-0949fecd">
+        <view class="top-tab c-flex data-v-0949fecd">
+            <view bindtap="__e" class="{{['top-tab-item','data-v-0949fecd',tabIndex===item.id?'top-tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',['$0'],[ [ ['tabList','',index] ] ] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{''+item.name+''}}</view>
+        </view>
+    </view>
+    <view class="cont data-v-0949fecd" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-0949fecd" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-0949fecd" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-0949fecd">暂无内容</view>
+        </view>
+        <view class="cont-item  data-v-0949fecd" wx:if="{{$root.g0>0}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="c-flex data-v-0949fecd">
+                <view class="cont-item-left data-v-0949fecd">
+                    <image class="cont-item-pic data-v-0949fecd" mode="aspectFill" src="{{classBgSrc02}}"></image>
+                </view>
+                <view class="cont-item-right data-v-0949fecd">
+                    <view class="cont-item-title data-v-0949fecd">{{''+(item.$orig.bde024&&item.$orig.bde024!==null&&item.$orig.bde024!==''?item.$orig.bde024:'')+''}}</view>
+                    <view class="cont-item-tag data-v-0949fecd">{{'培训学时：'+(item.$orig.bde025!==null?item.$orig.bde025:0)+''}}</view>
+                    <view class="cont-item-tag data-v-0949fecd">{{'培训类型：'+(item.m0===1?'线上课':item.m1===2?'线下课':'')+''}}</view>
+                    <view class="cont-item-tag data-v-0949fecd">{{'所属班级：'+(item.$orig.bdf037&&item.$orig.bdf037!==null&&item.$orig.bdf037!==''?item.$orig.bdf037:'')+''}}</view>
+                </view>
+            </view>
+            <view class="cont-item-bottom c-flex data-v-0949fecd">
+                <view class="cont-item-bottom-left data-v-0949fecd">课程状态：<text class="{{['data-v-0949fecd',item.$orig.bdf038===1?'green':'']}}">{{item.$orig.bdf038===1?'进行中':item.$orig.bdf038===2?'已结束':''}}</text>
+                </view>
+                <view bindtap="__e" class="cont-item-bottom-right data-v-0949fecd" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{item.m2===1}}">查看课程</view>
+            </view>
+        </view>
+    </view>
+</view>

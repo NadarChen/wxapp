@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "考试计划",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-tabs": "/uview-ui/components/u-tabs/u-tabs",
+        "custom-plan-item": "/components/custom-planItem/custom-planItem",
+        "custom-filter": "/components/custom-filter/custom-filter"
+    }
+}

@@ -1,0 +1,101 @@
+.organization-box .item-header.data-v-d842679e {
+    background: linear-gradient(-180deg,#054ae3,#054ae300);
+    box-sizing: border-box;
+    height: 253px;
+    padding-left: 30px;
+    padding-top: 42px;
+}
+
+.organization-box .item-header .title.data-v-d842679e {
+    color: #fff;
+    font-family: Source Han Sans CN;
+    font-size: 20px;
+    font-weight: medium;
+    letter-spacing: 0;
+    line-height: normal;
+    text-align: left;
+}
+
+.organization-box .item-header .subTitle.data-v-d842679e {
+    color: #fff;
+    font-family: Source Han Sans CN;
+    font-size: 12px;
+    font-weight: regular;
+    letter-spacing: 0;
+    line-height: normal;
+    margin-top: 8px;
+    text-align: left;
+}
+
+.organization-box .item.content.data-v-d842679e {
+    background-color: rgba(239,242,249,.5);
+    height: calc(100vh - 238px);
+    margin-top: -15px;
+    position: relative;
+}
+
+.organization-box .item.content .card-box.data-v-d842679e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    left: 50%;
+    margin-top: -50px;
+    position: absolute;
+    top: -30%;
+    -webkit-transform: translate(-50%,50%);
+    transform: translate(-50%,50%);
+}
+
+.organization-box .item.content .card.data-v-d842679e {
+    background: #ffffffcc;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    box-sizing: border-box;
+    height: 80px;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 22px 30px;
+    width: 312px;
+}
+
+.organization-box .item.content .card .card-left.data-v-d842679e,.organization-box .item.content .card.data-v-d842679e {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.organization-box .item.content .card .card-left .card-title.data-v-d842679e {
+    color: #333;
+    font-family: Source Han Sans CN;
+    font-size: 16px;
+    font-weight: medium;
+    letter-spacing: 0;
+    line-height: normal;
+    margin-left: 18px;
+    text-align: left;
+}
+
+.organization-box .item.content .btn.data-v-d842679e {
+    bottom: 18%;
+    left: 50%;
+    position: absolute;
+    text-align: center;
+    -webkit-transform: translate(-50%,50%);
+    transform: translate(-50%,50%);
+}
+
+.organization-box .item.content .btn text.data-v-d842679e {
+    color: #2778ff;
+    cursor: pointer;
+    font-family: Source Han Sans CN;
+    font-size: 16px;
+    font-weight: medium;
+    letter-spacing: 0;
+    line-height: normal;
+    text-align: left;
+}

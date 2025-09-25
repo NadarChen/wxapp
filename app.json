@@ -1,0 +1,528 @@
+{
+    "pages": [
+        "pages/index/index",
+        "uview-ui/components/u-avatar-cropper/u-avatar-cropper",
+        "pages/404/404"
+    ],
+    "subPackages": [
+        {
+            "root": "pagesJs/student/",
+            "pages": [
+                "home/index",
+                "cloud/index",
+                "find/index",
+                "my/index",
+                "home/attendanceClock",
+                "home/abnormalAdd",
+                "home/mySchedule",
+                "home/myClass",
+                "home/myClassDetail",
+                "home/trainingVoucher",
+                "home/trainCenter",
+                "home/myClassDetailTwo",
+                "home/myClassReg",
+                "home/trainInstitution",
+                "home/trainInstitutionDetail",
+                "cloud/teacherRes",
+                "cloud/teacherResDetails",
+                "cloud/myCollection",
+                "my/myCourses",
+                "cloud/myCollectionDetail",
+                "find/voucherActivity",
+                "find/lecturerList",
+                "find/lecturerListDetail",
+                "find/learnList",
+                "find/learnListDetail",
+                "my/personalData",
+                "my/message",
+                "my/messageDetails",
+                "my/mySubsidy",
+                "my/mySubsidyDetail",
+                "my/myCertificate",
+                "my/myOrder",
+                "my/myCollection",
+                "home/teacherDetails",
+                "home/myToDoList",
+                "home/myToDoListDetails",
+                "home/policyDecode",
+                "find/searchTraning",
+                "find/searchTraningList",
+                "find/searchTraningClass",
+                "find/searchTraningDetails",
+                "find/searchOrg",
+                "find/searchOrgList",
+                "find/searchOrgListTwo"
+            ]
+        },
+        {
+            "root": "pagesJs/teacher/",
+            "pages": [
+                "home/home",
+                "home/instructions",
+                "home/instructionsDetails",
+                "home/index",
+                "home/personalData",
+                "class/list",
+                "class/details",
+                "class/onlineCourse",
+                "class/offlineCourse",
+                "class/teacherAttendance",
+                "class/teacherDetails",
+                "class/studentDetails",
+                "class/evaluateDetails",
+                "attendance/index",
+                "attendance/student",
+                "notice/index",
+                "classSchedule/index",
+                "student/leaveList",
+                "student/leaveDetails",
+                "student/leaveAdd",
+                "student/intentionList",
+                "student/intentionDetails",
+                "student/intentionAdd",
+                "attendance/studentDetails",
+                "attendance/courseDetails",
+                "notice/newOneDetails",
+                "notice/newTwoDetails",
+                "attendance/attendanceDetails"
+            ]
+        },
+        {
+            "root": "pagesJs/trtc/pages/",
+            "pages": [
+                "live-pusher/live-pusher",
+                "live-player/live-player",
+                "live-replay"
+            ]
+        },
+        {
+            "root": "pages/businessPages/",
+            "pages": [
+                "handSign/handSign",
+                "unEmploymentRegistration/unEmploymentRegistration",
+                "jobEntrepreneurshipSubsidies/jobEntrepreneurshipSubsidies",
+                "jobEntrepreneurshipSubsidiesSupplemented/jobEntrepreneurshipSubsidiesSupplemented",
+                "empDiffFlxempeSiSubsAppy/empDiffFlxempeSiSubsAppy",
+                "employmentRegistration/employmentRegistration",
+                "collGredFlxmpeSiSubsAppy/collGredFlxmpeSiSubsAppy",
+                "highSchoolGraduatesOneSubsidyApply/highSchoolGraduatesOneSubsidyApply",
+                "veteranOneSubsidyApply/veteranOneSubsidyApply",
+                "empDiffCrtf/empDiffCrtf",
+                "giveServiceTo/giveServiceTo",
+                "thingServiceTo/thingServiceTo",
+                "businessProgress/businessProgress",
+                "businessQuery/businessQuery",
+                "policyDeclaration/policyDeclaration",
+                "empEntrepreCertificateManage/empEntrepreCertificateManage",
+                "empEntrepreCertificateManage/empEntrepreCertificateManageCheck",
+                "collGradGrassrootsEmp/collGradGrassrootsEmp",
+                "dspoTrnpSubsAppy/dspoTrnpSubsAppy",
+                "workGuide/workGuide",
+                "checkFace/checkFace",
+                "checkFace/checkFace2",
+                "checkFace/checkFace3",
+                "keygroupIndividualRequest/keygroupIndividualRequest",
+                "unBind/unBind",
+                "stPage/stPage"
+            ]
+        },
+        {
+            "root": "pages/live/",
+            "pages": [
+                "liveRoomMain",
+                "seeLive"
+            ]
+        },
+        {
+            "root": "pages/trtc/pages/",
+            "pages": [
+                "live-pusher/live-pusher",
+                "live-player/live-player"
+            ]
+        },
+        {
+            "root": "pages/setting/",
+            "pages": [
+                "setting"
+            ]
+        },
+        {
+            "root": "pages/uim/",
+            "pages": [
+                "chatOnlineIM/index",
+                "chatOnline/index",
+                "chatList/index"
+            ]
+        },
+        {
+            "root": "pages/find/",
+            "pages": [
+                "doNow/doNow",
+                "doNowDetails/doNowDetails",
+                "messageList/messageList",
+                "messageDetail/messageDetail",
+                "other/outterPage",
+                "jobRecruit/jobRecruit",
+                "jobDetail/jobDetail",
+                "companyDetail/companyDetail",
+                "jobFair/jobFair",
+                "jobFairDetail/jobFairDetail",
+                "shake/shake",
+                "shakeList/shakeList",
+                "map/map",
+                "find/find",
+                "find/findUnit",
+                "policyLaw/policyLaw",
+                "policyDetail/policyDetail",
+                "videoPlay/videoPlay",
+                "agreePrivacy/agreePrivacy",
+                "jobFairSignIn/jobFairSignIn",
+                "jobFairSignIn/jobFairSignIn2",
+                "jobMap/jobMap",
+                "jobMap/newJobMap",
+                "collegeGraduates/collegeGraduates",
+                "highLevelTalents/highLevelTalents",
+                "jobGuid/jobGuidChoose",
+                "jobGuid/jobAskQuestion",
+                "jobGuid/jobGuidTutor",
+                "jobGuid/jobGuidApply",
+                "jobGuid/jobGuidQuestion",
+                "jobGuid/jobGuid",
+                "questionnaire/questionnaire",
+                "empInternship/empInternship",
+                "empInternship/jobDetail"
+            ]
+        },
+        {
+            "root": "pages/personPages/",
+            "pages": [
+                "logins/loginAccount/loginAccount",
+                "logins/loginAccount/caWeb",
+                "logins/login/login",
+                "logins/findBackPwd/findBackPwd",
+                "logins/modifyPwd/modifyPwd",
+                "register/comRegister/comRegister",
+                "register/perRegister/perRegister",
+                "register/faceAuthentication/faceAuthentication",
+                "register/faceWeb/faceWeb",
+                "myResume/myResume",
+                "myResume/myResumeList",
+                "myResume/modifyResume",
+                "myResume/trainExperience",
+                "myResume/eduExperience",
+                "myResume/selfEvaluation",
+                "myResume/postExpect",
+                "myResume/workExperience",
+                "myResume/languageSkill",
+                "personCenter/personCenter",
+                "personCenter/wdqz",
+                "trainRecommend/trainRecommend",
+                "personInfo/personInfo",
+                "myCollection/myCollection",
+                "graduate/graduate",
+                "oddJob/oddJob",
+                "myJuide/myJuide",
+                "deliveryRecord/deliveryRecord",
+                "myInvite/myInvite",
+                "myInvite/inviteResult",
+                "deliveryRecord/assess",
+                "humanResources/humanResources",
+                "humanResourcesDetail/humanResourcesDetail",
+                "humanResourcesJobDetail/humanResourcesJobDetail",
+                "myJourney/myJourney",
+                "myJourney/journeyResult",
+                "personInvite/personInvite",
+                "shieldCompany/shieldCompany",
+                "caManage/caManage",
+                "caManage/caDown",
+                "caManage/confirm",
+                "caManage/downcert",
+                "caManage/showcert",
+                "caManage/confirmsign",
+                "caManage/confirmqr",
+                "pointsManagement/pointsManagement",
+                "caManage/dzcaMgt"
+            ]
+        },
+        {
+            "root": "pages/unitPages/",
+            "pages": [
+                "unitCenter/unitCenter",
+                "unitCenter/unitInfoList",
+                "unitCenter/unitInfo",
+                "unitCenter/search",
+                "positionManage/positionManage",
+                "unitCenter/unitIntroduce",
+                "unitCenter/unitAddress",
+                "unitCenter/unitPerk",
+                "unitCenter/contactPerson",
+                "unitCenter/contactAddress",
+                "unitCenter/unitVideo",
+                "unitCenter/membershipInterests",
+                "unitCenter/serviceOrganization",
+                "templateManage/templateManage",
+                "templateManage/templateEdit",
+                "interviewActivity/interviewActivity",
+                "positionManage/releaseJob",
+                "positionManage/search",
+                "showResume/showResume",
+                "showResume/myResume",
+                "unitTalents/unitTalents",
+                "jobApplication/jobApplication",
+                "jobApplication/invitedRoom",
+                "unitCollection/unitCollection",
+                "unitCenter/myJobFair",
+                "choiceRecruitJob/choiceRecruitJob",
+                "boothReservation/boothReservation",
+                "humanResources/humanResources",
+                "contractQuery/contractQuery",
+                "contractBind/contractBind",
+                "contractApply/contractApply",
+                "trustJobRelease/contractBind",
+                "trustJobRelease/trustJobRelease",
+                "trustJobRelease/releaseSuccess",
+                "videoInterview/videoInterview",
+                "positionInfo/positionInfo",
+                "empGuidance/empGuidance",
+                "empGuidance/empAskQuestion",
+                "talentRecruit/talentRecruit",
+                "archivesQuery/archivesQuery",
+                "statisticAnalysis/statisticAnalysis",
+                "shieldPerson/shieldPerson",
+                "unitCenter/myFootSteps",
+                "shareEmploy/shareEmploy",
+                "shareEmploy/details",
+                "shareEmployManage/shareEmployManage",
+                "shareEmployManage/agreementFiling",
+                "shareEmploy/releaseEmploy"
+            ]
+        },
+        {
+            "root": "pages/careerGuidance/",
+            "pages": [
+                "index",
+                "applyForReg",
+                "guidanceService/list",
+                "guidanceService/detail",
+                "guidanceService/feedback",
+                "demandManagement/list",
+                "demandManagement/evaluate",
+                "demandManagement/detail",
+                "counselling/list",
+                "counselling/detail"
+            ]
+        },
+        {
+            "root": "pagesLhyg/policy/",
+            "pages": [
+                "messageDetail/messageDetail"
+            ]
+        },
+        {
+            "root": "pagesLhyg/pagesZh/",
+            "pages": [
+                "findJob/findJob",
+                "empDetails/empDetails",
+                "workSheetManage/workSheetManage",
+                "workSheetManage/gdManage",
+                "workSheetManage/tdjl",
+                "workSheetManage/yqwd",
+                "cancelOrder/cancelOrder",
+                "evaluation/indexZh",
+                "jqPage/jqPage",
+                "evaluation/workSheetEvaluationZh",
+                "intention/intention",
+                "uimPage/uimPage",
+                "wdsc/index"
+            ]
+        },
+        {
+            "root": "pagesLhyg/personPages/",
+            "pages": [
+                "personCenter/personCenter",
+                "personCenter/personInfo",
+                "personCenter/unitInfo",
+                "personCenter/myFootSteps",
+                "personCenter/search",
+                "employerCertification/employerCertification",
+                "handwriting/handwriting"
+            ]
+        },
+        {
+            "root": "pagesLhyg/appletProtocol/",
+            "pages": [
+                "agreePrivacy",
+                "userAgreement",
+                "commitment",
+                "serviceAgreement"
+            ]
+        },
+        {
+            "root": "pagesLhyg/pagesZg/",
+            "pages": [
+                "evaluation/index",
+                "mapWork/mapWork",
+                "orderManage/orderManage",
+                "orderManage/gdManage",
+                "orderManage/orderManageDetails",
+                "orderManage/wdyq",
+                "orderManage/tdwd",
+                "orderManage/cancelOrder",
+                "orderManage/wdsc",
+                "releaseWork/releaseWork",
+                "workSheetEvaluation/workSheetEvaluation",
+                "corpCertification/corpCertification"
+            ]
+        },
+        {
+            "root": "pagesLhyg/workSheet/",
+            "pages": [
+                "applicants/applicants",
+                "employmentAgreement/employmentAgreement",
+                "latestEmployment/latestEmployment",
+                "personnelDetails/personnelDetails",
+                "personnelDetails/index",
+                "problemFeedback/problemFeedback",
+                "problemFeedback/rightsProtectionRecords",
+                "basicInfo/basicInfo",
+                "employQrCode/employQrCode"
+            ]
+        },
+        {
+            "root": "pagesLhyg/offlineOddJobs/",
+            "pages": [
+                "offlineOddJobs",
+                "askForLeave/askForLeaveAdd",
+                "askForLeave/askForLeaveManage",
+                "attendance/attendanceAdd",
+                "attendance/attendanceStatistics"
+            ]
+        },
+        {
+            "root": "pagesLhyg/findEmployees/",
+            "pages": [
+                "findEmployees"
+            ]
+        },
+        {
+            "root": "pagesLhyg/community/",
+            "pages": [
+                "identitySelection",
+                "personalCenter",
+                "communityInfo",
+                "baseInfo/list",
+                "baseInfo/detail",
+                "jobAgency/list",
+                "jobAgency/detail",
+                "jobAgency/dispatchWork",
+                "staff/list",
+                "staff/detail",
+                "staff/workInfo",
+                "attendance/list",
+                "attendance/add",
+                "attendance/attendanceAdd",
+                "attendance/attendance",
+                "findJob/list",
+                "findJob/detail",
+                "myDelivery/list",
+                "jobIntention",
+                "workOrder/list",
+                "workOrder/feedBack",
+                "workOrder/evaluate",
+                "dwWorkInfo/dwGdManage",
+                "dwWorkInfo/dwWorkInfo"
+            ]
+        },
+        {
+            "root": "pageSkill/organization/",
+            "pages": [
+                "index",
+                "listData",
+                "dataDetail",
+                "projectDetail"
+            ]
+        },
+        {
+            "root": "pageSkill/examinee/",
+            "pages": [
+                "chooseRole",
+                "examineeHome/index",
+                "examPlan/index",
+                "examPlan/evaluate",
+                "examPlan/attendance",
+                "certificateQuery/index",
+                "certificateQuery/certificateList",
+                "certificateProcess/index",
+                "certificateProcess/processList",
+                "myInfo/index",
+                "myInfo/myCertificate",
+                "myInfo/myInfo"
+            ]
+        },
+        {
+            "root": "pageSkill/work/",
+            "pages": [
+                "workHome/index",
+                "workPlan/index",
+                "workInfo/index",
+                "workInfo/myInfo"
+            ]
+        },
+        {
+            "root": "pageSkill/flats/",
+            "pages": [
+                "flatsHome/index",
+                "flatsPlan/index",
+                "flatsPlan/attendanceList",
+                "flatsPlan/evaluate",
+                "flatsInfo/index",
+                "flatsInfo/flatsInfo",
+                "reportCertificate/index",
+                "reportCertificate/reportResult"
+            ]
+        },
+        {
+            "root": "pageSkill/Invigilator/",
+            "pages": [
+                "InvigilatorHome/index",
+                "InvigilatorInfo/index",
+                "InvigilatorInfo/myInfo",
+                "InvigilatorPlan/index"
+            ]
+        },
+        {
+            "root": "pageSkill/monitor/",
+            "pages": [
+                "Live/index"
+            ]
+        },
+        {
+            "root": "pageSkill/renew/",
+            "pages": [
+                "index"
+            ]
+        }
+    ],
+    "window": {
+        "navigationBarTitleText": "公共招聘服务平台",
+        "navigationBarBackgroundColor": "#044AE3",
+        "backgroundColor": "#044AE3"
+    },
+    "networkTimeout": {
+        "request": 40000,
+        "uploadFile": 300000,
+        "downloadFile": 300000
+    },
+    "permission": {
+        "scope.userLocation": {
+            "desc": "你的位置信息将用于小程序位置接口的效果展示"
+        },
+        "scope.writePhotosAlbum": {
+            "desc": "你的小程序需要保存到相册的权限"
+        }
+    },
+    "requiredPrivateInfos": [
+        "getLocation",
+        "chooseLocation"
+    ]
+}

@@ -1,0 +1,43 @@
+.item.data-v-061bad3c {
+    border-bottom: 2px solid #ddd;
+    font-size: 28rpx;
+}
+
+.item .title.data-v-061bad3c {
+    border-bottom: 1px solid #ddd;
+    font-size: 34rpx;
+    font-weight: 600;
+    padding: 10rpx 0;
+}
+
+.item .title>text.data-v-061bad3c {
+    display: inline-block;
+    width: 40rpx;
+}
+
+.item .title>.order1.data-v-061bad3c {
+    color: #f2c056;
+    font-weight: 600;
+}
+
+.item .title>.order2.data-v-061bad3c {
+    color: #e9e9d8;
+    font-weight: 600;
+}
+
+.item .title>.order3.data-v-061bad3c {
+    color: #ba6e40;
+    font-weight: 600;
+}
+
+.item .inner_box.data-v-061bad3c {
+    padding: 20rpx;
+}
+
+.item .inner_box .text_box.data-v-061bad3c {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 10rpx 0;
+}

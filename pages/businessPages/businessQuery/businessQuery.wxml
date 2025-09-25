@@ -1,0 +1,54 @@
+<view class="businessQuery data-v-2b9ac12d">
+    <view class="top-nav data-v-2b9ac12d">
+        <view bindtap="__e" class="{{['data-v-2b9ac12d',true?'nav-li':'',current==1?'nav-li-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[1] ] ] ] ]}}">审核结果</view>
+        <view bindtap="__e" class="{{['data-v-2b9ac12d',true?'nav-li':'',current==2?'nav-li-active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'handleNav',[2] ] ] ] ]}}">我的办事</view>
+    </view>
+    <scroll-view bindrefresherrefresh="__e" bindscrolltolower="__e" class="scroll-container data-v-2b9ac12d" data-event-opts="{{[ [ 'scrolltolower',[ [ 'loadMore',['$event'] ] ] ],[ 'refresherrefresh',[ [ 'refreshData',['$event'] ] ] ] ]}}" refresherEnabled="{{true}}" refresherTriggered="{{isRefreshing}}" scrollY="{{true}}">
+        <view class="thing-list data-v-2b9ac12d">
+            <view class="common-title data-v-2b9ac12d">办件列表</view>
+            <block wx:if="{{$root.g0>0}}">
+                <view bindtap="__e" class="list-item data-v-2b9ac12d" data-event-opts="{{[ [ 'tap',[ [ 'goDetail',['$0'],[ [ ['showList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+                    <view class="item-top data-v-2b9ac12d">
+                        <text class="item-title data-v-2b9ac12d">{{item.g1}}</text>
+                    </view>
+                    <view class="item-middle data-v-2b9ac12d">
+                        <view class="item-info data-v-2b9ac12d">
+                            <text class="info-label data-v-2b9ac12d">业务类型：</text>
+                            <text class="info-value data-v-2b9ac12d">{{item.g2}}</text>
+                        </view>
+                        <view class="item-info data-v-2b9ac12d">
+                            <text class="info-label data-v-2b9ac12d">办理时间：</text>
+                            <text class="info-value data-v-2b9ac12d">{{item.$orig.aae036||item.$orig.aae015||'暂无'}}</text>
+                        </view>
+                        <view class="item-info data-v-2b9ac12d">
+                            <text class="info-label data-v-2b9ac12d">审核人姓名：</text>
+                            <text class="info-value data-v-2b9ac12d">{{item.$orig.aae012||'暂无'}}</text>
+                        </view>
+                        <view class="item-info data-v-2b9ac12d">
+                            <text class="info-label data-v-2b9ac12d">审核意见：</text>
+                            <text class="info-value data-v-2b9ac12d">{{item.$orig.aae360||item.$orig.aae360||'暂无'}}</text>
+                        </view>
+                    </view>
+                    <view class="item-bottom data-v-2b9ac12d" wx:if="{{current==2}}">
+                        <view catchtap="__e" class="cancel-button data-v-2b9ac12d" data-event-opts="{{[ [ 'tap',[ [ 'cancelBusiness',['$0'],[ [ ['showList','',index] ] ] ] ] ] ]}}">
+                            <text class="data-v-2b9ac12d">撤销</text>
+                        </view>
+                    </view>
+                </view>
+                <view class="loading-status data-v-2b9ac12d">
+                    <view class="loading-text data-v-2b9ac12d" wx:if="{{isLoading}}">
+                        <u-loading bind:__l="__l" class="data-v-2b9ac12d" mode="circle" size="24" vueId="47bde579-1"></u-loading>
+                        <text class="data-v-2b9ac12d">加载中...</text>
+                    </view>
+                    <block wx:else>
+                        <view class="end-text data-v-2b9ac12d" wx:if="{{$root.g3>=totalCount}}">——— 已经到底了 ———</view>
+                        <view bindtap="__e" class="more-text data-v-2b9ac12d" data-event-opts="{{[ [ 'tap',[ [ 'loadMore',['$event'] ] ] ] ]}}" wx:else>点击加载更多</view>
+                    </block>
+                </view>
+            </block>
+            <view class="none-data data-v-2b9ac12d" wx:else>
+                <text class="data-v-2b9ac12d">暂无数据</text>
+            </view>
+        </view>
+    </scroll-view>
+</view>

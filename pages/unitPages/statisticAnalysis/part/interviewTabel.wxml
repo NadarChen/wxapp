@@ -1,0 +1,28 @@
+<scroll-view bindscrolltolower="__e" class="data-v-061bad3c" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:600rpx;">
+    <view class="item data-v-061bad3c" wx:for="{{dataList}}">
+        <view class="title data-v-061bad3c">
+            <text class="{{['data-v-061bad3c','order'+index+1]}}">{{index+1}}</text>{{''+item.aac003+''}}</view>
+        <view class="inner_box data-v-061bad3c">
+            <view class="text_box data-v-061bad3c">
+                <text class="data-v-061bad3c">职位</text>
+                <text class="data-v-061bad3c">{{item.acb213||'未知'}}</text>
+            </view>
+            <view class="text_box data-v-061bad3c">
+                <text class="data-v-061bad3c">面试官</text>
+                <text class="data-v-061bad3c">{{item.acb224||'未知'}}</text>
+            </view>
+            <view class="text_box data-v-061bad3c">
+                <text class="data-v-061bad3c">面试时间</text>
+                <text class="data-v-061bad3c">{{item.acb222||'未知'}}</text>
+            </view>
+            <view class="text_box data-v-061bad3c">
+                <text class="data-v-061bad3c">面试反馈</text>
+                <text class="data-v-061bad3c">{{item.acc312=='1'?'招聘成功':item.acc312=='2'?'招聘失败':'--'}}</text>
+            </view>
+            <view class="text_box data-v-061bad3c">
+                <text class="data-v-061bad3c">面试反馈信息</text>
+                <text class="data-v-061bad3c">{{item.acc313||'--'}}</text>
+            </view>
+        </view>
+    </view>
+</scroll-view>

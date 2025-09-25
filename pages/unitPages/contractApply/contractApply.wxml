@@ -1,0 +1,70 @@
+<view class="page-box data-v-5acffb91">
+    <view class="apply-group data-v-5acffb91">
+        <view class="apply-box data-v-5acffb91">
+            <view class="apply-title data-v-5acffb91">人力资源单位机构</view>
+            <view class="apply-form data-v-5acffb91">
+                <view class="job-box data-v-5acffb91">
+                    <view class="info-box data-v-5acffb91">
+                        <view class="tit data-v-5acffb91">单位名称</view>
+                        <view class="input-box data-v-5acffb91">
+                            <u-input bind:__l="__l" bind:input="__e" class="data-v-5acffb91" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aab004b','$event',[] ] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{aab004b}}" vueId="01a010d6-1"></u-input>
+                        </view>
+                    </view>
+                </view>
+                <view class="job-box data-v-5acffb91">
+                    <view class="info-box data-v-5acffb91">
+                        <view class="tit data-v-5acffb91">统一社会信用代码</view>
+                        <view class="input-box data-v-5acffb91">
+                            <u-input bind:__l="__l" bind:input="__e" class="data-v-5acffb91" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aab998b','$event',[] ] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{aab998b}}" vueId="01a010d6-2"></u-input>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="apply-box data-v-5acffb91">
+            <view class="apply-title data-v-5acffb91">用人单位</view>
+            <view class="apply-form data-v-5acffb91">
+                <view class="job-box data-v-5acffb91">
+                    <view class="info-box data-v-5acffb91">
+                        <view class="tit data-v-5acffb91">单位名称</view>
+                        <view class="input-box data-v-5acffb91">
+                            <u-input bind:__l="__l" bind:blur="__e" bind:input="__e" class="data-v-5acffb91" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^blur',[ ['queryCompany'] ] ],[ '^input',[ [ '__set_model',[ '','aab004a','$event',[] ] ] ] ] ]}}" disabled="{{disable}}" type="text" value="{{aab004a}}" vueId="01a010d6-3"></u-input>
+                        </view>
+                    </view>
+                </view>
+                <view class="job-box data-v-5acffb91">
+                    <view class="info-box data-v-5acffb91">
+                        <view class="tit data-v-5acffb91">统一社会信用代码</view>
+                        <view class="input-box data-v-5acffb91">
+                            <u-input bind:__l="__l" bind:input="__e" class="data-v-5acffb91" customStyle="{{customStyle}}" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','aab998a','$event',[] ] ] ] ] ]}}" disabled="{{true}}" type="text" value="{{aab998a}}" vueId="01a010d6-4"></u-input>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="apply-box data-v-5acffb91">
+            <view class="apply-title data-v-5acffb91">签约资料上传</view>
+            <view class="apply-form data-v-5acffb91">
+                <view class="upload-file data-v-5acffb91">
+                    <view class="data-v-5acffb91" wx:for="{{picList}}" wx:key="index">
+                        <view class="filt-title data-v-5acffb91">{{''+item.name+''}}</view>
+                        <view class="file-box data-v-5acffb91" wx:for="{{item.upImgsrc}}" wx:for-index="i" wx:for-item="one" wx:key="i">
+                            <view class="file-tip data-v-5acffb91">
+                                <image class="data-v-5acffb91" mode="widthFix" src="{{one}}"></image>
+                            </view>
+                        </view>
+                        <view class="file-box data-v-5acffb91">
+                            <view bindtap="__e" class="file-tip data-v-5acffb91" data-event-opts="{{[ [ 'tap',[ [ 'fileUpload',[index,'$0'],[ [ ['picList','',index] ] ] ] ] ] ]}}">
+                                <image class="file-img data-v-5acffb91" src="{{item.uploadsrc}}"></image>
+                                <view class="file-text data-v-5acffb91">点击添加图片</view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+            <view class="apply-bottom data-v-5acffb91">
+                <view bindtap="__e" class="{{['apply-btn','data-v-5acffb91',isSave?'btn_disabled':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'save',['$event'] ] ] ] ]}}" disable="{{isSave}}">保存</view>
+            </view>
+        </view>
+    </view>
+</view>

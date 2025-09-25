@@ -1,0 +1,30 @@
+<view class="page-box data-v-defff198">
+    <view class="top data-v-defff198">
+        <view class="top-search data-v-defff198">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-defff198" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','aac003','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入讲师名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.aac003}}" vueId="7f816052-1"></u-search>
+        </view>
+    </view>
+    <view class="cont data-v-defff198" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-defff198" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-defff198" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-defff198">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="class-row data-v-defff198" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="c-flex data-v-defff198">
+                <view class="class-left data-v-defff198">
+                    <image class="class-pic data-v-defff198" mode="aspectFill" src="{{headScr02}}" wx:if="{{item.$orig.isPic===0||!item.$orig.bdc007Obj.fileBase64||item.$orig.bdc007Obj.fileBase64===null}}"></image>
+                    <image class="class-pic data-v-defff198" mode="aspectFill" src="{{item.$orig.bdc007Obj.fileBase64}}" wx:if="{{item.$orig.isPic===1&&item.$orig.bdc007Obj.fileBase64&&item.$orig.bdc007Obj.fileBase64!==null&&item.$orig.bdc007Obj.fileBase64!==''}}"></image>
+                </view>
+                <view class="class-right data-v-defff198">
+                    <view class="class-title data-v-defff198">{{''+(item.$orig.aac003&&item.$orig.aac003!==null&&item.$orig.aac003!==''?item.$orig.aac003:'')+''}}</view>
+                    <view class="class-tag c-flex data-v-defff198">
+                        <view class="class-tag-item data-v-defff198" wx:if="{{item.g1}}">{{''+item.$orig.bdc003List[0]+''}}</view>
+                        <view class="class-tag-item data-v-defff198" wx:if="{{item.g2}}">{{''+item.$orig.bdc003List[1]+''}}</view>
+                    </view>
+                    <view class="class-details data-v-defff198">{{''+(item.$orig.bdc008&&item.$orig.bdc008!==null&&item.$orig.bdc008!==''?item.$orig.bdc008:'')+''}}</view>
+                </view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-defff198" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="7f816052-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+</view>

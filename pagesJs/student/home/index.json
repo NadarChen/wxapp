@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "学生首页",
+    "navigationStyle": "custom",
+    "usingComponents": {
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "student-bar-index": "/pagesJs/student/components/studentBar-index/studentBar-index"
+    }
+}

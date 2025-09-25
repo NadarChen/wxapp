@@ -1,0 +1,1 @@
+<web-view allow="microphone;camera;midi;encrypted-media;display-capture;" fullscreen="{{true}}" src="{{outerUrl}}"></web-view>

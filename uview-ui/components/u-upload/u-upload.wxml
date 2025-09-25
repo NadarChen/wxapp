@@ -1,0 +1,19 @@
+<view class="u-upload data-v-0d33af60" wx:if="{{!disabled}}">
+    <view class="u-list-item u-preview-wrap data-v-0d33af60" style="{{'width:'+item.g0+';'+'height:'+item.g1+';'}}" wx:if="{{showUploadList}}" wx:for="{{$root.l0}}" wx:key="index">
+        <view catchtap="__e" class="u-delete-icon data-v-0d33af60" data-event-opts="{{[ [ 'tap',[ [ 'deleteItem',[index] ] ] ] ]}}" style="{{'background:'+delBgColor+';'}}" wx:if="{{deletable}}">
+            <u-icon bind:__l="__l" class="u-icon data-v-0d33af60" color="{{delColor}}" name="{{delIcon}}" size="20" vueId="{{'cd7a84b4-1-'+index}}"></u-icon>
+        </view>
+        <u-line-progress bind:__l="__l" class="u-progress data-v-0d33af60" height="16" percent="{{item.$orig.progress}}" showPercent="{{false}}" vueId="{{'cd7a84b4-2-'+index}}" wx:if="{{showProgress&&item.$orig.progress>0&&!item.$orig.error}}"></u-line-progress>
+        <view catchtap="__e" class="u-error-btn data-v-0d33af60" data-event-opts="{{[ [ 'tap',[ [ 'retry',[index] ] ] ] ]}}" wx:if="{{item.$orig.error}}">点击重试</view>
+        <image catchtap="__e" class="u-preview-image data-v-0d33af60" data-event-opts="{{[ [ 'tap',[ [ 'doPreviewImage',[item.$orig.url||item.$orig.path,index] ] ] ] ]}}" mode="{{imageMode}}" src="{{item.$orig.url||item.$orig.path}}" wx:if="{{!item.$orig.isImage}}"></image>
+    </view>
+    <slot name="file"></slot>
+    <scoped-slots-file bind:__l="__l" class="scoped-ref" file="{{lists}}"></scoped-slots-file>
+    <view bindtap="__e" class="data-v-0d33af60" data-event-opts="{{[ [ 'tap',[ [ 'selectFile',['$event'] ] ] ] ]}}" style="display:inline-block;" wx:if="{{maxCount>$root.g2}}">
+        <slot name="addBtn"></slot>
+        <view class="u-list-item u-add-wrap data-v-0d33af60" hoverClass="u-add-wrap__hover" hoverStayTime="150" style="{{'width:'+$root.g3+';'+'height:'+$root.g4+';'}}" wx:if="{{!customBtn}}">
+            <u-icon bind:__l="__l" class="u-add-btn data-v-0d33af60" name="plus" size="40" vueId="cd7a84b4-3"></u-icon>
+            <view class="u-add-tips data-v-0d33af60">{{uploadText}}</view>
+        </view>
+    </view>
+</view>

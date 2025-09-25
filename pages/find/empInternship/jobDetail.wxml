@@ -1,0 +1,64 @@
+<view class="page-box data-v-01e3cbf8">
+    <back-index bind:__l="__l" class="data-v-01e3cbf8" types="{{false}}" vueId="3a96340e-1"></back-index>
+    <view class="detail-box data-v-01e3cbf8">
+        <view class="detail-box-top data-v-01e3cbf8">
+            <view class="job-base-info data-v-01e3cbf8">
+                <view class="job-item data-v-01e3cbf8">
+                    <view class="job-info data-v-01e3cbf8">
+                        <view class="job-top data-v-01e3cbf8">
+                            <view class="job-name data-v-01e3cbf8">{{jobItem.bdb323||'--'}}</view>
+                            <view class="job-money data-v-01e3cbf8">{{jobItem.salary||'--'}}</view>
+                        </view>
+                        <view class="job-decr data-v-01e3cbf8">
+                            <view class="decr-item data-v-01e3cbf8">
+                                <u-image bind:__l="__l" class="decr-img data-v-01e3cbf8" mode="widthFix" src="{{baseImgUrl+'/static/images/ic_position.png'}}" vueId="3a96340e-2" width="24rpx"></u-image>
+                                <text class="data-v-01e3cbf8">{{jobItem.bdb322||'未知'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+        <view class="job-company-info data-v-01e3cbf8">
+            <view class="job-detail data-v-01e3cbf8" id="scroll-out">
+                <view class="detail-item data-v-01e3cbf8" id="scroll2">
+                    <view class="detail-title data-v-01e3cbf8">公司信息</view>
+                    <view class="detail-con data-v-01e3cbf8">
+                        <view bindtap="__e" class="company-item data-v-01e3cbf8" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyDetail',['$0'],['jobItem.aab001'] ] ] ] ]}}">
+                            <view class="company-lt data-v-01e3cbf8">
+                                <u-image bind:__l="__l" class="company-icon data-v-01e3cbf8" height="68rpx" slot="icon" src="{{jobItem.companyLogo}}" vueId="3a96340e-3" width="68rpx"></u-image>
+                                <view class="info-decr data-v-01e3cbf8">
+                                    <view class="company-name data-v-01e3cbf8">{{jobItem.aab004||'--'}}</view>
+                                </view>
+                            </view>
+                            <view class="company-rt data-v-01e3cbf8">
+                                <u-icon bind:__l="__l" class="data-v-01e3cbf8" color="#CCCCCC" name="arrow-right" size="20" vueId="3a96340e-4"></u-icon>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                <view class="detail-item data-v-01e3cbf8" id="scroll0">
+                    <view class="detail-item-next data-v-01e3cbf8">
+                        <view class="detail-title data-v-01e3cbf8">岗位描述</view>
+                        <view class="detail-con data-v-01e3cbf8">
+                            <view class="welfare-group data-v-01e3cbf8">
+                                <view class="data-v-01e3cbf8">招录人数：<text class="welfare-item data-v-01e3cbf8">{{jobItem.bdb325||'未知'}}</text>
+                                </view>
+                                <view class="data-v-01e3cbf8">招录时间：<text class="welfare-item data-v-01e3cbf8">{{(jobItem.bdb329||'未知')+' - '+(jobItem.bdb32a||'未知')}}</text>
+                                </view>
+                                <view class="data-v-01e3cbf8">见习期限：<text class="welfare-item data-v-01e3cbf8">{{jobItem.bdb328||'未知'}}</text>
+                                </view>
+                                <view class="data-v-01e3cbf8">担任工作：<text class="welfare-item data-v-01e3cbf8">{{jobItem.bdb324||'未知'}}</text>
+                                </view>
+                                <view class="data-v-01e3cbf8">单位联系邮箱：<text class="welfare-item data-v-01e3cbf8">{{jobItem.aae159||'未知'}}</text>
+                                </view>
+                                <view class="data-v-01e3cbf8">岗位职责：<text class="welfare-item data-v-01e3cbf8">{{jobItem.bdb32m||'未知'}}</text>
+                                </view>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,19 @@
+{
+    "navigationBarTitleText": "就业登记",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "yt-business-top": "/components/yt-business-top/yt-business-top",
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-radio-group": "/uview-ui/components/u-radio-group/u-radio-group",
+        "u-radio": "/uview-ui/components/u-radio/u-radio",
+        "yt-address-business": "/components/yt-address-business/yt-address-business",
+        "yt-calendar": "/components/yt-calendar/yt-calendar",
+        "yt-work-type": "/components/yt-workType/yt-workType",
+        "yt-upload-business": "/components/yt-upload-business/yt-upload-business",
+        "yt-business-finished": "/components/yt-business-finished/yt-business-finished",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

@@ -1,0 +1,19 @@
+<view class="page-box">
+    <view class="content-box">
+        <view class="companyName-box">
+            <view class="info-box">
+                <view class="tit">公司福利</view>
+                <view class="input-box">
+                    <view wx:if="{{$root.g0>0}}">
+                        <u-tag bind:__l="__l" class="choose-tag" size="mini" text="{{item.label}}" vueId="{{'a3d25794-1-'+index}}" wx:for="{{acb117Selected}}" wx:key="index"></u-tag>
+                    </view>
+                    <view class="default-box" wx:else>请选择公司福利标签</view>
+                </view>
+            </view>
+        </view>
+        <view class="tag-box">
+            <u-tag bind:__l="__l" bind:click="__e" class="tag" data-event-opts="{{[ [ '^click',[ [ 'fnSelectTag',['$0',index],[ [ ['acb117List','',index] ] ] ] ] ] ]}}" mode="{{item.mode}}" text="{{item.label}}" vueId="{{'a3d25794-2-'+index}}" wx:for="{{acb117List}}" wx:key="index"></u-tag>
+        </view>
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['updatePerk'] ] ] ]}}" style="width:100%;" type="primary" vueId="a3d25794-3" vueSlots="{{['default']}}">确认并保存</u-button>
+    </view>
+</view>

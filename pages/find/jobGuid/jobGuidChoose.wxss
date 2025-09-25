@@ -1,0 +1,105 @@
+.page-box.data-v-4db7c797 {
+    background: #fff;
+}
+
+.banner.data-v-4db7c797 {
+    background: #044ae3;
+    display: -webkit-flex;
+    display: flex;
+    height: 348rpx;
+    -webkit-justify-content: flex-end;
+    justify-content: flex-end;
+}
+
+.human-box.data-v-4db7c797 {
+    padding: 32rpx 32rpx 126rpx;
+}
+
+.human-box .human-title.data-v-4db7c797 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 34rpx;
+    font-weight: 500;
+    margin-bottom: 32rpx;
+}
+
+.human-box .human-list.data-v-4db7c797 {
+    padding-bottom: 18rpx;
+}
+
+.human-box .human-list .human-item.data-v-4db7c797 {
+    border-radius: 12rpx;
+    height: 224rpx;
+    margin-bottom: 24rpx;
+    position: relative;
+}
+
+.human-box .human-list .human-item .item-bg.data-v-4db7c797 {
+    left: 0;
+    position: absolute;
+    top: 0;
+}
+
+.human-box .human-list .human-item .item-tag.data-v-4db7c797 {
+    border-radius: 12rpx 0 12rpx 0;
+    height: 54rpx;
+    left: 0;
+    line-height: 54rpx;
+    position: absolute;
+    text-align: center;
+    top: 0;
+    width: 180rpx;
+}
+
+.human-box .human-list .human-item .item-info.data-v-4db7c797 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    height: 224rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 0 42rpx;
+    position: relative;
+    z-index: 2;
+}
+
+.human-box .human-list .human-item .item-info .item-lt .item-name.data-v-4db7c797 {
+    color: #333;
+    font-family: PingFangSC-Medium;
+    font-size: 34rpx;
+    font-weight: 500;
+    margin-bottom: 12rpx;
+}
+
+.human-box .human-list .human-item .item-info .item-lt .item-decr.data-v-4db7c797 {
+    color: #666;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+}
+
+.human-box .human-list .human-item .item-info .item-rt .item-radio.data-v-4db7c797 {
+    background: #fff;
+    border-radius: 32px;
+    height: 64rpx;
+    line-height: 64rpx;
+    text-align: center;
+    width: 186rpx;
+}
+
+.human-box .human-list .human-item .item-info .item-rt .item-radio .radio-icon.data-v-4db7c797 {
+    padding-left: 8rpx;
+}
+
+.human-box .human-btn .btn-primary.data-v-4db7c797 {
+    background: #145eff;
+    border-radius: 6rpx;
+    box-shadow: 0 8px 8px 0 rgba(20,94,255,.5);
+    color: #fff;
+    font-family: PingFangSC-Semibold;
+    font-size: 36rpx;
+    font-weight: 600;
+    height: 100rpx;
+    line-height: 100rpx;
+    text-align: center;
+}

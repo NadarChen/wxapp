@@ -1,0 +1,58 @@
+<view class="page-box data-v-2d320378">
+    <view class="main data-v-2d320378">
+        <scroll-view class="data-v-2d320378" scrollY="{{true}}" style="height:calc(100% - 100rpx);">
+            <view class="resume_list data-v-2d320378">
+                <view class="card data-v-2d320378" wx:for="{{dataList}}" wx:for-index="__i0__" wx:key="acc200">
+                    <image class="had_open _img data-v-2d320378" src="{{baseImgSrc+'/static/images/personCenter/had_open.png'}}" wx:if="{{item.acc202==1}}"></image>
+                    <view class="card_top data-v-2d320378">
+                        <view class="name data-v-2d320378">
+                            <view class="resume_name _div data-v-2d320378">{{(item.acc201||'未知简历名称')+'('+(item.acc202=='1'?'公开':'未公开')+')'}}</view>
+                        </view>
+                        <view class="tag data-v-2d320378" wx:if="{{item.acc203=='1'}}">默认简历</view>
+                    </view>
+                    <view class="card_middle data-v-2d320378">
+                        <view class="item data-v-2d320378">
+                            <view class="data-v-2d320378">更新时间</view>
+                            <view class="data-v-2d320378">{{item.aae396?item.aae396:'未知'}}</view>
+                        </view>
+                        <view class="item data-v-2d320378">
+                            <view class="data-v-2d320378">已面试</view>
+                            <view class="data-v-2d320378">{{(item.cc20Statistic.cc31Num||0)+'次'}}</view>
+                        </view>
+                        <view class="item data-v-2d320378">
+                            <view class="data-v-2d320378">已投递</view>
+                            <view class="data-v-2d320378">{{(item.cc20Statistic.cc20SendNum||0)+'次'}}</view>
+                        </view>
+                    </view>
+                    <view class="card_bottom data-v-2d320378">
+                        <view bindtap="__e" class="icons data-v-2d320378" data-event-opts="{{[ [ 'tap',[ [ 'handleToMyResume',['$0'],[ [ ['dataList','acc200',item.acc200] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-2d320378" name="eye-fill" vueId="{{'43794b42-1-'+__i0__}}"></u-icon>
+                            <view class="data-v-2d320378">编辑简历</view>
+                        </view>
+                        <view class="icons data-v-2d320378">
+                            <u-icon bind:__l="__l" bind:click="__e" class="data-v-2d320378" data-event-opts="{{[ [ '^click',[ [ 'handleOpenResume',['$0'],[ [ ['dataList','acc200',item.acc200] ] ] ] ] ] ]}}" name="setting-fill" vueId="{{'43794b42-2-'+__i0__}}"></u-icon>
+                            <view class="data-v-2d320378">公开设置</view>
+                        </view>
+                        <view bindtap="__e" class="icons data-v-2d320378" data-event-opts="{{[ [ 'tap',[ [ 'handleOpenQuick',['$0'],[ [ ['dataList','acc200',item.acc200] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-2d320378" name="zhuanfa" vueId="{{'43794b42-3-'+__i0__}}"></u-icon>
+                            <view class="data-v-2d320378">默认设置</view>
+                        </view>
+                        <view bindtap="__e" class="icons data-v-2d320378" data-event-opts="{{[ [ 'tap',[ [ 'handleOpenPopup',['$0'],[ [ ['dataList','acc200',item.acc200] ] ] ] ] ] ]}}">
+                            <u-icon bind:__l="__l" class="data-v-2d320378" name="more-dot-fill" vueId="{{'43794b42-4-'+__i0__}}"></u-icon>
+                            <view class="data-v-2d320378">更多</view>
+                        </view>
+                    </view>
+                </view>
+            </view>
+        </scroll-view>
+        <view class="bottom_btn data-v-2d320378">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-2d320378" data-event-opts="{{[ [ '^click',[ ['handleAddResume'] ] ] ]}}" disabled="{{$root.g0}}" type="primary" vueId="43794b42-5" vueSlots="{{['default']}}">新增简历</u-button>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-2d320378" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','show','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{show}}" vueId="43794b42-6" vueSlots="{{['default']}}">
+        <view class="popup_btns data-v-2d320378">
+            <view bindtap="__e" class="delete btn data-v-2d320378" data-event-opts="{{[ [ 'tap',[ [ 'handleDelete',['$event'] ] ] ] ]}}">删除</view>
+            <view bindtap="__e" class="btn data-v-2d320378" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">取消</view>
+        </view>
+    </u-popup>
+</view>

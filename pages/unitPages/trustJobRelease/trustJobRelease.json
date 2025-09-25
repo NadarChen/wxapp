@@ -1,0 +1,9 @@
+{
+    "navigationBarTitleText": "委托职位发布",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "base-info": "/pages/unitPages/trustJobRelease/baseInfo",
+        "pay-welfare": "/pages/unitPages/trustJobRelease/payWelfare",
+        "job-require": "/pages/unitPages/trustJobRelease/jobRequire"
+    }
+}

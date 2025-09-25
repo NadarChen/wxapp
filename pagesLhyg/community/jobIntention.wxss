@@ -1,0 +1,25 @@
+.lhyg-page.data-v-059c9164 {
+    padding: 0 30rpx env(safe-area-inset-bottom);
+}
+
+.submit-box.data-v-059c9164 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    margin-top: 24rpx;
+}
+
+.submit-box u-button.data-v-059c9164 {
+    width: 45%;
+}
+
+.title.data-v-059c9164 {
+    color: #2979ff;
+    padding: 20rpx 0 0;
+    text-align: center;
+}
+
+.u-form-item--right__content__slot.data-v-059c9164,.yt-industry.data-v-059c9164,.yt-select.data-v-059c9164 {
+    width: 100%;
+}

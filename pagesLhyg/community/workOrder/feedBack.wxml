@@ -1,0 +1,15 @@
+<view class="page-box">
+    <view class="content-box">
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="7eb2564c-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="我要反馈" labelPosition="top" prop="acb2m1" required="{{true}}" vueId="{{'7eb2564c-2'+','+'7eb2564c-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','acb2m1','$event',[] ],['form'] ] ] ] ]}}" type="textarea" value="{{form.acb2m1}}" vueId="{{'7eb2564c-3'+','+'7eb2564c-2'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="联系电话" labelPosition="top" prop="mobile" required="{{true}}" vueId="{{'7eb2564c-4'+','+'7eb2564c-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','mobile','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" value="{{form.mobile}}" vueId="{{'7eb2564c-5'+','+'7eb2564c-4'}}"></u-input>
+            </u-form-item>
+        </u-form>
+    </view>
+    <view class="footer-box">
+        <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['saveEvent'] ] ] ]}}" type="primary" vueId="7eb2564c-6" vueSlots="{{['default']}}">提交</u-button>
+    </view>
+</view>

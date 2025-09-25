@@ -1,0 +1,15 @@
+{
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "找雇员",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "nav-bar-map": "/components/navBar-map/navBar-map",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-dropdown": "/uview-ui/components/u-dropdown/u-dropdown",
+        "u-dropdown-item": "/uview-ui/components/u-dropdown-item/u-dropdown-item",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "u-icon": "/uview-ui/components/u-icon/u-icon",
+        "screen": "/components/screen/screen",
+        "yt-none": "/components/yt-none/yt-none"
+    }
+}

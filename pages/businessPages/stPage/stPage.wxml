@@ -1,0 +1,25 @@
+<view class="stPage">
+    <view class="form-box">
+        <view class="common-title">待上传业务</view>
+        <u-form bind:__l="__l" class="vue-ref" data-ref="uForm" model="{{form}}" vueId="73d7684b-1" vueSlots="{{['default']}}">
+            <u-form-item bind:__l="__l" label="事项名称" labelWidth="{{labelWidth}}" prop="aae549" required="{{true}}" vueId="{{'73d7684b-2'+','+'73d7684b-1'}}" vueSlots="{{['default']}}">
+                <yt-select bind:__l="__l" bind:change="__e" bind:input="__e" data-event-opts="{{[ [ '^change',[ ['aae549Change'] ] ],[ '^input',[ [ '__set_model',[ '$0','aae549','$event',[] ],['form'] ] ] ] ]}}" disabled="{{disabledSelect}}" range="{{aae549List}}" value="{{form.aae549}}" vueId="{{'73d7684b-3'+','+'73d7684b-2'}}"></yt-select>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="经办机构" labelWidth="{{labelWidth}}" prop="bae437" vueId="{{'73d7684b-4'+','+'73d7684b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','bae437','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.bae437}}" vueId="{{'73d7684b-5'+','+'73d7684b-4'}}"></u-input>
+            </u-form-item>
+            <u-form-item bind:__l="__l" label="经办时间" labelWidth="{{labelWidth}}" prop="aae036" vueId="{{'73d7684b-6'+','+'73d7684b-1'}}" vueSlots="{{['default']}}">
+                <u-input bind:__l="__l" bind:input="__e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','aae036','$event',[] ],['form'] ] ] ] ]}}" disabled="{{true}}" inputAlign="right" value="{{form.aae036}}" vueId="{{'73d7684b-7'+','+'73d7684b-6'}}"></u-input>
+            </u-form-item>
+        </u-form>
+        <view class="upload-box">
+            <view class="common-title">材料上传</view>
+            <yt-upload-list bind:__l="__l" class="vue-ref" data-ref="ytUploadBusiness" stList="{{fileList}}" vueId="73d7684b-8"></yt-upload-list>
+        </view>
+        <view class="opera-box">
+            <view class="opera-btn">
+                <u-button bind:__l="__l" bind:click="__e" data-event-opts="{{[ [ '^click',[ ['handleConfirm'] ] ] ]}}" disabled="{{disabledConfirm}}" type="primary" vueId="73d7684b-9" vueSlots="{{['default']}}">当前业务上传完毕确认</u-button>
+            </view>
+        </view>
+    </view>
+</view>

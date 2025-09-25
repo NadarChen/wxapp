@@ -1,0 +1,37 @@
+<view class="page-box data-v-69d7b8da">
+    <view class="top-box data-v-69d7b8da">{{''+adz075+''}}</view>
+    <view class="bg data-v-69d7b8da" wx:if="{{$root.g0>0}}">
+        <view class="title data-v-69d7b8da">单选题</view>
+        <view class="question-box data-v-69d7b8da">
+            <view class="question-item data-v-69d7b8da" wx:for="{{optionList}}" wx:key="index">
+                <view class="question data-v-69d7b8da">{{''+index+1+'. '+item.adz002+'（'+item.adz073+'分）'}}</view>
+                <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-69d7b8da" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','answer','$event',[] ],[ [ ['optionList','',index] ] ] ] ] ] ]}}" value="{{item.answer}}" vueId="{{'5dc03928-1-'+index}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-radio bind:__l="__l" class="option-item data-v-69d7b8da" name="{{option.adz150}}" vueId="{{'5dc03928-2-'+index+'-'+i+','+'5dc03928-1-'+index}}" vueSlots="{{['default']}}" wx:for="{{item.dz15VoList}}" wx:for-index="i" wx:for-item="option" wx:key="i">{{''+option.adz004+' '+option.adz005+''}}</u-radio>
+                </u-radio-group>
+            </view>
+        </view>
+    </view>
+    <view class="bg data-v-69d7b8da" wx:if="{{$root.g1>0}}">
+        <view class="title data-v-69d7b8da">多选题</view>
+        <view class="question-box data-v-69d7b8da">
+            <view class="question-item data-v-69d7b8da" wx:for="{{checkedList}}" wx:key="index">
+                <view class="question data-v-69d7b8da">{{''+index+1+'. '+item.adz002+'（'+item.adz073+'分）'}}</view>
+                <u-checkbox-group bind:__l="__l" class="data-v-69d7b8da" vueId="{{'5dc03928-3-'+index}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-checkbox bind:__l="__l" bind:input="__e" class="data-v-69d7b8da" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','checked','$event',[] ],[ [ ['checkedList','',index],['dz15VoList','',i] ] ] ] ] ] ]}}" name="{{option.adz150}}" value="{{option.checked}}" vueId="{{'5dc03928-4-'+index+'-'+i+','+'5dc03928-3-'+index}}" vueSlots="{{['default']}}" wx:for="{{item.dz15VoList}}" wx:for-index="i" wx:for-item="option" wx:key="i">{{''+option.adz004+' '+option.adz005+''}}</u-checkbox>
+                </u-checkbox-group>
+            </view>
+        </view>
+    </view>
+    <view class="bg data-v-69d7b8da" wx:if="{{$root.g2>0}}">
+        <view class="title data-v-69d7b8da">判断题</view>
+        <view class="question-box data-v-69d7b8da">
+            <view class="question-item data-v-69d7b8da" wx:for="{{judgeList}}" wx:key="index">
+                <view class="question data-v-69d7b8da">{{''+index+1+'. '+item.adz002+'（'+item.adz073+'分）'}}</view>
+                <u-radio-group bind:__l="__l" bind:input="__e" class="data-v-69d7b8da" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '$0','answer','$event',[] ],[ [ ['judgeList','',index] ] ] ] ] ] ]}}" value="{{item.answer}}" vueId="{{'5dc03928-5-'+index}}" vueSlots="{{['default']}}" wrap="{{true}}">
+                    <u-radio bind:__l="__l" class="option-item data-v-69d7b8da" name="{{option.adz150}}" vueId="{{'5dc03928-6-'+index+'-'+i+','+'5dc03928-5-'+index}}" vueSlots="{{['default']}}" wx:for="{{item.dz15VoList}}" wx:for-index="i" wx:for-item="option" wx:key="i">{{''+option.adz004+' '+option.adz005+''}}</u-radio>
+                </u-radio-group>
+            </view>
+        </view>
+    </view>
+    <view bindtap="__e" class="btn-ok data-v-69d7b8da" data-event-opts="{{[ [ 'tap',[ [ 'verification',['$event'] ] ] ] ]}}">提交</view>
+</view>

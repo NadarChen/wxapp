@@ -1,0 +1,12 @@
+{
+    "navigationBarTitleText": "个人业务材料补传",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-upload-list": "/components/yt-upload-list/yt-upload-list",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

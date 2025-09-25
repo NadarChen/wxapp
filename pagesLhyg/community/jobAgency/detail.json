@@ -1,0 +1,17 @@
+{
+    "navigationBarTitleText": "岗位代发",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-form": "/uview-ui/components/u-form/u-form",
+        "u-form-item": "/uview-ui/components/u-form-item/u-form-item",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "yt-select": "/components/yt-select/yt-select",
+        "u-select": "/uview-ui/components/u-select/u-select",
+        "yt-address-detail": "/components/yt-address-detail/yt-address-detail",
+        "yt-date-picker": "/components/yt-date-picker/yt-date-picker",
+        "u-button": "/uview-ui/components/u-button/u-button",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "yt-none": "/components/yt-none/yt-none"
+    }
+}

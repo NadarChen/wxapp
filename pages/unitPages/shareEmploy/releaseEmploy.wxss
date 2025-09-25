@@ -1,0 +1,165 @@
+.page-box .job-step {
+    background: #fff;
+    margin-bottom: 24rpx;
+    padding: 30rpx 24rpx;
+}
+
+.page-box .content-box {
+    background: #fff;
+    padding: 0 32rpx;
+}
+
+.page-box .content-box .job-box {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding: 30rpx 0;
+}
+
+.page-box .content-box .job-box:last-child {
+    border-bottom: none;
+}
+
+.page-box .content-box .job-box .info-box {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex: 1;
+    flex: 1;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .job-box .info-box.cloumn {
+    display: block;
+}
+
+.page-box .content-box .job-box .info-box.cloumn .input-box {
+    margin-top: 20rpx;
+}
+
+.page-box .content-box .job-box .info-box .tit {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    line-height: 40rpx;
+}
+
+.page-box .content-box .job-box .info-box .input-box {
+    -webkit-flex: 1;
+    flex: 1;
+    padding: 0 10rpx;
+}
+
+.page-box .content-box .job-box .info-box .input-box.row {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .job-box .icon-box {
+    width: 16rpx;
+}
+
+.page-box .content-box .job-box-map .tit {
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    line-height: 40rpx;
+    padding: 30rpx 0;
+}
+
+.page-box .content-box .job-box-map .map-box {
+    height: 500rpx;
+    padding: 20rpx 0;
+}
+
+.page-box .content-box .jobSal-box {
+    border-bottom: 1px solid #eee;
+    padding: 30rpx 0;
+}
+
+.page-box .content-box .jobSal-box .input-box {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.page-box .content-box .jobSal-box .input-box .inputItem {
+    width: 220rpx;
+}
+
+.page-box .content-box .jobSal-box .input-box .center {
+    height: 70rpx;
+    line-height: 70rpx;
+    width: 40rpx;
+}
+
+.page-box .content-box .detail-map {
+    height: 300rpx;
+}
+
+.page-box .content-box .listPerson {
+    border: 0;
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 20rpx;
+    padding-top: 30rpx;
+}
+
+.page-box .content-box .listPerson .info-box {
+    color: #333;
+    font-family: PingFangSC-Semibold;
+    font-size: 28rpx;
+    font-weight: 600;
+}
+
+.page-box .content-box .personInfo {
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    padding-bottom: 20rpx;
+    padding-top: 20rpx;
+}
+
+.page-box .content-box .personInfo .detail .ares {
+    margin-top: 20rpx;
+}
+
+.page-box .content-box .personInfo .detail .ares .info-box .break-txt {
+    margin-right: 20rpx;
+}
+
+.ql-container {
+    height: auto;
+    min-height: 80rpx;
+}
+
+.bottom-box {
+    display: -webkit-flex;
+    display: flex;
+    height: 100rpx;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    margin-bottom: 24rpx;
+    margin-top: 48rpx;
+    padding: 0 32rpx;
+}
+
+.bottomBtn {
+    width: 40%;
+}

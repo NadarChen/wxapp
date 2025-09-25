@@ -1,0 +1,112 @@
+<view class="page-box data-v-41c15526">
+    <view class="{{['diy-nav','','data-v-41c15526',isNavChange===1?'diy-nav-plus':'']}}">
+        <view class="statusBar data-v-41c15526" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+        <view class="c-flex diy-nav-box data-v-41c15526">
+            <view class="diy-nav-left c-flex-1 data-v-41c15526">
+                <image bindtap="__e" class="diy-nav-icon data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'homePage',['$event'] ] ] ] ]}}" mode="aspectFit" src="{{navIcon}}"></image>
+            </view>
+            <view class="diy-nav-mid data-v-41c15526">首页</view>
+            <view class="diy-nav-right c-flex-1 data-v-41c15526"></view>
+        </view>
+    </view>
+    <view class="cont data-v-41c15526">
+        <image class="cont-bg data-v-41c15526" mode="widthFix" src="{{bgScr}}"></image>
+        <view class="data-v-41c15526" style="{{'padding-top:'+navHeight+'px'+';'}}"></view>
+        <view class="fun-one-box c-flex data-v-41c15526">
+            <view bindtap="__e" class="fun-one-item data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['$0',1],[ [ ['funOneList','',index] ] ] ] ] ] ]}}" wx:for="{{funOneList}}" wx:key="index">
+                <image class="fun-one-icon data-v-41c15526" mode="widthFix" src="{{item.icon}}"></image>
+                <view class="fun-row-name data-v-41c15526">{{item.name+''}}</view>
+            </view>
+        </view>
+        <view class="swiper data-v-41c15526" wx:if="{{$root.g0>0}}">
+            <swiper autoplay="{{autoplay}}" circular="{{true}}" class="swiper-box data-v-41c15526" duration="{{duration}}" indicatorDots="{{indicatorDots}}" interval="{{interval}}">
+                <swiper-item class="data-v-41c15526" wx:for="{{swiperList}}" wx:key="index">
+                    <image class="swiper-pic data-v-41c15526" mode="aspectFill" src="{{item.fileBase64}}"></image>
+                </swiper-item>
+            </swiper>
+        </view>
+        <view class="fun-two data-v-41c15526">
+            <view class="fun-two-box c-flex data-v-41c15526">
+                <view bindtap="__e" class="fun-two-item data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'funToPage',['$0'],[ [ ['funTwoList','',index] ] ] ] ] ] ]}}" wx:for="{{funTwoList}}" wx:key="index">
+                    <image class="fun-two-icon data-v-41c15526" mode="widthFix" src="{{item.icon}}"></image>
+                    <view class="fun-two-name data-v-41c15526">{{item.name+''}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="unprocessed data-v-41c15526">
+            <view class="unprocessed-title c-flex data-v-41c15526">
+                <view class="unprocessed-title-left c-flex-1 data-v-41c15526">我的待办</view>
+                <view bindtap="__e" class="unprocessed-title-right data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['',2] ] ] ] ]}}">更多 +</view>
+            </view>
+            <view class="cont-null data-v-41c15526" wx:if="{{$root.g1===0}}">
+                <image class="cont-null-icon data-v-41c15526" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-41c15526">暂无待办内容</view>
+            </view>
+            <view bindtap="__e" class="unprocessed-row data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'isRegisterPage',['$0',3],[ [ ['unprocessedList','',index] ] ] ] ] ] ]}}" wx:for="{{unprocessedList}}" wx:key="index">
+                <view class="unprocessed-row-title c-flex data-v-41c15526">
+                    <view class="unprocessed-row-title-left c-flex-1 data-v-41c15526">创业指导评价</view>
+                </view>
+                <view class="unprocessed-row-details data-v-41c15526">{{''+item.aac003Tea+'老师对您进行了创业指导，请对他进行评价'}}</view>
+            </view>
+        </view>
+        <view class="tab c-flex data-v-41c15526">
+            <view class="tab-left c-flex c-flex-1 data-v-41c15526">
+                <view bindtap="__e" class="{{['tab-item','data-v-41c15526',tabIndex===index?'tab-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'tabChange',[index] ] ] ] ]}}" wx:for="{{tabList}}" wx:key="index">{{item}}</view>
+            </view>
+            <view bindtap="__e" class="tab-right data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'morePage',['$event'] ] ] ] ]}}">更多 +</view>
+        </view>
+        <view class="class-box data-v-41c15526" wx:if="{{tabIndex===0}}">
+            <view class="cont-null data-v-41c15526" wx:if="{{$root.g2===0}}">
+                <image class="cont-null-icon data-v-41c15526" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-41c15526">暂无内容</view>
+            </view>
+            <view bindtap="__e" class="class-row c-flex data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'lookClassPage',['$0'],[ [ ['classList','',index] ] ] ] ] ] ]}}" wx:if="{{item.g3>0}}" wx:for="{{$root.l0}}" wx:key="index">
+                <view class="class-left data-v-41c15526">
+                    <image class="class-pic data-v-41c15526" mode="aspectFill" src="{{classBgScr}}"></image>
+                    <view class="class-status data-v-41c15526" wx:if="{{item.$orig.status&&item.$orig.status!==''&&item.$orig.status!==null}}">{{''+(item.m0===1?'报名中':item.m1===2?'报名截止':'')+''}}</view>
+                    <view class="class-personNum data-v-41c15526">
+                        <text class="data-v-41c15526">{{(item.$orig.count&&item.$orig.count!==''&&item.$orig.count!==null?item.$orig.count:0)+'人报名'}}</text>
+                    </view>
+                </view>
+                <view class="class-right c-flex-1 data-v-41c15526">
+                    <view class="class-title data-v-41c15526">{{item.$orig.bdf037}}</view>
+                    <view class="cont-item-tag data-v-41c15526">{{''+(item.$orig.bcb013&&item.$orig.bcb013!==null&&item.$orig.bcb013!==''?item.$orig.bcb013:'')+''}}<text class="data-v-41c15526">{{item.$orig.bcb015&&item.$orig.bcb015!==null&&item.$orig.bcb015!==''?'|':''}}</text>{{item.$orig.bcb015Name+''}}</view>
+                    <view class="class-status data-v-41c15526">{{''+item.$orig.bdf031+'开班'}}</view>
+                </view>
+            </view>
+        </view>
+        <view class="org-box data-v-41c15526" wx:if="{{tabIndex===1}}">
+            <view class="cont-null data-v-41c15526" wx:if="{{$root.g4===0}}">
+                <image class="cont-null-icon data-v-41c15526" mode="widthFix" src="{{nullSrc02}}"></image>
+                <view class="cont-null-tip data-v-41c15526">暂无内容</view>
+            </view>
+            <view bindtap="__e" class="org-row data-v-41c15526" data-event-opts="{{[ [ 'tap',[ [ 'orgDetailsPage',['$0'],[ [ ['orgList','',index] ] ] ] ] ] ]}}" wx:if="{{item.g5>0}}" wx:for="{{$root.l1}}" wx:key="index">
+                <view class="org-title data-v-41c15526">{{item.$orig.bdf002}}</view>
+                <view class="org-details data-v-41c15526" wx:if="{{item.$orig.bdf023!==''&&item.$orig.bdf023!==null}}">{{item.$orig.bdf023}}</view>
+                <view class="org-tag c-flex data-v-41c15526" wx:if="{{item.$orig.bdf006Name!==''||item.$orig.distance!==null}}">
+                    <view class="data-v-41c15526" style="flex:1;">
+                        <view class="org-tag-item data-v-41c15526">{{''+(item.$orig.bdf006Name&&item.$orig.bdf006Name!==null&&item.$orig.bdf006Name!==''?item.$orig.bdf006Name:'')+''}}</view>
+                    </view>
+                    <view class="cont-item-time data-v-41c15526" wx:if="{{item.$orig.distance&&item.$orig.distance!==null&&item.$orig.distance!==''}}">{{'距离您：'+item.$orig.distance+'km'}}</view>
+                </view>
+                <view class="org-address data-v-41c15526" wx:if="{{item.$orig.details!==''}}">
+                    <view class="org-address-title data-v-41c15526">机构地址</view>
+                    <view class="org-address-details data-v-41c15526">{{item.$orig.details}}</view>
+                </view>
+            </view>
+        </view>
+    </view>
+    <student-bar-index bind:__l="__l" class="data-v-41c15526 vue-ref" current_menu="{{0}}" data-ref="indexTabbar" vueId="132c5ec0-1"></student-bar-index>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-41c15526" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','areaShow','$event',[] ] ] ] ] ]}}" mode="top" value="{{areaShow}}" vueId="132c5ec0-2" vueSlots="{{['default']}}">
+        <view class="areaPop data-v-41c15526">
+            <view class="statusBar data-v-41c15526" style="{{'padding-top:'+statusBarHeight+'px'+';'}}"></view>
+            <view class="areaPop-top data-v-41c15526">城市切换<u-icon bind:__l="__l" bind:click="__e" class="areaPop-top-icon data-v-41c15526" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['cancelPage'] ] ] ]}}" name="close" size="36" vueId="{{'132c5ec0-3'+','+'132c5ec0-2'}}"></u-icon>
+            </view>
+            <scroll-view class="areaPop-cont-view data-v-41c15526" scrollY="true">
+                <view class="areaPop-cont data-v-41c15526">
+                    <view bindtap="__e" class="{{['areaPop-cont-item','data-v-41c15526',selectedAddr===item.value?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'fnSelectAddr',['$0'],[ [ ['addrs','',index] ] ] ] ] ] ]}}" wx:for="{{addrs}}" wx:key="index">{{item.label}}</view>
+                </view>
+            </scroll-view>
+        </view>
+    </u-popup>
+</view>

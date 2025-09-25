@@ -1,0 +1,49 @@
+.page-box.data-v-69d7b8da {
+    padding-bottom: 40rpx;
+}
+
+.page-box .top-box.data-v-69d7b8da {
+    background: #044ae3;
+    color: #fff;
+    font-size: 36rpx;
+    font-weight: 600;
+    padding: 40rpx 32rpx 80rpx;
+}
+
+.page-box .bg.data-v-69d7b8da {
+    background-color: #fff;
+    border-radius: 16rpx;
+    box-shadow: 0rpx 8rpx 16rpx 0rpx hsla(0,0%,80%,.4);
+    color: #666;
+    font-size: 28rpx;
+    margin: 0 32rpx 32rpx;
+    padding: 32rpx;
+    -webkit-transform: translateY(-40rpx);
+    transform: translateY(-40rpx);
+}
+
+.page-box .bg .title.data-v-69d7b8da {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 600;
+}
+
+.page-box .bg .question-box .question-item.data-v-69d7b8da {
+    margin-top: 40rpx;
+}
+
+.page-box .bg.data-v-69d7b8da .u-checkbox,.page-box .bg.data-v-69d7b8da .u-radio {
+    margin-top: 24rpx;
+}
+
+.page-box .btn-ok.data-v-69d7b8da {
+    background: #4a8ef2;
+    border-radius: 16rpx;
+    color: #fff;
+    font-size: 32rpx;
+    height: 88rpx;
+    letter-spacing: 4rpx;
+    line-height: 88rpx;
+    margin: 0 32rpx;
+    text-align: center;
+}

@@ -1,0 +1,26 @@
+<view class="page-box data-v-365f8eac">
+    <view class="cont-null data-v-365f8eac" wx:if="{{$root.g0===0}}">
+        <image class="cont-null-icon data-v-365f8eac" mode="widthFix" src="{{nullSrc02}}"></image>
+        <view class="cont-null-tip data-v-365f8eac">暂无内容</view>
+    </view>
+    <view class="data-v-365f8eac" wx:if="{{$root.g1>0}}">
+        <view class="certificate-tip data-v-365f8eac">共<text class="data-v-365f8eac">{{$root.g2}}</text>个证书</view>
+        <view class="certificate data-v-365f8eac" wx:for="{{list}}" wx:key="index">
+            <image class="certificate-bg data-v-365f8eac" mode="aspectFit" src="{{certificateSrc01}}"></image>
+            <view class="certificate-title c-flex data-v-365f8eac">
+                <image class="certificate-title-icon data-v-365f8eac" mode="aspectFit" src="{{certificateSrc02}}"></image>
+                <view class="certificate-title-value data-v-365f8eac">{{''+(item.bac247&&item.bac247!==null&&item.bac247!==''?'编号'+item.bac247:'')+''}}</view>
+            </view>
+            <view class="certificate-name data-v-365f8eac">{{item.bhz028&&item.bhz028!==null&&item.bhz028!==''?item.bhz028:''}}</view>
+            <view class="certificate-date data-v-365f8eac">{{'发证日期：'+(item.bdf020&&item.bdf020!==null&&item.bdf020!==''?item.bdf020:'')}}</view>
+            <view class="certificate-bottom c-flex data-v-365f8eac" wx:if="{{false}}">
+                <view class="certificate-bottom-item data-v-365f8eac">
+                    <image class="certificate-bottom-icon data-v-365f8eac" mode="aspectFit" src="{{certificateSrc03}}"></image>证书二维码</view>
+                <view class="ertificate-bottom-item-mid data-v-365f8eac">
+                    <image class="certificate-bottom-icon data-v-365f8eac" mode="aspectFit" src="{{certificateSrc04}}"></image>下载电子证书</view>
+                <view class="certificate-bottom-item data-v-365f8eac">
+                    <image class="certificate-bottom-icon data-v-365f8eac" mode="aspectFit" src="{{certificateSrc05}}"></image>查看证书</view>
+            </view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,18 @@
+<view class="u-dropdown data-v-0340bb60">
+    <view class="{{['u-dropdown__menu','data-v-0340bb60',borderBottom?'u-border-bottom':'']}}" style="{{'height:'+$root.g0+';'}}">
+        <view catchtap="__e" class="u-dropdown__menu__item data-v-0340bb60" data-event-opts="{{[ [ 'tap',[ [ 'menuClick',[index] ] ] ] ]}}" wx:for="{{menuList}}" wx:key="index">
+            <view class="u-flex data-v-0340bb60">
+                <text class="u-dropdown__menu__item__text data-v-0340bb60" style="{{'color:'+(item.disabled?'#c0c4cc':index===current||highlightIndex==index?activeColor:inactiveColor)+';'+'font-size:'+$root.g1+';'}}">{{item.title}}</text>
+                <view class="{{['u-dropdown__menu__item__arrow','data-v-0340bb60',index===current?'u-dropdown__menu__item__arrow--rotate':'']}}">
+                    <u-icon bind:__l="__l" class="data-v-0340bb60" color="{{index===current||highlightIndex==index?activeColor:'#c0c4cc'}}" customStyle="{{ { display:'flex' } }}" name="arrow-down" size="26" vueId="{{'64d731a6-1-'+index}}"></u-icon>
+                </view>
+            </view>
+        </view>
+    </view>
+    <view bindtap="__e" catchtouchmove="__e" class="u-dropdown__content data-v-0340bb60" data-event-opts="{{[ [ 'tap',[ [ 'maskClick',['$event'] ] ] ],[ 'touchmove',[ [ '',['$event'] ] ] ] ]}}" style="{{$root.s0}}">
+        <view catchtap="__e" class="u-dropdown__content__popup data-v-0340bb60" data-event-opts="{{[ [ 'tap',[ [ '',['$event'] ] ] ] ]}}" style="{{$root.s1}}">
+            <slot></slot>
+        </view>
+        <view class="u-dropdown__content__mask data-v-0340bb60"></view>
+    </view>
+</view>

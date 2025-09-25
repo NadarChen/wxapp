@@ -1,0 +1,91 @@
+<view class="data-v-0c8e1b01">
+    <view class="data-v-0c8e1b01" style="width:100%;height:100%;background-color:black;">
+        <view class="data-v-0c8e1b01" style="width:100%;height:100%;">
+            <live-player autoplay="{{true}}" backgroundMute="{{backgroundMute}}" bindfullscreenchange="__e" bindstatechange="__e" class="data-v-0c8e1b01" data-event-opts="{{[ [ 'statechange',[ [ 'onPlayEvent',['$event'] ] ] ],[ 'fullscreenchange',[ [ 'onFullScreenChange',['$event'] ] ] ] ]}}" debug="{{debug}}" id="video-livePlayer" maxCache="3" minCache="1" mode="live" muted="{{muted}}" objectFit="{{objectFit}}" orientation="{{orientation}}" src="{{playUrl}}" style="width:100%;height:100%;position:absolute;">
+                <cover-image class="data-v-0c8e1b01" hidden="{{playing}}" src="{{baseImgSrc+'/static/images/Resources/bg.jpg'}}" style="width:100%;height:100%;position:absolute;"></cover-image>
+                <cover-view class="operate_box data-v-0c8e1b01">
+                    <cover-view class="bottom_box data-v-0c8e1b01">
+                        <cover-image bindtap="__e" class="bottom_button data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'onPlayClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/'+(playing?'suspend':'start')+'.png'}}"></cover-image>
+                        <cover-view class="bottom_text data-v-0c8e1b01">播放</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box data-v-0c8e1b01">
+                        <cover-image bindtap="__e" class="bottom_button data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'onOrientationClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/rotate.png'}}"></cover-image>
+                        <cover-view class="bottom_text data-v-0c8e1b01">{{orientation=='vertical'?'竖屏':'横屏'}}</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box data-v-0c8e1b01">
+                        <cover-image bindtap="__e" class="bottom_button data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'onMuteClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/'+(muted?'sound-dis':'sound')+'.png'}}"></cover-image>
+                        <cover-view class="bottom_text data-v-0c8e1b01">声音</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box data-v-0c8e1b01">
+                        <cover-image bindtap="__e" class="bottom_button data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'onObjectfitClick',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/'+(objectFit=='contain'?'adjust':'fill')+'.png'}}"></cover-image>
+                        <cover-view class="bottom_text data-v-0c8e1b01">{{objectFit=='contain'?'适应':'填充'}}</cover-view>
+                    </cover-view>
+                    <cover-view class="bottom_box data-v-0c8e1b01">
+                        <cover-image bindtap="__e" class="bottom_button data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'zbMsgShow',['$event'] ] ] ] ]}}" src="{{baseImgSrc+'/static/images/Resources/infos.png'}}"></cover-image>
+                        <cover-view class="bottom_text data-v-0c8e1b01">直播信息</cover-view>
+                    </cover-view>
+                </cover-view>
+            </live-player>
+        </view>
+    </view>
+    <u-popup bind:__l="__l" bind:close="__e" bind:input="__e" borderRadius="15" class="data-v-0c8e1b01" data-event-opts="{{[ [ '^close',[ ['e0'] ] ],[ '^input',[ [ '__set_model',[ '','popShow','$event',[] ] ] ] ] ]}}" mode="bottom" value="{{popShow}}" vueId="f59473b6-1" vueSlots="{{['default']}}">
+        <view class="pop-class data-v-0c8e1b01">
+            <view class="tab-class data-v-0c8e1b01">
+                <u-tabs bind:__l="__l" bind:change="__e" class="data-v-0c8e1b01" current="{{current}}" data-event-opts="{{[ [ '^change',[ ['tabChange'] ] ] ]}}" isScroll="{{false}}" list="{{tabList}}" showBar="{{false}}" vueId="{{'f59473b6-2'+','+'f59473b6-1'}}"></u-tabs>
+            </view>
+            <view class="liveDetail data-v-0c8e1b01" wx:if="{{current==0}}">
+                <text class="data-v-0c8e1b01">{{roomInfo.acz024}}</text>
+                <text class="data-v-0c8e1b01">{{'时间:'+roomInfo.acz022+'-'+roomInfo.acz023}}</text>
+                <text class="data-v-0c8e1b01">{{'报名截至时间：'+roomInfo.acz02n}}</text>
+                <text class="data-v-0c8e1b01">{{'主办单位：'+roomInfo.acz02a}}</text>
+                <text class="data-v-0c8e1b01">{{'联系人：'+roomInfo.aae004}}</text>
+                <text class="data-v-0c8e1b01">{{'联系电话：'+roomInfo.aae005}}</text>
+                <text class="data-v-0c8e1b01">{{'直播简介：'+(roomInfo.acz021||'暂无简介')}}</text>
+            </view>
+            <scroll-view class="job-list data-v-0c8e1b01" scrollY="true" style="height:calc(100vh - 582rpx);" wx:if="{{current==1}}">
+                <yt-none bind:__l="__l" class="data-v-0c8e1b01" isShow="{{showNone}}" tip="暂无相关岗位信息" vueId="{{'f59473b6-3'+','+'f59473b6-1'}}"></yt-none>
+                <view class="job-item data-v-0c8e1b01" wx:for="{{$root.l0}}" wx:key="index">
+                    <view bindtap="__e" class="job-info data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'fnJobDetail',['$0'],[ [ ['roomInfo.cb21Vos','',index,'acb210'] ] ] ] ] ] ]}}">
+                        <view class="job-top data-v-0c8e1b01">
+                            <view class="job-name data-v-0c8e1b01">{{item.$orig.acb213}}</view>
+                            <view class="job-money data-v-0c8e1b01">{{item.$orig.slary}}</view>
+                        </view>
+                        <view class="job-decr data-v-0c8e1b01">
+                            <view class="decr-list data-v-0c8e1b01">
+                                <text class="data-v-0c8e1b01">{{item.$orig.acc217?item.g0:'经验不限'}}</text>
+                                <text class="data-v-0c8e1b01">{{item.$orig.aac011?item.g1:'学历不限'}}</text>
+                            </view>
+                            <view class="decr-num data-v-0c8e1b01">
+                                <view class="ic ic-eye _i data-v-0c8e1b01"></view>
+                                <text class="data-v-0c8e1b01">查看<text class="blue-text data-v-0c8e1b01">{{item.$orig.acc657?item.$orig.acc657:'0'}}</text>次</text>
+                            </view>
+                        </view>
+                        <view class="job-tags data-v-0c8e1b01">
+                            <view class="tag-item data-v-0c8e1b01" wx:for="{{item.$orig.tags}}" wx:for-index="index1" wx:for-item="item1" wx:key="index1">{{item1+''}}</view>
+                        </view>
+                        <view class="job-decr data-v-0c8e1b01">
+                            <view class="decr-list data-v-0c8e1b01">
+                                <u-image bind:__l="__l" class="decr-img data-v-0c8e1b01" height="30rpx" src="{{baseImgSrc+'/static/images/ic_job_seat.png'}}" vueId="{{'f59473b6-4-'+index+','+'f59473b6-1'}}" width="24rpx"></u-image>
+                                <text class="data-v-0c8e1b01">{{item.$orig.acb215Desc?item.$orig.acb215Desc:'工作地面议'}}</text>
+                            </view>
+                        </view>
+                    </view>
+                    <view bindtap="__e" class="company-item data-v-0c8e1b01" data-event-opts="{{[ [ 'tap',[ [ 'fnToCompanyInfo',['$0'],[ [ ['roomInfo.cb21Vos','',index,'aab001'] ] ] ] ] ] ]}}">
+                        <view class="company-lt data-v-0c8e1b01">
+                            <u-image bind:__l="__l" class="company-icon data-v-0c8e1b01" height="68rpx" slot="icon" src="{{item.$orig.companyLogo}}" vueId="{{'f59473b6-5-'+index+','+'f59473b6-1'}}" width="68rpx"></u-image>
+                            <view class="info-decr data-v-0c8e1b01">
+                                <view class="company-name data-v-0c8e1b01">{{item.$orig.aab004}}</view>
+                            </view>
+                        </view>
+                        <view class="company-rt data-v-0c8e1b01">
+                            <u-icon bind:__l="__l" class="data-v-0c8e1b01" color="#CCCCCC" name="arrow-right" size="20" vueId="{{'f59473b6-6-'+index+','+'f59473b6-1'}}"></u-icon>
+                        </view>
+                    </view>
+                </view>
+            </scroll-view>
+            <cover-view class="webViewBox data-v-0c8e1b01" wx:if="{{current==2}}">
+                <web-view class="flex-item data-v-0c8e1b01" fullscreen="{{false}}" src="{{webSrc}}"></web-view>
+            </cover-view>
+        </view>
+    </u-popup>
+</view>

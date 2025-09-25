@@ -1,0 +1,55 @@
+<view class="page-box data-v-f4d7335e">
+    <view class="top data-v-f4d7335e">
+        <view class="top-search data-v-f4d7335e">
+            <u-search bgColor="#376EE9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-f4d7335e" color="#ffffff" data-event-opts="{{[ [ '^change',[ ['change'] ] ],[ '^input',[ [ '__set_model',[ '$0','bdf037','$event',[] ],['queryPm'] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入班级名称" placeholderColor="#ffffff9f" searchIconColor="#ffffff7f" showAction="{{false}}" value="{{queryPm.bdf037}}" vueId="2cf8e4d5-1"></u-search>
+        </view>
+        <view class="top-tab c-flex data-v-f4d7335e">
+            <view bindtap="__e" class="top-tab-item data-v-f4d7335e" data-event-opts="{{[ [ 'tap',[ [ 'e0',['$event'] ] ] ] ]}}">更多筛选<image class="top-tab-item-icon data-v-f4d7335e" mode="aspectFit" src="{{classFilter}}"></image>
+            </view>
+        </view>
+    </view>
+    <view class="cont data-v-f4d7335e" style="{{'padding-top:'+paddingTop+'rpx'+';'}}">
+        <view class="cont-null data-v-f4d7335e" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-f4d7335e" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-f4d7335e">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item c-flex data-v-f4d7335e" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['list','',index] ] ] ] ] ] ]}}" wx:if="{{$root.g0>0}}" wx:for="{{list}}" wx:key="index">
+            <view class="cont-item-left data-v-f4d7335e">
+                <view class="{{['cont-item-state','','data-v-f4d7335e',item.status===2?'cont-item-state-plus ':'']}}" wx:if="{{item.status&&item.status!==null&&item.status!==''}}">{{''+(item.status===1?'报名中':'报名截止')+''}}</view>
+                <image class="cont-item-pic data-v-f4d7335e" mode="aspectFill" src="{{classBgSrc02}}"></image>
+                <view class="cont-item-personNum data-v-f4d7335e">
+                    <text class="data-v-f4d7335e">{{(item.count&&item.count!==''&&item.count!==null?item.count:0)+'人报名'}}</text>
+                </view>
+            </view>
+            <view class="cont-item-right data-v-f4d7335e">
+                <view class="cont-item-title data-v-f4d7335e">{{item.bdf037}}</view>
+                <view class="cont-item-tag data-v-f4d7335e">{{''+(item.bcb013&&item.bcb013!==null&&item.bcb013!==''?item.bcb013:'')+''}}<text class="data-v-f4d7335e">{{item.bcb015&&item.bcb015!==null&&item.bcb015!==''?'|':''}}</text>{{item.bcb015Name+''}}</view>
+                <view class="cont-item-time data-v-f4d7335e">{{item.bdf031+'开班'}}</view>
+            </view>
+        </view>
+        <u-loadmore bind:__l="__l" bind:loadmore="__e" class="data-v-f4d7335e" data-event-opts="{{[ [ '^loadmore',[ ['loadMoreData'] ] ] ]}}" loadText="{{loadText}}" status="{{status}}" vueId="2cf8e4d5-2" wx:if="{{isLoad}}"></u-loadmore>
+    </view>
+    <u-popup bind:__l="__l" bind:input="__e" class="data-v-f4d7335e" data-event-opts="{{[ [ '^input',[ [ '__set_model',[ '','areaShow','$event',[] ] ] ] ] ]}}" maskCloseAble="{{false}}" mode="top" value="{{areaShow}}" vueId="2cf8e4d5-3" vueSlots="{{['default']}}">
+        <view class="areaPop data-v-f4d7335e">
+            <view class="areaPop-top data-v-f4d7335e">筛选<u-icon bind:__l="__l" bind:click="__e" class="areaPop-top-icon data-v-f4d7335e" color="#2C2D2F" data-event-opts="{{[ [ '^click',[ ['e1'] ] ] ]}}" name="close" size="36" vueId="{{'2cf8e4d5-4'+','+'2cf8e4d5-3'}}"></u-icon>
+            </view>
+            <view class="areaPop-title data-v-f4d7335e">工种等级</view>
+            <view class="areaPop-cont data-v-f4d7335e">
+                <view bindtap="__e" class="{{['areaPop-cont-item','data-v-f4d7335e',selectedAddr1===item.value?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'e2',['$event'] ] ] ] ]}}" data-event-params="{{ { item:item } }}" wx:for="{{workTypeGradeList}}" wx:key="index">{{''+item.label+''}}</view>
+            </view>
+            <view class="areaPop-title data-v-f4d7335e">全部职业(工种)</view>
+            <view class="areaPop-search data-v-f4d7335e">
+                <u-search bgColor="#EFF2F9" bind:__l="__l" bind:change="__e" bind:input="__e" class="data-v-f4d7335e" color="#333333" data-event-opts="{{[ [ '^change',[ ['getWorkType'] ] ],[ '^input',[ [ '__set_model',[ '','bdz002','$event',[] ] ] ] ] ]}}" height="70" inputAlign="left" placeholder="请输入工种名称" placeholderColor="#999999" searchIconColor="#999999" showAction="{{false}}" value="{{bdz002}}" vueId="{{'2cf8e4d5-5'+','+'2cf8e4d5-3'}}"></u-search>
+            </view>
+            <scroll-view class="areaPop-cont-view data-v-f4d7335e" scrollY="true" style="{{'height:'+scrollHeight+'rpx'+';'}}">
+                <view class="areaPop-cont data-v-f4d7335e">
+                    <view bindtap="__e" class="{{['areaPop-cont-item','data-v-f4d7335e',item.check?'areaPop-cont-item-plus':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'workSelect',[index] ] ] ] ]}}" wx:for="{{workTypeList}}" wx:key="index">{{''+item.bdz002+''}}</view>
+                </view>
+            </scroll-view>
+            <view class="areaPop-bottom c-flex data-v-f4d7335e">
+                <view bindtap="__e" class="areaPop-bottom-left c-flex-1 data-v-f4d7335e" data-event-opts="{{[ [ 'tap',[ [ 'resetPage',['$event'] ] ] ] ]}}">重置</view>
+                <view bindtap="__e" class="areaPop-bottom-right c-flex-2 data-v-f4d7335e" data-event-opts="{{[ [ 'tap',[ [ 'submitPage',['$event'] ] ] ] ]}}">确定</view>
+            </view>
+        </view>
+    </u-popup>
+</view>

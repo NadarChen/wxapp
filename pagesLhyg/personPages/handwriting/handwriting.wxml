@@ -1,0 +1,19 @@
+<view class="page">
+    <view class="wrapper">
+        <view class="handBtn">
+            <image bindtap="__e" class="{{[selectColor==='black'?'color_select':'','black-select']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectColorEvent',['black','#1A1A1A'] ] ] ] ]}}" src="{{selectColor==='black'?imgIcon+'color_black_selected.png':imgIcon+'color_black.png'}}"></image>
+            <image bindtap="__e" class="{{[selectColor==='red'?'color_select':'','black-select']}}" data-event-opts="{{[ [ 'tap',[ [ 'selectColorEvent',['red','#ca262a'] ] ] ] ]}}" src="{{selectColor==='red'?imgIcon+'color_red_selected.png':imgIcon+'color_red.png'}}"></image>
+            <button bindtap="__e" class="delBtn" data-event-opts="{{[ [ 'tap',[ [ 'retDraw',['$event'] ] ] ] ]}}">重写</button>
+            <button bindtap="__e" class="saveBtn" data-event-opts="{{[ [ 'tap',[ [ 'saveCanvasAsImg',['$event'] ] ] ] ]}}">保存</button>
+            <button bindtap="__e" class="previewBtn" data-event-opts="{{[ [ 'tap',[ [ 'previewCanvasImg',['$event'] ] ] ] ]}}">预览</button>
+            <button bindtap="__e" class="subBtn" data-event-opts="{{[ [ 'tap',[ [ 'subCanvas',['$event'] ] ] ] ]}}">完成</button>
+        </view>
+        <view class="handCenter">
+            <canvas bindtouchend="__e" bindtouchmove="__e" bindtouchstart="__e" canvasId="handWriting" class="handWriting" data-event-opts="{{[ [ 'touchstart',[ [ 'uploadScaleStart',['$event'] ] ] ],[ 'touchmove',[ [ 'uploadScaleMove',['$event'] ] ] ],[ 'touchend',[ [ 'uploadScaleEnd',['$event'] ] ] ] ]}}" disableScroll="{{true}}"></canvas>
+        </view>
+        <view class="handRight">
+            <view class="handTitle">手写板</view>
+        </view>
+        <canvas canvasId="handleNone" id="handleNone" style="display:none;" type="2d"></canvas>
+    </view>
+</view>

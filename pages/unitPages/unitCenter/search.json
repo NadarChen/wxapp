@@ -1,0 +1,8 @@
+{
+    "navigationBarTitleText": "行业名称",
+    "enablePullDownRefresh": false,
+    "usingComponents": {
+        "u-search": "/uview-ui/components/u-search/u-search",
+        "u-empty": "/uview-ui/components/u-empty/u-empty"
+    }
+}

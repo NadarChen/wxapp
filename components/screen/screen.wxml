@@ -1,0 +1,24 @@
+<u-popup bind:__l="__l" bind:close="__e" bind:input="__e" class="data-v-63437ec4" data-event-opts="{{[ [ '^close',[ ['close'] ] ],[ '^input',[ [ '__set_model',[ '','baseShow','$event',[] ] ] ] ] ]}}" mode="right" value="{{baseShow}}" vueId="052cdac2-1" vueSlots="{{['default']}}" width="100%">
+    <view class="data-v-63437ec4">
+        <view class="index_page data-v-63437ec4">
+            <view class="nav data-v-63437ec4">
+                <view bindtap="__e" class="{{['item_nav','data-v-63437ec4',active==index?'nav_active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'navTo',[index] ] ] ] ]}}" id="{{'tab'+index}}" wx:for="{{screenList}}" wx:key="index">
+                    <label class="item_icon _span data-v-63437ec4" wx:if="{{active==index}}"></label>
+                    <view class="{{['_p','data-v-63437ec4',active==index?'fw-600 ':'']}}">{{item.title}}</view>
+                </view>
+            </view>
+            <scroll-view bindscroll="__e" class="content data-v-63437ec4" data-event-opts="{{[ [ 'scroll',[ [ 'scroll',['$event'] ] ] ] ]}}" scrollIntoView="{{leftScrollinto}}" scrollTop="{{scrollTop}}" scrollWithAnimation="{{true}}" scrollY="true" style="height:100vh;">
+                <view class="item_cont data-v-63437ec4" id="{{'right'+index}}" wx:for="{{screenList}}" wx:key="index">
+                    <view class="item_tit  data-v-63437ec4">{{''+screenList[index].title+''}}</view>
+                    <view class="_ul data-v-63437ec4">
+                        <view bindtap="__e" class="{{['f-14','c-818a9e','_li','data-v-63437ec4',true?'screen-item':'',val.checked?'cont_active':'']}}" data-event-opts="{{[ [ 'tap',[ [ 'clickScreen',['$0',index,key],[ [ ['screenList','',index],['group','',key] ] ] ] ] ] ]}}" wx:for="{{item.group}}" wx:for-index="key" wx:for-item="val" wx:key="key">{{val.label||val.aca112}}</view>
+                    </view>
+                </view>
+            </scroll-view>
+        </view>
+        <view class="screen-fixed data-v-63437ec4">
+            <view bindtap="__e" class="screen-btn data-v-63437ec4" data-event-opts="{{[ [ 'tap',[ [ 'clear',['$event'] ] ] ] ]}}">清空条件</view>
+            <view bindtap="__e" class="screen-btn active data-v-63437ec4" data-event-opts="{{[ [ 'tap',[ [ 'define',['$event'] ] ] ] ]}}">确 定</view>
+        </view>
+    </view>
+</u-popup>

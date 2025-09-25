@@ -1,0 +1,16 @@
+<view class="finish-box data-v-09f542a4">
+    <view class="common-title data-v-09f542a4">业务办结</view>
+    <view class="finish-content data-v-09f542a4">
+        <view class="success-icon data-v-09f542a4">
+            <u-image bind:__l="__l" class="data-v-09f542a4" height="100%" src="{{businessIcon}}" vueId="34b392e2-1" width="100%"></u-image>
+        </view>
+        <view class="tips-title data-v-09f542a4">你所申报的业务已经提交成功!</view>
+        <view class="tips-thing data-v-09f542a4">{{finishParams.title}}</view>
+        <view class="tips-thing data-v-09f542a4" hidden="{{!finishParams.info}}">{{finishParams.info?finishParams.info:''}}</view>
+    </view>
+    <view class="opera-box data-v-09f542a4">
+        <view class="opera-btn data-v-09f542a4">
+            <u-button bind:__l="__l" bind:click="__e" class="data-v-09f542a4" data-event-opts="{{[ [ '^click',[ ['handleFinish'] ] ] ]}}" type="primary" vueId="34b392e2-2" vueSlots="{{['default']}}">完成</u-button>
+        </view>
+    </view>
+</view>

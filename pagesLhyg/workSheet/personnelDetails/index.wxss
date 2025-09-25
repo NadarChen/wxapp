@@ -1,0 +1,193 @@
+.page-box.data-v-558a0c16 {
+    background: #f8fbff;
+}
+
+.per-des.data-v-558a0c16 {
+    background: #0453f5;
+    height: 380rpx;
+    padding: 30rpx 0;
+    text-align: center;
+    width: 100%;
+}
+
+.per-des .person_base.data-v-558a0c16 {
+    color: #fff;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+    margin: 20rpx 0;
+}
+
+.per-des .person_base .base_name.data-v-558a0c16 {
+    font-family: PingFangSC-Medium;
+    font-size: 28rpx;
+    font-weight: 500;
+}
+
+.per-des .person-skill.data-v-558a0c16 {
+    color: #fff;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    font-weight: 400;
+}
+
+.top-des.data-v-558a0c16 {
+    padding: 0 32rpx 100rpx;
+    position: relative;
+    top: -50rpx;
+    width: 100%;
+}
+
+.top-des .common.data-v-558a0c16 {
+    background: #fff;
+    border-radius: 12rpx;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-size: 26rpx;
+    font-weight: 400;
+    line-height: 42rpx;
+    margin-bottom: 3%;
+    padding: 20rpx;
+    width: 100%;
+}
+
+.top-des .common .title.data-v-558a0c16 {
+    -webkit-align-items: center;
+    align-items: center;
+    border-bottom: 1rpx solid #eee;
+    display: -webkit-flex;
+    display: flex;
+    margin-bottom: 15rpx;
+    padding-bottom: 20rpx;
+}
+
+.top-des .common .title .title-icon.data-v-558a0c16 {
+    background: #2847df;
+    border-radius: 1rpx;
+    height: 32rpx;
+    margin-right: 8rpx;
+    width: 8rpx;
+}
+
+.top-des .common .title .title-content.data-v-558a0c16 {
+    color: #333;
+    font-size: 32rpx;
+    font-weight: 600;
+}
+
+.top-des .rate-content.data-v-558a0c16 {
+    -webkit-align-items: center;
+    align-items: center;
+    color: #333;
+    display: -webkit-flex;
+    display: flex;
+    font-family: PingFangSC-Medium;
+    font-size: 24rpx;
+    font-weight: 600;
+    height: 124rpx;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+}
+
+.top-des .fuwu-content .fuwu.data-v-558a0c16 {
+    background: #f0f5ff;
+    border-radius: 4rpx;
+    display: inline-block;
+    height: 80rpx;
+    line-height: 80rpx;
+    margin-bottom: 10rpx;
+    margin-left: 10rpx;
+    text-align: center;
+    width: 311rpx;
+}
+
+.top-des .fuwu-content .u-image.data-v-558a0c16 {
+    height: 300rpx;
+    width: 300rpx;
+}
+
+.top-des .area-content .area.data-v-558a0c16 {
+    background: #f0f5ff;
+    border-radius: 4rpx;
+    height: 80rpx;
+    line-height: 80rpx;
+    width: 100%;
+}
+
+.top-des .bottom-button.data-v-558a0c16 {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+}
+
+.top-des .bottom-button u-button.data-v-558a0c16 {
+    width: 45%;
+}
+
+.detail-bottom.data-v-558a0c16 {
+    background: #fff;
+    bottom: 0;
+    box-sizing: border-box;
+    height: 100rpx;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    left: 0;
+    padding: 0 24rpx;
+    position: fixed;
+    width: 100%;
+}
+
+.detail-bottom .bottom-lt.data-v-558a0c16,.detail-bottom.data-v-558a0c16 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+}
+
+.detail-bottom .bottom-lt.data-v-558a0c16 {
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+    width: 220rpx;
+}
+
+.detail-bottom .bottom-lt .bottom-btn.data-v-558a0c16 {
+    line-height: 34rpx;
+    text-align: center;
+    width: 50%;
+}
+
+.detail-bottom .bottom-lt .bottom-btn .sharebtn.data-v-558a0c16::after {
+    border: none;
+}
+
+.detail-bottom .bottom-lt .bottom-btn button.data-v-558a0c16 {
+    -webkit-align-items: center;
+    align-items: center;
+    background-color: #fff;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+}
+
+.detail-bottom .bottom-lt .bottom-btn .bottom-img.data-v-558a0c16 {
+    display: inline-block;
+}
+
+.detail-bottom .bottom-lt .bottom-btn text.data-v-558a0c16 {
+    color: #999;
+    display: block;
+    font-family: PingFangSC-Regular;
+    font-size: 24rpx;
+    padding-top: 4rpx;
+}
+
+.detail-bottom .bottom-lt .bottom-btn .iconHover.data-v-558a0c16,.detail-bottom .bottom-lt .bottom-btn.bottom-btn:hover text.data-v-558a0c16 {
+    color: #145eff;
+}
+
+.detail-bottom .bottom-rt.data-v-558a0c16 {
+    height: 86rpx;
+    width: 480rpx;
+}

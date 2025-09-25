@@ -1,0 +1,18 @@
+{
+    "navigationBarTitleText": "职位申请",
+    "enablePullDownRefresh": false,
+    "navigationStyle": "custom",
+    "usingComponents": {
+        "nav-bar-index": "/components/navBar-index/navBar-index",
+        "yt-none": "/components/yt-none/yt-none",
+        "u-avatar": "/uview-ui/components/u-avatar/u-avatar",
+        "u-image": "/uview-ui/components/u-image/u-image",
+        "tab-bar-index": "/components/tabBar-index/tabBar-index",
+        "send-invited-modal": "/components/send-invited-modal/send-invited-modal",
+        "u-popup": "/uview-ui/components/u-popup/u-popup",
+        "u-radio-group": "/uview-ui/components/u-radio-group/u-radio-group",
+        "u-radio": "/uview-ui/components/u-radio/u-radio",
+        "u-input": "/uview-ui/components/u-input/u-input",
+        "u-button": "/uview-ui/components/u-button/u-button"
+    }
+}

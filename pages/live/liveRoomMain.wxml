@@ -1,0 +1,55 @@
+<view class="page-box data-v-4a2189da">
+    <view class="search-box data-v-4a2189da">
+        <u-icon bind:__l="__l" class="search-icon data-v-4a2189da" color="#979797" name="search" size="30" vueId="0bdf9b28-1"></u-icon>
+        <input bindinput="__e" class="search-input data-v-4a2189da" data-event-opts="{{[ [ 'input',[ [ '__set_model',[ '','keyword','$event',[] ] ] ] ] ]}}" placeholder="请输入直播名称" placeholderClass="placeholder-class" type="text" value="{{keyword}}"></input>
+        <text bindtap="__e" class="search-text data-v-4a2189da" data-event-opts="{{[ [ 'tap',[ ['fnSearch'] ] ] ]}}">查询</text>
+    </view>
+    <view class="live-select-box data-v-4a2189da">
+        <view class="data-v-4a2189da">直播间状态</view>
+        <yt-select bind:__l="__l" bind:input="__e" class="data-v-4a2189da" data-event-opts="{{[ [ '^input',[ ['stateInput'] ] ] ]}}" inputAlign="right" range="{{listPicker}}" vueId="0bdf9b28-2"></yt-select>
+    </view>
+    <scroll-view bindscrolltolower="__e" class="job-list data-v-4a2189da" data-event-opts="{{[ [ 'scrolltolower',[ [ 'addMore',['$event'] ] ] ] ]}}" scrollY="true" style="height:100vh;">
+        <view class="data-v-4a2189da" style="padding-bottom:100rpx;" wx:if="{{$root.g0>0}}">
+            <view class="zb-cont data-v-4a2189da">
+                <view bindtap="__e" class="zb-list-item data-v-4a2189da" data-event-opts="{{[ [ 'tap',[ [ 'toOuterPage',['$0'],[ [ ['zhiboList','',index] ] ] ] ] ] ]}}" wx:for="{{zhiboList}}" wx:key="index">
+                    <view class="zb-list-item-img data-v-4a2189da">
+                        <u-image bind:__l="__l" class="data-v-4a2189da" height="186" src="{{item.img}}" vueId="{{'0bdf9b28-3-'+index}}" width="284"></u-image>
+                        <view class="zb-list-item-statue data-v-4a2189da">
+                            <view class="zb-ing data-v-4a2189da" wx:if="{{item.status==1}}">
+                                <u-image bind:__l="__l" class="zb-ing-img data-v-4a2189da" height="18" src="{{baseImgSrc+'/static/images/ic_zb.png'}}" vueId="{{'0bdf9b28-4-'+index}}" width="18"></u-image>直播中</view>
+                            <block wx:else>
+                                <view class="zb-will data-v-4a2189da" wx:if="{{item.status==2}}">未开始</view>
+                                <block wx:else>
+                                    <view class="zb-ending data-v-4a2189da" wx:if="{{item.status==3}}">已结束</view>
+                                    <block wx:else>
+                                        <view class="zb-back data-v-4a2189da" wx:if="{{item.status==4}}">直播回放</view>
+                                    </block>
+                                </block>
+                            </block>
+                        </view>
+                    </view>
+                    <view class="zb-list-item-desc data-v-4a2189da">
+                        <view class="zb-list-item-name data-v-4a2189da">{{item.acz024}}</view>
+                        <view class="zb-list-item-rz data-v-4a2189da">
+                            <text class="data-v-4a2189da">开始时间：</text>{{item.acz022}}</view>
+                        <view class="count-time data-v-4a2189da" wx:if="{{item.countTime}}">倒计时：<label class="_span data-v-4a2189da">{{item.countTime[0]}}</label>天<label class="_span data-v-4a2189da">{{item.countTime[1]}}</label>时<label class="_span data-v-4a2189da">{{item.countTime[2]}}</label>分<label class="_span data-v-4a2189da">{{item.countTime[3]}}</label>秒</view>
+                        <view class="zb-list-item-zbperson data-v-4a2189da">
+                            <view class="zb-list-item-person-msg data-v-4a2189da">
+                                <u-image bind:__l="__l" class="zb-list-item-person-img data-v-4a2189da" height="42" src="{{baseImgSrc+'/static/images/logo_default.png'}}" vueId="{{'0bdf9b28-5-'+index}}" width="42"></u-image>
+                                <text class="data-v-4a2189da">{{item.acz02f}}</text>
+                            </view>
+                        </view>
+                    </view>
+                </view>
+                <u-loadmore bind:__l="__l" class="data-v-4a2189da" status="{{status}}" vueId="0bdf9b28-6" wx:if="{{!isSearch}}"></u-loadmore>
+            </view>
+        </view>
+        <view class="_div data-v-4a2189da" wx:else>
+            <view class="none-box data-v-4a2189da">
+                <image class="data-v-4a2189da" mode="widthFix" src="{{baseImgSrc+'/static/images/none-data.png'}}"></image>
+                <view class="none-data data-v-4a2189da">暂无直播相关信息</view>
+            </view>
+        </view>
+    </scroll-view>
+    <back-index bind:__l="__l" class="data-v-4a2189da" vueId="0bdf9b28-7"></back-index>
+</view>

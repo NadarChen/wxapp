@@ -1,0 +1,87 @@
+.title-box.data-v-b70c1fb8 {
+    font-family: PingFangSC-Regular;
+    font-size: 34rpx;
+    font-weight: 600;
+    padding: 10rpx;
+    text-align: center;
+}
+
+.textInfo.data-v-b70c1fb8 {
+    color: #393939;
+    font-family: PingFangSC-Regular;
+    font-size: 28rpx;
+    font-weight: 400;
+    height: 900rpx;
+    letter-spacing: 0;
+    line-height: 48rpx;
+    overflow-y: scroll;
+    padding: 22rpx 20rpx;
+    width: 696rpx;
+}
+
+.title.data-v-b70c1fb8 {
+    font-weight: 500;
+}
+
+.titleInfoBox.data-v-b70c1fb8 {
+    border-bottom: 1rpx solid #000;
+    display: inline-block;
+    text-align: center;
+    width: 400rpx;
+}
+
+.input-box.data-v-b70c1fb8 {
+    border-bottom: 1px solid #333;
+    display: -webkit-inline-flex;
+    display: inline-flex;
+    height: 47rpx;
+    margin-left: 5rpx;
+    width: 550rpx;
+}
+
+.input-box-short.data-v-b70c1fb8 {
+    width: 100rpx;
+}
+
+.data-v-b70c1fb8 .input-box view {
+    border: none!important;
+}
+
+.post-statement-button.data-v-b70c1fb8 {
+    -webkit-align-items: center;
+    align-items: center;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: flex-end;
+    justify-content: flex-end;
+}
+
+.post-statement-button view.data-v-b70c1fb8 {
+    border-radius: 6rpx;
+    font-size: 36rpx;
+    height: 88rpx;
+    letter-spacing: 2.49rpx;
+    line-height: 88rpx;
+    text-align: center;
+    width: 232rpx;
+}
+
+.post-statement-button .btn-reset.data-v-b70c1fb8 {
+    background: #f2f7fa;
+    color: #333;
+    font-family: PingFangSC-Regular;
+    font-weight: 400;
+}
+
+.post-statement-button .btn-yes.data-v-b70c1fb8 {
+    background: #1579fe;
+    background-image: linear-gradient(90deg,#3c6cfd 1%,#2847df);
+    color: #feffff;
+    font-family: PingFangSC-Semibold;
+    font-weight: 600;
+}
+
+.no-yes-button.data-v-b70c1fb8 {
+    -webkit-justify-content: space-around;
+    justify-content: space-around;
+}

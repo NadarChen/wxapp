@@ -1,0 +1,23 @@
+<view class="page-box data-v-16b4bbd0">
+    <view class="cont data-v-16b4bbd0">
+        <view class="cont-null data-v-16b4bbd0" wx:if="{{isNull}}">
+            <image class="cont-null-icon data-v-16b4bbd0" mode="widthFix" src="{{nullSrc02}}"></image>
+            <view class="cont-null-tip data-v-16b4bbd0">暂无内容</view>
+        </view>
+        <view bindtap="__e" class="cont-item data-v-16b4bbd0" data-event-opts="{{[ [ 'tap',[ [ 'lookPage',['$0'],[ [ ['newsList','',index] ] ] ] ] ] ]}}" wx:for="{{$root.l0}}" wx:key="index">
+            <view class="cont-item-title c-flex data-v-16b4bbd0">
+                <view class="cont-item-left data-v-16b4bbd0">
+                    <image class="cont-item-icon data-v-16b4bbd0" mode="aspectFit" src="{{newsSrc01}}"></image>
+                    <view class="cont-item-tag data-v-16b4bbd0" wx:if="{{item.m0}}"></view>
+                </view>
+                <view class="cont-item-mid c-flex-1 data-v-16b4bbd0">消息提醒</view>
+                <view class="cont-item-right data-v-16b4bbd0">{{''+(item.$orig.bae001&&item.$orig.bae001!==null&&item.$orig.bae001!==''?item.$orig.bae001:'')+''}}</view>
+            </view>
+            <view class="cont-item-details data-v-16b4bbd0">{{''+(item.$orig.bac087&&item.$orig.bac087!==null&&item.$orig.bac087!==''?item.$orig.bac087:'')+''}}</view>
+            <view class="cont-item-bottom c-flex data-v-16b4bbd0">
+                <view class="cont-item-bottom-left c-flex-1 data-v-16b4bbd0">查看详情</view>
+                <u-icon bind:__l="__l" class="data-v-16b4bbd0" color="#999999" name="arrow-right" vueId="{{'bfe1bc24-1-'+index}}"></u-icon>
+            </view>
+        </view>
+    </view>
+</view>
